@@ -15,7 +15,7 @@ TS=$(date +%s)
 command -v tpm2_nvwrite >/dev/null || apt-get install -y tpm2-tools
 if [ -d "$REPO/.git" ]; then git -C "$REPO" fetch --tags origin; else git clone "$REPO_URL" "$REPO"; fi
 git -C "$REPO" checkout --force "$REF"
-git -C "$REPO" reset --hard "$(git -C "$REPO" rev-parse "origin/$REF" 2>/dev/null || git -C "$REPO" rev-parse HEAD)"
+git -C "$REPO" reset --hard "$(git -C "$REPO" rev-parse --verify -q "origin/$REF" || git -C "$REPO" rev-parse HEAD)"
 COMMIT=$(git -C "$REPO" rev-parse HEAD)
 TREE=$(git -C "$REPO" rev-parse HEAD:src/webapp)
 echo "[deploy] commit $COMMIT  src/webapp tree $TREE"
