@@ -1,0 +1,225 @@
+{"id":"clinc150:test:1270","text":"i have no idea where my luggage went!","kind":"in","y":7,"gold":"lost_luggage","src":"test:1270"}
+{"id":"clinc150:test:2551","text":"how do i plug stuff in in france","kind":"in","y":8,"gold":"plug_type","src":"test:2551"}
+{"id":"clinc150:test:2622","text":"whats the exchange rate for us dollars to british pounds","kind":"in","y":4,"gold":"exchange_rate","src":"test:2622"}
+{"id":"clinc150:test:4250","text":"i'm going to need a coupe car in sedona from 5/1 until 5/4","kind":"in","y":2,"gold":"car_rental","src":"test:4250"}
+{"id":"clinc150:test:17","text":"how do i say bathroom in italian","kind":"in","y":10,"gold":"translate","src":"test:17"}
+{"id":"clinc150:test:3183","text":"i want a hotel in phoenix near chase field from january 4th to the 8th","kind":"in","y":1,"gold":"book_hotel","src":"test:3183"}
+{"id":"clinc150:test:1826","text":"what is the carry-on policy for flights on american airlines","kind":"in","y":3,"gold":"carry_on","src":"test:1826"}
+{"id":"clinc150:test:3422","text":"do i need to get any shots before i travel to zimbabwe","kind":"in","y":14,"gold":"vaccines","src":"test:3422"}
+{"id":"clinc150:test:497","text":"tell me the status of my american airlines flight","kind":"in","y":5,"gold":"flight_status","src":"test:497"}
+{"id":"clinc150:test:226","text":"is it safe in italy","kind":"in","y":11,"gold":"travel_alert","src":"test:226"}
+{"id":"clinc150:test:1423","text":"i am traveling to paris soon and would like some suggestions of what to do and see","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1423"}
+{"id":"clinc150:test:3395","text":"if i go to indonesia would i need a visa","kind":"in","y":6,"gold":"international_visa","src":"test:3395"}
+{"id":"clinc150:test:971","text":"what timezone would missouri be in","kind":"in","y":9,"gold":"timezone","src":"test:971"}
+{"id":"clinc150:test:1903","text":"please alert my bank i'm going to be in the caymans from may 1st to june 2nd","kind":"in","y":12,"gold":"travel_notification","src":"test:1903"}
+{"id":"clinc150:test:3772","text":"i'm looking for flights that depart on the 3rd and return on z from monday to friday","kind":"in","y":0,"gold":"book_flight","src":"test:3772"}
+{"id":"clinc150:test:3414","text":"do i need a us visa for cuba","kind":"in","y":6,"gold":"international_visa","src":"test:3414"}
+{"id":"clinc150:test:2611","text":"how many japanese yen are in a us dollar","kind":"in","y":4,"gold":"exchange_rate","src":"test:2611"}
+{"id":"clinc150:test:488","text":"where is flight dl123","kind":"in","y":5,"gold":"flight_status","src":"test:488"}
+{"id":"clinc150:test:1813","text":"what is the carry-on policy for flights on delta airlines","kind":"in","y":3,"gold":"carry_on","src":"test:1813"}
+{"id":"clinc150:test:1271","text":"unfortunately it would appear that my luggage is totally lost","kind":"in","y":7,"gold":"lost_luggage","src":"test:1271"}
+{"id":"clinc150:test:3188","text":"go ahead and find me a hotel with good reviews in phoenix","kind":"in","y":1,"gold":"book_hotel","src":"test:3188"}
+{"id":"clinc150:test:1898","text":"i'm going to brazil soon and want to let my bank now","kind":"in","y":12,"gold":"travel_notification","src":"test:1898"}
+{"id":"clinc150:test:1438","text":"what are some fun tourist things to do in mumbai","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1438"}
+{"id":"clinc150:test:222","text":"is it safe to go to north korea","kind":"in","y":11,"gold":"travel_alert","src":"test:222"}
+{"id":"clinc150:test:986","text":"timezone in salt lake city","kind":"in","y":9,"gold":"timezone","src":"test:986"}
+{"id":"clinc150:test:2555","text":"will i need a plug converter when i visit costa rica","kind":"in","y":8,"gold":"plug_type","src":"test:2555"}
+{"id":"clinc150:test:3764","text":"\"i'll leave to lax and go to phl for $120 on nov 5th","kind":"in","y":0,"gold":"book_flight","src":"test:3764"}
+{"id":"clinc150:test:3431","text":"what sorts of vaccinations should i get prior to a trip to hong kong","kind":"in","y":14,"gold":"vaccines","src":"test:3431"}
+{"id":"clinc150:test:6","text":"how do they say tacos in mexico","kind":"in","y":10,"gold":"translate","src":"test:6"}
+{"id":"clinc150:test:4235","text":"what is the phone number of the car rental place","kind":"in","y":2,"gold":"car_rental","src":"test:4235"}
+{"id":"clinc150:test:2633","text":"20 yen is how many dollars","kind":"in","y":4,"gold":"exchange_rate","src":"test:2633"}
+{"id":"clinc150:test:4231","text":"find a decent rental care for next week at the philadelphia airport","kind":"in","y":2,"gold":"car_rental","src":"test:4231"}
+{"id":"clinc150:test:503","text":"how far out is flight dl123","kind":"in","y":5,"gold":"flight_status","src":"test:503"}
+{"id":"clinc150:test:216","text":"are there any travel advisories for the us","kind":"in","y":11,"gold":"travel_alert","src":"test:216"}
+{"id":"clinc150:test:1280","text":"what is the next thing i should do if i lost my luggage","kind":"in","y":7,"gold":"lost_luggage","src":"test:1280"}
+{"id":"clinc150:test:1823","text":"what is the carry-on policy for flights on transaero","kind":"in","y":3,"gold":"carry_on","src":"test:1823"}
+{"id":"clinc150:test:1912","text":"please let my bank know that i will be visiting spain from june 12th to the 24th","kind":"in","y":12,"gold":"travel_notification","src":"test:1912"}
+{"id":"clinc150:test:3435","text":"do you think my shots would be needed, before traveling to columbia","kind":"in","y":14,"gold":"vaccines","src":"test:3435"}
+{"id":"clinc150:test:2578","text":"what plug type is used internationally","kind":"in","y":8,"gold":"plug_type","src":"test:2578"}
+{"id":"clinc150:test:27","text":"how do you say dog in spanish","kind":"in","y":10,"gold":"translate","src":"test:27"}
+{"id":"clinc150:test:3756","text":"i need to book a flight on jet blue to boston from new york","kind":"in","y":0,"gold":"book_flight","src":"test:3756"}
+{"id":"clinc150:test:1419","text":"tell me some fun tourist attractions in london","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1419"}
+{"id":"clinc150:test:3412","text":"do i need a visa to go to colombia","kind":"in","y":6,"gold":"international_visa","src":"test:3412"}
+{"id":"clinc150:test:3197","text":"can you find me a reputable hotel in honolulu","kind":"in","y":1,"gold":"book_hotel","src":"test:3197"}
+{"id":"clinc150:test:969","text":"what is texas's timezone","kind":"in","y":9,"gold":"timezone","src":"test:969"}
+{"id":"clinc150:test:1915","text":"alert my bank of my travel to dubai for the dates april 14th through april 22nd","kind":"in","y":12,"gold":"travel_notification","src":"test:1915"}
+{"id":"clinc150:test:3432","text":"before i embark on a trip to europe should i get more shots","kind":"in","y":14,"gold":"vaccines","src":"test:3432"}
+{"id":"clinc150:test:1812","text":"what is the carry-on policy for flights on lufthansa","kind":"in","y":3,"gold":"carry_on","src":"test:1812"}
+{"id":"clinc150:test:984","text":"what's the timezone in valencia","kind":"in","y":9,"gold":"timezone","src":"test:984"}
+{"id":"clinc150:test:487","text":"what can you tell me about flight dl123","kind":"in","y":5,"gold":"flight_status","src":"test:487"}
+{"id":"clinc150:test:233","text":"is it safe for me to go to turkey","kind":"in","y":11,"gold":"travel_alert","src":"test:233"}
+{"id":"clinc150:test:1282","text":"i've lost my luggage what should i do now","kind":"in","y":7,"gold":"lost_luggage","src":"test:1282"}
+{"id":"clinc150:test:4258","text":"i need to rent a car for may 3rd to may 5th in indianapolis and i'd like a mercedes","kind":"in","y":2,"gold":"car_rental","src":"test:4258"}
+{"id":"clinc150:test:3406","text":"does travelling to st petersburg require a travel visa","kind":"in","y":6,"gold":"international_visa","src":"test:3406"}
+{"id":"clinc150:test:2","text":"how would they say butter in zambia","kind":"in","y":10,"gold":"translate","src":"test:2"}
+{"id":"clinc150:test:2616","text":"what's the exhange rate between mxn and gbp","kind":"in","y":4,"gold":"exchange_rate","src":"test:2616"}
+{"id":"clinc150:test:1439","text":"what are some fun cheap activities to do in colorado","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1439"}
+{"id":"clinc150:test:3760","text":"\"i'll be travelling from lax and headed to phl for 120 on the 10th of may","kind":"in","y":0,"gold":"book_flight","src":"test:3760"}
+{"id":"clinc150:test:3198","text":"i want a hotel with good review in honolulu, can you find one","kind":"in","y":1,"gold":"book_hotel","src":"test:3198"}
+{"id":"clinc150:test:2553","text":"does france use a socket converter","kind":"in","y":8,"gold":"plug_type","src":"test:2553"}
+{"id":"clinc150:test:1829","text":"tell me the the carry-on restrictions for american airlines","kind":"in","y":3,"gold":"carry_on","src":"test:1829"}
+{"id":"clinc150:test:14","text":"how would i say thank you if i were mexican","kind":"in","y":10,"gold":"translate","src":"test:14"}
+{"id":"clinc150:test:1908","text":"please notify my bank i'm going to africa between tomorrow and next tuesday","kind":"in","y":12,"gold":"travel_notification","src":"test:1908"}
+{"id":"clinc150:test:968","text":"can you tell me the time zone for la","kind":"in","y":9,"gold":"timezone","src":"test:968"}
+{"id":"clinc150:test:1420","text":"give me some ideas of what to do during my trip to dallas","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1420"}
+{"id":"clinc150:test:4233","text":"i need to rent a car kfor one week in ocean city, nj so who has the best deal","kind":"in","y":2,"gold":"car_rental","src":"test:4233"}
+{"id":"clinc150:test:480","text":"what's the status of by delta flight","kind":"in","y":5,"gold":"flight_status","src":"test:480"}
+{"id":"clinc150:test:230","text":"find travel alerts for haiti","kind":"in","y":11,"gold":"travel_alert","src":"test:230"}
+{"id":"clinc150:test:1278","text":"my luggage appears to be lost","kind":"in","y":7,"gold":"lost_luggage","src":"test:1278"}
+{"id":"clinc150:test:3444","text":"vaccines for my trip to cuba","kind":"in","y":14,"gold":"vaccines","src":"test:3444"}
+{"id":"clinc150:test:3419","text":"can you travel outside of the united states without a visa","kind":"in","y":6,"gold":"international_visa","src":"test:3419"}
+{"id":"clinc150:test:3203","text":"find me a place to stay in jacksonville near the stadium from january 1st through 3rd","kind":"in","y":1,"gold":"book_hotel","src":"test:3203"}
+{"id":"clinc150:test:2630","text":"convert 20 yen to dollars","kind":"in","y":4,"gold":"exchange_rate","src":"test:2630"}
+{"id":"clinc150:test:3773","text":"what roundtrip flights from orlando to vegas are available from thursday to monday","kind":"in","y":0,"gold":"book_flight","src":"test:3773"}
+{"id":"clinc150:test:2554","text":"is electricity the same in france","kind":"in","y":8,"gold":"plug_type","src":"test:2554"}
+{"id":"clinc150:test:229","text":"note any travel alerts for haiti","kind":"in","y":11,"gold":"travel_alert","src":"test:229"}
+{"id":"clinc150:test:1892","text":"please tell my bank i'm traveling to mexico between next wednesday for a week after","kind":"in","y":12,"gold":"travel_notification","src":"test:1892"}
+{"id":"clinc150:test:20","text":"how would i say i love you if i were german","kind":"in","y":10,"gold":"translate","src":"test:20"}
+{"id":"clinc150:test:3769","text":"find me a flight from seattle to detroit for less than 200 dollars","kind":"in","y":0,"gold":"book_flight","src":"test:3769"}
+{"id":"clinc150:test:3187","text":"i must get a hotel in phoenix near chase field from january 4th to the 8th","kind":"in","y":1,"gold":"book_hotel","src":"test:3187"}
+{"id":"clinc150:test:4239","text":"book a car rental to miami florida today","kind":"in","y":2,"gold":"car_rental","src":"test:4239"}
+{"id":"clinc150:test:491","text":"is my spirit flight running on time","kind":"in","y":5,"gold":"flight_status","src":"test:491"}
+{"id":"clinc150:test:3408","text":"will i be able to visit peru without a travel visa","kind":"in","y":6,"gold":"international_visa","src":"test:3408"}
+{"id":"clinc150:test:3441","text":"which vaccines are meant for cuba","kind":"in","y":14,"gold":"vaccines","src":"test:3441"}
+{"id":"clinc150:test:1421","text":"find out the best tourist attractions to visit in moscow","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1421"}
+{"id":"clinc150:test:2568","text":"electrical plugs used in that country","kind":"in","y":8,"gold":"plug_type","src":"test:2568"}
+{"id":"clinc150:test:1283","text":"what should i do about losing my luggage","kind":"in","y":7,"gold":"lost_luggage","src":"test:1283"}
+{"id":"clinc150:test:2610","text":"convert 200 us dollars to british pounds","kind":"in","y":4,"gold":"exchange_rate","src":"test:2610"}
+{"id":"clinc150:test:1800","text":"what restrictions do they have for carry-on","kind":"in","y":3,"gold":"carry_on","src":"test:1800"}
+{"id":"clinc150:test:985","text":"what's the timezone now in hiram","kind":"in","y":9,"gold":"timezone","src":"test:985"}
+{"id":"clinc150:test:5","text":"how does one say wonderful in german","kind":"in","y":10,"gold":"translate","src":"test:5"}
+{"id":"clinc150:test:2621","text":"how much is one us dollar in british pounds","kind":"in","y":4,"gold":"exchange_rate","src":"test:2621"}
+{"id":"clinc150:test:977","text":"what is the timezone for paris","kind":"in","y":9,"gold":"timezone","src":"test:977"}
+{"id":"clinc150:test:4238","text":"can you book a car rental today to new york city to philadelphia","kind":"in","y":2,"gold":"car_rental","src":"test:4238"}
+{"id":"clinc150:test:214","text":"mexico travel alerts","kind":"in","y":11,"gold":"travel_alert","src":"test:214"}
+{"id":"clinc150:test:1807","text":"can i fly with my razors or are there restrictions","kind":"in","y":3,"gold":"carry_on","src":"test:1807"}
+{"id":"clinc150:test:508","text":"when is boarding scheduled for my flight","kind":"in","y":5,"gold":"flight_status","src":"test:508"}
+{"id":"clinc150:test:3443","text":"do i need a vaccine for the congo","kind":"in","y":14,"gold":"vaccines","src":"test:3443"}
+{"id":"clinc150:test:3402","text":"i'd like to go to malaysia so do i need a visa","kind":"in","y":6,"gold":"international_visa","src":"test:3402"}
+{"id":"clinc150:test:2574","text":"are socket converters something i need to bring if going to australia","kind":"in","y":8,"gold":"plug_type","src":"test:2574"}
+{"id":"clinc150:test:3209","text":"i need a hotel room for 4 people from may 3 to may 5 in boston","kind":"in","y":1,"gold":"book_hotel","src":"test:3209"}
+{"id":"clinc150:test:1428","text":"can you throw out some suggestions to me of places to travel to","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1428"}
+{"id":"clinc150:test:3775","text":"make sure i get a delta flight from pittsburgh to arizona","kind":"in","y":0,"gold":"book_flight","src":"test:3775"}
+{"id":"clinc150:test:1260","text":"is my luggage lost","kind":"in","y":7,"gold":"lost_luggage","src":"test:1260"}
+{"id":"clinc150:test:1902","text":"i need to tell my bank i am, indeed, going to be in london in a few hours","kind":"in","y":12,"gold":"travel_notification","src":"test:1902"}
+{"id":"clinc150:test:219","text":"what travel alerts are in effect for the us","kind":"in","y":11,"gold":"travel_alert","src":"test:219"}
+{"id":"clinc150:test:1805","text":"what are the rules for traveling with toothpaste","kind":"in","y":3,"gold":"carry_on","src":"test:1805"}
+{"id":"clinc150:test:966","text":"can you tell me britain's timezone","kind":"in","y":9,"gold":"timezone","src":"test:966"}
+{"id":"clinc150:test:1890","text":"i will be traveling to lima alert my bank","kind":"in","y":12,"gold":"travel_notification","src":"test:1890"}
+{"id":"clinc150:test:1435","text":"what are some fun silly things to do in new jersey","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1435"}
+{"id":"clinc150:test:2562","text":"which plug is used in japan","kind":"in","y":8,"gold":"plug_type","src":"test:2562"}
+{"id":"clinc150:test:3181","text":"i wanna book a place to stay in phoenix from the 5th to the 9th of march","kind":"in","y":1,"gold":"book_hotel","src":"test:3181"}
+{"id":"clinc150:test:3778","text":"i want to fly to atlanta for under 300 from pittsburgh","kind":"in","y":0,"gold":"book_flight","src":"test:3778"}
+{"id":"clinc150:test:483","text":"what's the status of my southwest flight","kind":"in","y":5,"gold":"flight_status","src":"test:483"}
+{"id":"clinc150:test:2632","text":"how many dollars is 20 yen worth","kind":"in","y":4,"gold":"exchange_rate","src":"test:2632"}
+{"id":"clinc150:test:3437","text":"should i have my shots up to date before i travel to the virgin islands","kind":"in","y":14,"gold":"vaccines","src":"test:3437"}
+{"id":"clinc150:test:21","text":"how would i say how are you today if i were mexican","kind":"in","y":10,"gold":"translate","src":"test:21"}
+{"id":"clinc150:test:3416","text":"do i need a visa if i'm going to san jose","kind":"in","y":6,"gold":"international_visa","src":"test:3416"}
+{"id":"clinc150:test:1289","text":"it appears my luggage is lost","kind":"in","y":7,"gold":"lost_luggage","src":"test:1289"}
+{"id":"clinc150:test:4249","text":"in tampa, i'd like to rent a sedan from 4/1 until 4/5","kind":"in","y":2,"gold":"car_rental","src":"test:4249"}
+{"id":"clinc150:test:3192","text":"i need to get a hotel in phoenix near chase field from january 4th to the 8th","kind":"in","y":1,"gold":"book_hotel","src":"test:3192"}
+{"id":"clinc150:test:506","text":"when is boarding scheduled","kind":"in","y":5,"gold":"flight_status","src":"test:506"}
+{"id":"clinc150:test:2638","text":"can you please convert $30 usd to canadian dollars","kind":"in","y":4,"gold":"exchange_rate","src":"test:2638"}
+{"id":"clinc150:test:2550","text":"would a socket converter be needed in france","kind":"in","y":8,"gold":"plug_type","src":"test:2550"}
+{"id":"clinc150:test:1897","text":"alert my bank i'm checking out seattle for the next month","kind":"in","y":12,"gold":"travel_notification","src":"test:1897"}
+{"id":"clinc150:test:3766","text":"i need a flight from boston to miami for under 300 dollars","kind":"in","y":0,"gold":"book_flight","src":"test:3766"}
+{"id":"clinc150:test:978","text":"what is the timezone for houston","kind":"in","y":9,"gold":"timezone","src":"test:978"}
+{"id":"clinc150:test:1819","text":"tell me the carry-on rules for my flight","kind":"in","y":3,"gold":"carry_on","src":"test:1819"}
+{"id":"clinc150:test:15","text":"how would i say what is your name if i were french","kind":"in","y":10,"gold":"translate","src":"test:15"}
+{"id":"clinc150:test:239","text":"can people safely travel to cambodia","kind":"in","y":11,"gold":"travel_alert","src":"test:239"}
+{"id":"clinc150:test:4246","text":"march 2nd through march 18th, i'm going to need a jeep in frankfort","kind":"in","y":2,"gold":"car_rental","src":"test:4246"}
+{"id":"clinc150:test:1261","text":"why is my luggage not here","kind":"in","y":7,"gold":"lost_luggage","src":"test:1261"}
+{"id":"clinc150:test:3439","text":"are shots required before traveling to china","kind":"in","y":14,"gold":"vaccines","src":"test:3439"}
+{"id":"clinc150:test:1429","text":"suggest some things for me to do while i am in los angeles","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1429"}
+{"id":"clinc150:test:3407","text":"should i get a travel visa if i want to go to guyana","kind":"in","y":6,"gold":"international_visa","src":"test:3407"}
+{"id":"clinc150:test:485","text":"what's the news with my delta flight","kind":"in","y":5,"gold":"flight_status","src":"test:485"}
+{"id":"clinc150:test:2617","text":"what is the current exchange rate between mxn and eur","kind":"in","y":4,"gold":"exchange_rate","src":"test:2617"}
+{"id":"clinc150:test:3767","text":"can i fly from atlanta to san francisco for less than 100 dollars","kind":"in","y":0,"gold":"book_flight","src":"test:3767"}
+{"id":"clinc150:test:2556","text":"will i require a plug converter when i visit kenya","kind":"in","y":8,"gold":"plug_type","src":"test:2556"}
+{"id":"clinc150:test:235","text":"safety concerns for malaysia","kind":"in","y":11,"gold":"travel_alert","src":"test:235"}
+{"id":"clinc150:test:4242","text":"in x, help me book a car","kind":"in","y":2,"gold":"car_rental","src":"test:4242"}
+{"id":"clinc150:test:1417","text":"i am itching to travel but don't know where to go","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1417"}
+{"id":"clinc150:test:3427","text":"are there any shots i need to travel to karachi","kind":"in","y":14,"gold":"vaccines","src":"test:3427"}
+{"id":"clinc150:test:1268","text":"i'm afraid my luggage has gone missing","kind":"in","y":7,"gold":"lost_luggage","src":"test:1268"}
+{"id":"clinc150:test:19","text":"i must know how to say thank you in german","kind":"in","y":10,"gold":"translate","src":"test:19"}
+{"id":"clinc150:test:1901","text":"please tell my bank i'll be in anchorage this week","kind":"in","y":12,"gold":"travel_notification","src":"test:1901"}
+{"id":"clinc150:test:3413","text":"do i need a states visa to get to cuba","kind":"in","y":6,"gold":"international_visa","src":"test:3413"}
+{"id":"clinc150:test:3194","text":"i need to book a place to stay in phoenix from the 5th to the 9th of march","kind":"in","y":1,"gold":"book_hotel","src":"test:3194"}
+{"id":"clinc150:test:1804","text":"can i bring perfume on the plane or what is the size limit","kind":"in","y":3,"gold":"carry_on","src":"test:1804"}
+{"id":"clinc150:test:961","text":"i need the time zone for la","kind":"in","y":9,"gold":"timezone","src":"test:961"}
+{"id":"clinc150:test:2627","text":"what is the exchange rate between euros and pesos","kind":"in","y":4,"gold":"exchange_rate","src":"test:2627"}
+{"id":"clinc150:test:2566","text":"does z used the same plus as we do in the united states","kind":"in","y":8,"gold":"plug_type","src":"test:2566"}
+{"id":"clinc150:test:211","text":"travel alert in cuba","kind":"in","y":11,"gold":"travel_alert","src":"test:211"}
+{"id":"clinc150:test:1913","text":"i need you to make my bank aware that i will be visiting taiwan from the 22nd of february until the 3rd of march","kind":"in","y":12,"gold":"travel_notification","src":"test:1913"}
+{"id":"clinc150:test:3758","text":"i want a flight from new york to san francisco using delta","kind":"in","y":0,"gold":"book_flight","src":"test:3758"}
+{"id":"clinc150:test:1821","text":"what is the carry-on policy for flights on southwest","kind":"in","y":3,"gold":"carry_on","src":"test:1821"}
+{"id":"clinc150:test:1269","text":"i am a bit panicked because my luggage seems to have gone missing","kind":"in","y":7,"gold":"lost_luggage","src":"test:1269"}
+{"id":"clinc150:test:4251","text":"schedule a rental car starting monday the 5th thru friday the 9th at rent a car in town","kind":"in","y":2,"gold":"car_rental","src":"test:4251"}
+{"id":"clinc150:test:3398","text":"is a visa necessary for traveling to south africa","kind":"in","y":6,"gold":"international_visa","src":"test:3398"}
+{"id":"clinc150:test:1422","text":"i want some suggestions for tourist activities in dublin","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1422"}
+{"id":"clinc150:test:492","text":"what's the status for my delta flight this afternoon","kind":"in","y":5,"gold":"flight_status","src":"test:492"}
+{"id":"clinc150:test:18","text":"how might i say hello if i were scottish","kind":"in","y":10,"gold":"translate","src":"test:18"}
+{"id":"clinc150:test:3442","text":"which vaccines will i need for cuba","kind":"in","y":14,"gold":"vaccines","src":"test:3442"}
+{"id":"clinc150:test:3191","text":"get me a hotel in phoenix near chase field from january 4th to the 8th","kind":"in","y":1,"gold":"book_hotel","src":"test:3191"}
+{"id":"clinc150:test:970","text":"tell me the timezone for california","kind":"in","y":9,"gold":"timezone","src":"test:970"}
+{"id":"clinc150:test:2614","text":"what is the exchange rate between us dollars and japanese yen","kind":"in","y":4,"gold":"exchange_rate","src":"test:2614"}
+{"id":"clinc150:test:3429","text":"what are the required shots in mozambique","kind":"in","y":14,"gold":"vaccines","src":"test:3429"}
+{"id":"clinc150:test:4256","text":"i need to rent a car for may 8th to may 25th in danville and i'd like a ford","kind":"in","y":2,"gold":"car_rental","src":"test:4256"}
+{"id":"clinc150:test:3186","text":"i need a hotel room that is big enough for eleven people from march 10th to the 15th in phoenix","kind":"in","y":1,"gold":"book_hotel","src":"test:3186"}
+{"id":"clinc150:test:1265","text":"i seem to have lost my luggage! what are my options now","kind":"in","y":7,"gold":"lost_luggage","src":"test:1265"}
+{"id":"clinc150:test:3757","text":"can you get me a flight from san francisco to san jose using american airlines","kind":"in","y":0,"gold":"book_flight","src":"test:3757"}
+{"id":"clinc150:test:509","text":"when is my flight scheduled to board","kind":"in","y":5,"gold":"flight_status","src":"test:509"}
+{"id":"clinc150:test:1919","text":"contact bank and let them know about my travel plans","kind":"in","y":12,"gold":"travel_notification","src":"test:1919"}
+{"id":"clinc150:test:1822","text":"i need to know the the carry-on restrictions for american airlines","kind":"in","y":3,"gold":"carry_on","src":"test:1822"}
+{"id":"clinc150:test:1424","text":"what are some local attractions in portland","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1424"}
+{"id":"clinc150:test:236","text":"is it safe for me to visit malawi","kind":"in","y":11,"gold":"travel_alert","src":"test:236"}
+{"id":"clinc150:test:974","text":"what is the timezone for la","kind":"in","y":9,"gold":"timezone","src":"test:974"}
+{"id":"clinc150:test:2565","text":"what do i need for a plug in wales","kind":"in","y":8,"gold":"plug_type","src":"test:2565"}
+{"id":"clinc150:test:25","text":"english to spanish for dog","kind":"in","y":10,"gold":"translate","src":"test:25"}
+{"id":"clinc150:test:3418","text":"are visas for international travel","kind":"in","y":6,"gold":"international_visa","src":"test:3418"}
+{"id":"clinc150:test:2571","text":"do i need a converter for my electronics when i go to that coutntry","kind":"in","y":8,"gold":"plug_type","src":"test:2571"}
+{"id":"clinc150:test:1904","text":"let my bank know i actually am visiting brazil","kind":"in","y":12,"gold":"travel_notification","src":"test:1904"}
+{"id":"clinc150:test:3420","text":"do i need to get any shots before i travel to morocco","kind":"in","y":14,"gold":"vaccines","src":"test:3420"}
+{"id":"clinc150:test:4252","text":"can you find a rental car for me that is available this monday through thursday , any make will do","kind":"in","y":2,"gold":"car_rental","src":"test:4252"}
+{"id":"clinc150:test:2623","text":"what is a british pound worth in mexican pesos","kind":"in","y":4,"gold":"exchange_rate","src":"test:2623"}
+{"id":"clinc150:test:489","text":"has flight dl123 left","kind":"in","y":5,"gold":"flight_status","src":"test:489"}
+{"id":"clinc150:test:3417","text":"do i need a visa to travel outside of the us","kind":"in","y":6,"gold":"international_visa","src":"test:3417"}
+{"id":"clinc150:test:221","text":"would i be safe if i traveled to japan","kind":"in","y":11,"gold":"travel_alert","src":"test:221"}
+{"id":"clinc150:test:981","text":"which timezone is denver located","kind":"in","y":9,"gold":"timezone","src":"test:981"}
+{"id":"clinc150:test:1411","text":"can you help me pick some fun things to do in london during my trip","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1411"}
+{"id":"clinc150:test:3182","text":"i wanna find a hotel with good reviews in phoenix","kind":"in","y":1,"gold":"book_hotel","src":"test:3182"}
+{"id":"clinc150:test:1802","text":"what are the size limits regarding-carry on bags","kind":"in","y":3,"gold":"carry_on","src":"test:1802"}
+{"id":"clinc150:test:3755","text":"i need a flight on delta from los angeles to seattle","kind":"in","y":0,"gold":"book_flight","src":"test:3755"}
+{"id":"clinc150:test:10","text":"how do you say please in french","kind":"in","y":10,"gold":"translate","src":"test:10"}
+{"id":"clinc150:test:1279","text":"i can't seem to track down my luggage","kind":"in","y":7,"gold":"lost_luggage","src":"test:1279"}
+{"id":"clinc150:test:980","text":"does denver reside in the eastern timezones","kind":"in","y":9,"gold":"timezone","src":"test:980"}
+{"id":"clinc150:test:4247","text":"rent a car for 3/1 through 3/3 in boston; i'd prefer an suv","kind":"in","y":2,"gold":"car_rental","src":"test:4247"}
+{"id":"clinc150:test:3763","text":"\"i'm going on a flight from lax and going to phl, which is only $120 on june 15th","kind":"in","y":0,"gold":"book_flight","src":"test:3763"}
+{"id":"clinc150:test:1825","text":"i gotta know the the carry-on restrictions for american airlines","kind":"in","y":3,"gold":"carry_on","src":"test:1825"}
+{"id":"clinc150:test:2572","text":"can i plug in my electronics there like normal","kind":"in","y":8,"gold":"plug_type","src":"test:2572"}
+{"id":"clinc150:test:490","text":"is flight dl123 going to arrive on time","kind":"in","y":5,"gold":"flight_status","src":"test:490"}
+{"id":"clinc150:test:3394","text":"do i need to apply for a visa for my trip to india","kind":"in","y":6,"gold":"international_visa","src":"test:3394"}
+{"id":"clinc150:test:2635","text":"is $30 usd more or less in canada","kind":"in","y":4,"gold":"exchange_rate","src":"test:2635"}
+{"id":"clinc150:test:1284","text":"where would i find my luggage","kind":"in","y":7,"gold":"lost_luggage","src":"test:1284"}
+{"id":"clinc150:test:29","text":"what's the spanish word for dog","kind":"in","y":10,"gold":"translate","src":"test:29"}
+{"id":"clinc150:test:223","text":"will i be safe going to south america","kind":"in","y":11,"gold":"travel_alert","src":"test:223"}
+{"id":"clinc150:test:3205","text":"id like a room in jacksonville near the stadium between january 1st to 3rd","kind":"in","y":1,"gold":"book_hotel","src":"test:3205"}
+{"id":"clinc150:test:1431","text":"let me know some things i can do in dallas","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1431"}
+{"id":"clinc150:test:3440","text":"does cuba require vaccines","kind":"in","y":14,"gold":"vaccines","src":"test:3440"}
+{"id":"clinc150:test:1910","text":"inform my bank i'm seeing italy","kind":"in","y":12,"gold":"travel_notification","src":"test:1910"}
+{"id":"clinc150:test:3396","text":"do i need a visa to travel to indonesia","kind":"in","y":6,"gold":"international_visa","src":"test:3396"}
+{"id":"clinc150:test:1818","text":"i need to know the carry-on rules for southwest","kind":"in","y":3,"gold":"carry_on","src":"test:1818"}
+{"id":"clinc150:test:3193","text":"please book me a place to stay in phoenix from the 5th to the 9th of march","kind":"in","y":1,"gold":"book_hotel","src":"test:3193"}
+{"id":"clinc150:test:493","text":"give me the status on my united airlines flight","kind":"in","y":5,"gold":"flight_status","src":"test:493"}
+{"id":"clinc150:test:4245","text":"where can i rent a car in singapore","kind":"in","y":2,"gold":"car_rental","src":"test:4245"}
+{"id":"clinc150:test:1276","text":"what do i have to do if i lost my luggage","kind":"in","y":7,"gold":"lost_luggage","src":"test:1276"}
+{"id":"clinc150:test:22","text":"how would i say where is the bathroom if i were korean","kind":"in","y":10,"gold":"translate","src":"test:22"}
+{"id":"clinc150:test:965","text":"what timezone is britain in","kind":"in","y":9,"gold":"timezone","src":"test:965"}
+{"id":"clinc150:test:3434","text":"is vaccination necessary for travel to asia","kind":"in","y":14,"gold":"vaccines","src":"test:3434"}
+{"id":"clinc150:test:1427","text":"please give me some ideas of fun tourist activities to do while i am in paris","kind":"in","y":13,"gold":"travel_suggestion","src":"test:1427"}
+{"id":"clinc150:test:2615","text":"whats the current exchange rate between usd and eur","kind":"in","y":4,"gold":"exchange_rate","src":"test:2615"}
+{"id":"clinc150:test:218","text":"are there travel alerts for the us","kind":"in","y":11,"gold":"travel_alert","src":"test:218"}
+{"id":"clinc150:test:3770","text":"i want to a book a roundtrip flight from san antonio to dtw departing on friday and returning on wednesday","kind":"in","y":0,"gold":"book_flight","src":"test:3770"}
+{"id":"clinc150:test:2560","text":"z uses which type of plug","kind":"in","y":8,"gold":"plug_type","src":"test:2560"}
+{"id":"clinc150:test:1891","text":"assure my bank i really am going to california","kind":"in","y":12,"gold":"travel_notification","src":"test:1891"}

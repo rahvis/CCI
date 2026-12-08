@@ -1,0 +1,225 @@
+{"id":"clinc150:test:258","text":"is it ok if i use some of my pto on may 24th to may 29th","kind":"in","y":8,"gold":"pto_request","src":"test:258"}
+{"id":"clinc150:test:2656","text":"when's the next day off","kind":"in","y":5,"gold":"next_holiday","src":"test:2656"}
+{"id":"clinc150:test:1842","text":"how much pto is gone","kind":"in","y":10,"gold":"pto_used","src":"test:1842"}
+{"id":"clinc150:test:2287","text":"how can i get get a copy of my w2 for tax purposes","kind":"in","y":14,"gold":"w2","src":"test:2287"}
+{"id":"clinc150:test:375","text":"what day's my pay coming next","kind":"in","y":6,"gold":"payday","src":"test:375"}
+{"id":"clinc150:test:175","text":"what if i want to switch insurance plans","kind":"in","y":3,"gold":"insurance_change","src":"test:175"}
+{"id":"clinc150:test:4377","text":"i want to know my income","kind":"in","y":1,"gold":"income","src":"test:4377"}
+{"id":"clinc150:test:3645","text":"setting up direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3645"}
+{"id":"clinc150:test:3034","text":"exactly what time is my meeting with robin scheduled for on","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3034"}
+{"id":"clinc150:test:1448","text":"check on my health care plan","kind":"in","y":2,"gold":"insurance","src":"test:1448"}
+{"id":"clinc150:test:3283","text":"look up how much my state taxes are","kind":"in","y":13,"gold":"taxes","src":"test:3283"}
+{"id":"clinc150:test:2504","text":"can you check if meeting rooms are available between 4 and 5","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2504"}
+{"id":"clinc150:test:1177","text":"is my vacation approved","kind":"in","y":9,"gold":"pto_request_status","src":"test:1177"}
+{"id":"clinc150:test:863","text":"i want to rollover my 401k , can i","kind":"in","y":11,"gold":"rollover_401k","src":"test:863"}
+{"id":"clinc150:test:3466","text":"how many vacation days are remaining on my time","kind":"in","y":7,"gold":"pto_balance","src":"test:3466"}
+{"id":"clinc150:test:386","text":"when do i get my next pay check","kind":"in","y":6,"gold":"payday","src":"test:386"}
+{"id":"clinc150:test:2663","text":"i wanna know the next holiday","kind":"in","y":5,"gold":"next_holiday","src":"test:2663"}
+{"id":"clinc150:test:247","text":"what is the process of making a vacation request","kind":"in","y":8,"gold":"pto_request","src":"test:247"}
+{"id":"clinc150:test:4353","text":"what do i take home","kind":"in","y":1,"gold":"income","src":"test:4353"}
+{"id":"clinc150:test:3288","text":"how much do i pay the irs","kind":"in","y":13,"gold":"taxes","src":"test:3288"}
+{"id":"clinc150:test:2280","text":"what site can i get my w2","kind":"in","y":14,"gold":"w2","src":"test:2280"}
+{"id":"clinc150:test:3033","text":"list meetings on calendar for today","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3033"}
+{"id":"clinc150:test:3653","text":"what is the process of setting up direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3653"}
+{"id":"clinc150:test:1846","text":"please let me know how many days i've taken off","kind":"in","y":10,"gold":"pto_used","src":"test:1846"}
+{"id":"clinc150:test:854","text":"can i move my 401k to an ira","kind":"in","y":11,"gold":"rollover_401k","src":"test:854"}
+{"id":"clinc150:test:1182","text":"did the manager approve my vacation yet","kind":"in","y":9,"gold":"pto_request_status","src":"test:1182"}
+{"id":"clinc150:test:1441","text":"do you know which insurance plan i have","kind":"in","y":2,"gold":"insurance","src":"test:1441"}
+{"id":"clinc150:test:2506","text":"check meeting room availability between one and three pm","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2506"}
+{"id":"clinc150:test:170","text":"i need to sign up for a new allstate plan","kind":"in","y":3,"gold":"insurance_change","src":"test:170"}
+{"id":"clinc150:test:3479","text":"how many sick days do i have","kind":"in","y":7,"gold":"pto_balance","src":"test:3479"}
+{"id":"clinc150:test:1176","text":"was there any progress on my vacation request","kind":"in","y":9,"gold":"pto_request_status","src":"test:1176"}
+{"id":"clinc150:test:2306","text":"help me get w-2 form","kind":"in","y":14,"gold":"w2","src":"test:2306"}
+{"id":"clinc150:test:241","text":"how does one go about putting in a vacation request","kind":"in","y":8,"gold":"pto_request","src":"test:241"}
+{"id":"clinc150:test:1461","text":"which health plan am i currently enrolled in","kind":"in","y":2,"gold":"insurance","src":"test:1461"}
+{"id":"clinc150:test:2495","text":"i need to know how to schedule a meeting","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2495"}
+{"id":"clinc150:test:3059","text":"am i supposed to attend any meetings today","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3059"}
+{"id":"clinc150:test:366","text":"when did i last collect my salary","kind":"in","y":6,"gold":"payday","src":"test:366"}
+{"id":"clinc150:test:3474","text":"how many days can i take for vacation","kind":"in","y":7,"gold":"pto_balance","src":"test:3474"}
+{"id":"clinc150:test:3271","text":"what taxes do i owe","kind":"in","y":13,"gold":"taxes","src":"test:3271"}
+{"id":"clinc150:test:2657","text":"how many days left until the next day out of work","kind":"in","y":5,"gold":"next_holiday","src":"test:2657"}
+{"id":"clinc150:test:4376","text":"what amount is my income","kind":"in","y":1,"gold":"income","src":"test:4376"}
+{"id":"clinc150:test:156","text":"how can i change to new insurance plan","kind":"in","y":3,"gold":"insurance_change","src":"test:156"}
+{"id":"clinc150:test:1837","text":"i want to know how many days off are listed on my time off sheet that i have taken this year","kind":"in","y":10,"gold":"pto_used","src":"test:1837"}
+{"id":"clinc150:test:3654","text":"if i want to set up direct deposit, how do i do it","kind":"in","y":0,"gold":"direct_deposit","src":"test:3654"}
+{"id":"clinc150:test:857","text":"can i transfer my 401k somewhere","kind":"in","y":11,"gold":"rollover_401k","src":"test:857"}
+{"id":"clinc150:test:2665","text":"i wish to know the next holiday","kind":"in","y":5,"gold":"next_holiday","src":"test:2665"}
+{"id":"clinc150:test:251","text":"can i put in a pto request for august 1st to august 10th","kind":"in","y":8,"gold":"pto_request","src":"test:251"}
+{"id":"clinc150:test:2499","text":"help me set up a meeting please","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2499"}
+{"id":"clinc150:test:162","text":"what are the steps to change my insurance policy","kind":"in","y":3,"gold":"insurance_change","src":"test:162"}
+{"id":"clinc150:test:3286","text":"what is the total of my state taxes","kind":"in","y":13,"gold":"taxes","src":"test:3286"}
+{"id":"clinc150:test:3469","text":"can you see if i have any vacation days available for a request","kind":"in","y":7,"gold":"pto_balance","src":"test:3469"}
+{"id":"clinc150:test:841","text":"i need some help with transferring my 401k, can you help","kind":"in","y":11,"gold":"rollover_401k","src":"test:841"}
+{"id":"clinc150:test:1830","text":"how many days did i take off","kind":"in","y":10,"gold":"pto_used","src":"test:1830"}
+{"id":"clinc150:test:3631","text":"how do i set up direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3631"}
+{"id":"clinc150:test:3050","text":"when is my meeting with jack for","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3050"}
+{"id":"clinc150:test:2309","text":"can't find w-2","kind":"in","y":14,"gold":"w2","src":"test:2309"}
+{"id":"clinc150:test:364","text":"when can i expect my paycheck","kind":"in","y":6,"gold":"payday","src":"test:364"}
+{"id":"clinc150:test:4375","text":"what's the amount of my income","kind":"in","y":1,"gold":"income","src":"test:4375"}
+{"id":"clinc150:test:1458","text":"how do my health benefits work","kind":"in","y":2,"gold":"insurance","src":"test:1458"}
+{"id":"clinc150:test:1173","text":"can you let me know if my vacation was approved","kind":"in","y":9,"gold":"pto_request_status","src":"test:1173"}
+{"id":"clinc150:test:3270","text":"tell me what my federal taxes amount to","kind":"in","y":13,"gold":"taxes","src":"test:3270"}
+{"id":"clinc150:test:2492","text":"could you schedule a meeting room for 4:00 on thursday","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2492"}
+{"id":"clinc150:test:3651","text":"how does one set up direct deposit to my bank account","kind":"in","y":0,"gold":"direct_deposit","src":"test:3651"}
+{"id":"clinc150:test:1847","text":"what is the amount of my taken off days so far","kind":"in","y":10,"gold":"pto_used","src":"test:1847"}
+{"id":"clinc150:test:4366","text":"how much do i get paid","kind":"in","y":1,"gold":"income","src":"test:4366"}
+{"id":"clinc150:test:3460","text":"what number of days do i have for vacation","kind":"in","y":7,"gold":"pto_balance","src":"test:3460"}
+{"id":"clinc150:test:3041","text":"when for i meet jane for our meeting","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3041"}
+{"id":"clinc150:test:259","text":"what do i do to set up a vacation","kind":"in","y":8,"gold":"pto_request","src":"test:259"}
+{"id":"clinc150:test:851","text":"i want to rollover my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:851"}
+{"id":"clinc150:test:376","text":"when do i get paid for my work","kind":"in","y":6,"gold":"payday","src":"test:376"}
+{"id":"clinc150:test:160","text":"can you help me change my insurance policy","kind":"in","y":3,"gold":"insurance_change","src":"test:160"}
+{"id":"clinc150:test:2645","text":"when are we off work next","kind":"in","y":5,"gold":"next_holiday","src":"test:2645"}
+{"id":"clinc150:test:1186","text":"can you notify me when my vacation days have approved","kind":"in","y":9,"gold":"pto_request_status","src":"test:1186"}
+{"id":"clinc150:test:2291","text":"how do i get that tax form from my employer","kind":"in","y":14,"gold":"w2","src":"test:2291"}
+{"id":"clinc150:test:1462","text":"i want to know what health plan i'm currently on","kind":"in","y":2,"gold":"insurance","src":"test:1462"}
+{"id":"clinc150:test:4373","text":"what's my salary for this year","kind":"in","y":1,"gold":"income","src":"test:4373"}
+{"id":"clinc150:test:3298","text":"do you know the total for taxes for my income","kind":"in","y":13,"gold":"taxes","src":"test:3298"}
+{"id":"clinc150:test:3452","text":"how many vacation days do i still have available","kind":"in","y":7,"gold":"pto_balance","src":"test:3452"}
+{"id":"clinc150:test:1464","text":"what are the benefits associated with my insurance","kind":"in","y":2,"gold":"insurance","src":"test:1464"}
+{"id":"clinc150:test:2498","text":"walk me through the process of scheduling a meeting","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2498"}
+{"id":"clinc150:test:3638","text":"how to activate direct deposit to chase account","kind":"in","y":0,"gold":"direct_deposit","src":"test:3638"}
+{"id":"clinc150:test:860","text":"how can i transfer my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:860"}
+{"id":"clinc150:test:1196","text":"i need to know status of my day off request","kind":"in","y":9,"gold":"pto_request_status","src":"test:1196"}
+{"id":"clinc150:test:2661","text":"i wanna know how long until the next day off","kind":"in","y":5,"gold":"next_holiday","src":"test:2661"}
+{"id":"clinc150:test:3057","text":"what time is today's meeting","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3057"}
+{"id":"clinc150:test:176","text":"is there a way to get a new insurance plan","kind":"in","y":3,"gold":"insurance_change","src":"test:176"}
+{"id":"clinc150:test:385","text":"when will my payment be deposited","kind":"in","y":6,"gold":"payday","src":"test:385"}
+{"id":"clinc150:test:1851","text":"tell me how many days off i have taken so far","kind":"in","y":10,"gold":"pto_used","src":"test:1851"}
+{"id":"clinc150:test:262","text":"can i put in a pto request for monday to wednesday","kind":"in","y":8,"gold":"pto_request","src":"test:262"}
+{"id":"clinc150:test:2305","text":"i must get the w-2 form","kind":"in","y":14,"gold":"w2","src":"test:2305"}
+{"id":"clinc150:test:4350","text":"how much money do i make","kind":"in","y":1,"gold":"income","src":"test:4350"}
+{"id":"clinc150:test:3052","text":"do i have any meetings between 1 and 8 pm","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3052"}
+{"id":"clinc150:test:3477","text":"so i have any vacation days left","kind":"in","y":7,"gold":"pto_balance","src":"test:3477"}
+{"id":"clinc150:test:1192","text":"what is the day off request status please","kind":"in","y":9,"gold":"pto_request_status","src":"test:1192"}
+{"id":"clinc150:test:256","text":"can you help me plan a vacation","kind":"in","y":8,"gold":"pto_request","src":"test:256"}
+{"id":"clinc150:test:3646","text":"how do i get my paycheck into direct deposit at nations bank","kind":"in","y":0,"gold":"direct_deposit","src":"test:3646"}
+{"id":"clinc150:test:2643","text":"is our next day off soon","kind":"in","y":5,"gold":"next_holiday","src":"test:2643"}
+{"id":"clinc150:test:371","text":"when do i get my next paycheck","kind":"in","y":6,"gold":"payday","src":"test:371"}
+{"id":"clinc150:test:172","text":"how do i sign up for a new allstatedplan","kind":"in","y":3,"gold":"insurance_change","src":"test:172"}
+{"id":"clinc150:test:2292","text":"where can i find that tax form my employer gives me","kind":"in","y":14,"gold":"w2","src":"test:2292"}
+{"id":"clinc150:test:861","text":"what are the steps to rollover my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:861"}
+{"id":"clinc150:test:1451","text":"which health plan do i have, again","kind":"in","y":2,"gold":"insurance","src":"test:1451"}
+{"id":"clinc150:test:3274","text":"whats the total of my taxes","kind":"in","y":13,"gold":"taxes","src":"test:3274"}
+{"id":"clinc150:test:1856","text":"pto so far i have used is how much","kind":"in","y":10,"gold":"pto_used","src":"test:1856"}
+{"id":"clinc150:test:2513","text":"reserve a meeting room for 5pm on friday","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2513"}
+{"id":"clinc150:test:3457","text":"what amount of pto days do i have left","kind":"in","y":7,"gold":"pto_balance","src":"test:3457"}
+{"id":"clinc150:test:849","text":"i will rollover my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:849"}
+{"id":"clinc150:test:3276","text":"how much are the taxes on my income","kind":"in","y":13,"gold":"taxes","src":"test:3276"}
+{"id":"clinc150:test:3657","text":"i'd like my checks to be deposited into my account directly, how do i do that","kind":"in","y":0,"gold":"direct_deposit","src":"test:3657"}
+{"id":"clinc150:test:3047","text":"are there any meetings between 2 and 5 pm","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3047"}
+{"id":"clinc150:test:1183","text":"any new info on my vacation","kind":"in","y":9,"gold":"pto_request_status","src":"test:1183"}
+{"id":"clinc150:test:2655","text":"how long do i have to wait to get a day off","kind":"in","y":5,"gold":"next_holiday","src":"test:2655"}
+{"id":"clinc150:test:1463","text":"could you please inform me what health plan i am currently on","kind":"in","y":2,"gold":"insurance","src":"test:1463"}
+{"id":"clinc150:test:249","text":"can i put in a pto request for september 1st to september 8th","kind":"in","y":8,"gold":"pto_request","src":"test:249"}
+{"id":"clinc150:test:2511","text":"open meeting rooms from one to three pm","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2511"}
+{"id":"clinc150:test:2281","text":"where do we get our w2 forms","kind":"in","y":14,"gold":"w2","src":"test:2281"}
+{"id":"clinc150:test:360","text":"how long until my paycheck shows up","kind":"in","y":6,"gold":"payday","src":"test:360"}
+{"id":"clinc150:test:4360","text":"what do i bring in over a year","kind":"in","y":1,"gold":"income","src":"test:4360"}
+{"id":"clinc150:test:1844","text":"how much of my pto is left","kind":"in","y":10,"gold":"pto_used","src":"test:1844"}
+{"id":"clinc150:test:169","text":"i want to sign up for a new allstate insurance plan","kind":"in","y":3,"gold":"insurance_change","src":"test:169"}
+{"id":"clinc150:test:384","text":"when will my next paycheck be coming","kind":"in","y":6,"gold":"payday","src":"test:384"}
+{"id":"clinc150:test:2516","text":"i would like you to reserve a conference room for noon tomorrow","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2516"}
+{"id":"clinc150:test:269","text":"vacation request please","kind":"in","y":8,"gold":"pto_request","src":"test:269"}
+{"id":"clinc150:test:848","text":"help me to transfer my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:848"}
+{"id":"clinc150:test:3058","text":"check the start time of the meeting scheduled for today","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3058"}
+{"id":"clinc150:test:3644","text":"i want to set up direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3644"}
+{"id":"clinc150:test:3467","text":"how many days of vacation are left now","kind":"in","y":7,"gold":"pto_balance","src":"test:3467"}
+{"id":"clinc150:test:1446","text":"what is my health insurance","kind":"in","y":2,"gold":"insurance","src":"test:1446"}
+{"id":"clinc150:test:4362","text":"can you please tell me my income","kind":"in","y":1,"gold":"income","src":"test:4362"}
+{"id":"clinc150:test:164","text":"how to i change the policy on my insurace","kind":"in","y":3,"gold":"insurance_change","src":"test:164"}
+{"id":"clinc150:test:3292","text":"i pay how much of taxes with my income","kind":"in","y":13,"gold":"taxes","src":"test:3292"}
+{"id":"clinc150:test:2290","text":"what do i need to do to get that tax form thing from my job","kind":"in","y":14,"gold":"w2","src":"test:2290"}
+{"id":"clinc150:test:2649","text":"how many holidays are there and when is the next one here","kind":"in","y":5,"gold":"next_holiday","src":"test:2649"}
+{"id":"clinc150:test:1833","text":"so how many days did i take off","kind":"in","y":10,"gold":"pto_used","src":"test:1833"}
+{"id":"clinc150:test:1172","text":"does my vacation have approval","kind":"in","y":9,"gold":"pto_request_status","src":"test:1172"}
+{"id":"clinc150:test:3039","text":"is the meeting with lisa today","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3039"}
+{"id":"clinc150:test:3296","text":"what is the amount of my state taxes","kind":"in","y":13,"gold":"taxes","src":"test:3296"}
+{"id":"clinc150:test:3468","text":"how many days on holiday do i have","kind":"in","y":7,"gold":"pto_balance","src":"test:3468"}
+{"id":"clinc150:test:4367","text":"what is my income this year","kind":"in","y":1,"gold":"income","src":"test:4367"}
+{"id":"clinc150:test:1460","text":"tell me my current health plan","kind":"in","y":2,"gold":"insurance","src":"test:1460"}
+{"id":"clinc150:test:2648","text":"are there any holidays coming and when","kind":"in","y":5,"gold":"next_holiday","src":"test:2648"}
+{"id":"clinc150:test:151","text":"can i edit my insurance policy","kind":"in","y":3,"gold":"insurance_change","src":"test:151"}
+{"id":"clinc150:test:240","text":"please help me set up a vacation request","kind":"in","y":8,"gold":"pto_request","src":"test:240"}
+{"id":"clinc150:test:2496","text":"please help me figure out how to set up a meeting","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2496"}
+{"id":"clinc150:test:1853","text":"how much so far pto have i used","kind":"in","y":10,"gold":"pto_used","src":"test:1853"}
+{"id":"clinc150:test:365","text":"when is the next time i'll receive a paycheck","kind":"in","y":6,"gold":"payday","src":"test:365"}
+{"id":"clinc150:test:2297","text":"i want to get the w-2 form","kind":"in","y":14,"gold":"w2","src":"test:2297"}
+{"id":"clinc150:test:1180","text":"will i get my time off approved","kind":"in","y":9,"gold":"pto_request_status","src":"test:1180"}
+{"id":"clinc150:test:3642","text":"can we get a direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3642"}
+{"id":"clinc150:test:842","text":"can you tell me how to transfer my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:842"}
+{"id":"clinc150:test:370","text":"do you know when my next check is coming","kind":"in","y":6,"gold":"payday","src":"test:370"}
+{"id":"clinc150:test:3290","text":"what's the amount of taxes for my income","kind":"in","y":13,"gold":"taxes","src":"test:3290"}
+{"id":"clinc150:test:171","text":"what is the procedure for signing up for a new allstate plan","kind":"in","y":3,"gold":"insurance_change","src":"test:171"}
+{"id":"clinc150:test:867","text":"my 401k needs to rollover and i need your help","kind":"in","y":11,"gold":"rollover_401k","src":"test:867"}
+{"id":"clinc150:test:267","text":"i need to request a vacation","kind":"in","y":8,"gold":"pto_request","src":"test:267"}
+{"id":"clinc150:test:2669","text":"when is the soonest holiday","kind":"in","y":5,"gold":"next_holiday","src":"test:2669"}
+{"id":"clinc150:test:4358","text":"how much do i earn a year","kind":"in","y":1,"gold":"income","src":"test:4358"}
+{"id":"clinc150:test:1175","text":"tell me if my vacation was approved yet","kind":"in","y":9,"gold":"pto_request_status","src":"test:1175"}
+{"id":"clinc150:test:3465","text":"what day am i on on vacation and how much do i got left","kind":"in","y":7,"gold":"pto_balance","src":"test:3465"}
+{"id":"clinc150:test:2508","text":"reserve a meeting room for friday, 5pm","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2508"}
+{"id":"clinc150:test:3042","text":"tell me if i have a meeting with liz today","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3042"}
+{"id":"clinc150:test:2294","text":"where do i look to get a w2","kind":"in","y":14,"gold":"w2","src":"test:2294"}
+{"id":"clinc150:test:1455","text":"what are my health insurance benefits","kind":"in","y":2,"gold":"insurance","src":"test:1455"}
+{"id":"clinc150:test:1843","text":"see how many days i've taken off so far","kind":"in","y":10,"gold":"pto_used","src":"test:1843"}
+{"id":"clinc150:test:3649","text":"i need to know how to do direct deposit with my paycheck at nations bank","kind":"in","y":0,"gold":"direct_deposit","src":"test:3649"}
+{"id":"clinc150:test:853","text":"how do i roll over my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:853"}
+{"id":"clinc150:test:4368","text":"how much money do i make from work","kind":"in","y":1,"gold":"income","src":"test:4368"}
+{"id":"clinc150:test:2646","text":"when is the next day we have off","kind":"in","y":5,"gold":"next_holiday","src":"test:2646"}
+{"id":"clinc150:test:3650","text":"could you tell me how to direct deposit my check from work into nations bank","kind":"in","y":0,"gold":"direct_deposit","src":"test:3650"}
+{"id":"clinc150:test:3453","text":"please tell me the exact number of days i have still for vacation","kind":"in","y":7,"gold":"pto_balance","src":"test:3453"}
+{"id":"clinc150:test:3040","text":"are there meetings from 1 to 5 pm","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3040"}
+{"id":"clinc150:test:1179","text":"is vacation a go","kind":"in","y":9,"gold":"pto_request_status","src":"test:1179"}
+{"id":"clinc150:test:388","text":"do you know when i'll receive my next paycheck","kind":"in","y":6,"gold":"payday","src":"test:388"}
+{"id":"clinc150:test:244","text":"please put in a vacation request","kind":"in","y":8,"gold":"pto_request","src":"test:244"}
+{"id":"clinc150:test:3294","text":"i need the data and price from my state taxes","kind":"in","y":13,"gold":"taxes","src":"test:3294"}
+{"id":"clinc150:test:1838","text":"tell me how many days off you see that i have taken so far this year please","kind":"in","y":10,"gold":"pto_used","src":"test:1838"}
+{"id":"clinc150:test:155","text":"is there a way to alter my insurance policy","kind":"in","y":3,"gold":"insurance_change","src":"test:155"}
+{"id":"clinc150:test:2299","text":"i wanna know where to get my w2","kind":"in","y":14,"gold":"w2","src":"test:2299"}
+{"id":"clinc150:test:1457","text":"tell me the full name of my health plan","kind":"in","y":2,"gold":"insurance","src":"test:1457"}
+{"id":"clinc150:test:2514","text":"check meeting rooms available between one and three pm","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2514"}
+{"id":"clinc150:test:3044","text":"do i have a meeting with paul today","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3044"}
+{"id":"clinc150:test:3280","text":"whats the total of taxes from my income","kind":"in","y":13,"gold":"taxes","src":"test:3280"}
+{"id":"clinc150:test:4363","text":"how much money am i earning","kind":"in","y":1,"gold":"income","src":"test:4363"}
+{"id":"clinc150:test:3471","text":"how much vacation time do i have","kind":"in","y":7,"gold":"pto_balance","src":"test:3471"}
+{"id":"clinc150:test:1191","text":"what is the day off request status as of now","kind":"in","y":9,"gold":"pto_request_status","src":"test:1191"}
+{"id":"clinc150:test:2300","text":"tell me where to a w2 form","kind":"in","y":14,"gold":"w2","src":"test:2300"}
+{"id":"clinc150:test:363","text":"what's the date on my last pay stub","kind":"in","y":6,"gold":"payday","src":"test:363"}
+{"id":"clinc150:test:1459","text":"can you tell me what health plan i am on","kind":"in","y":2,"gold":"insurance","src":"test:1459"}
+{"id":"clinc150:test:245","text":"how is a vacation request done","kind":"in","y":8,"gold":"pto_request","src":"test:245"}
+{"id":"clinc150:test:2502","text":"are meeting rooms free between 8-3","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2502"}
+{"id":"clinc150:test:2650","text":"for the holidays when is the next one we do here","kind":"in","y":5,"gold":"next_holiday","src":"test:2650"}
+{"id":"clinc150:test:868","text":"let me know how to rollover my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:868"}
+{"id":"clinc150:test:1859","text":"i want to know how many vacation days i have used","kind":"in","y":10,"gold":"pto_used","src":"test:1859"}
+{"id":"clinc150:test:165","text":"what do i need to do to get new insurance","kind":"in","y":3,"gold":"insurance_change","src":"test:165"}
+{"id":"clinc150:test:3655","text":"i'm not sure how to set up direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3655"}
+{"id":"clinc150:test:1839","text":"can you look and see how many days off i have taken so far since january","kind":"in","y":10,"gold":"pto_used","src":"test:1839"}
+{"id":"clinc150:test:3278","text":"how much in taxes will i owe","kind":"in","y":13,"gold":"taxes","src":"test:3278"}
+{"id":"clinc150:test:1189","text":"am i okay to take those vacation days","kind":"in","y":9,"gold":"pto_request_status","src":"test:1189"}
+{"id":"clinc150:test:2664","text":"let me know how long until the next day off","kind":"in","y":5,"gold":"next_holiday","src":"test:2664"}
+{"id":"clinc150:test:1445","text":"which insurance plan am i enrolled in","kind":"in","y":2,"gold":"insurance","src":"test:1445"}
+{"id":"clinc150:test:3637","text":"how do i set up a direct deposit for my paycheck","kind":"in","y":0,"gold":"direct_deposit","src":"test:3637"}
+{"id":"clinc150:test:3470","text":"how much vacation time have i earned","kind":"in","y":7,"gold":"pto_balance","src":"test:3470"}
+{"id":"clinc150:test:250","text":"if i want to make a vacation request, how do i do it","kind":"in","y":8,"gold":"pto_request","src":"test:250"}
+{"id":"clinc150:test:859","text":"tell me how to roll over my 401k","kind":"in","y":11,"gold":"rollover_401k","src":"test:859"}
+{"id":"clinc150:test:173","text":"i want to change to a new allstate insurance plan","kind":"in","y":3,"gold":"insurance_change","src":"test:173"}
+{"id":"clinc150:test:2308","text":"help me get my w-2 form","kind":"in","y":14,"gold":"w2","src":"test:2308"}
+{"id":"clinc150:test:389","text":"what date do i get paid","kind":"in","y":6,"gold":"payday","src":"test:389"}
+{"id":"clinc150:test:3046","text":"when is my meeting with jim scheduled for","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3046"}
+{"id":"clinc150:test:4361","text":"please tell me what amount i'm earning","kind":"in","y":1,"gold":"income","src":"test:4361"}
+{"id":"clinc150:test:2503","text":"do you know if meeting rooms are open to use 1-2","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2503"}
+{"id":"clinc150:test:852","text":"how do i transfer my 401k to a new firm","kind":"in","y":11,"gold":"rollover_401k","src":"test:852"}
+{"id":"clinc150:test:367","text":"when do i next get paid","kind":"in","y":6,"gold":"payday","src":"test:367"}
+{"id":"clinc150:test:3037","text":"when is my meeting with infrastructure","kind":"in","y":4,"gold":"meeting_schedule","src":"test:3037"}
+{"id":"clinc150:test:1832","text":"so how many days did i take off sir","kind":"in","y":10,"gold":"pto_used","src":"test:1832"}
+{"id":"clinc150:test:2505","text":"meeting rooms open between one and three pm","kind":"in","y":12,"gold":"schedule_meeting","src":"test:2505"}
+{"id":"clinc150:test:2285","text":"what steps do i need to take to obtain my w2 for taxes","kind":"in","y":14,"gold":"w2","src":"test:2285"}
+{"id":"clinc150:test:3635","text":"chase account options direct deposit","kind":"in","y":0,"gold":"direct_deposit","src":"test:3635"}
+{"id":"clinc150:test:4370","text":"what will i get paid this year","kind":"in","y":1,"gold":"income","src":"test:4370"}
+{"id":"clinc150:test:3464","text":"how many days of vacation do i have left","kind":"in","y":7,"gold":"pto_balance","src":"test:3464"}
+{"id":"clinc150:test:3272","text":"lets talk about what my federal taxes look like","kind":"in","y":13,"gold":"taxes","src":"test:3272"}
+{"id":"clinc150:test:2666","text":"i must know the next holiday","kind":"in","y":5,"gold":"next_holiday","src":"test:2666"}
+{"id":"clinc150:test:1184","text":"any update on my vacation","kind":"in","y":9,"gold":"pto_request_status","src":"test:1184"}
+{"id":"clinc150:test:261","text":"how do i plan a vacation","kind":"in","y":8,"gold":"pto_request","src":"test:261"}
+{"id":"clinc150:test:1467","text":"what are my benefits on the insurance","kind":"in","y":2,"gold":"insurance","src":"test:1467"}
+{"id":"clinc150:test:158","text":"can i update my insurance policy","kind":"in","y":3,"gold":"insurance_change","src":"test:158"}

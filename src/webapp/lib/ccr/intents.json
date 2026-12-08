@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "book_flight",
+  "label": "book flight",
+  "domain": "travel"
+ },
+ {
+  "id": 1,
+  "name": "book_hotel",
+  "label": "book hotel",
+  "domain": "travel"
+ },
+ {
+  "id": 2,
+  "name": "car_rental",
+  "label": "car rental",
+  "domain": "travel"
+ },
+ {
+  "id": 3,
+  "name": "carry_on",
+  "label": "carry on",
+  "domain": "travel"
+ },
+ {
+  "id": 4,
+  "name": "exchange_rate",
+  "label": "exchange rate",
+  "domain": "travel"
+ },
+ {
+  "id": 5,
+  "name": "flight_status",
+  "label": "flight status",
+  "domain": "travel"
+ },
+ {
+  "id": 6,
+  "name": "international_visa",
+  "label": "international visa",
+  "domain": "travel"
+ },
+ {
+  "id": 7,
+  "name": "lost_luggage",
+  "label": "lost luggage",
+  "domain": "travel"
+ },
+ {
+  "id": 8,
+  "name": "plug_type",
+  "label": "plug type",
+  "domain": "travel"
+ },
+ {
+  "id": 9,
+  "name": "timezone",
+  "label": "timezone",
+  "domain": "travel"
+ },
+ {
+  "id": 10,
+  "name": "translate",
+  "label": "translate",
+  "domain": "travel"
+ },
+ {
+  "id": 11,
+  "name": "travel_alert",
+  "label": "travel alert",
+  "domain": "travel"
+ },
+ {
+  "id": 12,
+  "name": "travel_notification",
+  "label": "travel notification",
+  "domain": "travel"
+ },
+ {
+  "id": 13,
+  "name": "travel_suggestion",
+  "label": "travel suggestion",
+  "domain": "travel"
+ },
+ {
+  "id": 14,
+  "name": "vaccines",
+  "label": "vaccines",
+  "domain": "travel"
+ }
+]

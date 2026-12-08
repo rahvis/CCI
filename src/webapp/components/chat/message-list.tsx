@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { MessageBubble } from "@/components/chat/message-bubble";
+import { INTENTS, domainName } from "@/lib/ccr/intents";
 import type { ChatMessage } from "@/lib/chat/types";
 
 export function MessageList({ messages, streamingId }: { messages: ChatMessage[]; streamingId: string | null }) {
@@ -14,10 +15,10 @@ export function MessageList({ messages, streamingId }: { messages: ChatMessage[]
   if (messages.length === 0) {
     return (
       <div className="flex h-full flex-col items-center justify-center gap-2 text-center text-muted">
-        <p className="text-lg font-medium text-ink">Ask Gemma something</p>
+        <p className="text-lg font-medium text-ink">Ask the support assistant</p>
         <p className="max-w-sm text-sm">
-          Every response is signed inside the AMD SEV-SNP enclave and scored with a real conformal-prediction
-          confidence bound — both are shown alongside the answer.
+          Each request is routed to one of {INTENTS.length} CLINC150 {domainName(INTENTS[0].domain).toLowerCase()} intents by a conformal router inside the AMD SEV-SNP enclave:
+          answer, clarify or escalate. The decision is signed there and re-checked in your browser.
         </p>
       </div>
     );

@@ -1,15 +1,10 @@
 import { AlertTriangle } from "lucide-react";
-import type { ConformalPrediction } from "@/lib/chat/types";
+import { SPEC } from "@/lib/ccr/spec";
+import type { VerifyView } from "@/lib/ccr/verify";
 
-const REASON_COPY: Record<string, string> = {
-  EMPTY_PREDICTION_SET: "No category met the calibrated confidence bound for this query.",
-  PREDICTION_SET_COVERS_ALL_CATEGORIES:
-    "All categories fell within the calibrated bound — this query gives no discriminative signal.",
-  CATEGORIZATION_UNAVAILABLE: "The categorization step could not be completed for this query.",
-};
-
-export function EscalateCard({ cp }: { cp: ConformalPrediction }) {
-  const pct = Math.round((cp.sequence_likelihood ?? cp.calibrated_confidence ?? 0) * 1000) / 10;
+/** ESCALATE outcome: every intent has p <= alpha, i.e. the request is atypical for all supported intents. */
+export function EscalateCard({ view }: { view: VerifyView }) {
+  const best = view.p.length ? Math.max(...view.p) : 0;
   return (
     <div className="mt-2 rounded-md border border-verified-red/30 bg-verified-red-bg p-3">
       <div className="flex items-center gap-2 text-sm font-medium text-verified-red">
@@ -17,11 +12,11 @@ export function EscalateCard({ cp }: { cp: ConformalPrediction }) {
         I don&apos;t know — this falls outside my calibrated confidence bound
       </div>
       <p className="mt-1.5 text-sm text-ink">
-        {cp.abstain_reason ? REASON_COPY[cp.abstain_reason] ?? cp.abstain_reason : "Confidence too low to answer reliably."}
+        No supported intent is consistent with this request at the {Math.round((1 - SPEC.alpha) * 100)}% level.
       </p>
       <div className="mt-2 text-xs text-muted">
-        Calibrated confidence: {pct.toFixed(1)}% (target: {Math.round(cp.target_coverage * 100)}%) · Reason:{" "}
-        {cp.abstain_reason ?? "UNKNOWN"}
+        Largest conformal p-value over all {view.p.length} intents: {best.toFixed(3)} (escalate when ≤ {SPEC.alpha}) ·
+        Reason: NO_INTENT_FITS. Guarantee: an in-scope request is escalated with probability at most {SPEC.alpha}.
       </div>
     </div>
   );

@@ -1,0 +1,60 @@
+{"id":"clinc150:test:1538","text":"slow down your voice","kind":"oos_unknown","y":-1,"gold":"change_speed","src":"test:1538"}
+{"id":"clinc150:test:1203","text":"how is my credit score numberwise","kind":"oos_unknown","y":-1,"gold":"credit_score","src":"test:1203"}
+{"id":"clinc150:test:2860","text":"change the pin on my savings account to 1234","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2860"}
+{"id":"clinc150:test:3299","text":"what should i squirrel away to pay in taxes","kind":"oos_unknown","y":-1,"gold":"taxes","src":"test:3299"}
+{"id":"clinc150:test:1666","text":"find the nutrition info for bell peppers for me","kind":"oos_unknown","y":-1,"gold":"nutrition_info","src":"test:1666"}
+{"id":"clinc150:test:2650","text":"for the holidays when is the next one we do here","kind":"oos_unknown","y":-1,"gold":"next_holiday","src":"test:2650"}
+{"id":"clinc150:test:4300","text":"what are good thai dishes","kind":"oos_unknown","y":-1,"gold":"meal_suggestion","src":"test:4300"}
+{"id":"clinc150:test:3048","text":"is it possible i have a meeting with kim today","kind":"oos_unknown","y":-1,"gold":"meeting_schedule","src":"test:3048"}
+{"id":"clinc150:test:2264","text":"would you please switch to the male voice","kind":"oos_unknown","y":-1,"gold":"change_accent","src":"test:2264"}
+{"id":"clinc150:test:231","text":"does the state department say anything about traveling to haiti","kind":"oos_unknown","y":-1,"gold":"travel_alert","src":"test:231"}
+{"id":"clinc150:test:1376","text":"when will my oil change be due for this car","kind":"oos_unknown","y":-1,"gold":"oil_change_when","src":"test:1376"}
+{"id":"clinc150:test:590","text":"where do you originate from","kind":"oos_unknown","y":-1,"gold":"where_are_you_from","src":"test:590"}
+{"id":"clinc150:test:2435","text":"what is my bank routing number","kind":"oos_unknown","y":-1,"gold":"routing","src":"test:2435"}
+{"id":"clinc150:test:1380","text":"i will say yes as my response","kind":"oos_unknown","y":-1,"gold":"yes","src":"test:1380"}
+{"id":"clinc150:test:1349","text":"how is the car's fuel economy","kind":"oos_unknown","y":-1,"gold":"mpg","src":"test:1349"}
+{"id":"clinc150:test:112","text":"i heard some woman say she was going to yerd me, what's that mean","kind":"oos_unknown","y":-1,"gold":"definition","src":"test:112"}
+{"id":"clinc150:test:3753","text":"book a flight to los angeles from las vegas on american airlines","kind":"oos_unknown","y":-1,"gold":"book_flight","src":"test:3753"}
+{"id":"clinc150:test:1043","text":"what is the last transaction on my visa card","kind":"oos_unknown","y":-1,"gold":"transactions","src":"test:1043"}
+{"id":"clinc150:test:2656","text":"when's the next day off","kind":"oos_unknown","y":-1,"gold":"next_holiday","src":"test:2656"}
+{"id":"clinc150:test:799","text":"let's try and confirm my reservation for bubble bar under \"franklin","kind":"oos_unknown","y":-1,"gold":"confirm_reservation","src":"test:799"}
+{"id":"clinc150:test:2850","text":"i'm struggling to remind myself the pin number to my card","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2850"}
+{"id":"clinc150:test:1415","text":"tell me some fun activities to do in oklahoma city","kind":"oos_unknown","y":-1,"gold":"travel_suggestion","src":"test:1415"}
+{"id":"clinc150:test:2448","text":"does pnc have a routing number","kind":"oos_unknown","y":-1,"gold":"routing","src":"test:2448"}
+{"id":"clinc150:test:4423","text":"will there be heavy traffic near downtown philadelphia from lincoln drive in the next two hours","kind":"oos_unknown","y":-1,"gold":"traffic","src":"test:4423"}
+{"id":"clinc150:test:3108","text":"do i have a fraudulent transaction on my account","kind":"oos_unknown","y":-1,"gold":"report_fraud","src":"test:3108"}
+{"id":"clinc150:test:2336","text":"when is my electricity due date","kind":"oos_unknown","y":-1,"gold":"bill_due","src":"test:2336"}
+{"id":"clinc150:test:2325","text":"please tell me how to find out when my rent is due","kind":"oos_unknown","y":-1,"gold":"bill_due","src":"test:2325"}
+{"id":"clinc150:test:1341","text":"i would like to know the mpg of my car","kind":"oos_unknown","y":-1,"gold":"mpg","src":"test:1341"}
+{"id":"clinc150:test:2217","text":"set the alarm now","kind":"oos_unknown","y":-1,"gold":"alarm","src":"test:2217"}
+{"id":"clinc150:test:778","text":"what's my checking look like","kind":"oos_unknown","y":-1,"gold":"balance","src":"test:778"}
+{"id":"clinc150:test:2743","text":"is there a spending limit","kind":"oos_unknown","y":-1,"gold":"credit_limit","src":"test:2743"}
+{"id":"clinc150:test:772","text":"how much moola is in my bank accounts","kind":"oos_unknown","y":-1,"gold":"balance","src":"test:772"}
+{"id":"clinc150:test:3120","text":"how many teaspoons will make one tablespoon","kind":"oos_unknown","y":-1,"gold":"measurement_conversion","src":"test:3120"}
+{"id":"clinc150:test:481","text":"what's the status of my virgin airlines flight","kind":"oos_unknown","y":-1,"gold":"flight_status","src":"test:481"}
+{"id":"clinc150:test:2607","text":"what is the timeframe for getting my tires changed","kind":"oos_unknown","y":-1,"gold":"tire_change","src":"test:2607"}
+{"id":"clinc150:test:3357","text":"get out of whisper mode","kind":"oos_unknown","y":-1,"gold":"whisper_mode","src":"test:3357"}
+{"id":"clinc150:test:3447","text":"if i travel abroad, do i need vaccinations","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3447"}
+{"id":"clinc150:test:479","text":"when will i know if my visa card application was approved","kind":"oos_unknown","y":-1,"gold":"application_status","src":"test:479"}
+{"id":"clinc150:test:1187","text":"when will my vacation time be confirmed","kind":"oos_unknown","y":-1,"gold":"pto_request_status","src":"test:1187"}
+{"id":"clinc150:test:668","text":"i can't say for certain either way","kind":"oos_unknown","y":-1,"gold":"maybe","src":"test:668"}
+{"id":"clinc150:test:4430","text":"is there traffic right now on my route to work","kind":"oos_unknown","y":-1,"gold":"traffic","src":"test:4430"}
+{"id":"clinc150:test:2853","text":"i don't remember the pin number to my card","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2853"}
+{"id":"clinc150:test:2762","text":"would tio's be crowded at 7","kind":"oos_unknown","y":-1,"gold":"how_busy","src":"test:2762"}
+{"id":"clinc150:test:1992","text":"make a roll of the dice","kind":"oos_unknown","y":-1,"gold":"roll_dice","src":"test:1992"}
+{"id":"clinc150:test:3431","text":"what sorts of vaccinations should i get prior to a trip to hong kong","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3431"}
+{"id":"clinc150:test:2692","text":"set 4 as the volume","kind":"oos_unknown","y":-1,"gold":"change_volume","src":"test:2692"}
+{"id":"clinc150:test:1315","text":"repeat that","kind":"oos_unknown","y":-1,"gold":"repeat","src":"test:1315"}
+{"id":"clinc150:test:3830","text":"text steve and tell him i am running late","kind":"oos_unknown","y":-1,"gold":"text","src":"test:3830"}
+{"id":"clinc150:test:4305","text":"i need options or italian tonight","kind":"oos_unknown","y":-1,"gold":"meal_suggestion","src":"test:4305"}
+{"id":"clinc150:test:4121","text":"i wish to cancel my reservation for fred at red robin","kind":"oos_unknown","y":-1,"gold":"cancel_reservation","src":"test:4121"}
+{"id":"clinc150:test:224","text":"am i safe to go to africa","kind":"oos_unknown","y":-1,"gold":"travel_alert","src":"test:224"}
+{"id":"clinc150:test:1753","text":"what's 15% of 68","kind":"oos_unknown","y":-1,"gold":"calculator","src":"test:1753"}
+{"id":"clinc150:test:1828","text":"i wanna know the carry-on rules for the flight i have","kind":"oos_unknown","y":-1,"gold":"carry_on","src":"test:1828"}
+{"id":"clinc150:test:3417","text":"do i need a visa to travel outside of the us","kind":"oos_unknown","y":-1,"gold":"international_visa","src":"test:3417"}
+{"id":"clinc150:test:4229","text":"how old are you turning","kind":"oos_unknown","y":-1,"gold":"how_old_are_you","src":"test:4229"}
+{"id":"clinc150:test:1334","text":"tell me about this car's highway mpg","kind":"oos_unknown","y":-1,"gold":"mpg","src":"test:1334"}
+{"id":"clinc150:test:297","text":"if i lose my job will my credit score go down","kind":"oos_unknown","y":-1,"gold":"improve_credit_score","src":"test:297"}
+{"id":"clinc150:test:2880","text":"good speaking to you","kind":"oos_unknown","y":-1,"gold":"goodbye","src":"test:2880"}
+{"id":"clinc150:test:471","text":"how far has my application for the hsbc card gone till now","kind":"oos_unknown","y":-1,"gold":"application_status","src":"test:471"}
+{"id":"clinc150:test:188","text":"i lost my phone can you help me","kind":"oos_unknown","y":-1,"gold":"find_phone","src":"test:188"}

@@ -1,0 +1,1000 @@
+{"id":"clinc150:train:6976","text":"set reminder pay taxes on monday","kind":"in","y":18,"gold":"reminder_update","src":"train:6976","cands":[18,50]}
+{"id":"clinc150:train:10798","text":"look me up on the map","kind":"in","y":0,"gold":"current_location","src":"train:10798","cands":[0,50]}
+{"id":"clinc150:train:3613","text":"what is my bank of america card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"train:3613","cands":[14,50]}
+{"id":"clinc150:train:1606","text":"what is the arrival time for my flight","kind":"in","y":36,"gold":"flight_status","src":"train:1606","cands":[36,50]}
+{"id":"clinc150:train:6734","text":"how long will chicken last in the freezer","kind":"in","y":23,"gold":"food_last","src":"train:6734","cands":[23,50]}
+{"id":"clinc150:train:1336","text":"my card is coming by mail how long will that take","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1336","cands":[13,50]}
+{"id":"clinc150:train:12803","text":"how much is the bill for my water and electricity","kind":"in","y":6,"gold":"bill_balance","src":"train:12803","cands":[6,50]}
+{"id":"clinc150:train:4792","text":"are there any fun tourist activities in australia","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4792","cands":[38,50]}
+{"id":"clinc150:train:2739","text":"turn off my bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2739","cands":[7,50]}
+{"id":"clinc150:train:10839","text":"what's the weather looking like","kind":"in","y":44,"gold":"weather","src":"train:10839","cands":[44,50]}
+{"id":"clinc150:train:6074","text":"tell me the carry on rules","kind":"in","y":35,"gold":"carry_on","src":"train:6074","cands":[35,50]}
+{"id":"clinc150:train:10042","text":"when did my oil last get changed","kind":"in","y":3,"gold":"last_maintenance","src":"train:10042","cands":[3,50]}
+{"id":"clinc150:train:6134","text":"how many personal days have i taken this month","kind":"in","y":48,"gold":"pto_used","src":"train:6134","cands":[48,50]}
+{"id":"clinc150:train:14715","text":"should i take a different route to work","kind":"in","y":4,"gold":"traffic","src":"train:14715","cands":[4,50]}
+{"id":"clinc150:train:3928","text":"what is the update on my vacation request","kind":"in","y":47,"gold":"pto_request_status","src":"train:3928","cands":[47,50]}
+{"id":"clinc150:train:3306","text":"go to my next song","kind":"in","y":15,"gold":"next_song","src":"train:3306","cands":[15,50]}
+{"id":"clinc150:train:4148","text":"i think i'd like to apply for an amex","kind":"in","y":12,"gold":"new_card","src":"train:4148","cands":[12,50]}
+{"id":"clinc150:train:13720","text":"please cancel my dinner reservation for tuesday","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13720","cands":[20,50]}
+{"id":"clinc150:train:6465","text":"unsync my phone now please","kind":"in","y":27,"gold":"sync_device","src":"train:6465","cands":[27,50]}
+{"id":"clinc150:train:9681","text":"it was enjoyable to chat with you","kind":"in","y":32,"gold":"goodbye","src":"train:9681","cands":[32,50]}
+{"id":"clinc150:train:11590","text":"do i have any remaining pto days","kind":"in","y":46,"gold":"pto_balance","src":"train:11590","cands":[46,50]}
+{"id":"clinc150:train:4020","text":"what in the world is my credit rating","kind":"in","y":11,"gold":"credit_score","src":"train:4020","cands":[11,50]}
+{"id":"clinc150:train:13181","text":"find the song with, \"baby shark, doo doo","kind":"in","y":17,"gold":"play_music","src":"train:13181","cands":[17,50]}
+{"id":"clinc150:train:6810","text":"how much time do i need to make the chicken","kind":"in","y":22,"gold":"cook_time","src":"train:6810","cands":[22,50]}
+{"id":"clinc150:train:11467","text":"do i need any specific shots if i go to the uk","kind":"in","y":39,"gold":"vaccines","src":"train:11467","cands":[39,50]}
+{"id":"clinc150:train:5494","text":"what is my credit card's apr","kind":"in","y":10,"gold":"apr","src":"train:5494","cands":[10,50]}
+{"id":"clinc150:train:13967","text":"i think bradley is a better name for you","kind":"in","y":25,"gold":"change_ai_name","src":"train:13967","cands":[25,50]}
+{"id":"clinc150:train:1453","text":"what time is it right now in cst","kind":"in","y":42,"gold":"time","src":"train:1453","cands":[42,50]}
+{"id":"clinc150:train:3100","text":"you refer to me as what","kind":"in","y":28,"gold":"user_name","src":"train:3100","cands":[28,50]}
+{"id":"clinc150:train:11952","text":"i want my original settings back","kind":"in","y":26,"gold":"reset_settings","src":"train:11952","cands":[26,50]}
+{"id":"clinc150:train:1037","text":"what are fun facts about lighthouses","kind":"in","y":31,"gold":"fun_fact","src":"train:1037","cands":[31,50]}
+{"id":"clinc150:train:208","text":"please set a timer for 40 minutes","kind":"in","y":43,"gold":"timer","src":"train:208","cands":[43,50]}
+{"id":"clinc150:train:13310","text":"you sound like a bot","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13310","cands":[30,50]}
+{"id":"clinc150:train:9097","text":"who else do you work for","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9097","cands":[33,50]}
+{"id":"clinc150:train:14237","text":"how do you use jumper cables","kind":"in","y":2,"gold":"jump_start","src":"train:14237","cands":[2,50]}
+{"id":"clinc150:train:13618","text":"add the current song to my favorite playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13618","cands":[19,50]}
+{"id":"clinc150:train:2588","text":"what is the balance of my bank account","kind":"in","y":5,"gold":"balance","src":"train:2588","cands":[5,50]}
+{"id":"clinc150:train:7209","text":"call home","kind":"in","y":40,"gold":"make_call","src":"train:7209","cands":[40,50]}
+{"id":"clinc150:train:14509","text":"i need details on my income","kind":"in","y":45,"gold":"income","src":"train:14509","cands":[45,50]}
+{"id":"clinc150:train:12293","text":"what is the interest rate on my barclay card arrival credit card","kind":"in","y":8,"gold":"interest_rate","src":"train:12293","cands":[8,50]}
+{"id":"clinc150:train:10981","text":"tell me what my state taxes are","kind":"in","y":49,"gold":"taxes","src":"train:10981","cands":[49,50]}
+{"id":"clinc150:train:2622","text":"do i have reservations at o'neal's at 3 pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2622","cands":[21,50]}
+{"id":"clinc150:train:9476","text":"could you check if my order has been delivered, please","kind":"in","y":16,"gold":"order_status","src":"train:9476","cands":[16,50]}
+{"id":"clinc150:train:2993","text":"i'd like to know who made you","kind":"in","y":34,"gold":"who_made_you","src":"train:2993","cands":[34,50]}
+{"id":"clinc150:train:4688","text":"i can confirm it is affirmative","kind":"in","y":29,"gold":"yes","src":"train:4688","cands":[29,50]}
+{"id":"clinc150:train:5567","text":"what sort of nutrients does a steak have","kind":"in","y":24,"gold":"nutrition_info","src":"train:5567","cands":[24,50]}
+{"id":"clinc150:train:4236","text":"what to do if luggage lost","kind":"in","y":37,"gold":"lost_luggage","src":"train:4236","cands":[37,50]}
+{"id":"clinc150:train:3033","text":"what's the estimated time to get to ppg paints arena in pittsburgh via bus","kind":"in","y":1,"gold":"distance","src":"train:3033","cands":[1,50]}
+{"id":"clinc150:train:3452","text":"on my card what all are my latest transactions","kind":"in","y":9,"gold":"transactions","src":"train:3452","cands":[9,50]}
+{"id":"clinc150:train:6637","text":"toss a die would you","kind":"in","y":41,"gold":"roll_dice","src":"train:6637","cands":[41,50]}
+{"id":"clinc150:train:3017","text":"what's my eta on the bus ride to church","kind":"in","y":1,"gold":"distance","src":"train:3017","cands":[1,50]}
+{"id":"clinc150:train:6666","text":"can you roll the 12 sided dice please","kind":"in","y":41,"gold":"roll_dice","src":"train:6666","cands":[41,50]}
+{"id":"clinc150:train:10885","text":"i want to know the weather forecast for today","kind":"in","y":44,"gold":"weather","src":"train:10885","cands":[44,50]}
+{"id":"clinc150:train:14712","text":"what is the traffic like on the way to town","kind":"in","y":4,"gold":"traffic","src":"train:14712","cands":[4,50]}
+{"id":"clinc150:train:11486","text":"please tell me what shots i am required to get to travel to india","kind":"in","y":39,"gold":"vaccines","src":"train:11486","cands":[39,50]}
+{"id":"clinc150:train:2695","text":"please confirm my reservation for feburary 21st at 6pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2695","cands":[21,50]}
+{"id":"clinc150:train:3950","text":"have they authorized my vacation","kind":"in","y":47,"gold":"pto_request_status","src":"train:3950","cands":[47,50]}
+{"id":"clinc150:train:13160","text":"start up some music","kind":"in","y":17,"gold":"play_music","src":"train:13160","cands":[17,50]}
+{"id":"clinc150:train:6980","text":"set a reminder for monday pay taxes","kind":"in","y":18,"gold":"reminder_update","src":"train:6980","cands":[18,50]}
+{"id":"clinc150:train:13908","text":"make changes to the name of the ai","kind":"in","y":25,"gold":"change_ai_name","src":"train:13908","cands":[25,50]}
+{"id":"clinc150:train:1442","text":"what time is it in russia","kind":"in","y":42,"gold":"time","src":"train:1442","cands":[42,50]}
+{"id":"clinc150:train:4083","text":"show me my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4083","cands":[11,50]}
+{"id":"clinc150:train:9406","text":"do you know anything about the status of my order","kind":"in","y":16,"gold":"order_status","src":"train:9406","cands":[16,50]}
+{"id":"clinc150:train:1085","text":"what is an amazing trivia fact relating to 3d printing","kind":"in","y":31,"gold":"fun_fact","src":"train:1085","cands":[31,50]}
+{"id":"clinc150:train:6475","text":"i am going to go ahead and pair this with my new phone","kind":"in","y":27,"gold":"sync_device","src":"train:6475","cands":[27,50]}
+{"id":"clinc150:train:3357","text":"i want you to play the next song on this playlist","kind":"in","y":15,"gold":"next_song","src":"train:3357","cands":[15,50]}
+{"id":"clinc150:train:4184","text":"how can i apply for a mastercard, please","kind":"in","y":12,"gold":"new_card","src":"train:4184","cands":[12,50]}
+{"id":"clinc150:train:11965","text":"i want you to reset to brand new please","kind":"in","y":26,"gold":"reset_settings","src":"train:11965","cands":[26,50]}
+{"id":"clinc150:train:6023","text":"is there are limit of carry ons for my flight with aer lingus to cork","kind":"in","y":35,"gold":"carry_on","src":"train:6023","cands":[35,50]}
+{"id":"clinc150:train:4264","text":"i need to find my luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4264","cands":[37,50]}
+{"id":"clinc150:train:2953","text":"who made this ai","kind":"in","y":34,"gold":"who_made_you","src":"train:2953","cands":[34,50]}
+{"id":"clinc150:train:10760","text":"i am in need of my location","kind":"in","y":0,"gold":"current_location","src":"train:10760","cands":[0,50]}
+{"id":"clinc150:train:13789","text":"because of circumstances i don't need my reservation anymore","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13789","cands":[20,50]}
+{"id":"clinc150:train:3638","text":"how many points did my visa earn","kind":"in","y":14,"gold":"rewards_balance","src":"train:3638","cands":[14,50]}
+{"id":"clinc150:train:12265","text":"does my checking interest rate seem low","kind":"in","y":8,"gold":"interest_rate","src":"train:12265","cands":[8,50]}
+{"id":"clinc150:train:6752","text":"how long can i keep macaroni in the fridge before it spoils","kind":"in","y":23,"gold":"food_last","src":"train:6752","cands":[23,50]}
+{"id":"clinc150:train:7250","text":"call christie's work number","kind":"in","y":40,"gold":"make_call","src":"train:7250","cands":[40,50]}
+{"id":"clinc150:train:11554","text":"how many saved days of vacation time do i have","kind":"in","y":46,"gold":"pto_balance","src":"train:11554","cands":[46,50]}
+{"id":"clinc150:train:13370","text":"what are you, a bot or human","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13370","cands":[30,50]}
+{"id":"clinc150:train:5551","text":"tell me the nutrition for grapes","kind":"in","y":24,"gold":"nutrition_info","src":"train:5551","cands":[24,50]}
+{"id":"clinc150:train:14244","text":"how do i jump start the car","kind":"in","y":2,"gold":"jump_start","src":"train:14244","cands":[2,50]}
+{"id":"clinc150:train:286","text":"set timer for 5 minutes","kind":"in","y":43,"gold":"timer","src":"train:286","cands":[43,50]}
+{"id":"clinc150:train:6140","text":"up to this point, how much of my pto have i used","kind":"in","y":48,"gold":"pto_used","src":"train:6140","cands":[48,50]}
+{"id":"clinc150:train:5499","text":"what's the apr of my discover card","kind":"in","y":10,"gold":"apr","src":"train:5499","cands":[10,50]}
+{"id":"clinc150:train:4664","text":"yes","kind":"in","y":29,"gold":"yes","src":"train:4664","cands":[29,50]}
+{"id":"clinc150:train:9698","text":"bye bye!","kind":"in","y":32,"gold":"goodbye","src":"train:9698","cands":[32,50]}
+{"id":"clinc150:train:2543","text":"do i have enough money in my chase account for a new refrigerator","kind":"in","y":5,"gold":"balance","src":"train:2543","cands":[5,50]}
+{"id":"clinc150:train:6895","text":"what's the prep time for a garden salad","kind":"in","y":22,"gold":"cook_time","src":"train:6895","cands":[22,50]}
+{"id":"clinc150:train:3105","text":"what is the name you call me saved as","kind":"in","y":28,"gold":"user_name","src":"train:3105","cands":[28,50]}
+{"id":"clinc150:train:13696","text":"get happy on my rb playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13696","cands":[19,50]}
+{"id":"clinc150:train:10078","text":"do you know how long its been since i had my oil changed and a tune up","kind":"in","y":3,"gold":"last_maintenance","src":"train:10078","cands":[3,50]}
+{"id":"clinc150:train:4767","text":"i want to travel this year but i need some suggestions","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4767","cands":[38,50]}
+{"id":"clinc150:train:9042","text":"who is it u work for","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9042","cands":[33,50]}
+{"id":"clinc150:train:1655","text":"what's the latest info on flight dl123","kind":"in","y":36,"gold":"flight_status","src":"train:1655","cands":[36,50]}
+{"id":"clinc150:train:10935","text":"i need to know how much tax i pay from my earnings","kind":"in","y":49,"gold":"taxes","src":"train:10935","cands":[49,50]}
+{"id":"clinc150:train:12896","text":"what is the amount of balance i have to pay on my bill","kind":"in","y":6,"gold":"bill_balance","src":"train:12896","cands":[6,50]}
+{"id":"clinc150:train:3410","text":"what transactions have i made on liquor in the past month","kind":"in","y":9,"gold":"transactions","src":"train:3410","cands":[9,50]}
+{"id":"clinc150:train:1318","text":"how long does it take to replace a stolen credit card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1318","cands":[13,50]}
+{"id":"clinc150:train:14511","text":"do you know anything about my income","kind":"in","y":45,"gold":"income","src":"train:14511","cands":[45,50]}
+{"id":"clinc150:train:2776","text":"put a hold on my bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2776","cands":[7,50]}
+{"id":"clinc150:train:11915","text":"i want you to reset your factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11915","cands":[26,50]}
+{"id":"clinc150:train:1425","text":"what's the time set to in florida right now","kind":"in","y":42,"gold":"time","src":"train:1425","cands":[42,50]}
+{"id":"clinc150:train:13117","text":"i want to listen to music","kind":"in","y":17,"gold":"play_music","src":"train:13117","cands":[17,50]}
+{"id":"clinc150:train:12816","text":"how much is my electricity bill costing me","kind":"in","y":6,"gold":"bill_balance","src":"train:12816","cands":[6,50]}
+{"id":"clinc150:train:4723","text":"what are some good restaurants in chicago","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4723","cands":[38,50]}
+{"id":"clinc150:train:4201","text":"on flight america airlines in o'hare lost luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4201","cands":[37,50]}
+{"id":"clinc150:train:10075","text":"when did i last get my car tuned up","kind":"in","y":3,"gold":"last_maintenance","src":"train:10075","cands":[3,50]}
+{"id":"clinc150:train:13727","text":"please cancel the table i had reserved for tonight","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13727","cands":[20,50]}
+{"id":"clinc150:train:5585","text":"i want to know the nutrition facts for pizza","kind":"in","y":24,"gold":"nutrition_info","src":"train:5585","cands":[24,50]}
+{"id":"clinc150:train:11472","text":"does my trip require vaccines","kind":"in","y":39,"gold":"vaccines","src":"train:11472","cands":[39,50]}
+{"id":"clinc150:train:14508","text":"i would like to know what my salary is at this time","kind":"in","y":45,"gold":"income","src":"train:14508","cands":[45,50]}
+{"id":"clinc150:train:10709","text":"use the map and pinpoint my position","kind":"in","y":0,"gold":"current_location","src":"train:10709","cands":[0,50]}
+{"id":"clinc150:train:4629","text":"it's indeed true","kind":"in","y":29,"gold":"yes","src":"train:4629","cands":[29,50]}
+{"id":"clinc150:train:9453","text":"what is the status of my online order","kind":"in","y":16,"gold":"order_status","src":"train:9453","cands":[16,50]}
+{"id":"clinc150:train:11552","text":"how many days of vacation time do i have saved","kind":"in","y":46,"gold":"pto_balance","src":"train:11552","cands":[46,50]}
+{"id":"clinc150:train:6864","text":"how much time do i need to prepare chicken","kind":"in","y":22,"gold":"cook_time","src":"train:6864","cands":[22,50]}
+{"id":"clinc150:train:258","text":"i need a timer for 20 seconds","kind":"in","y":43,"gold":"timer","src":"train:258","cands":[43,50]}
+{"id":"clinc150:train:6193","text":"how much paid time off do i have left","kind":"in","y":48,"gold":"pto_used","src":"train:6193","cands":[48,50]}
+{"id":"clinc150:train:10902","text":"how much are taxes in my state","kind":"in","y":49,"gold":"taxes","src":"train:10902","cands":[49,50]}
+{"id":"clinc150:train:4073","text":"i want to find out what my credit score is","kind":"in","y":11,"gold":"credit_score","src":"train:4073","cands":[11,50]}
+{"id":"clinc150:train:3914","text":"what is the current status of my vacation request","kind":"in","y":47,"gold":"pto_request_status","src":"train:3914","cands":[47,50]}
+{"id":"clinc150:train:14794","text":"what is the traffic like at the closest safeway grocery store","kind":"in","y":4,"gold":"traffic","src":"train:14794","cands":[4,50]}
+{"id":"clinc150:train:13307","text":"would you consider yourself to be a bot","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13307","cands":[30,50]}
+{"id":"clinc150:train:2559","text":"can the funds in my wells fargo account cover my lift tickets","kind":"in","y":5,"gold":"balance","src":"train:2559","cands":[5,50]}
+{"id":"clinc150:train:7265","text":"i want to place a call to mike","kind":"in","y":40,"gold":"make_call","src":"train:7265","cands":[40,50]}
+{"id":"clinc150:train:4164","text":"walk me through the process of applying for an american express card","kind":"in","y":12,"gold":"new_card","src":"train:4164","cands":[12,50]}
+{"id":"clinc150:train:2713","text":"could you put a stop on my bank account, please","kind":"in","y":7,"gold":"freeze_account","src":"train:2713","cands":[7,50]}
+{"id":"clinc150:train:6938","text":"set a reminder for me","kind":"in","y":18,"gold":"reminder_update","src":"train:6938","cands":[18,50]}
+{"id":"clinc150:train:1650","text":"what is the status of my frontier flight","kind":"in","y":36,"gold":"flight_status","src":"train:1650","cands":[36,50]}
+{"id":"clinc150:train:6026","text":"what am i allowed to carry on for american airlines","kind":"in","y":35,"gold":"carry_on","src":"train:6026","cands":[35,50]}
+{"id":"clinc150:train:3022","text":"how far am i from the beach right now","kind":"in","y":1,"gold":"distance","src":"train:3022","cands":[1,50]}
+{"id":"clinc150:train:6751","text":"how long can i keep avocados in the fridge before they go bad","kind":"in","y":23,"gold":"food_last","src":"train:6751","cands":[23,50]}
+{"id":"clinc150:train:13999","text":"how can i change your name","kind":"in","y":25,"gold":"change_ai_name","src":"train:13999","cands":[25,50]}
+{"id":"clinc150:train:1316","text":"if my credit card was stolen, how long will it take to replace","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1316","cands":[13,50]}
+{"id":"clinc150:train:2973","text":"who built you","kind":"in","y":34,"gold":"who_made_you","src":"train:2973","cands":[34,50]}
+{"id":"clinc150:train:13698","text":"can you add passionfruit by yaeji to my playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13698","cands":[19,50]}
+{"id":"clinc150:train:9001","text":"who is the boss of you","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9001","cands":[33,50]}
+{"id":"clinc150:train:14268","text":"how do i start my car battery","kind":"in","y":2,"gold":"jump_start","src":"train:14268","cands":[2,50]}
+{"id":"clinc150:train:12233","text":"i need the interest rate on my capital one account","kind":"in","y":8,"gold":"interest_rate","src":"train:12233","cands":[8,50]}
+{"id":"clinc150:train:6490","text":"i'd like you to disconnect from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6490","cands":[27,50]}
+{"id":"clinc150:train:3133","text":"how is my name listed","kind":"in","y":28,"gold":"user_name","src":"train:3133","cands":[28,50]}
+{"id":"clinc150:train:2649","text":"please confirm my reservation for kevin at red robin","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2649","cands":[21,50]}
+{"id":"clinc150:train:9641","text":"good night","kind":"in","y":32,"gold":"goodbye","src":"train:9641","cands":[32,50]}
+{"id":"clinc150:train:1034","text":"do you know any fun facts about mt everest","kind":"in","y":31,"gold":"fun_fact","src":"train:1034","cands":[31,50]}
+{"id":"clinc150:train:6682","text":"roll them bones!","kind":"in","y":41,"gold":"roll_dice","src":"train:6682","cands":[41,50]}
+{"id":"clinc150:train:5401","text":"how good is the apr on my credit card","kind":"in","y":10,"gold":"apr","src":"train:5401","cands":[10,50]}
+{"id":"clinc150:train:3647","text":"how many rewards points do i have for my visa card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3647","cands":[14,50]}
+{"id":"clinc150:train:10808","text":"give me the 7 day forecast","kind":"in","y":44,"gold":"weather","src":"train:10808","cands":[44,50]}
+{"id":"clinc150:train:3477","text":"what were my purchases on visa card last month","kind":"in","y":9,"gold":"transactions","src":"train:3477","cands":[9,50]}
+{"id":"clinc150:train:3337","text":"skip and next","kind":"in","y":15,"gold":"next_song","src":"train:3337","cands":[15,50]}
+{"id":"clinc150:train:2907","text":"who brought you up","kind":"in","y":34,"gold":"who_made_you","src":"train:2907","cands":[34,50]}
+{"id":"clinc150:train:5437","text":"how good is card apr","kind":"in","y":10,"gold":"apr","src":"train:5437","cands":[10,50]}
+{"id":"clinc150:train:4074","text":"help me find my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4074","cands":[11,50]}
+{"id":"clinc150:train:3612","text":"what is my citigroup card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"train:3612","cands":[14,50]}
+{"id":"clinc150:train:4697","text":"its a for sure true","kind":"in","y":29,"gold":"yes","src":"train:4697","cands":[29,50]}
+{"id":"clinc150:train:6066","text":"are there restrictions for carry-ons on delta","kind":"in","y":35,"gold":"carry_on","src":"train:6066","cands":[35,50]}
+{"id":"clinc150:train:13342","text":"are you a real person or a computer","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13342","cands":[30,50]}
+{"id":"clinc150:train:5541","text":"what are the nutritional data for mashed potatoes","kind":"in","y":24,"gold":"nutrition_info","src":"train:5541","cands":[24,50]}
+{"id":"clinc150:train:11519","text":"do i have any personal days left","kind":"in","y":46,"gold":"pto_balance","src":"train:11519","cands":[46,50]}
+{"id":"clinc150:train:4120","text":"please apply cc visa card for me","kind":"in","y":12,"gold":"new_card","src":"train:4120","cands":[12,50]}
+{"id":"clinc150:train:4795","text":"what sort of things do people do in new york","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4795","cands":[38,50]}
+{"id":"clinc150:train:9428","text":"can you check on the status of my orders at amazon","kind":"in","y":16,"gold":"order_status","src":"train:9428","cands":[16,50]}
+{"id":"clinc150:train:9618","text":"i am glad we got to talk again, see you soon","kind":"in","y":32,"gold":"goodbye","src":"train:9618","cands":[32,50]}
+{"id":"clinc150:train:14567","text":"how much is my income","kind":"in","y":45,"gold":"income","src":"train:14567","cands":[45,50]}
+{"id":"clinc150:train:13662","text":"add this song to my dinner playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13662","cands":[19,50]}
+{"id":"clinc150:train:1682","text":"i need to know when my flight scheduled to board","kind":"in","y":36,"gold":"flight_status","src":"train:1682","cands":[36,50]}
+{"id":"clinc150:train:14284","text":"i need to know how jumping a car works","kind":"in","y":2,"gold":"jump_start","src":"train:14284","cands":[2,50]}
+{"id":"clinc150:train:3400","text":"before i make my mastercard payment can you tell me what i've recently charged on it","kind":"in","y":9,"gold":"transactions","src":"train:3400","cands":[9,50]}
+{"id":"clinc150:train:13701","text":"can you cancel the reservation for kyle's party at red lobster","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13701","cands":[20,50]}
+{"id":"clinc150:train:3129","text":"you wrote what for my name","kind":"in","y":28,"gold":"user_name","src":"train:3129","cands":[28,50]}
+{"id":"clinc150:train:2546","text":"what's the balance on my bank account","kind":"in","y":5,"gold":"balance","src":"train:2546","cands":[5,50]}
+{"id":"clinc150:train:6479","text":"would you please pair with my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6479","cands":[27,50]}
+{"id":"clinc150:train:6629","text":"i need a 10 sided die rolled","kind":"in","y":41,"gold":"roll_dice","src":"train:6629","cands":[41,50]}
+{"id":"clinc150:train:3060","text":"i need a time update on the applebees trip","kind":"in","y":1,"gold":"distance","src":"train:3060","cands":[1,50]}
+{"id":"clinc150:train:2711","text":"stop any future processing on my savings account","kind":"in","y":7,"gold":"freeze_account","src":"train:2711","cands":[7,50]}
+{"id":"clinc150:train:14744","text":"i need to know what the traffic typically like at 3:30 on the route to phoenix","kind":"in","y":4,"gold":"traffic","src":"train:14744","cands":[4,50]}
+{"id":"clinc150:train:6720","text":"is it still safe to consume the cake she backed last thursday","kind":"in","y":23,"gold":"food_last","src":"train:6720","cands":[23,50]}
+{"id":"clinc150:train:13965","text":"you will be called rose from now on","kind":"in","y":25,"gold":"change_ai_name","src":"train:13965","cands":[25,50]}
+{"id":"clinc150:train:6846","text":"for how long does this need to cook","kind":"in","y":22,"gold":"cook_time","src":"train:6846","cands":[22,50]}
+{"id":"clinc150:train:12813","text":"read my bill balances","kind":"in","y":6,"gold":"bill_balance","src":"train:12813","cands":[6,50]}
+{"id":"clinc150:train:10703","text":"please tell me my location using gps","kind":"in","y":0,"gold":"current_location","src":"train:10703","cands":[0,50]}
+{"id":"clinc150:train:1390","text":"when will my card replacement arrive","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1390","cands":[13,50]}
+{"id":"clinc150:train:9029","text":"are you employed by someone else","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9029","cands":[33,50]}
+{"id":"clinc150:train:11499","text":"should i get any vaccines before going over to the uk","kind":"in","y":39,"gold":"vaccines","src":"train:11499","cands":[39,50]}
+{"id":"clinc150:train:3903","text":"i want to check on my vacation request","kind":"in","y":47,"gold":"pto_request_status","src":"train:3903","cands":[47,50]}
+{"id":"clinc150:train:10000","text":"tell me when my car last had its oil changed","kind":"in","y":3,"gold":"last_maintenance","src":"train:10000","cands":[3,50]}
+{"id":"clinc150:train:10991","text":"how different will my state taxes be","kind":"in","y":49,"gold":"taxes","src":"train:10991","cands":[49,50]}
+{"id":"clinc150:train:6144","text":"i need to know how many vacation days i have used up please","kind":"in","y":48,"gold":"pto_used","src":"train:6144","cands":[48,50]}
+{"id":"clinc150:train:10859","text":"how is the weather in seattle","kind":"in","y":44,"gold":"weather","src":"train:10859","cands":[44,50]}
+{"id":"clinc150:train:4237","text":"how to find lost luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4237","cands":[37,50]}
+{"id":"clinc150:train:1030","text":"what are some trivia questions about lebron james","kind":"in","y":31,"gold":"fun_fact","src":"train:1030","cands":[31,50]}
+{"id":"clinc150:train:2677","text":"can you confirm my reservation for dave at outback steakhouse","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2677","cands":[21,50]}
+{"id":"clinc150:train:11921","text":"you got to go back to factory settings now","kind":"in","y":26,"gold":"reset_settings","src":"train:11921","cands":[26,50]}
+{"id":"clinc150:train:6919","text":"create a reminder for me to exercise this week","kind":"in","y":18,"gold":"reminder_update","src":"train:6919","cands":[18,50]}
+{"id":"clinc150:train:1464","text":"what is the current time in china","kind":"in","y":42,"gold":"time","src":"train:1464","cands":[42,50]}
+{"id":"clinc150:train:12295","text":"what is the interest rate on my bank of america credit card","kind":"in","y":8,"gold":"interest_rate","src":"train:12295","cands":[8,50]}
+{"id":"clinc150:train:13190","text":"i need to hear my shower playlist","kind":"in","y":17,"gold":"play_music","src":"train:13190","cands":[17,50]}
+{"id":"clinc150:train:3391","text":"could you play the next song on this playlist, please","kind":"in","y":15,"gold":"next_song","src":"train:3391","cands":[15,50]}
+{"id":"clinc150:train:7254","text":"can you call someone","kind":"in","y":40,"gold":"make_call","src":"train:7254","cands":[40,50]}
+{"id":"clinc150:train:236","text":"set timer of 5 minutes","kind":"in","y":43,"gold":"timer","src":"train:236","cands":[43,50]}
+{"id":"clinc150:train:6113","text":"including the day i missed because of snow, how much time have i take off work so far","kind":"in","y":48,"gold":"pto_used","src":"train:6113","cands":[48,50]}
+{"id":"clinc150:train:5457","text":"check the apr on my disney visa, please","kind":"in","y":10,"gold":"apr","src":"train:5457","cands":[10,50]}
+{"id":"clinc150:train:11581","text":"i'd like to know how many vacation days i have","kind":"in","y":46,"gold":"pto_balance","src":"train:11581","cands":[46,50]}
+{"id":"clinc150:train:13326","text":"i need to know if you are a bot","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13326","cands":[30,50]}
+{"id":"clinc150:train:2938","text":"who invented you","kind":"in","y":34,"gold":"who_made_you","src":"train:2938","cands":[34,50]}
+{"id":"clinc150:train:12221","text":"i need to know the interest rate on my bank of america cd account","kind":"in","y":8,"gold":"interest_rate","src":"train:12221","cands":[8,50]}
+{"id":"clinc150:train:2756","text":"i want you to immediatly block any further activity on my bb&t bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2756","cands":[7,50]}
+{"id":"clinc150:train:10933","text":"what is the total amount of tax deductions from my income","kind":"in","y":49,"gold":"taxes","src":"train:10933","cands":[49,50]}
+{"id":"clinc150:train:7295","text":"i should call ruthie","kind":"in","y":40,"gold":"make_call","src":"train:7295","cands":[40,50]}
+{"id":"clinc150:train:4075","text":"what is my fica score","kind":"in","y":11,"gold":"credit_score","src":"train:4075","cands":[11,50]}
+{"id":"clinc150:train:284","text":"timer for 5 minutes","kind":"in","y":43,"gold":"timer","src":"train:284","cands":[43,50]}
+{"id":"clinc150:train:3325","text":"play the next track","kind":"in","y":15,"gold":"next_song","src":"train:3325","cands":[15,50]}
+{"id":"clinc150:train:14253","text":"what are some ways to jump start a car","kind":"in","y":2,"gold":"jump_start","src":"train:14253","cands":[2,50]}
+{"id":"clinc150:train:11469","text":"am i required to get a vaccine for this trip","kind":"in","y":39,"gold":"vaccines","src":"train:11469","cands":[39,50]}
+{"id":"clinc150:train:4775","text":"what are some things to do in portland","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4775","cands":[38,50]}
+{"id":"clinc150:train:9035","text":"are you employed by someone","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9035","cands":[33,50]}
+{"id":"clinc150:train:12853","text":"how much are my xfinity and dte bills","kind":"in","y":6,"gold":"bill_balance","src":"train:12853","cands":[6,50]}
+{"id":"clinc150:train:3003","text":"does it take a long time to get to the airport in la","kind":"in","y":1,"gold":"distance","src":"train:3003","cands":[1,50]}
+{"id":"clinc150:train:13734","text":"can you cancel my reservation tonight for chris at smith and wollensky","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13734","cands":[20,50]}
+{"id":"clinc150:train:6685","text":"roll die, 6 sided","kind":"in","y":41,"gold":"roll_dice","src":"train:6685","cands":[41,50]}
+{"id":"clinc150:train:13997","text":"i want to start calling you marie","kind":"in","y":25,"gold":"change_ai_name","src":"train:13997","cands":[25,50]}
+{"id":"clinc150:train:10830","text":"is it raining","kind":"in","y":44,"gold":"weather","src":"train:10830","cands":[44,50]}
+{"id":"clinc150:train:6883","text":"how long should i spend preparing roast beef","kind":"in","y":22,"gold":"cook_time","src":"train:6883","cands":[22,50]}
+{"id":"clinc150:train:3170","text":"what is your name for me, please","kind":"in","y":28,"gold":"user_name","src":"train:3170","cands":[28,50]}
+{"id":"clinc150:train:2615","text":"i want to make sure my reservation for 5 at mcdonalds is still set","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2615","cands":[21,50]}
+{"id":"clinc150:train:3469","text":"i need to see my shopping transactions","kind":"in","y":9,"gold":"transactions","src":"train:3469","cands":[9,50]}
+{"id":"clinc150:train:9637","text":"it was good chatting","kind":"in","y":32,"gold":"goodbye","src":"train:9637","cands":[32,50]}
+{"id":"clinc150:train:6081","text":"what are my carry on options when flying american airlines to trenton","kind":"in","y":35,"gold":"carry_on","src":"train:6081","cands":[35,50]}
+{"id":"clinc150:train:3954","text":"has my vacation request been approved","kind":"in","y":47,"gold":"pto_request_status","src":"train:3954","cands":[47,50]}
+{"id":"clinc150:train:5509","text":"share the nutrition info for spaghetti with me","kind":"in","y":24,"gold":"nutrition_info","src":"train:5509","cands":[24,50]}
+{"id":"clinc150:train:1018","text":"what's an interesting tidbit about rivers","kind":"in","y":31,"gold":"fun_fact","src":"train:1018","cands":[31,50]}
+{"id":"clinc150:train:14739","text":"is there traffic on my way to work today","kind":"in","y":4,"gold":"traffic","src":"train:14739","cands":[4,50]}
+{"id":"clinc150:train:4270","text":"do you know where the luggage for people on panam flight ab123 out of tuscon is","kind":"in","y":37,"gold":"lost_luggage","src":"train:4270","cands":[37,50]}
+{"id":"clinc150:train:2542","text":"what is the balance on my visa","kind":"in","y":5,"gold":"balance","src":"train:2542","cands":[5,50]}
+{"id":"clinc150:train:3693","text":"calculate my points for visa","kind":"in","y":14,"gold":"rewards_balance","src":"train:3693","cands":[14,50]}
+{"id":"clinc150:train:10031","text":"do you have a date for the last time the car was in the shop","kind":"in","y":3,"gold":"last_maintenance","src":"train:10031","cands":[3,50]}
+{"id":"clinc150:train:13635","text":"i wanna add this song to my rock playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13635","cands":[19,50]}
+{"id":"clinc150:train:1339","text":"how many days do i have to wait for my card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1339","cands":[13,50]}
+{"id":"clinc150:train:1492","text":"what time is it in london","kind":"in","y":42,"gold":"time","src":"train:1492","cands":[42,50]}
+{"id":"clinc150:train:14556","text":"please tell me about my income","kind":"in","y":45,"gold":"income","src":"train:14556","cands":[45,50]}
+{"id":"clinc150:train:6452","text":"please connect with my smart phone","kind":"in","y":27,"gold":"sync_device","src":"train:6452","cands":[27,50]}
+{"id":"clinc150:train:9425","text":"find out the status of my most recent online purchase","kind":"in","y":16,"gold":"order_status","src":"train:9425","cands":[16,50]}
+{"id":"clinc150:train:4656","text":"exactly right","kind":"in","y":29,"gold":"yes","src":"train:4656","cands":[29,50]}
+{"id":"clinc150:train:4173","text":"i intend to apply for an american express card","kind":"in","y":12,"gold":"new_card","src":"train:4173","cands":[12,50]}
+{"id":"clinc150:train:6943","text":"set a reminder for me to do this in a bit","kind":"in","y":18,"gold":"reminder_update","src":"train:6943","cands":[18,50]}
+{"id":"clinc150:train:13174","text":"play some rock","kind":"in","y":17,"gold":"play_music","src":"train:13174","cands":[17,50]}
+{"id":"clinc150:train:6749","text":"bananas expire in how long","kind":"in","y":23,"gold":"food_last","src":"train:6749","cands":[23,50]}
+{"id":"clinc150:train:11949","text":"i want to go back to the factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11949","cands":[26,50]}
+{"id":"clinc150:train:1699","text":"so when is my flight landing","kind":"in","y":36,"gold":"flight_status","src":"train:1699","cands":[36,50]}
+{"id":"clinc150:train:10762","text":"i do not know where i am","kind":"in","y":0,"gold":"current_location","src":"train:10762","cands":[0,50]}
+{"id":"clinc150:train:2707","text":"how can i stop transactions on my account","kind":"in","y":7,"gold":"freeze_account","src":"train:2707","cands":[7,50]}
+{"id":"clinc150:train:3040","text":"will it be long to get to the sky harbor airport","kind":"in","y":1,"gold":"distance","src":"train:3040","cands":[1,50]}
+{"id":"clinc150:train:6617","text":"i want you to roll dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6617","cands":[41,50]}
+{"id":"clinc150:train:10097","text":"how long has it been since my car was last in the shop","kind":"in","y":3,"gold":"last_maintenance","src":"train:10097","cands":[3,50]}
+{"id":"clinc150:train:1048","text":"i want to learn a neat fact about black holes","kind":"in","y":31,"gold":"fun_fact","src":"train:1048","cands":[31,50]}
+{"id":"clinc150:train:14574","text":"can you tell me what my currnet salary is","kind":"in","y":45,"gold":"income","src":"train:14574","cands":[45,50]}
+{"id":"clinc150:train:5539","text":"mashed potato's nutrition","kind":"in","y":24,"gold":"nutrition_info","src":"train:5539","cands":[24,50]}
+{"id":"clinc150:train:11571","text":"can you tell me the number of pto days i have left","kind":"in","y":46,"gold":"pto_balance","src":"train:11571","cands":[46,50]}
+{"id":"clinc150:train:3683","text":"what rewards does my gold card get","kind":"in","y":14,"gold":"rewards_balance","src":"train:3683","cands":[14,50]}
+{"id":"clinc150:train:4759","text":"what are some fun things i can partake in in atlanta","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4759","cands":[38,50]}
+{"id":"clinc150:train:11492","text":"do i need to get vaccinations before i go","kind":"in","y":39,"gold":"vaccines","src":"train:11492","cands":[39,50]}
+{"id":"clinc150:train:4620","text":"it is true","kind":"in","y":29,"gold":"yes","src":"train:4620","cands":[29,50]}
+{"id":"clinc150:train:3111","text":"say my name if you know it","kind":"in","y":28,"gold":"user_name","src":"train:3111","cands":[28,50]}
+{"id":"clinc150:train:4088","text":"where can i check my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4088","cands":[11,50]}
+{"id":"clinc150:train:2658","text":"can you confirm my reservation for 8 pm on the 7th of november","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2658","cands":[21,50]}
+{"id":"clinc150:train:10994","text":"how much did my state taxes change","kind":"in","y":49,"gold":"taxes","src":"train:10994","cands":[49,50]}
+{"id":"clinc150:train:2987","text":"who makes the ai","kind":"in","y":34,"gold":"who_made_you","src":"train:2987","cands":[34,50]}
+{"id":"clinc150:train:6194","text":"how many days of pto are available","kind":"in","y":48,"gold":"pto_used","src":"train:6194","cands":[48,50]}
+{"id":"clinc150:train:13914","text":"from now, your new name will be lord vader","kind":"in","y":25,"gold":"change_ai_name","src":"train:13914","cands":[25,50]}
+{"id":"clinc150:train:12872","text":"what's the final amount of all the money i need to pay in bills this month","kind":"in","y":6,"gold":"bill_balance","src":"train:12872","cands":[6,50]}
+{"id":"clinc150:train:13306","text":"am i speaking with someone real","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13306","cands":[30,50]}
+{"id":"clinc150:train:9419","text":"can you locate my package","kind":"in","y":16,"gold":"order_status","src":"train:9419","cands":[16,50]}
+{"id":"clinc150:train:9616","text":"nice talking again, bye","kind":"in","y":32,"gold":"goodbye","src":"train:9616","cands":[32,50]}
+{"id":"clinc150:train:2554","text":"is there any money left","kind":"in","y":5,"gold":"balance","src":"train:2554","cands":[5,50]}
+{"id":"clinc150:train:3458","text":"what was my last transaction","kind":"in","y":9,"gold":"transactions","src":"train:3458","cands":[9,50]}
+{"id":"clinc150:train:12299","text":"can you please tell me the interest rate for cash advances on my visa","kind":"in","y":8,"gold":"interest_rate","src":"train:12299","cands":[8,50]}
+{"id":"clinc150:train:13777","text":"remove my dinner reservation","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13777","cands":[20,50]}
+{"id":"clinc150:train:10784","text":"what is my location right now","kind":"in","y":0,"gold":"current_location","src":"train:10784","cands":[0,50]}
+{"id":"clinc150:train:1440","text":"what time is it exactly","kind":"in","y":42,"gold":"time","src":"train:1440","cands":[42,50]}
+{"id":"clinc150:train:9046","text":"is it correct to say you work for me","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9046","cands":[33,50]}
+{"id":"clinc150:train:4254","text":"i think my luggage got lost","kind":"in","y":37,"gold":"lost_luggage","src":"train:4254","cands":[37,50]}
+{"id":"clinc150:train:1387","text":"how long is the shipping for my replacement card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1387","cands":[13,50]}
+{"id":"clinc150:train:13682","text":"add mia to my spanish playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13682","cands":[19,50]}
+{"id":"clinc150:train:10842","text":"what is the temperature in costa mesa","kind":"in","y":44,"gold":"weather","src":"train:10842","cands":[44,50]}
+{"id":"clinc150:train:3904","text":"is my vacation approved yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3904","cands":[47,50]}
+{"id":"clinc150:train:1611","text":"at what point should the flight land","kind":"in","y":36,"gold":"flight_status","src":"train:1611","cands":[36,50]}
+{"id":"clinc150:train:14782","text":"how is the traffic at jfk at 5 pm on weekdays","kind":"in","y":4,"gold":"traffic","src":"train:14782","cands":[4,50]}
+{"id":"clinc150:train:13196","text":"can you let me listen to elvis","kind":"in","y":17,"gold":"play_music","src":"train:13196","cands":[17,50]}
+{"id":"clinc150:train:6491","text":"do you think you could disconnect from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6491","cands":[27,50]}
+{"id":"clinc150:train:295","text":"set 30 minute timer","kind":"in","y":43,"gold":"timer","src":"train:295","cands":[43,50]}
+{"id":"clinc150:train:6892","text":"how long do i cook chicken breast","kind":"in","y":22,"gold":"cook_time","src":"train:6892","cands":[22,50]}
+{"id":"clinc150:train:4194","text":"may i apply for a new credit card","kind":"in","y":12,"gold":"new_card","src":"train:4194","cands":[12,50]}
+{"id":"clinc150:train:7211","text":"i have to call the commander","kind":"in","y":40,"gold":"make_call","src":"train:7211","cands":[40,50]}
+{"id":"clinc150:train:11963","text":"make all settings the initial defaults if you would","kind":"in","y":26,"gold":"reset_settings","src":"train:11963","cands":[26,50]}
+{"id":"clinc150:train:6948","text":"set a reminder for tomorrows meeting","kind":"in","y":18,"gold":"reminder_update","src":"train:6948","cands":[18,50]}
+{"id":"clinc150:train:3363","text":"forget this song and go to the next","kind":"in","y":15,"gold":"next_song","src":"train:3363","cands":[15,50]}
+{"id":"clinc150:train:6774","text":"when does pork go bad in the fridge","kind":"in","y":23,"gold":"food_last","src":"train:6774","cands":[23,50]}
+{"id":"clinc150:train:6002","text":"if i take a flight on pan am to denver, how many carry ons are included","kind":"in","y":35,"gold":"carry_on","src":"train:6002","cands":[35,50]}
+{"id":"clinc150:train:5469","text":"what apr do i have with my credit card","kind":"in","y":10,"gold":"apr","src":"train:5469","cands":[10,50]}
+{"id":"clinc150:train:14289","text":"what's the method of jumping my car","kind":"in","y":2,"gold":"jump_start","src":"train:14289","cands":[2,50]}
+{"id":"clinc150:train:10982","text":"what are my state taxes looking like","kind":"in","y":49,"gold":"taxes","src":"train:10982","cands":[49,50]}
+{"id":"clinc150:train:9424","text":"check to see the status of my recent online order","kind":"in","y":16,"gold":"order_status","src":"train:9424","cands":[16,50]}
+{"id":"clinc150:train:1011","text":"tell me a random fact","kind":"in","y":31,"gold":"fun_fact","src":"train:1011","cands":[31,50]}
+{"id":"clinc150:train:13155","text":"play hey jude","kind":"in","y":17,"gold":"play_music","src":"train:13155","cands":[17,50]}
+{"id":"clinc150:train:13754","text":"can i cancel my reservations please","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13754","cands":[20,50]}
+{"id":"clinc150:train:13630","text":"i need to add this song to my playlist of rock","kind":"in","y":19,"gold":"update_playlist","src":"train:13630","cands":[19,50]}
+{"id":"clinc150:train:12225","text":"i really need to find the interest rate for my checking account","kind":"in","y":8,"gold":"interest_rate","src":"train:12225","cands":[8,50]}
+{"id":"clinc150:train:213","text":"set timer for (x) minutes","kind":"in","y":43,"gold":"timer","src":"train:213","cands":[43,50]}
+{"id":"clinc150:train:6422","text":"i must disconnect from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6422","cands":[27,50]}
+{"id":"clinc150:train:3050","text":"how long does it take to get to the mall in las vegas","kind":"in","y":1,"gold":"distance","src":"train:3050","cands":[1,50]}
+{"id":"clinc150:train:12854","text":"how much are my cable and water bills","kind":"in","y":6,"gold":"bill_balance","src":"train:12854","cands":[6,50]}
+{"id":"clinc150:train:1616","text":"whats the latest on flight dl123","kind":"in","y":36,"gold":"flight_status","src":"train:1616","cands":[36,50]}
+{"id":"clinc150:train:4068","text":"find my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4068","cands":[11,50]}
+{"id":"clinc150:train:6747","text":"ribs can stay in the fridge for how long before they turn","kind":"in","y":23,"gold":"food_last","src":"train:6747","cands":[23,50]}
+{"id":"clinc150:train:11932","text":"i'd like to revert to factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11932","cands":[26,50]}
+{"id":"clinc150:train:1431","text":"can you give me the time","kind":"in","y":42,"gold":"time","src":"train:1431","cands":[42,50]}
+{"id":"clinc150:train:9099","text":"are you working for someone else","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9099","cands":[33,50]}
+{"id":"clinc150:train:10836","text":"is there any rain in the next 3 days","kind":"in","y":44,"gold":"weather","src":"train:10836","cands":[44,50]}
+{"id":"clinc150:train:11491","text":"are vaccinations necessary to go there","kind":"in","y":39,"gold":"vaccines","src":"train:11491","cands":[39,50]}
+{"id":"clinc150:train:4760","text":"tell me things i can do in chicago","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4760","cands":[38,50]}
+{"id":"clinc150:train:5464","text":"what's my apr on the card i recently used to make a purchase","kind":"in","y":10,"gold":"apr","src":"train:5464","cands":[10,50]}
+{"id":"clinc150:train:13347","text":"are you a real human being","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13347","cands":[30,50]}
+{"id":"clinc150:train:14504","text":"what is my total annual income","kind":"in","y":45,"gold":"income","src":"train:14504","cands":[45,50]}
+{"id":"clinc150:train:3969","text":"how is the approval of my day off progressing","kind":"in","y":47,"gold":"pto_request_status","src":"train:3969","cands":[47,50]}
+{"id":"clinc150:train:4174","text":"tell me how to apply for an american express card","kind":"in","y":12,"gold":"new_card","src":"train:4174","cands":[12,50]}
+{"id":"clinc150:train:1381","text":"how soon will you mail me a new card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1381","cands":[13,50]}
+{"id":"clinc150:train:11542","text":"how much pto do i have left","kind":"in","y":46,"gold":"pto_balance","src":"train:11542","cands":[46,50]}
+{"id":"clinc150:train:2618","text":"can you verify that i have a reservation at o'reilly's for 9","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2618","cands":[21,50]}
+{"id":"clinc150:train:14267","text":"how do i jump start my battery","kind":"in","y":2,"gold":"jump_start","src":"train:14267","cands":[2,50]}
+{"id":"clinc150:train:6070","text":"is there a carry on weight limit","kind":"in","y":35,"gold":"carry_on","src":"train:6070","cands":[35,50]}
+{"id":"clinc150:train:7243","text":"i want you to call bella","kind":"in","y":40,"gold":"make_call","src":"train:7243","cands":[40,50]}
+{"id":"clinc150:train:6117","text":"how many days so far have i taken off","kind":"in","y":48,"gold":"pto_used","src":"train:6117","cands":[48,50]}
+{"id":"clinc150:train:6930","text":"remind me again please","kind":"in","y":18,"gold":"reminder_update","src":"train:6930","cands":[18,50]}
+{"id":"clinc150:train:3474","text":"where can i find my recent transaction history","kind":"in","y":9,"gold":"transactions","src":"train:3474","cands":[9,50]}
+{"id":"clinc150:train:13931","text":"your name will be queen","kind":"in","y":25,"gold":"change_ai_name","src":"train:13931","cands":[25,50]}
+{"id":"clinc150:train:6627","text":"please roll a die now","kind":"in","y":41,"gold":"roll_dice","src":"train:6627","cands":[41,50]}
+{"id":"clinc150:train:4266","text":"i can't find my luggage anywhere and there's no more on the conveyor","kind":"in","y":37,"gold":"lost_luggage","src":"train:4266","cands":[37,50]}
+{"id":"clinc150:train:10768","text":"please tell me my present gps coordinates","kind":"in","y":0,"gold":"current_location","src":"train:10768","cands":[0,50]}
+{"id":"clinc150:train:4654","text":"of course","kind":"in","y":29,"gold":"yes","src":"train:4654","cands":[29,50]}
+{"id":"clinc150:train:9674","text":"goodbye!","kind":"in","y":32,"gold":"goodbye","src":"train:9674","cands":[32,50]}
+{"id":"clinc150:train:3127","text":"you saved my name how","kind":"in","y":28,"gold":"user_name","src":"train:3127","cands":[28,50]}
+{"id":"clinc150:train:2925","text":"give me an answer to who made you","kind":"in","y":34,"gold":"who_made_you","src":"train:2925","cands":[34,50]}
+{"id":"clinc150:train:10036","text":"what date was my oil last changed","kind":"in","y":3,"gold":"last_maintenance","src":"train:10036","cands":[3,50]}
+{"id":"clinc150:train:3394","text":"could you skip to the next song on this playlist","kind":"in","y":15,"gold":"next_song","src":"train:3394","cands":[15,50]}
+{"id":"clinc150:train:6870","text":"how long will it take me to make baked chicken","kind":"in","y":22,"gold":"cook_time","src":"train:6870","cands":[22,50]}
+{"id":"clinc150:train:5550","text":"grapes have what kind of nutritional facts","kind":"in","y":24,"gold":"nutrition_info","src":"train:5550","cands":[24,50]}
+{"id":"clinc150:train:3679","text":"can i check my visa reward balance online","kind":"in","y":14,"gold":"rewards_balance","src":"train:3679","cands":[14,50]}
+{"id":"clinc150:train:2725","text":"please turn my account to frozen","kind":"in","y":7,"gold":"freeze_account","src":"train:2725","cands":[7,50]}
+{"id":"clinc150:train:2598","text":"what is my bank balance for all accounts","kind":"in","y":5,"gold":"balance","src":"train:2598","cands":[5,50]}
+{"id":"clinc150:train:14729","text":"give me the traffic at lexington","kind":"in","y":4,"gold":"traffic","src":"train:14729","cands":[4,50]}
+{"id":"clinc150:train:3390","text":"could you skip to the next song on this playlist, please","kind":"in","y":15,"gold":"next_song","src":"train:3390","cands":[15,50]}
+{"id":"clinc150:train:3419","text":"what did i buy last","kind":"in","y":9,"gold":"transactions","src":"train:3419","cands":[9,50]}
+{"id":"clinc150:train:14241","text":"what do you need to jump a car","kind":"in","y":2,"gold":"jump_start","src":"train:14241","cands":[2,50]}
+{"id":"clinc150:train:11435","text":"is it recommended to get any specific shots before i travel to canada","kind":"in","y":39,"gold":"vaccines","src":"train:11435","cands":[39,50]}
+{"id":"clinc150:train:10776","text":"could you find my location on the map","kind":"in","y":0,"gold":"current_location","src":"train:10776","cands":[0,50]}
+{"id":"clinc150:train:9003","text":"tell me who is your boss","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9003","cands":[33,50]}
+{"id":"clinc150:train:3642","text":"what's the balance of my reward points on my discover card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3642","cands":[14,50]}
+{"id":"clinc150:train:5414","text":"what's the current apr for my mastercard","kind":"in","y":10,"gold":"apr","src":"train:5414","cands":[10,50]}
+{"id":"clinc150:train:3079","text":"how long will a bus ride take if i'm going to the capitol building","kind":"in","y":1,"gold":"distance","src":"train:3079","cands":[1,50]}
+{"id":"clinc150:train:10087","text":"you need to tell me when was car in shop","kind":"in","y":3,"gold":"last_maintenance","src":"train:10087","cands":[3,50]}
+{"id":"clinc150:train:11985","text":"i need to go back on my factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11985","cands":[26,50]}
+{"id":"clinc150:train:13761","text":"is it possible to cancel the reservation at outback for the johnsons","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13761","cands":[20,50]}
+{"id":"clinc150:train:10974","text":"let me know my tax rate","kind":"in","y":49,"gold":"taxes","src":"train:10974","cands":[49,50]}
+{"id":"clinc150:train:6080","text":"does delta charge for carry ons","kind":"in","y":35,"gold":"carry_on","src":"train:6080","cands":[35,50]}
+{"id":"clinc150:train:3190","text":"do you know what you call me","kind":"in","y":28,"gold":"user_name","src":"train:3190","cands":[28,50]}
+{"id":"clinc150:train:4780","text":"where is the best winery in the south of france","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4780","cands":[38,50]}
+{"id":"clinc150:train:14747","text":"i gotta know what the traffic is like on the way to phoenix","kind":"in","y":4,"gold":"traffic","src":"train:14747","cands":[4,50]}
+{"id":"clinc150:train:4275","text":"how do i find lost luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4275","cands":[37,50]}
+{"id":"clinc150:train:13619","text":"the song that's on, add it to my favorite playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13619","cands":[19,50]}
+{"id":"clinc150:train:1027","text":"say trivia about lebron james","kind":"in","y":31,"gold":"fun_fact","src":"train:1027","cands":[31,50]}
+{"id":"clinc150:train:2641","text":"i need to confirm that i have a reservation at red robin for josh","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2641","cands":[21,50]}
+{"id":"clinc150:train:12279","text":"can you tell me the interest rate","kind":"in","y":8,"gold":"interest_rate","src":"train:12279","cands":[8,50]}
+{"id":"clinc150:train:13333","text":"are you a computer, or are you a real person","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13333","cands":[30,50]}
+{"id":"clinc150:train:13162","text":"i want to hear my vaporwave playlist","kind":"in","y":17,"gold":"play_music","src":"train:13162","cands":[17,50]}
+{"id":"clinc150:train:9421","text":"has my online order shipped yet","kind":"in","y":16,"gold":"order_status","src":"train:9421","cands":[16,50]}
+{"id":"clinc150:train:2935","text":"can you remember who compiled you","kind":"in","y":34,"gold":"who_made_you","src":"train:2935","cands":[34,50]}
+{"id":"clinc150:train:6450","text":"i want you to disconnect from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6450","cands":[27,50]}
+{"id":"clinc150:train:267","text":"count down 10 minutes","kind":"in","y":43,"gold":"timer","src":"train:267","cands":[43,50]}
+{"id":"clinc150:train:1457","text":"what time is it in the central standard timezone","kind":"in","y":42,"gold":"time","src":"train:1457","cands":[42,50]}
+{"id":"clinc150:train:9615","text":"i had a pleasure talking to you, see you later","kind":"in","y":32,"gold":"goodbye","src":"train:9615","cands":[32,50]}
+{"id":"clinc150:train:2798","text":"i need a stop placed on my bank account please","kind":"in","y":7,"gold":"freeze_account","src":"train:2798","cands":[7,50]}
+{"id":"clinc150:train:1609","text":"is there an update on flight dl123","kind":"in","y":36,"gold":"flight_status","src":"train:1609","cands":[36,50]}
+{"id":"clinc150:train:10801","text":"what's the temperature like in tampa","kind":"in","y":44,"gold":"weather","src":"train:10801","cands":[44,50]}
+{"id":"clinc150:train:11541","text":"do i still have any pto days left, and if so, how many","kind":"in","y":46,"gold":"pto_balance","src":"train:11541","cands":[46,50]}
+{"id":"clinc150:train:1305","text":"how long to replace a credit card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1305","cands":[13,50]}
+{"id":"clinc150:train:4107","text":"is it possible to get a new credit card","kind":"in","y":12,"gold":"new_card","src":"train:4107","cands":[12,50]}
+{"id":"clinc150:train:6877","text":"how long should i cook the steak for","kind":"in","y":22,"gold":"cook_time","src":"train:6877","cands":[22,50]}
+{"id":"clinc150:train:7229","text":"call mark","kind":"in","y":40,"gold":"make_call","src":"train:7229","cands":[40,50]}
+{"id":"clinc150:train:2508","text":"do i have enough in my sears account to buy a new dishwasher","kind":"in","y":5,"gold":"balance","src":"train:2508","cands":[5,50]}
+{"id":"clinc150:train:6189","text":"tell me my usage of vacation days","kind":"in","y":48,"gold":"pto_used","src":"train:6189","cands":[48,50]}
+{"id":"clinc150:train:3996","text":"do you know if my vacation request is still pending","kind":"in","y":47,"gold":"pto_request_status","src":"train:3996","cands":[47,50]}
+{"id":"clinc150:train:6742","text":"how long will eggs last in the fridge","kind":"in","y":23,"gold":"food_last","src":"train:6742","cands":[23,50]}
+{"id":"clinc150:train:6632","text":"role a 10 sided die for me","kind":"in","y":41,"gold":"roll_dice","src":"train:6632","cands":[41,50]}
+{"id":"clinc150:train:12833","text":"how much in total will i be paying for bills","kind":"in","y":6,"gold":"bill_balance","src":"train:12833","cands":[6,50]}
+{"id":"clinc150:train:5508","text":"how healthy are french fries","kind":"in","y":24,"gold":"nutrition_info","src":"train:5508","cands":[24,50]}
+{"id":"clinc150:train:4082","text":"i am trying to find my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4082","cands":[11,50]}
+{"id":"clinc150:train:4690","text":"i have to say affirmative on that one","kind":"in","y":29,"gold":"yes","src":"train:4690","cands":[29,50]}
+{"id":"clinc150:train:13912","text":"make a new name for the ai","kind":"in","y":25,"gold":"change_ai_name","src":"train:13912","cands":[25,50]}
+{"id":"clinc150:train:14599","text":"how much cash do i earn","kind":"in","y":45,"gold":"income","src":"train:14599","cands":[45,50]}
+{"id":"clinc150:train:6961","text":"set a reminder to pick up the kids","kind":"in","y":18,"gold":"reminder_update","src":"train:6961","cands":[18,50]}
+{"id":"clinc150:train:11580","text":"please calculate my vacation time","kind":"in","y":46,"gold":"pto_balance","src":"train:11580","cands":[46,50]}
+{"id":"clinc150:train:9028","text":"your boss is who","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9028","cands":[33,50]}
+{"id":"clinc150:train:2629","text":"do i have reservations at creme at 7 pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2629","cands":[21,50]}
+{"id":"clinc150:train:6115","text":"can you add up how much time i've taken off so far","kind":"in","y":48,"gold":"pto_used","src":"train:6115","cands":[48,50]}
+{"id":"clinc150:train:283","text":"i want a timer for 5 minutes","kind":"in","y":43,"gold":"timer","src":"train:283","cands":[43,50]}
+{"id":"clinc150:train:1455","text":"what time is it in the pacific standard timezone","kind":"in","y":42,"gold":"time","src":"train:1455","cands":[42,50]}
+{"id":"clinc150:train:4718","text":"what are some hot travel destinations","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4718","cands":[38,50]}
+{"id":"clinc150:train:3186","text":"do you my name","kind":"in","y":28,"gold":"user_name","src":"train:3186","cands":[28,50]}
+{"id":"clinc150:train:4071","text":"lets look up my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4071","cands":[11,50]}
+{"id":"clinc150:train:3948","text":"do you know if my vacation request went through","kind":"in","y":47,"gold":"pto_request_status","src":"train:3948","cands":[47,50]}
+{"id":"clinc150:train:4294","text":"my luggage is lost,what do i do now","kind":"in","y":37,"gold":"lost_luggage","src":"train:4294","cands":[37,50]}
+{"id":"clinc150:train:10045","text":"i can't remember when my car last went to the shop, can you find out for me","kind":"in","y":3,"gold":"last_maintenance","src":"train:10045","cands":[3,50]}
+{"id":"clinc150:train:2998","text":"what company sponsored you","kind":"in","y":34,"gold":"who_made_you","src":"train:2998","cands":[34,50]}
+{"id":"clinc150:train:12811","text":"how much do i owe in bills","kind":"in","y":6,"gold":"bill_balance","src":"train:12811","cands":[6,50]}
+{"id":"clinc150:train:13313","text":"are you a bot or a person","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13313","cands":[30,50]}
+{"id":"clinc150:train:7283","text":"use my phone to dial work","kind":"in","y":40,"gold":"make_call","src":"train:7283","cands":[40,50]}
+{"id":"clinc150:train:13664","text":"add this song to my top 40 playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13664","cands":[19,50]}
+{"id":"clinc150:train:4627","text":"the answer is yes","kind":"in","y":29,"gold":"yes","src":"train:4627","cands":[29,50]}
+{"id":"clinc150:train:14210","text":"please help me figure out how to jump start my car","kind":"in","y":2,"gold":"jump_start","src":"train:14210","cands":[2,50]}
+{"id":"clinc150:train:3313","text":"play the next hit","kind":"in","y":15,"gold":"next_song","src":"train:3313","cands":[15,50]}
+{"id":"clinc150:train:13198","text":"do you have any elvis music","kind":"in","y":17,"gold":"play_music","src":"train:13198","cands":[17,50]}
+{"id":"clinc150:train:13713","text":"i need to cancel my dinner reservation","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13713","cands":[20,50]}
+{"id":"clinc150:train:3028","text":"how far is the grand canyon from my current location in phoenix, az","kind":"in","y":1,"gold":"distance","src":"train:3028","cands":[1,50]}
+{"id":"clinc150:train:10938","text":"do i pay a lot of taxes on my income","kind":"in","y":49,"gold":"taxes","src":"train:10938","cands":[49,50]}
+{"id":"clinc150:train:3468","text":"help me get access to my recent transaction history","kind":"in","y":9,"gold":"transactions","src":"train:3468","cands":[9,50]}
+{"id":"clinc150:train:13963","text":"change your settings so that your respond to the name marion","kind":"in","y":25,"gold":"change_ai_name","src":"train:13963","cands":[25,50]}
+{"id":"clinc150:train:14768","text":"is the expressway slow this morning","kind":"in","y":4,"gold":"traffic","src":"train:14768","cands":[4,50]}
+{"id":"clinc150:train:6449","text":"pair with my smart phone","kind":"in","y":27,"gold":"sync_device","src":"train:6449","cands":[27,50]}
+{"id":"clinc150:train:6047","text":"how many carry ons can i take on a flight with jet blue to washington dc","kind":"in","y":35,"gold":"carry_on","src":"train:6047","cands":[35,50]}
+{"id":"clinc150:train:10750","text":"i'm lost","kind":"in","y":0,"gold":"current_location","src":"train:10750","cands":[0,50]}
+{"id":"clinc150:train:6690","text":"what do you get when you roll a dice with five sides","kind":"in","y":41,"gold":"roll_dice","src":"train:6690","cands":[41,50]}
+{"id":"clinc150:train:5420","text":"what is the apr on my american express card","kind":"in","y":10,"gold":"apr","src":"train:5420","cands":[10,50]}
+{"id":"clinc150:train:10873","text":"what are the atmospheric conditions in sparks","kind":"in","y":44,"gold":"weather","src":"train:10873","cands":[44,50]}
+{"id":"clinc150:train:11996","text":"i want factory settings put back in place","kind":"in","y":26,"gold":"reset_settings","src":"train:11996","cands":[26,50]}
+{"id":"clinc150:train:12228","text":"what is the interest rate i am receiving from the start of the year","kind":"in","y":8,"gold":"interest_rate","src":"train:12228","cands":[8,50]}
+{"id":"clinc150:train:6765","text":"how long can i have pizza in the fridge","kind":"in","y":23,"gold":"food_last","src":"train:6765","cands":[23,50]}
+{"id":"clinc150:train:9656","text":"thanks, bye","kind":"in","y":32,"gold":"goodbye","src":"train:9656","cands":[32,50]}
+{"id":"clinc150:train:9489","text":"what is the tracking on my package","kind":"in","y":16,"gold":"order_status","src":"train:9489","cands":[16,50]}
+{"id":"clinc150:train:2556","text":"can you tell me how much cash i have","kind":"in","y":5,"gold":"balance","src":"train:2556","cands":[5,50]}
+{"id":"clinc150:train:1391","text":"when will my card come","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1391","cands":[13,50]}
+{"id":"clinc150:train:14572","text":"how much did i get paid","kind":"in","y":45,"gold":"income","src":"train:14572","cands":[45,50]}
+{"id":"clinc150:train:1021","text":"do you know any fun facts about shampoo","kind":"in","y":31,"gold":"fun_fact","src":"train:1021","cands":[31,50]}
+{"id":"clinc150:train:6850","text":"how long should a cake bake","kind":"in","y":22,"gold":"cook_time","src":"train:6850","cands":[22,50]}
+{"id":"clinc150:train:11457","text":"what vaccines do i need before i travel there","kind":"in","y":39,"gold":"vaccines","src":"train:11457","cands":[39,50]}
+{"id":"clinc150:train:5597","text":"what's the nutritional value for a pizza lunchable","kind":"in","y":24,"gold":"nutrition_info","src":"train:5597","cands":[24,50]}
+{"id":"clinc150:train:6924","text":"set a reminder for me to take my meds","kind":"in","y":18,"gold":"reminder_update","src":"train:6924","cands":[18,50]}
+{"id":"clinc150:train:1663","text":"how long until delta is at the gate","kind":"in","y":36,"gold":"flight_status","src":"train:1663","cands":[36,50]}
+{"id":"clinc150:train:2738","text":"no payments on my bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2738","cands":[7,50]}
+{"id":"clinc150:train:3685","text":"what is the number of remaining rewards points on my chase card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3685","cands":[14,50]}
+{"id":"clinc150:train:4127","text":"i wanna apply for a bank of america travel rewards credit card","kind":"in","y":12,"gold":"new_card","src":"train:4127","cands":[12,50]}
+{"id":"clinc150:train:9680","text":"farewell!","kind":"in","y":32,"gold":"goodbye","src":"train:9680","cands":[32,50]}
+{"id":"clinc150:train:13742","text":"scrap that dinner reservation","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13742","cands":[20,50]}
+{"id":"clinc150:train:10098","text":"check my calendar for the date that my care was last serviced","kind":"in","y":3,"gold":"last_maintenance","src":"train:10098","cands":[3,50]}
+{"id":"clinc150:train:14708","text":"what is the traffic like on the way to north shore","kind":"in","y":4,"gold":"traffic","src":"train:14708","cands":[4,50]}
+{"id":"clinc150:train:10869","text":"tell me what the weather is like","kind":"in","y":44,"gold":"weather","src":"train:10869","cands":[44,50]}
+{"id":"clinc150:train:9480","text":"is my order due yet","kind":"in","y":16,"gold":"order_status","src":"train:9480","cands":[16,50]}
+{"id":"clinc150:train:2902","text":"what's your design company","kind":"in","y":34,"gold":"who_made_you","src":"train:2902","cands":[34,50]}
+{"id":"clinc150:train:11938","text":"would you reset your factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11938","cands":[26,50]}
+{"id":"clinc150:train:1092","text":"lets fin out some fun facts about humans","kind":"in","y":31,"gold":"fun_fact","src":"train:1092","cands":[31,50]}
+{"id":"clinc150:train:4268","text":"what the heck, where's my luggage!","kind":"in","y":37,"gold":"lost_luggage","src":"train:4268","cands":[37,50]}
+{"id":"clinc150:train:3110","text":"do you know my name","kind":"in","y":28,"gold":"user_name","src":"train:3110","cands":[28,50]}
+{"id":"clinc150:train:14527","text":"tell me my income","kind":"in","y":45,"gold":"income","src":"train:14527","cands":[45,50]}
+{"id":"clinc150:train:10928","text":"i have to pay how much back in taxes","kind":"in","y":49,"gold":"taxes","src":"train:10928","cands":[49,50]}
+{"id":"clinc150:train:12842","text":"i need to know my bill total for my verizon payment due this month","kind":"in","y":6,"gold":"bill_balance","src":"train:12842","cands":[6,50]}
+{"id":"clinc150:train:7269","text":"dial sarah","kind":"in","y":40,"gold":"make_call","src":"train:7269","cands":[40,50]}
+{"id":"clinc150:train:14285","text":"what do i do for a dead car battery","kind":"in","y":2,"gold":"jump_start","src":"train:14285","cands":[2,50]}
+{"id":"clinc150:train:6916","text":"please make a reminder","kind":"in","y":18,"gold":"reminder_update","src":"train:6916","cands":[18,50]}
+{"id":"clinc150:train:5426","text":"could you tell me what is the apr for the credit card","kind":"in","y":10,"gold":"apr","src":"train:5426","cands":[10,50]}
+{"id":"clinc150:train:3676","text":"how many delta miles are on my card right now","kind":"in","y":14,"gold":"rewards_balance","src":"train:3676","cands":[14,50]}
+{"id":"clinc150:train:4063","text":"what's my credit rating","kind":"in","y":11,"gold":"credit_score","src":"train:4063","cands":[11,50]}
+{"id":"clinc150:train:9018","text":"what entity is your boss","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9018","cands":[33,50]}
+{"id":"clinc150:train:12212","text":"tell me my current savings account's interest rate","kind":"in","y":8,"gold":"interest_rate","src":"train:12212","cands":[8,50]}
+{"id":"clinc150:train:13319","text":"are you a bot right now","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13319","cands":[30,50]}
+{"id":"clinc150:train:2780","text":"stop my account activity","kind":"in","y":7,"gold":"freeze_account","src":"train:2780","cands":[7,50]}
+{"id":"clinc150:train:5561","text":"i would like to know how much fat is in tbsp of olive oil","kind":"in","y":24,"gold":"nutrition_info","src":"train:5561","cands":[24,50]}
+{"id":"clinc150:train:1363","text":"what's the expected time to have a stolen credit card replaced","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1363","cands":[13,50]}
+{"id":"clinc150:train:3493","text":"show me my transactions within the past week","kind":"in","y":9,"gold":"transactions","src":"train:3493","cands":[9,50]}
+{"id":"clinc150:train:6630","text":"i would like a 10 sided die rolled","kind":"in","y":41,"gold":"roll_dice","src":"train:6630","cands":[41,50]}
+{"id":"clinc150:train:4777","text":"what is there to do besides drink in germany","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4777","cands":[38,50]}
+{"id":"clinc150:train:4685","text":"yes, that is right","kind":"in","y":29,"gold":"yes","src":"train:4685","cands":[29,50]}
+{"id":"clinc150:train:6128","text":"how many of my sick days have i gone through","kind":"in","y":48,"gold":"pto_used","src":"train:6128","cands":[48,50]}
+{"id":"clinc150:train:13140","text":"would you play my maroon 5 playlist","kind":"in","y":17,"gold":"play_music","src":"train:13140","cands":[17,50]}
+{"id":"clinc150:train:4180","text":"can you tell me how to apply for a western card","kind":"in","y":12,"gold":"new_card","src":"train:4180","cands":[12,50]}
+{"id":"clinc150:train:2566","text":"could you tell me what my checking account balance is","kind":"in","y":5,"gold":"balance","src":"train:2566","cands":[5,50]}
+{"id":"clinc150:train:247","text":"i would like a timer set","kind":"in","y":43,"gold":"timer","src":"train:247","cands":[43,50]}
+{"id":"clinc150:train:6827","text":"how long do you cook a salmon","kind":"in","y":22,"gold":"cook_time","src":"train:6827","cands":[22,50]}
+{"id":"clinc150:train:6795","text":"i've got some chips from monday, will they still be ok to eat","kind":"in","y":23,"gold":"food_last","src":"train:6795","cands":[23,50]}
+{"id":"clinc150:train:13922","text":"i hereby rename you felix","kind":"in","y":25,"gold":"change_ai_name","src":"train:13922","cands":[25,50]}
+{"id":"clinc150:train:6471","text":"please unsync my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6471","cands":[27,50]}
+{"id":"clinc150:train:6059","text":"what are the carry-on restrictions for southwest airlines","kind":"in","y":35,"gold":"carry_on","src":"train:6059","cands":[35,50]}
+{"id":"clinc150:train:3991","text":"please tell me if my vacation has been approved or not","kind":"in","y":47,"gold":"pto_request_status","src":"train:3991","cands":[47,50]}
+{"id":"clinc150:train:11584","text":"tell me how many vacation days i have","kind":"in","y":46,"gold":"pto_balance","src":"train:11584","cands":[46,50]}
+{"id":"clinc150:train:11417","text":"do i need any shots if i travel to africa","kind":"in","y":39,"gold":"vaccines","src":"train:11417","cands":[39,50]}
+{"id":"clinc150:train:10743","text":"what is my current location that you see right now","kind":"in","y":0,"gold":"current_location","src":"train:10743","cands":[0,50]}
+{"id":"clinc150:train:2696","text":"confirm my taco house reservation for jean","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2696","cands":[21,50]}
+{"id":"clinc150:train:1613","text":"when is my flight supposed to leave","kind":"in","y":36,"gold":"flight_status","src":"train:1613","cands":[36,50]}
+{"id":"clinc150:train:3389","text":"stop the current song and play the next one on this playlist","kind":"in","y":15,"gold":"next_song","src":"train:3389","cands":[15,50]}
+{"id":"clinc150:train:3098","text":"time taken from home to doctors office","kind":"in","y":1,"gold":"distance","src":"train:3098","cands":[1,50]}
+{"id":"clinc150:train:13659","text":"will you add what i'm listening to to my work playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13659","cands":[19,50]}
+{"id":"clinc150:train:1476","text":"the time please","kind":"in","y":42,"gold":"time","src":"train:1476","cands":[42,50]}
+{"id":"clinc150:train:4642","text":"yes, that's affirmative","kind":"in","y":29,"gold":"yes","src":"train:4642","cands":[29,50]}
+{"id":"clinc150:train:13741","text":"abandon the dinner reservation i made","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13741","cands":[20,50]}
+{"id":"clinc150:train:11565","text":"how many days of vacation have i saved","kind":"in","y":46,"gold":"pto_balance","src":"train:11565","cands":[46,50]}
+{"id":"clinc150:train:9646","text":"it was nice to converse with you","kind":"in","y":32,"gold":"goodbye","src":"train:9646","cands":[32,50]}
+{"id":"clinc150:train:10890","text":"what will the low temperatures be over the weekend","kind":"in","y":44,"gold":"weather","src":"train:10890","cands":[44,50]}
+{"id":"clinc150:train:4159","text":"help me get an american express card","kind":"in","y":12,"gold":"new_card","src":"train:4159","cands":[12,50]}
+{"id":"clinc150:train:10971","text":"how much do i pay in taxes","kind":"in","y":49,"gold":"taxes","src":"train:10971","cands":[49,50]}
+{"id":"clinc150:train:6656","text":"ai, please roll the dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6656","cands":[41,50]}
+{"id":"clinc150:train:233","text":"can you set a timer for two minutes","kind":"in","y":43,"gold":"timer","src":"train:233","cands":[43,50]}
+{"id":"clinc150:train:10701","text":"i'm lost, can you tell me where i am","kind":"in","y":0,"gold":"current_location","src":"train:10701","cands":[0,50]}
+{"id":"clinc150:train:1462","text":"what time is it now","kind":"in","y":42,"gold":"time","src":"train:1462","cands":[42,50]}
+{"id":"clinc150:train:4008","text":"i want my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4008","cands":[11,50]}
+{"id":"clinc150:train:14738","text":"is there traffic on route to work","kind":"in","y":4,"gold":"traffic","src":"train:14738","cands":[4,50]}
+{"id":"clinc150:train:4722","text":"when visiting chicago, what things can i do there","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4722","cands":[38,50]}
+{"id":"clinc150:train:2621","text":"please confirm my reservation for morton's at 5 pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2621","cands":[21,50]}
+{"id":"clinc150:train:2930","text":"who made your algorithms","kind":"in","y":34,"gold":"who_made_you","src":"train:2930","cands":[34,50]}
+{"id":"clinc150:train:10029","text":"how long ago was my car last in the shop","kind":"in","y":3,"gold":"last_maintenance","src":"train:10029","cands":[3,50]}
+{"id":"clinc150:train:7233","text":"call bob for me","kind":"in","y":40,"gold":"make_call","src":"train:7233","cands":[40,50]}
+{"id":"clinc150:train:6179","text":"how much pto has been used on my behalf","kind":"in","y":48,"gold":"pto_used","src":"train:6179","cands":[48,50]}
+{"id":"clinc150:train:9441","text":"when will my package arrive","kind":"in","y":16,"gold":"order_status","src":"train:9441","cands":[16,50]}
+{"id":"clinc150:train:9051","text":"would you say you are working for me","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9051","cands":[33,50]}
+{"id":"clinc150:train:11971","text":"revert back to your factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11971","cands":[26,50]}
+{"id":"clinc150:train:1348","text":"mailing to me for a new card takes how long","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1348","cands":[13,50]}
+{"id":"clinc150:train:3913","text":"update on vacation request","kind":"in","y":47,"gold":"pto_request_status","src":"train:3913","cands":[47,50]}
+{"id":"clinc150:train:3084","text":"how much time does it take to get to levi stadium from san jose airport","kind":"in","y":1,"gold":"distance","src":"train:3084","cands":[1,50]}
+{"id":"clinc150:train:6923","text":"set a reminder to remind me to check when my car payment is","kind":"in","y":18,"gold":"reminder_update","src":"train:6923","cands":[18,50]}
+{"id":"clinc150:train:6045","text":"what are the carry-on fees with delta for international flights","kind":"in","y":35,"gold":"carry_on","src":"train:6045","cands":[35,50]}
+{"id":"clinc150:train:11408","text":"do i need specific shots before traveling to germany","kind":"in","y":39,"gold":"vaccines","src":"train:11408","cands":[39,50]}
+{"id":"clinc150:train:2539","text":"how much money do i have in my account","kind":"in","y":5,"gold":"balance","src":"train:2539","cands":[5,50]}
+{"id":"clinc150:train:1029","text":"give me some trivia about lebron james","kind":"in","y":31,"gold":"fun_fact","src":"train:1029","cands":[31,50]}
+{"id":"clinc150:train:3365","text":"using this playlist, play next song","kind":"in","y":15,"gold":"next_song","src":"train:3365","cands":[15,50]}
+{"id":"clinc150:train:13115","text":"rock playlist please","kind":"in","y":17,"gold":"play_music","src":"train:13115","cands":[17,50]}
+{"id":"clinc150:train:2792","text":"place a stop on my main account for me please","kind":"in","y":7,"gold":"freeze_account","src":"train:2792","cands":[7,50]}
+{"id":"clinc150:train:13954","text":"i want to set your name to gaffigan","kind":"in","y":25,"gold":"change_ai_name","src":"train:13954","cands":[25,50]}
+{"id":"clinc150:train:6886","text":"how long should i cook chicken","kind":"in","y":22,"gold":"cook_time","src":"train:6886","cands":[22,50]}
+{"id":"clinc150:train:1628","text":"i need to know the status of my alaska air flight","kind":"in","y":36,"gold":"flight_status","src":"train:1628","cands":[36,50]}
+{"id":"clinc150:train:3135","text":"what name am i under","kind":"in","y":28,"gold":"user_name","src":"train:3135","cands":[28,50]}
+{"id":"clinc150:train:4253","text":"what should i do if i'm waiting at the airport and my luggage is not here","kind":"in","y":37,"gold":"lost_luggage","src":"train:4253","cands":[37,50]}
+{"id":"clinc150:train:5463","text":"what's my apr on the credit card i used for a purchase a week ago","kind":"in","y":10,"gold":"apr","src":"train:5463","cands":[10,50]}
+{"id":"clinc150:train:5547","text":"are pasta dishes healthy","kind":"in","y":24,"gold":"nutrition_info","src":"train:5547","cands":[24,50]}
+{"id":"clinc150:train:3428","text":"please tell me my in-person transactions for the last three days using my debit card","kind":"in","y":9,"gold":"transactions","src":"train:3428","cands":[9,50]}
+{"id":"clinc150:train:14230","text":"do i need cables to jump start my car","kind":"in","y":2,"gold":"jump_start","src":"train:14230","cands":[2,50]}
+{"id":"clinc150:train:13371","text":"are you a live being","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13371","cands":[30,50]}
+{"id":"clinc150:train:12889","text":"how much is my current cable bill for","kind":"in","y":6,"gold":"bill_balance","src":"train:12889","cands":[6,50]}
+{"id":"clinc150:train:3656","text":"how many points have i accumulated on my mastercard","kind":"in","y":14,"gold":"rewards_balance","src":"train:3656","cands":[14,50]}
+{"id":"clinc150:train:14540","text":"what's my take home from work","kind":"in","y":45,"gold":"income","src":"train:14540","cands":[45,50]}
+{"id":"clinc150:train:12215","text":"how do i figure out my intetest rate","kind":"in","y":8,"gold":"interest_rate","src":"train:12215","cands":[8,50]}
+{"id":"clinc150:train:6419","text":"you can unsync from my phone now","kind":"in","y":27,"gold":"sync_device","src":"train:6419","cands":[27,50]}
+{"id":"clinc150:train:6775","text":"when does milk expire","kind":"in","y":23,"gold":"food_last","src":"train:6775","cands":[23,50]}
+{"id":"clinc150:train:13676","text":"add this song to shared playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13676","cands":[19,50]}
+{"id":"clinc150:train:6790","text":"give me the length of time that i can leave milk in my fridge","kind":"in","y":23,"gold":"food_last","src":"train:6790","cands":[23,50]}
+{"id":"clinc150:train:1688","text":"what is the scheduled landing time for my flight","kind":"in","y":36,"gold":"flight_status","src":"train:1688","cands":[36,50]}
+{"id":"clinc150:train:9652","text":"fairwell","kind":"in","y":32,"gold":"goodbye","src":"train:9652","cands":[32,50]}
+{"id":"clinc150:train:1447","text":"what's the current time in est","kind":"in","y":42,"gold":"time","src":"train:1447","cands":[42,50]}
+{"id":"clinc150:train:9457","text":"i need an update on my online order from nespresso","kind":"in","y":16,"gold":"order_status","src":"train:9457","cands":[16,50]}
+{"id":"clinc150:train:10832","text":"how hot will it be tomorrow","kind":"in","y":44,"gold":"weather","src":"train:10832","cands":[44,50]}
+{"id":"clinc150:train:3339","text":"go to the next song now","kind":"in","y":15,"gold":"next_song","src":"train:3339","cands":[15,50]}
+{"id":"clinc150:train:10004","text":"when did i last bring my car in to have it looked at","kind":"in","y":3,"gold":"last_maintenance","src":"train:10004","cands":[3,50]}
+{"id":"clinc150:train:14537","text":"how much do i make at work","kind":"in","y":45,"gold":"income","src":"train:14537","cands":[45,50]}
+{"id":"clinc150:train:6821","text":"how many minutes do i cook baked ziti","kind":"in","y":22,"gold":"cook_time","src":"train:6821","cands":[22,50]}
+{"id":"clinc150:train:4643","text":"yes, you got it","kind":"in","y":29,"gold":"yes","src":"train:4643","cands":[29,50]}
+{"id":"clinc150:train:10963","text":"what do you think will be the result of my federal tax return","kind":"in","y":49,"gold":"taxes","src":"train:10963","cands":[49,50]}
+{"id":"clinc150:train:11923","text":"restore my factory settings immediately please","kind":"in","y":26,"gold":"reset_settings","src":"train:11923","cands":[26,50]}
+{"id":"clinc150:train:6633","text":"could you role a ten sided die","kind":"in","y":41,"gold":"roll_dice","src":"train:6633","cands":[41,50]}
+{"id":"clinc150:train:14262","text":"can you tell me how to jump my car","kind":"in","y":2,"gold":"jump_start","src":"train:14262","cands":[2,50]}
+{"id":"clinc150:train:3475","text":"can you show me transactions related to utilities","kind":"in","y":9,"gold":"transactions","src":"train:3475","cands":[9,50]}
+{"id":"clinc150:train:4773","text":"what things can i do in portland","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4773","cands":[38,50]}
+{"id":"clinc150:train:13961","text":"you need to respond to a new name called joey","kind":"in","y":25,"gold":"change_ai_name","src":"train:13961","cands":[25,50]}
+{"id":"clinc150:train:6038","text":"tell me united's carry on policy","kind":"in","y":35,"gold":"carry_on","src":"train:6038","cands":[35,50]}
+{"id":"clinc150:train:12282","text":"how much is the interest rate for the account i have at bluebird","kind":"in","y":8,"gold":"interest_rate","src":"train:12282","cands":[8,50]}
+{"id":"clinc150:train:11575","text":"please tell me how many vacation days i currently have","kind":"in","y":46,"gold":"pto_balance","src":"train:11575","cands":[46,50]}
+{"id":"clinc150:train:6940","text":"i want you to remind me of something","kind":"in","y":18,"gold":"reminder_update","src":"train:6940","cands":[18,50]}
+{"id":"clinc150:train:4175","text":"i feel like it is time for me to sign up for a new credit card","kind":"in","y":12,"gold":"new_card","src":"train:4175","cands":[12,50]}
+{"id":"clinc150:train:11415","text":"does travel to africa require any shots","kind":"in","y":39,"gold":"vaccines","src":"train:11415","cands":[39,50]}
+{"id":"clinc150:train:2733","text":"i need my account frozen","kind":"in","y":7,"gold":"freeze_account","src":"train:2733","cands":[7,50]}
+{"id":"clinc150:train:7242","text":"would you give jenny a call","kind":"in","y":40,"gold":"make_call","src":"train:7242","cands":[40,50]}
+{"id":"clinc150:train:4256","text":"it looks as though my luggage has been lost","kind":"in","y":37,"gold":"lost_luggage","src":"train:4256","cands":[37,50]}
+{"id":"clinc150:train:1041","text":"do you know any trivia about the ocean","kind":"in","y":31,"gold":"fun_fact","src":"train:1041","cands":[31,50]}
+{"id":"clinc150:train:2663","text":"i would like you to confirm my reservation for next saturday at 11 am","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2663","cands":[21,50]}
+{"id":"clinc150:train:3030","text":"how long will it take me to drive to my destination","kind":"in","y":1,"gold":"distance","src":"train:3030","cands":[1,50]}
+{"id":"clinc150:train:13123","text":"yo play that song that go like she take my money","kind":"in","y":17,"gold":"play_music","src":"train:13123","cands":[17,50]}
+{"id":"clinc150:train:3978","text":"has my day off request been looked at yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3978","cands":[47,50]}
+{"id":"clinc150:train:6111","text":"get the details on the pto i have used","kind":"in","y":48,"gold":"pto_used","src":"train:6111","cands":[48,50]}
+{"id":"clinc150:train:4040","text":"i really wanna know my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4040","cands":[11,50]}
+{"id":"clinc150:train:13695","text":"list happy on my rb playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13695","cands":[19,50]}
+{"id":"clinc150:train:13771","text":"please delete the reservation for 3 people at outback","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13771","cands":[20,50]}
+{"id":"clinc150:train:2951","text":"who engineered you","kind":"in","y":34,"gold":"who_made_you","src":"train:2951","cands":[34,50]}
+{"id":"clinc150:train:14714","text":"is there traffic up ahead","kind":"in","y":4,"gold":"traffic","src":"train:14714","cands":[4,50]}
+{"id":"clinc150:train:12860","text":"can you check and see how much i owe on my cable bill","kind":"in","y":6,"gold":"bill_balance","src":"train:12860","cands":[6,50]}
+{"id":"clinc150:train:6454","text":"could you connect to my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6454","cands":[27,50]}
+{"id":"clinc150:train:241","text":"set a timer for two hours","kind":"in","y":43,"gold":"timer","src":"train:241","cands":[43,50]}
+{"id":"clinc150:train:1398","text":"what is the time frame to get a new card mailed to me","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1398","cands":[13,50]}
+{"id":"clinc150:train:5427","text":"could you please state the apr for the credit card","kind":"in","y":10,"gold":"apr","src":"train:5427","cands":[10,50]}
+{"id":"clinc150:train:9023","text":"who do you work for","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9023","cands":[33,50]}
+{"id":"clinc150:train:13321","text":"are you a real person or an ai","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13321","cands":[30,50]}
+{"id":"clinc150:train:3625","text":"can you tell me how many points i have on my kohls card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3625","cands":[14,50]}
+{"id":"clinc150:train:2510","text":"what is the total of my bank accounts","kind":"in","y":5,"gold":"balance","src":"train:2510","cands":[5,50]}
+{"id":"clinc150:train:5596","text":"how healthy is pho","kind":"in","y":24,"gold":"nutrition_info","src":"train:5596","cands":[24,50]}
+{"id":"clinc150:train:10710","text":"give me my location on the map","kind":"in","y":0,"gold":"current_location","src":"train:10710","cands":[0,50]}
+{"id":"clinc150:train:3173","text":"what is my name saved as","kind":"in","y":28,"gold":"user_name","src":"train:3173","cands":[28,50]}
+{"id":"clinc150:train:1090","text":"tell me all about the trivia with friends","kind":"in","y":31,"gold":"fun_fact","src":"train:1090","cands":[31,50]}
+{"id":"clinc150:train:10730","text":"what are my gps coordinates at this location","kind":"in","y":0,"gold":"current_location","src":"train:10730","cands":[0,50]}
+{"id":"clinc150:train:4659","text":"yes, that's what i want","kind":"in","y":29,"gold":"yes","src":"train:4659","cands":[29,50]}
+{"id":"clinc150:train:14233","text":"what are my options for jump starting my battery","kind":"in","y":2,"gold":"jump_start","src":"train:14233","cands":[2,50]}
+{"id":"clinc150:train:1436","text":"what is the exact time","kind":"in","y":42,"gold":"time","src":"train:1436","cands":[42,50]}
+{"id":"clinc150:train:7299","text":"i need to call mark","kind":"in","y":40,"gold":"make_call","src":"train:7299","cands":[40,50]}
+{"id":"clinc150:train:12814","text":"how much are my bills","kind":"in","y":6,"gold":"bill_balance","src":"train:12814","cands":[6,50]}
+{"id":"clinc150:train:2599","text":"tell me my payroll account balance","kind":"in","y":5,"gold":"balance","src":"train:2599","cands":[5,50]}
+{"id":"clinc150:train:5406","text":"what's an example of a good apr and what do i have","kind":"in","y":10,"gold":"apr","src":"train:5406","cands":[10,50]}
+{"id":"clinc150:train:10813","text":"is it going to rain tonight","kind":"in","y":44,"gold":"weather","src":"train:10813","cands":[44,50]}
+{"id":"clinc150:train:6746","text":"cut cucumbers can stay in the fridge for how long before spoiling","kind":"in","y":23,"gold":"food_last","src":"train:6746","cands":[23,50]}
+{"id":"clinc150:train:13655","text":"add one by metallica to my playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13655","cands":[19,50]}
+{"id":"clinc150:train:4790","text":"what should i do in bangor","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4790","cands":[38,50]}
+{"id":"clinc150:train:1313","text":"how long can i expect to wait for a new card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1313","cands":[13,50]}
+{"id":"clinc150:train:13749","text":"the reservation i made is not required anymore","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13749","cands":[20,50]}
+{"id":"clinc150:train:4283","text":"do you know whom i should contact since my luggage did not arrive","kind":"in","y":37,"gold":"lost_luggage","src":"train:4283","cands":[37,50]}
+{"id":"clinc150:train:6956","text":"please remind me to do this later","kind":"in","y":18,"gold":"reminder_update","src":"train:6956","cands":[18,50]}
+{"id":"clinc150:train:9458","text":"when can i expect to receive the order","kind":"in","y":16,"gold":"order_status","src":"train:9458","cands":[16,50]}
+{"id":"clinc150:train:6175","text":"what's my vacation day usage so far","kind":"in","y":48,"gold":"pto_used","src":"train:6175","cands":[48,50]}
+{"id":"clinc150:train:229","text":"tell me when two minutes are up","kind":"in","y":43,"gold":"timer","src":"train:229","cands":[43,50]}
+{"id":"clinc150:train:14597","text":"i need to know my income","kind":"in","y":45,"gold":"income","src":"train:14597","cands":[45,50]}
+{"id":"clinc150:train:3141","text":"what do you say for my name","kind":"in","y":28,"gold":"user_name","src":"train:3141","cands":[28,50]}
+{"id":"clinc150:train:2920","text":"tell me who made you","kind":"in","y":34,"gold":"who_made_you","src":"train:2920","cands":[34,50]}
+{"id":"clinc150:train:6811","text":"what's the prep and cooking time on pizza dough","kind":"in","y":22,"gold":"cook_time","src":"train:6811","cands":[22,50]}
+{"id":"clinc150:train:5591","text":"what are the nutrition facts for a mcdouble at mcdonalds","kind":"in","y":24,"gold":"nutrition_info","src":"train:5591","cands":[24,50]}
+{"id":"clinc150:train:11425","text":"what are the shots i need in order to travel to mexico","kind":"in","y":39,"gold":"vaccines","src":"train:11425","cands":[39,50]}
+{"id":"clinc150:train:9095","text":"am i the one you work for","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9095","cands":[33,50]}
+{"id":"clinc150:train:6460","text":"pair my phone please","kind":"in","y":27,"gold":"sync_device","src":"train:6460","cands":[27,50]}
+{"id":"clinc150:train:4002","text":"can you figure out how to find my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4002","cands":[11,50]}
+{"id":"clinc150:train:1618","text":"whats the status of my singapore flight","kind":"in","y":36,"gold":"flight_status","src":"train:1618","cands":[36,50]}
+{"id":"clinc150:train:6065","text":"can you look up the carry-on restrictions for delta","kind":"in","y":35,"gold":"carry_on","src":"train:6065","cands":[35,50]}
+{"id":"clinc150:train:3628","text":"how many points are on my gold card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3628","cands":[14,50]}
+{"id":"clinc150:train:13969","text":"i would like to call you andre 3000","kind":"in","y":25,"gold":"change_ai_name","src":"train:13969","cands":[25,50]}
+{"id":"clinc150:train:4118","text":"can you send me a new credit card please mine is getting old and unusable","kind":"in","y":12,"gold":"new_card","src":"train:4118","cands":[12,50]}
+{"id":"clinc150:train:11543","text":"how much time off do i have left","kind":"in","y":46,"gold":"pto_balance","src":"train:11543","cands":[46,50]}
+{"id":"clinc150:train:2722","text":"could you put a stop on my bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2722","cands":[7,50]}
+{"id":"clinc150:train:3937","text":"what's my vacation status","kind":"in","y":47,"gold":"pto_request_status","src":"train:3937","cands":[47,50]}
+{"id":"clinc150:train:10037","text":"do you remember my last oil change","kind":"in","y":3,"gold":"last_maintenance","src":"train:10037","cands":[3,50]}
+{"id":"clinc150:train:9640","text":"see you later, alligator","kind":"in","y":32,"gold":"goodbye","src":"train:9640","cands":[32,50]}
+{"id":"clinc150:train:14791","text":"if im traveling to the hospital around noon what is the traffic typically like","kind":"in","y":4,"gold":"traffic","src":"train:14791","cands":[4,50]}
+{"id":"clinc150:train:10959","text":"how much do i pay in income tax","kind":"in","y":49,"gold":"taxes","src":"train:10959","cands":[49,50]}
+{"id":"clinc150:train:13365","text":"i think you are a bot","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13365","cands":[30,50]}
+{"id":"clinc150:train:3418","text":"what was the last thing i purchased","kind":"in","y":9,"gold":"transactions","src":"train:3418","cands":[9,50]}
+{"id":"clinc150:train:13125","text":"play me the playlist entitled jazz","kind":"in","y":17,"gold":"play_music","src":"train:13125","cands":[17,50]}
+{"id":"clinc150:train:3304","text":"change the song to the next one","kind":"in","y":15,"gold":"next_song","src":"train:3304","cands":[15,50]}
+{"id":"clinc150:train:3099","text":"if i leave now, how long will it take me to drive to cape hatteras","kind":"in","y":1,"gold":"distance","src":"train:3099","cands":[1,50]}
+{"id":"clinc150:train:6618","text":"go ahead and roll that 9 sided dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6618","cands":[41,50]}
+{"id":"clinc150:train:12232","text":"what's my interest rate from january","kind":"in","y":8,"gold":"interest_rate","src":"train:12232","cands":[8,50]}
+{"id":"clinc150:train:11978","text":"i need you to switch to my original settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11978","cands":[26,50]}
+{"id":"clinc150:train:2689","text":"can you confirm my reservation for minnis at 4:00","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2689","cands":[21,50]}
+{"id":"clinc150:train:6819","text":"the sauce must simmer then go in the oven but for how long","kind":"in","y":22,"gold":"cook_time","src":"train:6819","cands":[22,50]}
+{"id":"clinc150:train:1093","text":"i want to know all about trivia for the office","kind":"in","y":31,"gold":"fun_fact","src":"train:1093","cands":[31,50]}
+{"id":"clinc150:train:9427","text":"what's the status of my order","kind":"in","y":16,"gold":"order_status","src":"train:9427","cands":[16,50]}
+{"id":"clinc150:train:3438","text":"let me see the list of tranaction on my discovery credit card","kind":"in","y":9,"gold":"transactions","src":"train:3438","cands":[9,50]}
+{"id":"clinc150:train:4003","text":"are you able to lookup my credit rating","kind":"in","y":11,"gold":"credit_score","src":"train:4003","cands":[11,50]}
+{"id":"clinc150:train:11930","text":"clear all settings in a reset","kind":"in","y":26,"gold":"reset_settings","src":"train:11930","cands":[26,50]}
+{"id":"clinc150:train:13776","text":"im not gonna need the dinner reservation","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13776","cands":[20,50]}
+{"id":"clinc150:train:3995","text":"please check to see if my vacation has been approved","kind":"in","y":47,"gold":"pto_request_status","src":"train:3995","cands":[47,50]}
+{"id":"clinc150:train:14501","text":"please give me my salary figure","kind":"in","y":45,"gold":"income","src":"train:14501","cands":[45,50]}
+{"id":"clinc150:train:6041","text":"i want to know the carry on policy for southwest","kind":"in","y":35,"gold":"carry_on","src":"train:6041","cands":[35,50]}
+{"id":"clinc150:train:3606","text":"how many reward points do i have available to redeem on my visa","kind":"in","y":14,"gold":"rewards_balance","src":"train:3606","cands":[14,50]}
+{"id":"clinc150:train:1384","text":"how long until i get a replacement card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1384","cands":[13,50]}
+{"id":"clinc150:train:1456","text":"what time is it in the alaska standard timezone","kind":"in","y":42,"gold":"time","src":"train:1456","cands":[42,50]}
+{"id":"clinc150:train:6912","text":"i need to make a reminder please","kind":"in","y":18,"gold":"reminder_update","src":"train:6912","cands":[18,50]}
+{"id":"clinc150:train:11570","text":"what is my remaining pto days","kind":"in","y":46,"gold":"pto_balance","src":"train:11570","cands":[46,50]}
+{"id":"clinc150:train:9672","text":"see you again soon","kind":"in","y":32,"gold":"goodbye","src":"train:9672","cands":[32,50]}
+{"id":"clinc150:train:5429","text":"what is the apr for the credit card","kind":"in","y":10,"gold":"apr","src":"train:5429","cands":[10,50]}
+{"id":"clinc150:train:14222","text":"i need to do something about my dead car battery","kind":"in","y":2,"gold":"jump_start","src":"train:14222","cands":[2,50]}
+{"id":"clinc150:train:7251","text":"phone christie","kind":"in","y":40,"gold":"make_call","src":"train:7251","cands":[40,50]}
+{"id":"clinc150:train:237","text":"\"can u set a timer for 5 minutes","kind":"in","y":43,"gold":"timer","src":"train:237","cands":[43,50]}
+{"id":"clinc150:train:4756","text":"are there any exciting tourist things to do in boston","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4756","cands":[38,50]}
+{"id":"clinc150:train:3011","text":"it takes how long to get to the beach in santa barbara","kind":"in","y":1,"gold":"distance","src":"train:3011","cands":[1,50]}
+{"id":"clinc150:train:10794","text":"how shall i find my current location","kind":"in","y":0,"gold":"current_location","src":"train:10794","cands":[0,50]}
+{"id":"clinc150:train:5581","text":"is spaghetti healthy","kind":"in","y":24,"gold":"nutrition_info","src":"train:5581","cands":[24,50]}
+{"id":"clinc150:train:2584","text":"i wanna know my bank balance","kind":"in","y":5,"gold":"balance","src":"train:2584","cands":[5,50]}
+{"id":"clinc150:train:2706","text":"place a hold on my bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2706","cands":[7,50]}
+{"id":"clinc150:train:4193","text":"what is the process i need to follow to get a new credit card","kind":"in","y":12,"gold":"new_card","src":"train:4193","cands":[12,50]}
+{"id":"clinc150:train:13154","text":"play heart shaped box","kind":"in","y":17,"gold":"play_music","src":"train:13154","cands":[17,50]}
+{"id":"clinc150:train:13989","text":"can i change your name please","kind":"in","y":25,"gold":"change_ai_name","src":"train:13989","cands":[25,50]}
+{"id":"clinc150:train:10870","text":"when is it going to rain again","kind":"in","y":44,"gold":"weather","src":"train:10870","cands":[44,50]}
+{"id":"clinc150:train:2954","text":"who did the programming for this ai","kind":"in","y":34,"gold":"who_made_you","src":"train:2954","cands":[34,50]}
+{"id":"clinc150:train:3164","text":"what's my name saved under","kind":"in","y":28,"gold":"user_name","src":"train:3164","cands":[28,50]}
+{"id":"clinc150:train:3361","text":"play next song using this playlist","kind":"in","y":15,"gold":"next_song","src":"train:3361","cands":[15,50]}
+{"id":"clinc150:train:6611","text":"can you roll a dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6611","cands":[41,50]}
+{"id":"clinc150:train:13624","text":"let's add wonder by hillsong united to my playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13624","cands":[19,50]}
+{"id":"clinc150:train:14736","text":"what is the traffic like on the way to work","kind":"in","y":4,"gold":"traffic","src":"train:14736","cands":[4,50]}
+{"id":"clinc150:train:6184","text":"how much paid time off have i used","kind":"in","y":48,"gold":"pto_used","src":"train:6184","cands":[48,50]}
+{"id":"clinc150:train:12250","text":"how percentage am i earning annually on my account","kind":"in","y":8,"gold":"interest_rate","src":"train:12250","cands":[8,50]}
+{"id":"clinc150:train:12857","text":"how much do i have to pay for my cable bill","kind":"in","y":6,"gold":"bill_balance","src":"train:12857","cands":[6,50]}
+{"id":"clinc150:train:11418","text":"would i need any immunization if i go to thailand","kind":"in","y":39,"gold":"vaccines","src":"train:11418","cands":[39,50]}
+{"id":"clinc150:train:10024","text":"what date did i have my oil changed last","kind":"in","y":3,"gold":"last_maintenance","src":"train:10024","cands":[3,50]}
+{"id":"clinc150:train:13311","text":"how do i know that you're a person","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13311","cands":[30,50]}
+{"id":"clinc150:train:4609","text":"that is totally true","kind":"in","y":29,"gold":"yes","src":"train:4609","cands":[29,50]}
+{"id":"clinc150:train:1648","text":"please tell me the status of my southwest flight","kind":"in","y":36,"gold":"flight_status","src":"train:1648","cands":[36,50]}
+{"id":"clinc150:train:6477","text":"i need to pair this with my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6477","cands":[27,50]}
+{"id":"clinc150:train:6798","text":"i've had these burger patties in the freezer since saturday, are they still fine to cook","kind":"in","y":23,"gold":"food_last","src":"train:6798","cands":[23,50]}
+{"id":"clinc150:train:4292","text":"how do i find lost luggage in an airport","kind":"in","y":37,"gold":"lost_luggage","src":"train:4292","cands":[37,50]}
+{"id":"clinc150:train:2699","text":"i would like to check my reservation for jean at taco house","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2699","cands":[21,50]}
+{"id":"clinc150:train:9083","text":"who is the person you work for","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9083","cands":[33,50]}
+{"id":"clinc150:train:10929","text":"how much will i pay the government back in taxes","kind":"in","y":49,"gold":"taxes","src":"train:10929","cands":[49,50]}
+{"id":"clinc150:train:10943","text":"are my state tax payments too high","kind":"in","y":49,"gold":"taxes","src":"train:10943","cands":[49,50]}
+{"id":"clinc150:train:5540","text":"nutrition information of mashed potatoes","kind":"in","y":24,"gold":"nutrition_info","src":"train:5540","cands":[24,50]}
+{"id":"clinc150:train:4729","text":"name the five star attractions in gatlinburg","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4729","cands":[38,50]}
+{"id":"clinc150:train:3486","text":"can i get my transactions for the date of the 23rd","kind":"in","y":9,"gold":"transactions","src":"train:3486","cands":[9,50]}
+{"id":"clinc150:train:6099","text":"i want to know the carry on policy for aeromexico","kind":"in","y":35,"gold":"carry_on","src":"train:6099","cands":[35,50]}
+{"id":"clinc150:train:9610","text":"i'm out of here","kind":"in","y":32,"gold":"goodbye","src":"train:9610","cands":[32,50]}
+{"id":"clinc150:train:13792","text":"something's come up so i need to cancel my reservation so now","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13792","cands":[20,50]}
+{"id":"clinc150:train:6788","text":"what is the fridge life of spahghetti","kind":"in","y":23,"gold":"food_last","src":"train:6788","cands":[23,50]}
+{"id":"clinc150:train:1361","text":"my credit card got stolen and i need to know how long it will be before a new on arrives","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1361","cands":[13,50]}
+{"id":"clinc150:train:2900","text":"who formed you","kind":"in","y":34,"gold":"who_made_you","src":"train:2900","cands":[34,50]}
+{"id":"clinc150:train:1020","text":"can you tell me a fun fact regarding cars","kind":"in","y":31,"gold":"fun_fact","src":"train:1020","cands":[31,50]}
+{"id":"clinc150:train:6968","text":"set a new reminder for tomorrow at 4am","kind":"in","y":18,"gold":"reminder_update","src":"train:6968","cands":[18,50]}
+{"id":"clinc150:train:10807","text":"will it freeze tonight","kind":"in","y":44,"gold":"weather","src":"train:10807","cands":[44,50]}
+{"id":"clinc150:train:12808","text":"how much in total do i need to pay cox and at&t","kind":"in","y":6,"gold":"bill_balance","src":"train:12808","cands":[6,50]}
+{"id":"clinc150:train:4678","text":"that would be yes","kind":"in","y":29,"gold":"yes","src":"train:4678","cands":[29,50]}
+{"id":"clinc150:train:11569","text":"how many pto days do i have remaining","kind":"in","y":46,"gold":"pto_balance","src":"train:11569","cands":[46,50]}
+{"id":"clinc150:train:1490","text":"how is the time","kind":"in","y":42,"gold":"time","src":"train:1490","cands":[42,50]}
+{"id":"clinc150:train:5448","text":"i must know my visa card's apr","kind":"in","y":10,"gold":"apr","src":"train:5448","cands":[10,50]}
+{"id":"clinc150:train:10059","text":"find out how long it has been since my car was last in the shop","kind":"in","y":3,"gold":"last_maintenance","src":"train:10059","cands":[3,50]}
+{"id":"clinc150:train:10729","text":"in the place i am what are my gps coordinates","kind":"in","y":0,"gold":"current_location","src":"train:10729","cands":[0,50]}
+{"id":"clinc150:train:14296","text":"what do i do if i think my car battery's dead","kind":"in","y":2,"gold":"jump_start","src":"train:14296","cands":[2,50]}
+{"id":"clinc150:train:4134","text":"i would like to apply for a green card","kind":"in","y":12,"gold":"new_card","src":"train:4134","cands":[12,50]}
+{"id":"clinc150:train:2587","text":"what is my balance","kind":"in","y":5,"gold":"balance","src":"train:2587","cands":[5,50]}
+{"id":"clinc150:train:6684","text":"roll 6 sided die","kind":"in","y":41,"gold":"roll_dice","src":"train:6684","cands":[41,50]}
+{"id":"clinc150:train:6428","text":"i wanna disconnect from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6428","cands":[27,50]}
+{"id":"clinc150:train:3108","text":"whats my name saved under","kind":"in","y":28,"gold":"user_name","src":"train:3108","cands":[28,50]}
+{"id":"clinc150:train:14532","text":"give me my income","kind":"in","y":45,"gold":"income","src":"train:14532","cands":[45,50]}
+{"id":"clinc150:train:6859","text":"how long do you cook a hamburger for","kind":"in","y":22,"gold":"cook_time","src":"train:6859","cands":[22,50]}
+{"id":"clinc150:train:250","text":"i need a timer set for 15 minutes","kind":"in","y":43,"gold":"timer","src":"train:250","cands":[43,50]}
+{"id":"clinc150:train:11914","text":"go ahead and go back to the original settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11914","cands":[26,50]}
+{"id":"clinc150:train:3905","text":"my vacation, has it been approved yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3905","cands":[47,50]}
+{"id":"clinc150:train:4059","text":"how to see my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4059","cands":[11,50]}
+{"id":"clinc150:train:1669","text":"what time will i be allowed to board","kind":"in","y":36,"gold":"flight_status","src":"train:1669","cands":[36,50]}
+{"id":"clinc150:train:2691","text":"please confirm my reservation for march 1st at 2pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2691","cands":[21,50]}
+{"id":"clinc150:train:3378","text":"go to the next tune","kind":"in","y":15,"gold":"next_song","src":"train:3378","cands":[15,50]}
+{"id":"clinc150:train:3667","text":"can you tell me my starbucks rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"train:3667","cands":[14,50]}
+{"id":"clinc150:train:4265","text":"do you know where my luggage is","kind":"in","y":37,"gold":"lost_luggage","src":"train:4265","cands":[37,50]}
+{"id":"clinc150:train:13188","text":"play beatles","kind":"in","y":17,"gold":"play_music","src":"train:13188","cands":[17,50]}
+{"id":"clinc150:train:14797","text":"what's the traffic like to city hall","kind":"in","y":4,"gold":"traffic","src":"train:14797","cands":[4,50]}
+{"id":"clinc150:train:13670","text":"i want this song put on my \"kids\" playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13670","cands":[19,50]}
+{"id":"clinc150:train:9049","text":"who is your employer","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9049","cands":[33,50]}
+{"id":"clinc150:train:11424","text":"before i leave for mexico should i get some more vaccinations","kind":"in","y":39,"gold":"vaccines","src":"train:11424","cands":[39,50]}
+{"id":"clinc150:train:7240","text":"bella needs to be called","kind":"in","y":40,"gold":"make_call","src":"train:7240","cands":[40,50]}
+{"id":"clinc150:train:13933","text":"will you answer if i call you lexi","kind":"in","y":25,"gold":"change_ai_name","src":"train:13933","cands":[25,50]}
+{"id":"clinc150:train:3007","text":"how long will it take to walk to the safeway in the strip mall","kind":"in","y":1,"gold":"distance","src":"train:3007","cands":[1,50]}
+{"id":"clinc150:train:13309","text":"do you think you are a bot","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13309","cands":[30,50]}
+{"id":"clinc150:train:9423","text":"look up the status of the order i placed online","kind":"in","y":16,"gold":"order_status","src":"train:9423","cands":[16,50]}
+{"id":"clinc150:train:2744","text":"i need to hold off on my account","kind":"in","y":7,"gold":"freeze_account","src":"train:2744","cands":[7,50]}
+{"id":"clinc150:train:12290","text":"help me determine my interest rate","kind":"in","y":8,"gold":"interest_rate","src":"train:12290","cands":[8,50]}
+{"id":"clinc150:train:6188","text":"so far, how many days off have i taken","kind":"in","y":48,"gold":"pto_used","src":"train:6188","cands":[48,50]}
+{"id":"clinc150:train:13119","text":"music please","kind":"in","y":17,"gold":"play_music","src":"train:13119","cands":[17,50]}
+{"id":"clinc150:train:13986","text":"i want to change your name","kind":"in","y":25,"gold":"change_ai_name","src":"train:13986","cands":[25,50]}
+{"id":"clinc150:train:6155","text":"what is the total number of days i have taken off so far","kind":"in","y":48,"gold":"pto_used","src":"train:6155","cands":[48,50]}
+{"id":"clinc150:train:2577","text":"i wish to know the balance of my bank of american account","kind":"in","y":5,"gold":"balance","src":"train:2577","cands":[5,50]}
+{"id":"clinc150:train:6668","text":"please roll the 10 sided dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6668","cands":[41,50]}
+{"id":"clinc150:train:2623","text":"is my reservation confirmed for lu shi at 7 pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2623","cands":[21,50]}
+{"id":"clinc150:train:6925","text":"can you create a reminder","kind":"in","y":18,"gold":"reminder_update","src":"train:6925","cands":[18,50]}
+{"id":"clinc150:train:6092","text":"which rules does delta have for carry on","kind":"in","y":35,"gold":"carry_on","src":"train:6092","cands":[35,50]}
+{"id":"clinc150:train:14280","text":"how do you do a jump start","kind":"in","y":2,"gold":"jump_start","src":"train:14280","cands":[2,50]}
+{"id":"clinc150:train:9007","text":"what is the name of your boss","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9007","cands":[33,50]}
+{"id":"clinc150:train:14591","text":"what do i make yearly","kind":"in","y":45,"gold":"income","src":"train:14591","cands":[45,50]}
+{"id":"clinc150:train:10845","text":"costa mesa weather","kind":"in","y":44,"gold":"weather","src":"train:10845","cands":[44,50]}
+{"id":"clinc150:train:2986","text":"would you tell me who made the ai","kind":"in","y":34,"gold":"who_made_you","src":"train:2986","cands":[34,50]}
+{"id":"clinc150:train:4652","text":"yeah, that's how it is","kind":"in","y":29,"gold":"yes","src":"train:4652","cands":[29,50]}
+{"id":"clinc150:train:209","text":"wake me in an hour","kind":"in","y":43,"gold":"timer","src":"train:209","cands":[43,50]}
+{"id":"clinc150:train:10904","text":"tell me how much in tax on this","kind":"in","y":49,"gold":"taxes","src":"train:10904","cands":[49,50]}
+{"id":"clinc150:train:11927","text":"i want factory settings restores right now","kind":"in","y":26,"gold":"reset_settings","src":"train:11927","cands":[26,50]}
+{"id":"clinc150:train:7253","text":"please dial christie's number","kind":"in","y":40,"gold":"make_call","src":"train:7253","cands":[40,50]}
+{"id":"clinc150:train:11572","text":"can you tell me the remaining time i have for pto","kind":"in","y":46,"gold":"pto_balance","src":"train:11572","cands":[46,50]}
+{"id":"clinc150:train:10049","text":"i need to know the date of my car's last visit to the shop please","kind":"in","y":3,"gold":"last_maintenance","src":"train:10049","cands":[3,50]}
+{"id":"clinc150:train:4748","text":"what are some of sweden's best sights","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4748","cands":[38,50]}
+{"id":"clinc150:train:5543","text":"give me the nutritional information for mashed potatoes","kind":"in","y":24,"gold":"nutrition_info","src":"train:5543","cands":[24,50]}
+{"id":"clinc150:train:6845","text":"how long does this dish need to be in the oven","kind":"in","y":22,"gold":"cook_time","src":"train:6845","cands":[22,50]}
+{"id":"clinc150:train:4129","text":"i desire to apply for a bank of america travel rewards credit card","kind":"in","y":12,"gold":"new_card","src":"train:4129","cands":[12,50]}
+{"id":"clinc150:train:6732","text":"can i eat the eggs i've had in the fridge since 2/21","kind":"in","y":23,"gold":"food_last","src":"train:6732","cands":[23,50]}
+{"id":"clinc150:train:3923","text":"has my request for vacation days been signed by my supervisor yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3923","cands":[47,50]}
+{"id":"clinc150:train:9412","text":"do you know where my package is","kind":"in","y":16,"gold":"order_status","src":"train:9412","cands":[16,50]}
+{"id":"clinc150:train:3158","text":"tell me what you believe my name to be","kind":"in","y":28,"gold":"user_name","src":"train:3158","cands":[28,50]}
+{"id":"clinc150:train:13735","text":"i don't need my reservation, cancel it","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13735","cands":[20,50]}
+{"id":"clinc150:train:3407","text":"before i pay my capital one, what are the most recent transactions i've made","kind":"in","y":9,"gold":"transactions","src":"train:3407","cands":[9,50]}
+{"id":"clinc150:train:1023","text":"what's a neat fact about twinkies","kind":"in","y":31,"gold":"fun_fact","src":"train:1023","cands":[31,50]}
+{"id":"clinc150:train:1626","text":"look up when my flight is set to start boarding","kind":"in","y":36,"gold":"flight_status","src":"train:1626","cands":[36,50]}
+{"id":"clinc150:train:3069","text":"how long will it take me to get to phoenix","kind":"in","y":1,"gold":"distance","src":"train:3069","cands":[1,50]}
+{"id":"clinc150:train:4031","text":"how do i find information about my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4031","cands":[11,50]}
+{"id":"clinc150:train:3620","text":"how would i be able to check my kohls rewards card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3620","cands":[14,50]}
+{"id":"clinc150:train:11489","text":"do i need vaccinations to travel there","kind":"in","y":39,"gold":"vaccines","src":"train:11489","cands":[39,50]}
+{"id":"clinc150:train:14723","text":"what's the traffic like on the way to patterson","kind":"in","y":4,"gold":"traffic","src":"train:14723","cands":[4,50]}
+{"id":"clinc150:train:13356","text":"are you ai","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13356","cands":[30,50]}
+{"id":"clinc150:train:1450","text":"have you the time","kind":"in","y":42,"gold":"time","src":"train:1450","cands":[42,50]}
+{"id":"clinc150:train:3312","text":"skip this song and play the next","kind":"in","y":15,"gold":"next_song","src":"train:3312","cands":[15,50]}
+{"id":"clinc150:train:6451","text":"unsync from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6451","cands":[27,50]}
+{"id":"clinc150:train:4248","text":"it appears that my luggage has vanished","kind":"in","y":37,"gold":"lost_luggage","src":"train:4248","cands":[37,50]}
+{"id":"clinc150:train:5425","text":"what is the credit card apr if you could tell me","kind":"in","y":10,"gold":"apr","src":"train:5425","cands":[10,50]}
+{"id":"clinc150:train:2775","text":"pause my account","kind":"in","y":7,"gold":"freeze_account","src":"train:2775","cands":[7,50]}
+{"id":"clinc150:train:10733","text":"what country and city am i in","kind":"in","y":0,"gold":"current_location","src":"train:10733","cands":[0,50]}
+{"id":"clinc150:train:1396","text":"what date will my replacement card get mailed","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1396","cands":[13,50]}
+{"id":"clinc150:train:13631","text":"i want to add this song to my classical playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13631","cands":[19,50]}
+{"id":"clinc150:train:12818","text":"let me know the amounts i owe for my utilities and tuition bills","kind":"in","y":6,"gold":"bill_balance","src":"train:12818","cands":[6,50]}
+{"id":"clinc150:train:9650","text":"it was nice to speak with you","kind":"in","y":32,"gold":"goodbye","src":"train:9650","cands":[32,50]}
+{"id":"clinc150:train:12247","text":"what is my current interest rate","kind":"in","y":8,"gold":"interest_rate","src":"train:12247","cands":[8,50]}
+{"id":"clinc150:train:6073","text":"what are delta's carry-on restrictions","kind":"in","y":35,"gold":"carry_on","src":"train:6073","cands":[35,50]}
+{"id":"clinc150:train:2579","text":"i need to know my bank balance","kind":"in","y":5,"gold":"balance","src":"train:2579","cands":[5,50]}
+{"id":"clinc150:train:6803","text":"how long is the chicken gonna take","kind":"in","y":22,"gold":"cook_time","src":"train:6803","cands":[22,50]}
+{"id":"clinc150:train:13615","text":"could you insert broken by evanescence to my music","kind":"in","y":19,"gold":"update_playlist","src":"train:13615","cands":[19,50]}
+{"id":"clinc150:train:9454","text":"what's the status of the order i placed online last week with target","kind":"in","y":16,"gold":"order_status","src":"train:9454","cands":[16,50]}
+{"id":"clinc150:train:7210","text":"call erryn","kind":"in","y":40,"gold":"make_call","src":"train:7210","cands":[40,50]}
+{"id":"clinc150:train:3413","text":"i need to know something about my latest transaction","kind":"in","y":9,"gold":"transactions","src":"train:3413","cands":[9,50]}
+{"id":"clinc150:train:1432","text":"please let me know what time it is","kind":"in","y":42,"gold":"time","src":"train:1432","cands":[42,50]}
+{"id":"clinc150:train:13938","text":"please respond to me when i reference skynet","kind":"in","y":25,"gold":"change_ai_name","src":"train:13938","cands":[25,50]}
+{"id":"clinc150:train:3330","text":"move to the next song","kind":"in","y":15,"gold":"next_song","src":"train:3330","cands":[15,50]}
+{"id":"clinc150:train:10766","text":"please tell me my current location","kind":"in","y":0,"gold":"current_location","src":"train:10766","cands":[0,50]}
+{"id":"clinc150:train:3690","text":"put my points up for master card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3690","cands":[14,50]}
+{"id":"clinc150:train:12271","text":"what's my current interest rate, if you could look","kind":"in","y":8,"gold":"interest_rate","src":"train:12271","cands":[8,50]}
+{"id":"clinc150:train:1386","text":"when will a replacement card get here","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1386","cands":[13,50]}
+{"id":"clinc150:train:6939","text":"i need a reminder to remind me to do something","kind":"in","y":18,"gold":"reminder_update","src":"train:6939","cands":[18,50]}
+{"id":"clinc150:train:4681","text":"uh huh","kind":"in","y":29,"gold":"yes","src":"train:4681","cands":[29,50]}
+{"id":"clinc150:train:9058","text":"who do yo work for","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9058","cands":[33,50]}
+{"id":"clinc150:train:5542","text":"are mashed potatoes good nutrition","kind":"in","y":24,"gold":"nutrition_info","src":"train:5542","cands":[24,50]}
+{"id":"clinc150:train:3120","text":"what would you like to call me","kind":"in","y":28,"gold":"user_name","src":"train:3120","cands":[28,50]}
+{"id":"clinc150:train:1058","text":"tell me a fun fact about the olympics","kind":"in","y":31,"gold":"fun_fact","src":"train:1058","cands":[31,50]}
+{"id":"clinc150:train:12883","text":"how much is my cable bill","kind":"in","y":6,"gold":"bill_balance","src":"train:12883","cands":[6,50]}
+{"id":"clinc150:train:6442","text":"mind connecting to my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6442","cands":[27,50]}
+{"id":"clinc150:train:13760","text":"please cancel my 7:30 reservation for morton's","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13760","cands":[20,50]}
+{"id":"clinc150:train:14252","text":"i want a pic of how to jump start","kind":"in","y":2,"gold":"jump_start","src":"train:14252","cands":[2,50]}
+{"id":"clinc150:train:3026","text":"how miles does it take to get to red lobster from my current location","kind":"in","y":1,"gold":"distance","src":"train:3026","cands":[1,50]}
+{"id":"clinc150:train:2977","text":"this ai was made by what person or team","kind":"in","y":34,"gold":"who_made_you","src":"train:2977","cands":[34,50]}
+{"id":"clinc150:train:10964","text":"what's the damage on my federal tax return","kind":"in","y":49,"gold":"taxes","src":"train:10964","cands":[49,50]}
+{"id":"clinc150:train:3967","text":"has my vacation request been denied or approved yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3967","cands":[47,50]}
+{"id":"clinc150:train:4746","text":"what are some fun things to do in sweden","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4746","cands":[38,50]}
+{"id":"clinc150:train:13345","text":"are you an actual person","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13345","cands":[30,50]}
+{"id":"clinc150:train:11463","text":"i'm going to south africa, so should i get some vaccinations or anything","kind":"in","y":39,"gold":"vaccines","src":"train:11463","cands":[39,50]}
+{"id":"clinc150:train:2757","text":"block my citibank account right away","kind":"in","y":7,"gold":"freeze_account","src":"train:2757","cands":[7,50]}
+{"id":"clinc150:train:1654","text":"when's my flight boarding","kind":"in","y":36,"gold":"flight_status","src":"train:1654","cands":[36,50]}
+{"id":"clinc150:train:5410","text":"is the apr rate on my amex pretty good","kind":"in","y":10,"gold":"apr","src":"train:5410","cands":[10,50]}
+{"id":"clinc150:train:9657","text":"i have to get going","kind":"in","y":32,"gold":"goodbye","src":"train:9657","cands":[32,50]}
+{"id":"clinc150:train:4125","text":"i wanna apply for a new credit card","kind":"in","y":12,"gold":"new_card","src":"train:4125","cands":[12,50]}
+{"id":"clinc150:train:6662","text":"can you roll a 6 sided dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6662","cands":[41,50]}
+{"id":"clinc150:train:14719","text":"how clogged are the streets before the stadium","kind":"in","y":4,"gold":"traffic","src":"train:14719","cands":[4,50]}
+{"id":"clinc150:train:10033","text":"how long has it been since my oil was changed","kind":"in","y":3,"gold":"last_maintenance","src":"train:10033","cands":[3,50]}
+{"id":"clinc150:train:2635","text":"i would like for you to confirm my reservation for red robin at 5 pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2635","cands":[21,50]}
+{"id":"clinc150:train:11528","text":"how many vacation days have i accrued","kind":"in","y":46,"gold":"pto_balance","src":"train:11528","cands":[46,50]}
+{"id":"clinc150:train:4234","text":"what if i lost my luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4234","cands":[37,50]}
+{"id":"clinc150:train:11936","text":"return to your factory settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11936","cands":[26,50]}
+{"id":"clinc150:train:13187","text":"play music by the beatles","kind":"in","y":17,"gold":"play_music","src":"train:13187","cands":[17,50]}
+{"id":"clinc150:train:10868","text":"what kind of weather is there","kind":"in","y":44,"gold":"weather","src":"train:10868","cands":[44,50]}
+{"id":"clinc150:train:14545","text":"look up how much i earn annually","kind":"in","y":45,"gold":"income","src":"train:14545","cands":[45,50]}
+{"id":"clinc150:train:215","text":"please set a timer for me","kind":"in","y":43,"gold":"timer","src":"train:215","cands":[43,50]}
+{"id":"clinc150:train:6721","text":"can i safely eat chicken that i've had in my fridge since monday","kind":"in","y":23,"gold":"food_last","src":"train:6721","cands":[23,50]}
+{"id":"clinc150:train:4053","text":"verify with me my credit score","kind":"in","y":11,"gold":"credit_score","src":"train:4053","cands":[11,50]}
+{"id":"clinc150:train:6123","text":"how many personal days have i taken","kind":"in","y":48,"gold":"pto_used","src":"train:6123","cands":[48,50]}
+{"id":"clinc150:train:7215","text":"i am going to call the landlord","kind":"in","y":40,"gold":"make_call","src":"train:7215","cands":[40,50]}
+{"id":"clinc150:train:14243","text":"can you tell me how to jump start the car","kind":"in","y":2,"gold":"jump_start","src":"train:14243","cands":[2,50]}
+{"id":"clinc150:train:5584","text":"how healthy is grilled chicken","kind":"in","y":24,"gold":"nutrition_info","src":"train:5584","cands":[24,50]}
+{"id":"clinc150:train:11482","text":"do i need shots before i get to africa","kind":"in","y":39,"gold":"vaccines","src":"train:11482","cands":[39,50]}
+{"id":"clinc150:train:234","text":"\"please set 5 minute timer","kind":"in","y":43,"gold":"timer","src":"train:234","cands":[43,50]}
+{"id":"clinc150:train:10815","text":"is it snowing in the next two weeks","kind":"in","y":44,"gold":"weather","src":"train:10815","cands":[44,50]}
+{"id":"clinc150:train:6072","text":"what are the rules for carry on luggage for delta","kind":"in","y":35,"gold":"carry_on","src":"train:6072","cands":[35,50]}
+{"id":"clinc150:train:1495","text":"what time is it in daniel boone national forest timezone","kind":"in","y":42,"gold":"time","src":"train:1495","cands":[42,50]}
+{"id":"clinc150:train:11916","text":"please go back to the original settings","kind":"in","y":26,"gold":"reset_settings","src":"train:11916","cands":[26,50]}
+{"id":"clinc150:train:1306","text":"how soon until you send me replacement card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1306","cands":[13,50]}
+{"id":"clinc150:train:6836","text":"how long does it take to prepare pot roast","kind":"in","y":22,"gold":"cook_time","src":"train:6836","cands":[22,50]}
+{"id":"clinc150:train:3966","text":"has my day off request been approved or denied yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3966","cands":[47,50]}
+{"id":"clinc150:train:13397","text":"let me know if you are a human or a computer","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13397","cands":[30,50]}
+{"id":"clinc150:train:2705","text":"what do i do to freeze my account","kind":"in","y":7,"gold":"freeze_account","src":"train:2705","cands":[7,50]}
+{"id":"clinc150:train:3334","text":"can we skip this song","kind":"in","y":15,"gold":"next_song","src":"train:3334","cands":[15,50]}
+{"id":"clinc150:train:9025","text":"what does your boss go by","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9025","cands":[33,50]}
+{"id":"clinc150:train:4770","text":"what do you suggest for entertainment in tampa, florida","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4770","cands":[38,50]}
+{"id":"clinc150:train:4064","text":"how do i find out my credit rating","kind":"in","y":11,"gold":"credit_score","src":"train:4064","cands":[11,50]}
+{"id":"clinc150:train:3608","text":"what's the reward point count on my discover card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3608","cands":[14,50]}
+{"id":"clinc150:train:14771","text":"will i hit traffic on route to moms","kind":"in","y":4,"gold":"traffic","src":"train:14771","cands":[4,50]}
+{"id":"clinc150:train:10030","text":"when was the last time i got my oil changed","kind":"in","y":3,"gold":"last_maintenance","src":"train:10030","cands":[3,50]}
+{"id":"clinc150:train:10779","text":"can you find my location on the map, please","kind":"in","y":0,"gold":"current_location","src":"train:10779","cands":[0,50]}
+{"id":"clinc150:train:11506","text":"how many vacation days do i have saved up","kind":"in","y":46,"gold":"pto_balance","src":"train:11506","cands":[46,50]}
+{"id":"clinc150:train:4153","text":"can i maybe apply for a new card","kind":"in","y":12,"gold":"new_card","src":"train:4153","cands":[12,50]}
+{"id":"clinc150:train:4242","text":"i'm waiting for my luggage in the airport now but it's been a while and it's still not arrived","kind":"in","y":37,"gold":"lost_luggage","src":"train:4242","cands":[37,50]}
+{"id":"clinc150:train:6934","text":"remind me","kind":"in","y":18,"gold":"reminder_update","src":"train:6934","cands":[18,50]}
+{"id":"clinc150:train:3103","text":"is there a name that you call me","kind":"in","y":28,"gold":"user_name","src":"train:3103","cands":[28,50]}
+{"id":"clinc150:train:2555","text":"do i have any cash left","kind":"in","y":5,"gold":"balance","src":"train:2555","cands":[5,50]}
+{"id":"clinc150:train:12868","text":"do i have any due bills and how much","kind":"in","y":6,"gold":"bill_balance","src":"train:12868","cands":[6,50]}
+{"id":"clinc150:train:12220","text":"i would love to know the interest rate on my bank of america cd account","kind":"in","y":8,"gold":"interest_rate","src":"train:12220","cands":[8,50]}
+{"id":"clinc150:train:1667","text":"how long until my flight is here","kind":"in","y":36,"gold":"flight_status","src":"train:1667","cands":[36,50]}
+{"id":"clinc150:train:6769","text":"how long can i put pizza in the fridge","kind":"in","y":23,"gold":"food_last","src":"train:6769","cands":[23,50]}
+{"id":"clinc150:train:14560","text":"my income equals what amount","kind":"in","y":45,"gold":"income","src":"train:14560","cands":[45,50]}
+{"id":"clinc150:train:13642","text":"please add the immigrant song by led zeppelin to my playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13642","cands":[19,50]}
+{"id":"clinc150:train:3425","text":"can you show me the transactions that were made last night at the restaurant","kind":"in","y":9,"gold":"transactions","src":"train:3425","cands":[9,50]}
+{"id":"clinc150:train:6147","text":"check to see how many days off i have used","kind":"in","y":48,"gold":"pto_used","src":"train:6147","cands":[48,50]}
+{"id":"clinc150:train:6621","text":"roll a pair of dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6621","cands":[41,50]}
+{"id":"clinc150:train:10917","text":"how much will my state taxes be","kind":"in","y":49,"gold":"taxes","src":"train:10917","cands":[49,50]}
+{"id":"clinc150:train:6492","text":"can you disconnect from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6492","cands":[27,50]}
+{"id":"clinc150:train:9666","text":"it was enjoyable talking with you","kind":"in","y":32,"gold":"goodbye","src":"train:9666","cands":[32,50]}
+{"id":"clinc150:train:13722","text":"cancel my reservation for 6 pm at sidetracks","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13722","cands":[20,50]}
+{"id":"clinc150:train:4671","text":"sure thing","kind":"in","y":29,"gold":"yes","src":"train:4671","cands":[29,50]}
+{"id":"clinc150:train:13104","text":"can x's music be played","kind":"in","y":17,"gold":"play_music","src":"train:13104","cands":[17,50]}
+{"id":"clinc150:train:1010","text":"what's an interesting fact about flamingos","kind":"in","y":31,"gold":"fun_fact","src":"train:1010","cands":[31,50]}
+{"id":"clinc150:train:3000","text":"estimated time to airport from current location, la","kind":"in","y":1,"gold":"distance","src":"train:3000","cands":[1,50]}
+{"id":"clinc150:train:2991","text":"who is responsible for making you","kind":"in","y":34,"gold":"who_made_you","src":"train:2991","cands":[34,50]}
+{"id":"clinc150:train:5442","text":"would you say that my card's apr is","kind":"in","y":10,"gold":"apr","src":"train:5442","cands":[10,50]}
+{"id":"clinc150:train:13966","text":"let me change your name to dina","kind":"in","y":25,"gold":"change_ai_name","src":"train:13966","cands":[25,50]}
+{"id":"clinc150:train:9488","text":"track my package","kind":"in","y":16,"gold":"order_status","src":"train:9488","cands":[16,50]}
+{"id":"clinc150:train:2650","text":"i'd like to confirm that i have a reservation at red robin for josh","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2650","cands":[21,50]}
+{"id":"clinc150:train:4710","text":"if i go to evans, what should i do","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4710","cands":[38,50]}
+{"id":"clinc150:train:14264","text":"can you tell me how to jump a car","kind":"in","y":2,"gold":"jump_start","src":"train:14264","cands":[2,50]}
+{"id":"clinc150:train:14788","text":"how is the traffic typically at noon on the route to hospital","kind":"in","y":4,"gold":"traffic","src":"train:14788","cands":[4,50]}
+{"id":"clinc150:train:3657","text":"how can i see my rewards for my chase card","kind":"in","y":14,"gold":"rewards_balance","src":"train:3657","cands":[14,50]}
+{"id":"clinc150:train:6936","text":"i need a reminder","kind":"in","y":18,"gold":"reminder_update","src":"train:6936","cands":[18,50]}
+{"id":"clinc150:train:9056","text":"do you have another job","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9056","cands":[33,50]}
+{"id":"clinc150:train:9449","text":"please track my package","kind":"in","y":16,"gold":"order_status","src":"train:9449","cands":[16,50]}
+{"id":"clinc150:train:10051","text":"i need to know when i last took my car in for a check up","kind":"in","y":3,"gold":"last_maintenance","src":"train:10051","cands":[3,50]}
+{"id":"clinc150:train:11901","text":"go back the the settings you had originally","kind":"in","y":26,"gold":"reset_settings","src":"train:11901","cands":[26,50]}
+{"id":"clinc150:train:3431","text":"i would like to hear all transactions made on my amex for the last ten days","kind":"in","y":9,"gold":"transactions","src":"train:3431","cands":[9,50]}
+{"id":"clinc150:train:2552","text":"what's my bank balance","kind":"in","y":5,"gold":"balance","src":"train:2552","cands":[5,50]}
+{"id":"clinc150:train:13784","text":"change my reservation with carl at umami to canceled","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13784","cands":[20,50]}
+{"id":"clinc150:train:291","text":"set an alarm for nine minutes from now","kind":"in","y":43,"gold":"timer","src":"train:291","cands":[43,50]}
+{"id":"clinc150:train:6800","text":"how long will the turkey take to cook","kind":"in","y":22,"gold":"cook_time","src":"train:6800","cands":[22,50]}
+{"id":"clinc150:train:1070","text":"tell me something interesting about los angeles","kind":"in","y":31,"gold":"fun_fact","src":"train:1070","cands":[31,50]}
+{"id":"clinc150:train:6107","text":"can you check how much pto i have already used","kind":"in","y":48,"gold":"pto_used","src":"train:6107","cands":[48,50]}
+{"id":"clinc150:train:1465","text":"what is the current time in mexico city","kind":"in","y":42,"gold":"time","src":"train:1465","cands":[42,50]}
+{"id":"clinc150:train:13686","text":"please add this song to my alternative playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13686","cands":[19,50]}
+{"id":"clinc150:train:3031","text":"how many miles will it take to get to my destination","kind":"in","y":1,"gold":"distance","src":"train:3031","cands":[1,50]}
+{"id":"clinc150:train:1326","text":"how long will it take to get a new card","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1326","cands":[13,50]}
+{"id":"clinc150:train:6628","text":"roll this dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6628","cands":[41,50]}
+{"id":"clinc150:train:6713","text":"is the tofu i put in the fridge tuesday still edible today","kind":"in","y":23,"gold":"food_last","src":"train:6713","cands":[23,50]}
+{"id":"clinc150:train:2773","text":"can you please freeze my bank account","kind":"in","y":7,"gold":"freeze_account","src":"train:2773","cands":[7,50]}
+{"id":"clinc150:train:5553","text":"i want to know the nutrition info for chicken nuggets","kind":"in","y":24,"gold":"nutrition_info","src":"train:5553","cands":[24,50]}
+{"id":"clinc150:train:7244","text":"phone call secretary","kind":"in","y":40,"gold":"make_call","src":"train:7244","cands":[40,50]}
+{"id":"clinc150:train:11410","text":"how many vaccinations will i need to travel to asia","kind":"in","y":39,"gold":"vaccines","src":"train:11410","cands":[39,50]}
+{"id":"clinc150:train:11576","text":"could you tell me how many vacation days i have left","kind":"in","y":46,"gold":"pto_balance","src":"train:11576","cands":[46,50]}
+{"id":"clinc150:train:6010","text":"tell me how many carry ons i can take on a flight with southwest airlines to dallas","kind":"in","y":35,"gold":"carry_on","src":"train:6010","cands":[35,50]}
+{"id":"clinc150:train:14542","text":"how much am i getting paid today","kind":"in","y":45,"gold":"income","src":"train:14542","cands":[45,50]}
+{"id":"clinc150:train:4645","text":"do that","kind":"in","y":29,"gold":"yes","src":"train:4645","cands":[29,50]}
+{"id":"clinc150:train:10992","text":"what is my state taxes currently","kind":"in","y":49,"gold":"taxes","src":"train:10992","cands":[49,50]}
+{"id":"clinc150:train:3388","text":"i want to listen to the next song on this playlist instead","kind":"in","y":15,"gold":"next_song","src":"train:3388","cands":[15,50]}
+{"id":"clinc150:train:4282","text":"can you find out what happened to my luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4282","cands":[37,50]}
+{"id":"clinc150:train:5444","text":"what is the apr on my barclay's card","kind":"in","y":10,"gold":"apr","src":"train:5444","cands":[10,50]}
+{"id":"clinc150:train:13303","text":"tell me if you are a real person or an ai","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13303","cands":[30,50]}
+{"id":"clinc150:train:3968","text":"has my request for the day off been approved yet","kind":"in","y":47,"gold":"pto_request_status","src":"train:3968","cands":[47,50]}
+{"id":"clinc150:train:12845","text":"how much is my xfinity bill this month","kind":"in","y":6,"gold":"bill_balance","src":"train:12845","cands":[6,50]}
+{"id":"clinc150:train:10831","text":"how is it outside","kind":"in","y":44,"gold":"weather","src":"train:10831","cands":[44,50]}
+{"id":"clinc150:train:2983","text":"what is the name of the person who made the ai","kind":"in","y":34,"gold":"who_made_you","src":"train:2983","cands":[34,50]}
+{"id":"clinc150:train:9643","text":"see you soon","kind":"in","y":32,"gold":"goodbye","src":"train:9643","cands":[32,50]}
+{"id":"clinc150:train:1645","text":"what landing time is scheduled for my flight","kind":"in","y":36,"gold":"flight_status","src":"train:1645","cands":[36,50]}
+{"id":"clinc150:train:2656","text":"can you confirm my reservation for 6 pm on the 13th of february","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2656","cands":[21,50]}
+{"id":"clinc150:train:13984","text":"i want to update you name","kind":"in","y":25,"gold":"change_ai_name","src":"train:13984","cands":[25,50]}
+{"id":"clinc150:train:10761","text":"help me find where i am","kind":"in","y":0,"gold":"current_location","src":"train:10761","cands":[0,50]}
+{"id":"clinc150:train:12294","text":"what is the interest rate on my capital one credit card","kind":"in","y":8,"gold":"interest_rate","src":"train:12294","cands":[8,50]}
+{"id":"clinc150:train:4102","text":"how do applications for discover cards work","kind":"in","y":12,"gold":"new_card","src":"train:4102","cands":[12,50]}
+{"id":"clinc150:train:6470","text":"remove the sync from my phone","kind":"in","y":27,"gold":"sync_device","src":"train:6470","cands":[27,50]}
+{"id":"clinc150:train:13131","text":"can you play everlong by foo fighters","kind":"in","y":17,"gold":"play_music","src":"train:13131","cands":[17,50]}
+{"id":"clinc150:train:3139","text":"how do you say my name","kind":"in","y":28,"gold":"user_name","src":"train:3139","cands":[28,50]}
+{"id":"clinc150:train:4095","text":"tell me my current credit rating","kind":"in","y":11,"gold":"credit_score","src":"train:4095","cands":[11,50]}
+{"id":"clinc150:train:3362","text":"go to next song, please","kind":"in","y":15,"gold":"next_song","src":"train:3362","cands":[15,50]}
+{"id":"clinc150:train:1333","text":"when can i expect my new card to get here","kind":"in","y":13,"gold":"replacement_card_duration","src":"train:1333","cands":[13,50]}
+{"id":"clinc150:train:6608","text":"i want to roll some dice","kind":"in","y":41,"gold":"roll_dice","src":"train:6608","cands":[41,50]}
+{"id":"clinc150:train:4799","text":"what's the funnest thing for a tourist to do in iceland","kind":"in","y":38,"gold":"travel_suggestion","src":"train:4799","cands":[38,50]}
+{"id":"clinc150:train:4086","text":"whats my credit rating","kind":"in","y":11,"gold":"credit_score","src":"train:4086","cands":[11,50]}
+{"id":"clinc150:train:10082","text":"when did i take my car to paul's auto last","kind":"in","y":3,"gold":"last_maintenance","src":"train:10082","cands":[3,50]}
+{"id":"clinc150:train:10810","text":"what is the weather going to be like today","kind":"in","y":44,"gold":"weather","src":"train:10810","cands":[44,50]}
+{"id":"clinc150:train:11546","text":"how many vacation days do i have to spend","kind":"in","y":46,"gold":"pto_balance","src":"train:11546","cands":[46,50]}
+{"id":"clinc150:train:13937","text":"may i start referring to you as jeff","kind":"in","y":25,"gold":"change_ai_name","src":"train:13937","cands":[25,50]}
+{"id":"clinc150:train:2787","text":"please ask the bank to freeze my account","kind":"in","y":7,"gold":"freeze_account","src":"train:2787","cands":[7,50]}
+{"id":"clinc150:train:5516","text":"can you read to me the nutritional info for macaroni and cheese","kind":"in","y":24,"gold":"nutrition_info","src":"train:5516","cands":[24,50]}
+{"id":"clinc150:train:4679","text":"that would be true","kind":"in","y":29,"gold":"yes","src":"train:4679","cands":[29,50]}
+{"id":"clinc150:train:3449","text":"pull up my recent transactions on my mastercard","kind":"in","y":9,"gold":"transactions","src":"train:3449","cands":[9,50]}
+{"id":"clinc150:train:14789","text":"at around noon what is the traffic typically like on the route to the hopsital","kind":"in","y":4,"gold":"traffic","src":"train:14789","cands":[4,50]}
+{"id":"clinc150:train:13743","text":"call off the dinner reservation","kind":"in","y":20,"gold":"cancel_reservation","src":"train:13743","cands":[20,50]}
+{"id":"clinc150:train:2646","text":"please confirm my reservation for 2/20 at 8 pm","kind":"in","y":21,"gold":"confirm_reservation","src":"train:2646","cands":[21,50]}
+{"id":"clinc150:train:9654","text":"peace","kind":"in","y":32,"gold":"goodbye","src":"train:9654","cands":[32,50]}
+{"id":"clinc150:train:10962","text":"what amount am i taxed on my income","kind":"in","y":49,"gold":"taxes","src":"train:10962","cands":[49,50]}
+{"id":"clinc150:train:3922","text":"has my vacation request been acknowledged","kind":"in","y":47,"gold":"pto_request_status","src":"train:3922","cands":[47,50]}
+{"id":"clinc150:train:10783","text":"let me know my current location","kind":"in","y":0,"gold":"current_location","src":"train:10783","cands":[0,50]}
+{"id":"clinc150:train:6822","text":"how long does it take to cook ham","kind":"in","y":22,"gold":"cook_time","src":"train:6822","cands":[22,50]}
+{"id":"clinc150:train:4132","text":"i gotta apply for a new credit card","kind":"in","y":12,"gold":"new_card","src":"train:4132","cands":[12,50]}
+{"id":"clinc150:train:13389","text":"are you an ai or can you prove you're human","kind":"in","y":30,"gold":"are_you_a_bot","src":"train:13389","cands":[30,50]}
+{"id":"clinc150:train:3045","text":"approximately how much time will it take to get to tod's in minutes","kind":"in","y":1,"gold":"distance","src":"train:3045","cands":[1,50]}
+{"id":"clinc150:train:1622","text":"is flight dl123 on time","kind":"in","y":36,"gold":"flight_status","src":"train:1622","cands":[36,50]}
+{"id":"clinc150:train:4219","text":"can you please help me find my lost luggage","kind":"in","y":37,"gold":"lost_luggage","src":"train:4219","cands":[37,50]}
+{"id":"clinc150:train:1471","text":"in tokyo, what's the time","kind":"in","y":42,"gold":"time","src":"train:1471","cands":[42,50]}
+{"id":"clinc150:train:6049","text":"how many carry ons can i take on a flight with delta to mexico city","kind":"in","y":35,"gold":"carry_on","src":"train:6049","cands":[35,50]}
+{"id":"clinc150:train:9487","text":"are you able to track my package","kind":"in","y":16,"gold":"order_status","src":"train:9487","cands":[16,50]}
+{"id":"clinc150:train:12208","text":"how can i find the interest rate for my red river account","kind":"in","y":8,"gold":"interest_rate","src":"train:12208","cands":[8,50]}
+{"id":"clinc150:train:9011","text":"your boss is","kind":"in","y":33,"gold":"who_do_you_work_for","src":"train:9011","cands":[33,50]}
+{"id":"clinc150:train:248","text":"can you set a timer","kind":"in","y":43,"gold":"timer","src":"train:248","cands":[43,50]}
+{"id":"clinc150:train:11459","text":"do i need some shots, if i am traveling to china","kind":"in","y":39,"gold":"vaccines","src":"train:11459","cands":[39,50]}
+{"id":"clinc150:train:6969","text":"make reminder to pay rent on the 30th of every month","kind":"in","y":18,"gold":"reminder_update","src":"train:6969","cands":[18,50]}
+{"id":"clinc150:train:13184","text":"i want to hear beatles music","kind":"in","y":17,"gold":"play_music","src":"train:13184","cands":[17,50]}
+{"id":"clinc150:train:3622","text":"do i have enough points on my starbucks card yet","kind":"in","y":14,"gold":"rewards_balance","src":"train:3622","cands":[14,50]}
+{"id":"clinc150:train:12843","text":"please find the current balance on my con edison bill","kind":"in","y":6,"gold":"bill_balance","src":"train:12843","cands":[6,50]}
+{"id":"clinc150:train:6420","text":"disconnect from my phone please","kind":"in","y":27,"gold":"sync_device","src":"train:6420","cands":[27,50]}
+{"id":"clinc150:train:13607","text":"include smooth operator by sade in my playlist","kind":"in","y":19,"gold":"update_playlist","src":"train:13607","cands":[19,50]}
+{"id":"clinc150:train:6700","text":"jello should stay in the fridge for how long","kind":"in","y":23,"gold":"food_last","src":"train:6700","cands":[23,50]}
+{"id":"clinc150:train:5484","text":"is my apr for my credit card available","kind":"in","y":10,"gold":"apr","src":"train:5484","cands":[10,50]}
+{"id":"clinc150:train:2540","text":"how much is left of mastercard","kind":"in","y":5,"gold":"balance","src":"train:2540","cands":[5,50]}
+{"id":"clinc150:train:6154","text":"please find out how many days off i have used by this point","kind":"in","y":48,"gold":"pto_used","src":"train:6154","cands":[48,50]}
+{"id":"clinc150:train:2995","text":"who made you up","kind":"in","y":34,"gold":"who_made_you","src":"train:2995","cands":[34,50]}
+{"id":"clinc150:train:3109","text":"what is my first name saved as","kind":"in","y":28,"gold":"user_name","src":"train:3109","cands":[28,50]}
+{"id":"clinc150:train:14254","text":"i need rules for jump starting","kind":"in","y":2,"gold":"jump_start","src":"train:14254","cands":[2,50]}
+{"id":"clinc150:train:11912","text":"go back to factory settings now","kind":"in","y":26,"gold":"reset_settings","src":"train:11912","cands":[26,50]}
+{"id":"clinc150:train:1072","text":"what's a fun fact relating to elephants","kind":"in","y":31,"gold":"fun_fact","src":"train:1072","cands":[31,50]}
+{"id":"clinc150:train:14536","text":"how much am i getting back from work","kind":"in","y":45,"gold":"income","src":"train:14536","cands":[45,50]}
+{"id":"clinc150:train:7204","text":"call 911","kind":"in","y":40,"gold":"make_call","src":"train:7204","cands":[40,50]}

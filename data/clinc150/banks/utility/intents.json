@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "alarm",
+  "label": "alarm",
+  "domain": "utility"
+ },
+ {
+  "id": 1,
+  "name": "calculator",
+  "label": "calculator",
+  "domain": "utility"
+ },
+ {
+  "id": 2,
+  "name": "date",
+  "label": "date",
+  "domain": "utility"
+ },
+ {
+  "id": 3,
+  "name": "definition",
+  "label": "definition",
+  "domain": "utility"
+ },
+ {
+  "id": 4,
+  "name": "find_phone",
+  "label": "find phone",
+  "domain": "utility"
+ },
+ {
+  "id": 5,
+  "name": "flip_coin",
+  "label": "flip coin",
+  "domain": "utility"
+ },
+ {
+  "id": 6,
+  "name": "make_call",
+  "label": "make call",
+  "domain": "utility"
+ },
+ {
+  "id": 7,
+  "name": "measurement_conversion",
+  "label": "measurement conversion",
+  "domain": "utility"
+ },
+ {
+  "id": 8,
+  "name": "roll_dice",
+  "label": "roll dice",
+  "domain": "utility"
+ },
+ {
+  "id": 9,
+  "name": "share_location",
+  "label": "share location",
+  "domain": "utility"
+ },
+ {
+  "id": 10,
+  "name": "spelling",
+  "label": "spelling",
+  "domain": "utility"
+ },
+ {
+  "id": 11,
+  "name": "text",
+  "label": "text",
+  "domain": "utility"
+ },
+ {
+  "id": 12,
+  "name": "time",
+  "label": "time",
+  "domain": "utility"
+ },
+ {
+  "id": 13,
+  "name": "timer",
+  "label": "timer",
+  "domain": "utility"
+ },
+ {
+  "id": 14,
+  "name": "weather",
+  "label": "weather",
+  "domain": "utility"
+ }
+]

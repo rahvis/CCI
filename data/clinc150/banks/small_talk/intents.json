@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "are_you_a_bot",
+  "label": "are you a bot",
+  "domain": "small_talk"
+ },
+ {
+  "id": 1,
+  "name": "do_you_have_pets",
+  "label": "do you have pets",
+  "domain": "small_talk"
+ },
+ {
+  "id": 2,
+  "name": "fun_fact",
+  "label": "fun fact",
+  "domain": "small_talk"
+ },
+ {
+  "id": 3,
+  "name": "goodbye",
+  "label": "goodbye",
+  "domain": "small_talk"
+ },
+ {
+  "id": 4,
+  "name": "greeting",
+  "label": "greeting",
+  "domain": "small_talk"
+ },
+ {
+  "id": 5,
+  "name": "how_old_are_you",
+  "label": "how old are you",
+  "domain": "small_talk"
+ },
+ {
+  "id": 6,
+  "name": "meaning_of_life",
+  "label": "meaning of life",
+  "domain": "small_talk"
+ },
+ {
+  "id": 7,
+  "name": "tell_joke",
+  "label": "tell joke",
+  "domain": "small_talk"
+ },
+ {
+  "id": 8,
+  "name": "thank_you",
+  "label": "thank you",
+  "domain": "small_talk"
+ },
+ {
+  "id": 9,
+  "name": "what_are_your_hobbies",
+  "label": "what are your hobbies",
+  "domain": "small_talk"
+ },
+ {
+  "id": 10,
+  "name": "what_can_i_ask_you",
+  "label": "what can i ask you",
+  "domain": "small_talk"
+ },
+ {
+  "id": 11,
+  "name": "what_is_your_name",
+  "label": "what is your name",
+  "domain": "small_talk"
+ },
+ {
+  "id": 12,
+  "name": "where_are_you_from",
+  "label": "where are you from",
+  "domain": "small_talk"
+ },
+ {
+  "id": 13,
+  "name": "who_do_you_work_for",
+  "label": "who do you work for",
+  "domain": "small_talk"
+ },
+ {
+  "id": 14,
+  "name": "who_made_you",
+  "label": "who made you",
+  "domain": "small_talk"
+ }
+]

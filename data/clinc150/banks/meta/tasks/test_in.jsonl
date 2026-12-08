@@ -1,0 +1,225 @@
+{"id":"clinc150:test:3356","text":"cancel whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3356"}
+{"id":"clinc150:test:1934","text":"connect to my device","kind":"in","y":11,"gold":"sync_device","src":"test:1934"}
+{"id":"clinc150:test:563","text":"change name for me","kind":"in","y":5,"gold":"change_user_name","src":"test:563"}
+{"id":"clinc150:test:3386","text":"you need to shut it","kind":"in","y":0,"gold":"cancel","src":"test:3386"}
+{"id":"clinc150:test:4189","text":"start responding to joe","kind":"in","y":2,"gold":"change_ai_name","src":"test:4189"}
+{"id":"clinc150:test:3585","text":"your factory settings need to be reset","kind":"in","y":10,"gold":"reset_settings","src":"test:3585"}
+{"id":"clinc150:test:357","text":"we have to speak in english","kind":"in","y":3,"gold":"change_language","src":"test:357"}
+{"id":"clinc150:test:1305","text":"i need you to repeat that please","kind":"in","y":9,"gold":"repeat","src":"test:1305"}
+{"id":"clinc150:test:2683","text":"quieter please","kind":"in","y":6,"gold":"change_volume","src":"test:2683"}
+{"id":"clinc150:test:2274","text":"change settings to sound like a female","kind":"in","y":1,"gold":"change_accent","src":"test:2274"}
+{"id":"clinc150:test:1408","text":"yup","kind":"in","y":14,"gold":"yes","src":"test:1408"}
+{"id":"clinc150:test:665","text":"either or","kind":"in","y":7,"gold":"maybe","src":"test:665"}
+{"id":"clinc150:test:1619","text":"not right now","kind":"in","y":8,"gold":"no","src":"test:1619"}
+{"id":"clinc150:test:1557","text":"change speaking speed to 50 percent faster","kind":"in","y":4,"gold":"change_speed","src":"test:1557"}
+{"id":"clinc150:test:948","text":"can you tell me what name you have for me","kind":"in","y":12,"gold":"user_name","src":"test:948"}
+{"id":"clinc150:test:3586","text":"go back to your manufacturers' settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3586"}
+{"id":"clinc150:test:1606","text":"it is false","kind":"in","y":8,"gold":"no","src":"test:1606"}
+{"id":"clinc150:test:952","text":"could you tell me my name","kind":"in","y":12,"gold":"user_name","src":"test:952"}
+{"id":"clinc150:test:3351","text":"change audio settings to the whisper option","kind":"in","y":13,"gold":"whisper_mode","src":"test:3351"}
+{"id":"clinc150:test:546","text":"don't call me anything besides bailey","kind":"in","y":5,"gold":"change_user_name","src":"test:546"}
+{"id":"clinc150:test:673","text":"i can't say","kind":"in","y":7,"gold":"maybe","src":"test:673"}
+{"id":"clinc150:test:3382","text":"hush","kind":"in","y":0,"gold":"cancel","src":"test:3382"}
+{"id":"clinc150:test:1400","text":"you're right","kind":"in","y":14,"gold":"yes","src":"test:1400"}
+{"id":"clinc150:test:1930","text":"remove the connection to my phone","kind":"in","y":11,"gold":"sync_device","src":"test:1930"}
+{"id":"clinc150:test:330","text":"please speak in tagalog","kind":"in","y":3,"gold":"change_language","src":"test:330"}
+{"id":"clinc150:test:2262","text":"i want the female voice","kind":"in","y":1,"gold":"change_accent","src":"test:2262"}
+{"id":"clinc150:test:2692","text":"set 4 as the volume","kind":"in","y":6,"gold":"change_volume","src":"test:2692"}
+{"id":"clinc150:test:1317","text":"what were you just saying","kind":"in","y":9,"gold":"repeat","src":"test:1317"}
+{"id":"clinc150:test:4184","text":"can i rename you bob","kind":"in","y":2,"gold":"change_ai_name","src":"test:4184"}
+{"id":"clinc150:test:1534","text":"change device talking speed","kind":"in","y":4,"gold":"change_speed","src":"test:1534"}
+{"id":"clinc150:test:1614","text":"that is most definitely false","kind":"in","y":8,"gold":"no","src":"test:1614"}
+{"id":"clinc150:test:4178","text":"can we change your name to clara","kind":"in","y":2,"gold":"change_ai_name","src":"test:4178"}
+{"id":"clinc150:test:2261","text":"could you use the male voice","kind":"in","y":1,"gold":"change_accent","src":"test:2261"}
+{"id":"clinc150:test:3385","text":"stop talking you are annoying","kind":"in","y":0,"gold":"cancel","src":"test:3385"}
+{"id":"clinc150:test:1923","text":"i would like for you to unsync my phone","kind":"in","y":11,"gold":"sync_device","src":"test:1923"}
+{"id":"clinc150:test:1388","text":"affirmative","kind":"in","y":14,"gold":"yes","src":"test:1388"}
+{"id":"clinc150:test:3589","text":"restart your actions with the original settings you came with","kind":"in","y":10,"gold":"reset_settings","src":"test:3589"}
+{"id":"clinc150:test:1295","text":"would you repeat what you said earlier","kind":"in","y":9,"gold":"repeat","src":"test:1295"}
+{"id":"clinc150:test:956","text":"you call me what","kind":"in","y":12,"gold":"user_name","src":"test:956"}
+{"id":"clinc150:test:335","text":"i am not understanding the language you are responding in; switch it for me","kind":"in","y":3,"gold":"change_language","src":"test:335"}
+{"id":"clinc150:test:554","text":"can you call me a different name, please","kind":"in","y":5,"gold":"change_user_name","src":"test:554"}
+{"id":"clinc150:test:664","text":"both could be","kind":"in","y":7,"gold":"maybe","src":"test:664"}
+{"id":"clinc150:test:1533","text":"change voice speed","kind":"in","y":4,"gold":"change_speed","src":"test:1533"}
+{"id":"clinc150:test:3349","text":"go to whisper mode until my morning alarm goes off","kind":"in","y":13,"gold":"whisper_mode","src":"test:3349"}
+{"id":"clinc150:test:2695","text":"volume set to 4","kind":"in","y":6,"gold":"change_volume","src":"test:2695"}
+{"id":"clinc150:test:355","text":"do you speak english","kind":"in","y":3,"gold":"change_language","src":"test:355"}
+{"id":"clinc150:test:3341","text":"help to turn on whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3341"}
+{"id":"clinc150:test:547","text":"refer to me as bailey","kind":"in","y":5,"gold":"change_user_name","src":"test:547"}
+{"id":"clinc150:test:938","text":"what's your designation","kind":"in","y":12,"gold":"user_name","src":"test:938"}
+{"id":"clinc150:test:684","text":"um, i'm not actually sure","kind":"in","y":7,"gold":"maybe","src":"test:684"}
+{"id":"clinc150:test:2271","text":"switch voice option to female","kind":"in","y":1,"gold":"change_accent","src":"test:2271"}
+{"id":"clinc150:test:3387","text":"stop processing","kind":"in","y":0,"gold":"cancel","src":"test:3387"}
+{"id":"clinc150:test:1596","text":"that is incorrect","kind":"in","y":8,"gold":"no","src":"test:1596"}
+{"id":"clinc150:test:3580","text":"please reset to factory settings at once","kind":"in","y":10,"gold":"reset_settings","src":"test:3580"}
+{"id":"clinc150:test:2693","text":"turn volume to 4","kind":"in","y":6,"gold":"change_volume","src":"test:2693"}
+{"id":"clinc150:test:1556","text":"speed up speech please","kind":"in","y":4,"gold":"change_speed","src":"test:1556"}
+{"id":"clinc150:test:1312","text":"can you phrase that question again","kind":"in","y":9,"gold":"repeat","src":"test:1312"}
+{"id":"clinc150:test:4182","text":"how about i call you sue","kind":"in","y":2,"gold":"change_ai_name","src":"test:4182"}
+{"id":"clinc150:test:1939","text":"i don't want you connected to my phone anymore","kind":"in","y":11,"gold":"sync_device","src":"test:1939"}
+{"id":"clinc150:test:1385","text":"that's correct","kind":"in","y":14,"gold":"yes","src":"test:1385"}
+{"id":"clinc150:test:2674","text":"please make sure the volume stays at 4","kind":"in","y":6,"gold":"change_volume","src":"test:2674"}
+{"id":"clinc150:test:3572","text":"now reset your factory settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3572"}
+{"id":"clinc150:test:939","text":"what do you call me","kind":"in","y":12,"gold":"user_name","src":"test:939"}
+{"id":"clinc150:test:3350","text":"make saound function operate in whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3350"}
+{"id":"clinc150:test:1616","text":"no, that is a falsehood","kind":"in","y":8,"gold":"no","src":"test:1616"}
+{"id":"clinc150:test:2263","text":"i want you to change your accent","kind":"in","y":1,"gold":"change_accent","src":"test:2263"}
+{"id":"clinc150:test:544","text":"don't call me bill anymore - call me bob","kind":"in","y":5,"gold":"change_user_name","src":"test:544"}
+{"id":"clinc150:test:4171","text":"would it be okay to change your name to daphne","kind":"in","y":2,"gold":"change_ai_name","src":"test:4171"}
+{"id":"clinc150:test:3388","text":"abort mission","kind":"in","y":0,"gold":"cancel","src":"test:3388"}
+{"id":"clinc150:test:1390","text":"yes, that happens to be correct","kind":"in","y":14,"gold":"yes","src":"test:1390"}
+{"id":"clinc150:test:1947","text":"don't be connected to my phone anymore","kind":"in","y":11,"gold":"sync_device","src":"test:1947"}
+{"id":"clinc150:test:1290","text":"may you say that again","kind":"in","y":9,"gold":"repeat","src":"test:1290"}
+{"id":"clinc150:test:685","text":"i'm not actually sure","kind":"in","y":7,"gold":"maybe","src":"test:685"}
+{"id":"clinc150:test:1541","text":"can you talk faster","kind":"in","y":4,"gold":"change_speed","src":"test:1541"}
+{"id":"clinc150:test:350","text":"can i speak spanish to you hombre","kind":"in","y":3,"gold":"change_language","src":"test:350"}
+{"id":"clinc150:test:349","text":"i'd like to use you using russian","kind":"in","y":3,"gold":"change_language","src":"test:349"}
+{"id":"clinc150:test:674","text":"could be","kind":"in","y":7,"gold":"maybe","src":"test:674"}
+{"id":"clinc150:test:1925","text":"i do not want my phone synced anymore","kind":"in","y":11,"gold":"sync_device","src":"test:1925"}
+{"id":"clinc150:test:2251","text":"start using a different accent","kind":"in","y":1,"gold":"change_accent","src":"test:2251"}
+{"id":"clinc150:test:2675","text":"put the volume to 4","kind":"in","y":6,"gold":"change_volume","src":"test:2675"}
+{"id":"clinc150:test:569","text":"call me mike from now on","kind":"in","y":5,"gold":"change_user_name","src":"test:569"}
+{"id":"clinc150:test:1383","text":"yes, ai, that is correct","kind":"in","y":14,"gold":"yes","src":"test:1383"}
+{"id":"clinc150:test:3353","text":"i want to only use the whisper sound","kind":"in","y":13,"gold":"whisper_mode","src":"test:3353"}
+{"id":"clinc150:test:1293","text":"may you please say that again","kind":"in","y":9,"gold":"repeat","src":"test:1293"}
+{"id":"clinc150:test:1538","text":"slow down your voice","kind":"in","y":4,"gold":"change_speed","src":"test:1538"}
+{"id":"clinc150:test:1609","text":"that is so false","kind":"in","y":8,"gold":"no","src":"test:1609"}
+{"id":"clinc150:test:3581","text":"i would like you to change the settings back to factory default now, please","kind":"in","y":10,"gold":"reset_settings","src":"test:3581"}
+{"id":"clinc150:test:4172","text":"id like to change your name to max","kind":"in","y":2,"gold":"change_ai_name","src":"test:4172"}
+{"id":"clinc150:test:942","text":"what's my name","kind":"in","y":12,"gold":"user_name","src":"test:942"}
+{"id":"clinc150:test:3369","text":"just stop talking","kind":"in","y":0,"gold":"cancel","src":"test:3369"}
+{"id":"clinc150:test:957","text":"what do you know me by","kind":"in","y":12,"gold":"user_name","src":"test:957"}
+{"id":"clinc150:test:2269","text":"please switch to the girl voice","kind":"in","y":1,"gold":"change_accent","src":"test:2269"}
+{"id":"clinc150:test:1299","text":"i didn't hear you can you say that again","kind":"in","y":9,"gold":"repeat","src":"test:1299"}
+{"id":"clinc150:test:1946","text":"unsync from my phone please","kind":"in","y":11,"gold":"sync_device","src":"test:1946"}
+{"id":"clinc150:test:1590","text":"that isn't right","kind":"in","y":8,"gold":"no","src":"test:1590"}
+{"id":"clinc150:test:679","text":"not sure","kind":"in","y":7,"gold":"maybe","src":"test:679"}
+{"id":"clinc150:test:345","text":"can you make the default language swedish","kind":"in","y":3,"gold":"change_language","src":"test:345"}
+{"id":"clinc150:test:2690","text":"can you speak quieter","kind":"in","y":6,"gold":"change_volume","src":"test:2690"}
+{"id":"clinc150:test:3574","text":"change back to the factory set up","kind":"in","y":10,"gold":"reset_settings","src":"test:3574"}
+{"id":"clinc150:test:1395","text":"okay","kind":"in","y":14,"gold":"yes","src":"test:1395"}
+{"id":"clinc150:test:1539","text":"can you speak faster","kind":"in","y":4,"gold":"change_speed","src":"test:1539"}
+{"id":"clinc150:test:3389","text":"stop speaking","kind":"in","y":0,"gold":"cancel","src":"test:3389"}
+{"id":"clinc150:test:4177","text":"im going to call you xander","kind":"in","y":2,"gold":"change_ai_name","src":"test:4177"}
+{"id":"clinc150:test:3338","text":"revert from whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3338"}
+{"id":"clinc150:test:566","text":"call me shane","kind":"in","y":5,"gold":"change_user_name","src":"test:566"}
+{"id":"clinc150:test:682","text":"um, i'm not quite sure","kind":"in","y":7,"gold":"maybe","src":"test:682"}
+{"id":"clinc150:test:1301","text":"could you repeat that","kind":"in","y":9,"gold":"repeat","src":"test:1301"}
+{"id":"clinc150:test:3372","text":"you can stop talking ai","kind":"in","y":0,"gold":"cancel","src":"test:3372"}
+{"id":"clinc150:test:3570","text":"so please reset your factory settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3570"}
+{"id":"clinc150:test:354","text":"i am going to speak english now","kind":"in","y":3,"gold":"change_language","src":"test:354"}
+{"id":"clinc150:test:4192","text":"i'd like to start calling you jake","kind":"in","y":2,"gold":"change_ai_name","src":"test:4192"}
+{"id":"clinc150:test:562","text":"please switch my name","kind":"in","y":5,"gold":"change_user_name","src":"test:562"}
+{"id":"clinc150:test:930","text":"how do you refer to me","kind":"in","y":12,"gold":"user_name","src":"test:930"}
+{"id":"clinc150:test:1593","text":"no that isn't right","kind":"in","y":8,"gold":"no","src":"test:1593"}
+{"id":"clinc150:test:3354","text":"change sound setting to whisper","kind":"in","y":13,"gold":"whisper_mode","src":"test:3354"}
+{"id":"clinc150:test:1551","text":"speak more quickly","kind":"in","y":4,"gold":"change_speed","src":"test:1551"}
+{"id":"clinc150:test:1941","text":"i don't want you synced to my phone anymore","kind":"in","y":11,"gold":"sync_device","src":"test:1941"}
+{"id":"clinc150:test:2253","text":"alter your accent","kind":"in","y":1,"gold":"change_accent","src":"test:2253"}
+{"id":"clinc150:test:2688","text":"louder please","kind":"in","y":6,"gold":"change_volume","src":"test:2688"}
+{"id":"clinc150:test:1381","text":"my answer to your question is yes","kind":"in","y":14,"gold":"yes","src":"test:1381"}
+{"id":"clinc150:test:1550","text":"can you not talk so fast","kind":"in","y":4,"gold":"change_speed","src":"test:1550"}
+{"id":"clinc150:test:2673","text":"put volume setting on number 4","kind":"in","y":6,"gold":"change_volume","src":"test:2673"}
+{"id":"clinc150:test:3374","text":"can you turn off the process","kind":"in","y":0,"gold":"cancel","src":"test:3374"}
+{"id":"clinc150:test:557","text":"ai, refer to me as deb when answering me","kind":"in","y":5,"gold":"change_user_name","src":"test:557"}
+{"id":"clinc150:test:2272","text":"change voice to female","kind":"in","y":1,"gold":"change_accent","src":"test:2272"}
+{"id":"clinc150:test:4185","text":"i want to rename you joe","kind":"in","y":2,"gold":"change_ai_name","src":"test:4185"}
+{"id":"clinc150:test:1921","text":"i would like for my phone to be synced with you","kind":"in","y":11,"gold":"sync_device","src":"test:1921"}
+{"id":"clinc150:test:3595","text":"go back to the default settings please","kind":"in","y":10,"gold":"reset_settings","src":"test:3595"}
+{"id":"clinc150:test:1404","text":"can we please","kind":"in","y":14,"gold":"yes","src":"test:1404"}
+{"id":"clinc150:test:1294","text":"would you say it again please","kind":"in","y":9,"gold":"repeat","src":"test:1294"}
+{"id":"clinc150:test:680","text":"not sure to be honest","kind":"in","y":7,"gold":"maybe","src":"test:680"}
+{"id":"clinc150:test:338","text":"i don't understand your language; switch the language","kind":"in","y":3,"gold":"change_language","src":"test:338"}
+{"id":"clinc150:test:1594","text":"that's not correct","kind":"in","y":8,"gold":"no","src":"test:1594"}
+{"id":"clinc150:test:947","text":"i need to know the name that you have for me","kind":"in","y":12,"gold":"user_name","src":"test:947"}
+{"id":"clinc150:test:3343","text":"whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3343"}
+{"id":"clinc150:test:2687","text":"please lower your volume","kind":"in","y":6,"gold":"change_volume","src":"test:2687"}
+{"id":"clinc150:test:666","text":"my answer would be maybe","kind":"in","y":7,"gold":"maybe","src":"test:666"}
+{"id":"clinc150:test:4198","text":"is it okay to change your name to samson","kind":"in","y":2,"gold":"change_ai_name","src":"test:4198"}
+{"id":"clinc150:test:3596","text":"revert to factory settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3596"}
+{"id":"clinc150:test:332","text":"speak to me in dutch","kind":"in","y":3,"gold":"change_language","src":"test:332"}
+{"id":"clinc150:test:1933","text":"pair yourself to my phone if you can","kind":"in","y":11,"gold":"sync_device","src":"test:1933"}
+{"id":"clinc150:test:2267","text":"can you change to the male voice","kind":"in","y":1,"gold":"change_accent","src":"test:2267"}
+{"id":"clinc150:test:1612","text":"there is no way in heck that is true","kind":"in","y":8,"gold":"no","src":"test:1612"}
+{"id":"clinc150:test:1543","text":"why are you talking so slowly","kind":"in","y":4,"gold":"change_speed","src":"test:1543"}
+{"id":"clinc150:test:3332","text":"switch whisper mode off","kind":"in","y":13,"gold":"whisper_mode","src":"test:3332"}
+{"id":"clinc150:test:1398","text":"i agree","kind":"in","y":14,"gold":"yes","src":"test:1398"}
+{"id":"clinc150:test:954","text":"can you tell me my name for me","kind":"in","y":12,"gold":"user_name","src":"test:954"}
+{"id":"clinc150:test:1311","text":"can you repeat the question again","kind":"in","y":9,"gold":"repeat","src":"test:1311"}
+{"id":"clinc150:test:540","text":"bob is my name now","kind":"in","y":5,"gold":"change_user_name","src":"test:540"}
+{"id":"clinc150:test:3378","text":"can you cancel that request","kind":"in","y":0,"gold":"cancel","src":"test:3378"}
+{"id":"clinc150:test:3384","text":"stop it now!","kind":"in","y":0,"gold":"cancel","src":"test:3384"}
+{"id":"clinc150:test:671","text":"i am not sure","kind":"in","y":7,"gold":"maybe","src":"test:671"}
+{"id":"clinc150:test:2691","text":"turn to volume 4","kind":"in","y":6,"gold":"change_volume","src":"test:2691"}
+{"id":"clinc150:test:1591","text":"that's incorrect","kind":"in","y":8,"gold":"no","src":"test:1591"}
+{"id":"clinc150:test:1397","text":"roger that","kind":"in","y":14,"gold":"yes","src":"test:1397"}
+{"id":"clinc150:test:4174","text":"lets start calling you allan","kind":"in","y":2,"gold":"change_ai_name","src":"test:4174"}
+{"id":"clinc150:test:1945","text":"please connect yourself to my main phone","kind":"in","y":11,"gold":"sync_device","src":"test:1945"}
+{"id":"clinc150:test:556","text":"ai answer my questions with my name first which is deb","kind":"in","y":5,"gold":"change_user_name","src":"test:556"}
+{"id":"clinc150:test:352","text":"can i get you to change your language setting to russian","kind":"in","y":3,"gold":"change_language","src":"test:352"}
+{"id":"clinc150:test:3576","text":"please reset to factory settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3576"}
+{"id":"clinc150:test:2273","text":"use the female voice","kind":"in","y":1,"gold":"change_accent","src":"test:2273"}
+{"id":"clinc150:test:3335","text":"please start whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3335"}
+{"id":"clinc150:test:955","text":"what's the name you use for me","kind":"in","y":12,"gold":"user_name","src":"test:955"}
+{"id":"clinc150:test:1540","text":"how do i change the speed of your voice","kind":"in","y":4,"gold":"change_speed","src":"test:1540"}
+{"id":"clinc150:test:1314","text":"please repeat the last thing","kind":"in","y":9,"gold":"repeat","src":"test:1314"}
+{"id":"clinc150:test:1602","text":"the statement is false","kind":"in","y":8,"gold":"no","src":"test:1602"}
+{"id":"clinc150:test:2685","text":"turn up the volume","kind":"in","y":6,"gold":"change_volume","src":"test:2685"}
+{"id":"clinc150:test:1537","text":"will you please slow down your voice","kind":"in","y":4,"gold":"change_speed","src":"test:1537"}
+{"id":"clinc150:test:945","text":"what did i tell you to call me","kind":"in","y":12,"gold":"user_name","src":"test:945"}
+{"id":"clinc150:test:669","text":"it could go either way","kind":"in","y":7,"gold":"maybe","src":"test:669"}
+{"id":"clinc150:test:551","text":"could you call me a different name","kind":"in","y":5,"gold":"change_user_name","src":"test:551"}
+{"id":"clinc150:test:4179","text":"how about lets start calling you juliette","kind":"in","y":2,"gold":"change_ai_name","src":"test:4179"}
+{"id":"clinc150:test:3333","text":"turn whisper mode off","kind":"in","y":13,"gold":"whisper_mode","src":"test:3333"}
+{"id":"clinc150:test:2270","text":"change to the females voice please","kind":"in","y":1,"gold":"change_accent","src":"test:2270"}
+{"id":"clinc150:test:3590","text":"please rely on your original settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3590"}
+{"id":"clinc150:test:1406","text":"10-4","kind":"in","y":14,"gold":"yes","src":"test:1406"}
+{"id":"clinc150:test:1926","text":"i want you paired to my phone","kind":"in","y":11,"gold":"sync_device","src":"test:1926"}
+{"id":"clinc150:test:3371","text":"stop, just stop","kind":"in","y":0,"gold":"cancel","src":"test:3371"}
+{"id":"clinc150:test:333","text":"speak in french please","kind":"in","y":3,"gold":"change_language","src":"test:333"}
+{"id":"clinc150:test:1302","text":"say again please","kind":"in","y":9,"gold":"repeat","src":"test:1302"}
+{"id":"clinc150:test:1598","text":"no, that is wrong","kind":"in","y":8,"gold":"no","src":"test:1598"}
+{"id":"clinc150:test:676","text":"i am not able to say","kind":"in","y":7,"gold":"maybe","src":"test:676"}
+{"id":"clinc150:test:3582","text":"adjust settings back to original factory settings immediately","kind":"in","y":10,"gold":"reset_settings","src":"test:3582"}
+{"id":"clinc150:test:346","text":"is it possible to talk to you in mandarin","kind":"in","y":3,"gold":"change_language","src":"test:346"}
+{"id":"clinc150:test:2254","text":"change to the female voice","kind":"in","y":1,"gold":"change_accent","src":"test:2254"}
+{"id":"clinc150:test:2679","text":"be more quiet","kind":"in","y":6,"gold":"change_volume","src":"test:2679"}
+{"id":"clinc150:test:1549","text":"go faster","kind":"in","y":4,"gold":"change_speed","src":"test:1549"}
+{"id":"clinc150:test:1402","text":"please let's do it","kind":"in","y":14,"gold":"yes","src":"test:1402"}
+{"id":"clinc150:test:3363","text":"that was a mistake, undo that","kind":"in","y":0,"gold":"cancel","src":"test:3363"}
+{"id":"clinc150:test:541","text":"please start calling me bob","kind":"in","y":5,"gold":"change_user_name","src":"test:541"}
+{"id":"clinc150:test:1922","text":"can you connect to my phone","kind":"in","y":11,"gold":"sync_device","src":"test:1922"}
+{"id":"clinc150:test:4188","text":"you are going to be called joe now","kind":"in","y":2,"gold":"change_ai_name","src":"test:4188"}
+{"id":"clinc150:test:3347","text":"go into whisper mode until the plane lands","kind":"in","y":13,"gold":"whisper_mode","src":"test:3347"}
+{"id":"clinc150:test:949","text":"tell me what name you have for me","kind":"in","y":12,"gold":"user_name","src":"test:949"}
+{"id":"clinc150:test:1304","text":"sorry, i didn't catch that could you say it again","kind":"in","y":9,"gold":"repeat","src":"test:1304"}
+{"id":"clinc150:test:3359","text":"stop whisper mode","kind":"in","y":13,"gold":"whisper_mode","src":"test:3359"}
+{"id":"clinc150:test:1558","text":"your speech slower it","kind":"in","y":4,"gold":"change_speed","src":"test:1558"}
+{"id":"clinc150:test:2671","text":"adjust volume setting to 4","kind":"in","y":6,"gold":"change_volume","src":"test:2671"}
+{"id":"clinc150:test:1387","text":"that's right","kind":"in","y":14,"gold":"yes","src":"test:1387"}
+{"id":"clinc150:test:681","text":"i think maybe","kind":"in","y":7,"gold":"maybe","src":"test:681"}
+{"id":"clinc150:test:933","text":"say my name","kind":"in","y":12,"gold":"user_name","src":"test:933"}
+{"id":"clinc150:test:331","text":"speak in german","kind":"in","y":3,"gold":"change_language","src":"test:331"}
+{"id":"clinc150:test:3367","text":"please stop the current process","kind":"in","y":0,"gold":"cancel","src":"test:3367"}
+{"id":"clinc150:test:1937","text":"don't be synced to my phone anymore","kind":"in","y":11,"gold":"sync_device","src":"test:1937"}
+{"id":"clinc150:test:3594","text":"start over using factory setting","kind":"in","y":10,"gold":"reset_settings","src":"test:3594"}
+{"id":"clinc150:test:543","text":"call me bob from now on","kind":"in","y":5,"gold":"change_user_name","src":"test:543"}
+{"id":"clinc150:test:1300","text":"i didn't catch that","kind":"in","y":9,"gold":"repeat","src":"test:1300"}
+{"id":"clinc150:test:1601","text":"i'd say no","kind":"in","y":8,"gold":"no","src":"test:1601"}
+{"id":"clinc150:test:2256","text":"i want the male voice","kind":"in","y":1,"gold":"change_accent","src":"test:2256"}
+{"id":"clinc150:test:4196","text":"i'd rather call you gloria","kind":"in","y":2,"gold":"change_ai_name","src":"test:4196"}
+{"id":"clinc150:test:1298","text":"pardon, i didn't hear you","kind":"in","y":9,"gold":"repeat","src":"test:1298"}
+{"id":"clinc150:test:2689","text":"turn down the volume","kind":"in","y":6,"gold":"change_volume","src":"test:2689"}
+{"id":"clinc150:test:542","text":"change my name to bob","kind":"in","y":5,"gold":"change_user_name","src":"test:542"}
+{"id":"clinc150:test:1942","text":"sync with my phone please","kind":"in","y":11,"gold":"sync_device","src":"test:1942"}
+{"id":"clinc150:test:1554","text":"please speak a bit faster","kind":"in","y":4,"gold":"change_speed","src":"test:1554"}
+{"id":"clinc150:test:1607","text":"it is very much false","kind":"in","y":8,"gold":"no","src":"test:1607"}
+{"id":"clinc150:test:1399","text":"absolutely","kind":"in","y":14,"gold":"yes","src":"test:1399"}
+{"id":"clinc150:test:2266","text":"i want you to change to the male voice","kind":"in","y":1,"gold":"change_accent","src":"test:2266"}
+{"id":"clinc150:test:959","text":"what's the way you refer to me","kind":"in","y":12,"gold":"user_name","src":"test:959"}
+{"id":"clinc150:test:4176","text":"what do you think about me calling you cora","kind":"in","y":2,"gold":"change_ai_name","src":"test:4176"}
+{"id":"clinc150:test:3591","text":"can you return to the factory fresh settings","kind":"in","y":10,"gold":"reset_settings","src":"test:3591"}
+{"id":"clinc150:test:3373","text":"stop the process","kind":"in","y":0,"gold":"cancel","src":"test:3373"}
+{"id":"clinc150:test:672","text":"maybe it is","kind":"in","y":7,"gold":"maybe","src":"test:672"}
+{"id":"clinc150:test:3345","text":"go to whisper mode until this movie is over","kind":"in","y":13,"gold":"whisper_mode","src":"test:3345"}
+{"id":"clinc150:test:348","text":"i'd like the language to be in spanish","kind":"in","y":3,"gold":"change_language","src":"test:348"}

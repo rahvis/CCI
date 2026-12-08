@@ -1,0 +1,60 @@
+{"id":"clinc150:test:1090","text":"i need to know my credit card's rewards balance","kind":"oos_unknown","y":-1,"gold":"rewards_balance","src":"test:1090"}
+{"id":"clinc150:test:4299","text":"i want a meal from vietnam to be suggested to me","kind":"oos_unknown","y":-1,"gold":"meal_suggestion","src":"test:4299"}
+{"id":"clinc150:test:956","text":"you call me what","kind":"oos_unknown","y":-1,"gold":"user_name","src":"test:956"}
+{"id":"clinc150:test:1775","text":"what day are we in","kind":"oos_unknown","y":-1,"gold":"date","src":"test:1775"}
+{"id":"clinc150:test:1707","text":"is bowling on my calendar","kind":"oos_unknown","y":-1,"gold":"calendar","src":"test:1707"}
+{"id":"clinc150:test:3375","text":"stop talking","kind":"oos_unknown","y":-1,"gold":"cancel","src":"test:3375"}
+{"id":"clinc150:test:4053","text":"does my card have an expiration date and if so, what is it","kind":"oos_unknown","y":-1,"gold":"expiration_date","src":"test:4053"}
+{"id":"clinc150:test:1988","text":"roll a 9 sided dice","kind":"oos_unknown","y":-1,"gold":"roll_dice","src":"test:1988"}
+{"id":"clinc150:test:3327","text":"what is the minimum payable amount for my rent bill this month","kind":"oos_unknown","y":-1,"gold":"min_payment","src":"test:3327"}
+{"id":"clinc150:test:4432","text":"is there traffic on my work route","kind":"oos_unknown","y":-1,"gold":"traffic","src":"test:4432"}
+{"id":"clinc150:test:2594","text":"i replaced tires last june when should i do it again","kind":"oos_unknown","y":-1,"gold":"tire_change","src":"test:2594"}
+{"id":"clinc150:test:62","text":"set a 3 minute timer","kind":"oos_unknown","y":-1,"gold":"timer","src":"test:62"}
+{"id":"clinc150:test:3433","text":"would you need more shots to go to mexico","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3433"}
+{"id":"clinc150:test:2152","text":"is it alright to switch applesauce for oil","kind":"oos_unknown","y":-1,"gold":"ingredient_substitution","src":"test:2152"}
+{"id":"clinc150:test:1846","text":"please let me know how many days i've taken off","kind":"oos_unknown","y":-1,"gold":"pto_used","src":"test:1846"}
+{"id":"clinc150:test:186","text":"i need help locating my phone","kind":"oos_unknown","y":-1,"gold":"find_phone","src":"test:186"}
+{"id":"clinc150:test:1319","text":"can you say that again, please","kind":"oos_unknown","y":-1,"gold":"repeat","src":"test:1319"}
+{"id":"clinc150:test:1210","text":"i'm trying to raise my credit score can you tell me what it is now","kind":"oos_unknown","y":-1,"gold":"credit_score","src":"test:1210"}
+{"id":"clinc150:test:1521","text":"what are all the things on my reminder list","kind":"oos_unknown","y":-1,"gold":"reminder","src":"test:1521"}
+{"id":"clinc150:test:4485","text":"my card declined","kind":"oos_unknown","y":-1,"gold":"card_declined","src":"test:4485"}
+{"id":"clinc150:test:927","text":"do i have a ways to go or am i close to getting to penn station","kind":"oos_unknown","y":-1,"gold":"distance","src":"test:927"}
+{"id":"clinc150:test:1531","text":"can i change your talking voice","kind":"oos_unknown","y":-1,"gold":"change_speed","src":"test:1531"}
+{"id":"clinc150:test:2218","text":"can you set an alarm","kind":"oos_unknown","y":-1,"gold":"alarm","src":"test:2218"}
+{"id":"clinc150:test:3913","text":"can i use my points to pay my credit card","kind":"oos_unknown","y":-1,"gold":"redeem_rewards","src":"test:3913"}
+{"id":"clinc150:test:2816","text":"will we have to make reservations for roca","kind":"oos_unknown","y":-1,"gold":"accept_reservations","src":"test:2816"}
+{"id":"clinc150:test:2578","text":"what plug type is used internationally","kind":"oos_unknown","y":-1,"gold":"plug_type","src":"test:2578"}
+{"id":"clinc150:test:1468","text":"google find out what health plan i am under","kind":"oos_unknown","y":-1,"gold":"insurance","src":"test:1468"}
+{"id":"clinc150:test:410","text":"when will i received a replacement card","kind":"oos_unknown","y":-1,"gold":"replacement_card_duration","src":"test:410"}
+{"id":"clinc150:test:1018","text":"play the next song please if you would","kind":"oos_unknown","y":-1,"gold":"next_song","src":"test:1018"}
+{"id":"clinc150:test:3404","text":"what are the visa requirements for brazil","kind":"oos_unknown","y":-1,"gold":"international_visa","src":"test:3404"}
+{"id":"clinc150:test:1751","text":"i need to know the answer to 10000 multiplied by 44","kind":"oos_unknown","y":-1,"gold":"calculator","src":"test:1751"}
+{"id":"clinc150:test:1120","text":"i am going to need help paying my rent bill","kind":"oos_unknown","y":-1,"gold":"pay_bill","src":"test:1120"}
+{"id":"clinc150:test:3702","text":"may i increase my credit limit by 500 dollars","kind":"oos_unknown","y":-1,"gold":"credit_limit_change","src":"test:3702"}
+{"id":"clinc150:test:3634","text":"activate direct deposit to chase account","kind":"oos_unknown","y":-1,"gold":"direct_deposit","src":"test:3634"}
+{"id":"clinc150:test:910","text":"is it going to be much longer until i reach the bank","kind":"oos_unknown","y":-1,"gold":"distance","src":"test:910"}
+{"id":"clinc150:test:1491","text":"please put dusting on my list of things to do","kind":"oos_unknown","y":-1,"gold":"todo_list_update","src":"test:1491"}
+{"id":"clinc150:test:4070","text":"what month is my card expired in","kind":"oos_unknown","y":-1,"gold":"expiration_date","src":"test:4070"}
+{"id":"clinc150:test:3755","text":"i need a flight on delta from los angeles to seattle","kind":"oos_unknown","y":-1,"gold":"book_flight","src":"test:3755"}
+{"id":"clinc150:test:3892","text":"share location with david","kind":"oos_unknown","y":-1,"gold":"share_location","src":"test:3892"}
+{"id":"clinc150:test:2508","text":"reserve a meeting room for friday, 5pm","kind":"oos_unknown","y":-1,"gold":"schedule_meeting","src":"test:2508"}
+{"id":"clinc150:test:1894","text":"i'm going to be in mexico from thursday to friday, so can you let my bank know","kind":"oos_unknown","y":-1,"gold":"travel_notification","src":"test:1894"}
+{"id":"clinc150:test:3422","text":"do i need to get any shots before i travel to zimbabwe","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3422"}
+{"id":"clinc150:test:1776","text":"tell me what tomorrow's date is","kind":"oos_unknown","y":-1,"gold":"date","src":"test:1776"}
+{"id":"clinc150:test:2581","text":"when is the next time i should get my tires changed","kind":"oos_unknown","y":-1,"gold":"tire_change","src":"test:2581"}
+{"id":"clinc150:test:3867","text":"whens my insurance due and how much does it cost","kind":"oos_unknown","y":-1,"gold":"bill_balance","src":"test:3867"}
+{"id":"clinc150:test:617","text":"add eggs to my shopping list if it's not already there","kind":"oos_unknown","y":-1,"gold":"shopping_list_update","src":"test:617"}
+{"id":"clinc150:test:2027","text":"what is the most amount of time that is considered safe to store uncooked chicken in the fridge","kind":"oos_unknown","y":-1,"gold":"food_last","src":"test:2027"}
+{"id":"clinc150:test:3434","text":"is vaccination necessary for travel to asia","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3434"}
+{"id":"clinc150:test:2375","text":"my card has become too frayed and torn to use","kind":"oos_unknown","y":-1,"gold":"damaged_card","src":"test:2375"}
+{"id":"clinc150:test:1302","text":"say again please","kind":"oos_unknown","y":-1,"gold":"repeat","src":"test:1302"}
+{"id":"clinc150:test:2925","text":"why is my checking account not working","kind":"oos_unknown","y":-1,"gold":"account_blocked","src":"test:2925"}
+{"id":"clinc150:test:1092","text":"i really need to check my rewards for my credit card","kind":"oos_unknown","y":-1,"gold":"rewards_balance","src":"test:1092"}
+{"id":"clinc150:test:1922","text":"can you connect to my phone","kind":"oos_unknown","y":-1,"gold":"sync_device","src":"test:1922"}
+{"id":"clinc150:test:1205","text":"what is my credit score number","kind":"oos_unknown","y":-1,"gold":"credit_score","src":"test:1205"}
+{"id":"clinc150:test:484","text":"what's the status of my american airlines flight","kind":"oos_unknown","y":-1,"gold":"flight_status","src":"test:484"}
+{"id":"clinc150:test:1457","text":"tell me the full name of my health plan","kind":"oos_unknown","y":-1,"gold":"insurance","src":"test:1457"}
+{"id":"clinc150:test:191","text":"help, i've lost my cellphone!","kind":"oos_unknown","y":-1,"gold":"find_phone","src":"test:191"}
+{"id":"clinc150:test:2569","text":"are the electric plugs the same over in that country","kind":"oos_unknown","y":-1,"gold":"plug_type","src":"test:2569"}
+{"id":"clinc150:test:1149","text":"how much money have i spent on fast food lately","kind":"oos_unknown","y":-1,"gold":"spending_history","src":"test:1149"}
+{"id":"clinc150:test:242","text":"how do i put in a vacation request","kind":"oos_unknown","y":-1,"gold":"pto_request","src":"test:242"}

@@ -17,7 +17,7 @@ export function SidebarBody({ collapsed, sessions, activeId, onSelect, onDelete,
     <div className="flex h-full flex-col gap-3 p-3">
       <div className="flex items-center gap-2 px-1 py-1">
         {!collapsed && (
-          <span className="truncate text-sm font-semibold tracking-tight text-ink">Conformal Confidential Inference</span>
+          <span className="truncate text-sm font-semibold tracking-tight text-ink">Certified Conformal Routing</span>
         )}
       </div>
       <NewChatButton onClick={onNewChat} collapsed={collapsed} />

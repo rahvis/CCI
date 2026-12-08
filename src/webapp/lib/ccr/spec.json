@@ -1,0 +1,17 @@
+{
+  "version": "ccr/1",
+  "alpha": 0.1,
+  "alpha_num": 1,
+  "alpha_den": 10,
+  "score": "llr_mean",
+  "prompt": {
+    "head": "Intent: {label}\nQuery:",
+    "joiner": " "
+  },
+  "generic_label": "general request",
+  "fixed_point_scale": 1000000,
+  "menu_max": 5,
+  "k_known": 15,
+  "text_norm": "ccr-text/1",
+  "bank": "travel"
+}

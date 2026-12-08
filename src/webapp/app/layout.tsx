@@ -3,8 +3,8 @@ import { cookies } from "next/headers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Gemma-1B — Confidential Inference",
-  description: "Conformal Confidential Inference demo: Gemma-1B on vLLM inside an Azure Confidential VM (AMD SEV-SNP).",
+  title: "Gemma-1B — Certified Conformal Routing",
+  description: "Certified conformal intent routing: Gemma-1B on vLLM inside an Azure Confidential VM (AMD SEV-SNP).",
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

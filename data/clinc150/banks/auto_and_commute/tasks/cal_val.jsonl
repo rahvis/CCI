@@ -1,0 +1,300 @@
+{"id":"clinc150:val:1254","text":"my car's tires are due to be looked at, can you help me get an appointment for that","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1254","norm":true}
+{"id":"clinc150:val:906","text":"what is the schedule for my next oil change","kind":"in","y":9,"gold":"oil_change_when","src":"val:906","norm":true}
+{"id":"clinc150:val:2339","text":"where is the closest park","kind":"in","y":1,"gold":"directions","src":"val:2339","norm":true}
+{"id":"clinc150:val:1049","text":"is my tire pressure good","kind":"in","y":12,"gold":"tire_pressure","src":"val:1049","norm":true}
+{"id":"clinc150:val:882","text":"what kind of miles per gallon do i get while driving through a city","kind":"in","y":7,"gold":"mpg","src":"val:882","norm":true}
+{"id":"clinc150:val:1692","text":"what is the proper fuel type for my car","kind":"in","y":4,"gold":"gas_type","src":"val:1692","norm":true}
+{"id":"clinc150:val:2847","text":"how do i do a jump start on my car","kind":"in","y":5,"gold":"jump_start","src":"val:2847","norm":true}
+{"id":"clinc150:val:918","text":"when will my car need new oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:918","norm":true}
+{"id":"clinc150:val:1738","text":"when should my car's tires be changed","kind":"in","y":11,"gold":"tire_change","src":"val:1738","norm":true}
+{"id":"clinc150:val:1152","text":"i need to obtain and uber","kind":"in","y":14,"gold":"uber","src":"val:1152","norm":true}
+{"id":"clinc150:val:2683","text":"should i a gas refill for my car at the next gas station","kind":"in","y":3,"gold":"gas","src":"val:2683","norm":true}
+{"id":"clinc150:val:614","text":"how long is it to ann arbor by bus","kind":"in","y":2,"gold":"distance","src":"val:614","norm":true}
+{"id":"clinc150:val:1040","text":"i need you to check the air levels in my tires and let me know if i have enough in them","kind":"in","y":12,"gold":"tire_pressure","src":"val:1040","norm":true}
+{"id":"clinc150:val:2951","text":"what kind of traffic is on hwy 1 going to the downtown area right now","kind":"in","y":13,"gold":"traffic","src":"val:2951","norm":true}
+{"id":"clinc150:val:2324","text":"where is the closet bus stop to go to downtown dallas","kind":"in","y":1,"gold":"directions","src":"val:2324","norm":true}
+{"id":"clinc150:val:1142","text":"send me an uber now for four people and we are going to appleby's downtown","kind":"in","y":14,"gold":"uber","src":"val:1142","norm":true}
+{"id":"clinc150:val:475","text":"can you get me simple instructions on how to do an oil change","kind":"in","y":8,"gold":"oil_change_how","src":"val:475","norm":true}
+{"id":"clinc150:val:893","text":"how many miles will i get for one gallon on this car","kind":"in","y":7,"gold":"mpg","src":"val:893","norm":true}
+{"id":"clinc150:val:1694","text":"could you tell me the fuel type for my car","kind":"in","y":4,"gold":"gas_type","src":"val:1694","norm":true}
+{"id":"clinc150:val:2694","text":"do i have enough fuel to get to buffalo","kind":"in","y":3,"gold":"gas","src":"val:2694","norm":true}
+{"id":"clinc150:val:2153","text":"where exactly am i at the moment","kind":"in","y":0,"gold":"current_location","src":"val:2153","norm":true}
+{"id":"clinc150:val:1048","text":"how is the car's tire pressure","kind":"in","y":12,"gold":"tire_pressure","src":"val:1048","norm":true}
+{"id":"clinc150:val:2145","text":"i need to know what my gps coordinates are","kind":"in","y":0,"gold":"current_location","src":"val:2145","norm":true}
+{"id":"clinc150:val:1245","text":"schedule an appointment for a tire check for me","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1245","norm":true}
+{"id":"clinc150:val:881","text":"how's my gas mileage in citys","kind":"in","y":7,"gold":"mpg","src":"val:881","norm":true}
+{"id":"clinc150:val:1730","text":"tires should be changed when","kind":"in","y":11,"gold":"tire_change","src":"val:1730","norm":true}
+{"id":"clinc150:val:2143","text":"give me my gps coordinates","kind":"in","y":0,"gold":"current_location","src":"val:2143","norm":true}
+{"id":"clinc150:val:1154","text":"book uber from here to downtown","kind":"in","y":14,"gold":"uber","src":"val:1154","norm":true}
+{"id":"clinc150:val:2853","text":"teach me how to jump start my car","kind":"in","y":5,"gold":"jump_start","src":"val:2853","norm":true}
+{"id":"clinc150:val:1240","text":"i'd like an appointment at your earliest availability for an oil change","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1240","norm":true}
+{"id":"clinc150:val:2144","text":"pass me my gps coordinates","kind":"in","y":0,"gold":"current_location","src":"val:2144","norm":true}
+{"id":"clinc150:val:2006","text":"what was the date of my last car service","kind":"in","y":6,"gold":"last_maintenance","src":"val:2006","norm":true}
+{"id":"clinc150:val:1736","text":"is it time for a tire change","kind":"in","y":11,"gold":"tire_change","src":"val:1736","norm":true}
+{"id":"clinc150:val:602","text":"how long will the trip to portland be","kind":"in","y":2,"gold":"distance","src":"val:602","norm":true}
+{"id":"clinc150:val:2859","text":"there is no juice in my battery please help","kind":"in","y":5,"gold":"jump_start","src":"val:2859","norm":true}
+{"id":"clinc150:val:905","text":"when does my oil need to be changed","kind":"in","y":9,"gold":"oil_change_when","src":"val:905","norm":true}
+{"id":"clinc150:val:468","text":"what weight oil do i need and how do i change the oil for my chevy truck","kind":"in","y":8,"gold":"oil_change_how","src":"val:468","norm":true}
+{"id":"clinc150:val:1680","text":"what is the best type of gas for this car","kind":"in","y":4,"gold":"gas_type","src":"val:1680","norm":true}
+{"id":"clinc150:val:2015","text":"how long since i swapped oil","kind":"in","y":6,"gold":"last_maintenance","src":"val:2015","norm":true}
+{"id":"clinc150:val:1052","text":"how much air pressure is in my tires","kind":"in","y":12,"gold":"tire_pressure","src":"val:1052","norm":true}
+{"id":"clinc150:val:2009","text":"do you remember when i last got my car looked at","kind":"in","y":6,"gold":"last_maintenance","src":"val:2009","norm":true}
+{"id":"clinc150:val:2337","text":"how do i get to the court house on foot","kind":"in","y":1,"gold":"directions","src":"val:2337","norm":true}
+{"id":"clinc150:val:2947","text":"how bad is traffic on the way into oakville right now","kind":"in","y":13,"gold":"traffic","src":"val:2947","norm":true}
+{"id":"clinc150:val:1256","text":"i need to get an appointment for car maintenance","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1256","norm":true}
+{"id":"clinc150:val:1687","text":"what kind of fuel should i put in my car","kind":"in","y":4,"gold":"gas_type","src":"val:1687","norm":true}
+{"id":"clinc150:val:612","text":"how long would it take to get to chicago by bus","kind":"in","y":2,"gold":"distance","src":"val:612","norm":true}
+{"id":"clinc150:val:462","text":"how to change oil of a car","kind":"in","y":8,"gold":"oil_change_how","src":"val:462","norm":true}
+{"id":"clinc150:val:2850","text":"can you tell me how to jump start a car","kind":"in","y":5,"gold":"jump_start","src":"val:2850","norm":true}
+{"id":"clinc150:val:2950","text":"what is the traffic like on the road to downtown dallas","kind":"in","y":13,"gold":"traffic","src":"val:2950","norm":true}
+{"id":"clinc150:val:1728","text":"how soon until my tires will need to be changed","kind":"in","y":11,"gold":"tire_change","src":"val:1728","norm":true}
+{"id":"clinc150:val:2140","text":"talk to me about where im at right now","kind":"in","y":0,"gold":"current_location","src":"val:2140","norm":true}
+{"id":"clinc150:val:1143","text":"i need an uber ride to come and pick me up now at work","kind":"in","y":14,"gold":"uber","src":"val:1143","norm":true}
+{"id":"clinc150:val:2685","text":"calculate the amount of gas i currently have","kind":"in","y":3,"gold":"gas","src":"val:2685","norm":true}
+{"id":"clinc150:val:607","text":"can you tell me the drive time to the nearest gas station","kind":"in","y":2,"gold":"distance","src":"val:607","norm":true}
+{"id":"clinc150:val:2688","text":"how much gas does my car currently have","kind":"in","y":3,"gold":"gas","src":"val:2688","norm":true}
+{"id":"clinc150:val:912","text":"so when should i change the oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:912","norm":true}
+{"id":"clinc150:val:2682","text":"do i have enough gas to take me home","kind":"in","y":3,"gold":"gas","src":"val:2682","norm":true}
+{"id":"clinc150:val:2011","text":"do you have a record of when i last got my car checked","kind":"in","y":6,"gold":"last_maintenance","src":"val:2011","norm":true}
+{"id":"clinc150:val:1050","text":"how is my tire pressure","kind":"in","y":12,"gold":"tire_pressure","src":"val:1050","norm":true}
+{"id":"clinc150:val:1250","text":"can you help me find someone to look at my car's engine because the light is on","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1250","norm":true}
+{"id":"clinc150:val:605","text":"how long is the drive to the closest gas station","kind":"in","y":2,"gold":"distance","src":"val:605","norm":true}
+{"id":"clinc150:val:2944","text":"how bad is the traffic on the way to downtown","kind":"in","y":13,"gold":"traffic","src":"val:2944","norm":true}
+{"id":"clinc150:val:889","text":"what is the gas mileage on a ford falcon","kind":"in","y":7,"gold":"mpg","src":"val:889","norm":true}
+{"id":"clinc150:val:2016","text":"when did the oil get changed","kind":"in","y":6,"gold":"last_maintenance","src":"val:2016","norm":true}
+{"id":"clinc150:val:2849","text":"how can i jump start a car","kind":"in","y":5,"gold":"jump_start","src":"val:2849","norm":true}
+{"id":"clinc150:val:1727","text":"how long before i need to replace my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1727","norm":true}
+{"id":"clinc150:val:1689","text":"my car takes what kind of fuel","kind":"in","y":4,"gold":"gas_type","src":"val:1689","norm":true}
+{"id":"clinc150:val:2954","text":"tell me how the traffic is on rt 7 to the airport today","kind":"in","y":13,"gold":"traffic","src":"val:2954","norm":true}
+{"id":"clinc150:val:2017","text":"how long has it been since the oil got changed out","kind":"in","y":6,"gold":"last_maintenance","src":"val:2017","norm":true}
+{"id":"clinc150:val:610","text":"what is the remaining time until we are at our destination","kind":"in","y":2,"gold":"distance","src":"val:610","norm":true}
+{"id":"clinc150:val:1144","text":"can you find me an uber and have it here at 7pm","kind":"in","y":14,"gold":"uber","src":"val:1144","norm":true}
+{"id":"clinc150:val:888","text":"how many mpg does an equinox get","kind":"in","y":7,"gold":"mpg","src":"val:888","norm":true}
+{"id":"clinc150:val:469","text":"what kind of oil do i need for my ford truck and how can i change it","kind":"in","y":8,"gold":"oil_change_how","src":"val:469","norm":true}
+{"id":"clinc150:val:2846","text":"i'm not sure how to jump start a car; can you help me","kind":"in","y":5,"gold":"jump_start","src":"val:2846","norm":true}
+{"id":"clinc150:val:2335","text":"how do i get to san fransisco by bus","kind":"in","y":1,"gold":"directions","src":"val:2335","norm":true}
+{"id":"clinc150:val:1251","text":"i need to arrange an appointment to have my car's tires examined","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1251","norm":true}
+{"id":"clinc150:val:2329","text":"how do i get to the train station by bus","kind":"in","y":1,"gold":"directions","src":"val:2329","norm":true}
+{"id":"clinc150:val:464","text":"i want to know how to change oil, tell me the steps one at a time while i work through it","kind":"in","y":8,"gold":"oil_change_how","src":"val:464","norm":true}
+{"id":"clinc150:val:1731","text":"when should i change the tires","kind":"in","y":11,"gold":"tire_change","src":"val:1731","norm":true}
+{"id":"clinc150:val:913","text":"when i should change oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:913","norm":true}
+{"id":"clinc150:val:472","text":"what oil do i need for my honda crv and how do i change it","kind":"in","y":8,"gold":"oil_change_how","src":"val:472","norm":true}
+{"id":"clinc150:val:1698","text":"what type of fuel should i get for mainly city driving","kind":"in","y":4,"gold":"gas_type","src":"val:1698","norm":true}
+{"id":"clinc150:val:885","text":"how many miles per gallon does my amc rambler get","kind":"in","y":7,"gold":"mpg","src":"val:885","norm":true}
+{"id":"clinc150:val:2148","text":"can you find the exact address for where i am currently","kind":"in","y":0,"gold":"current_location","src":"val:2148","norm":true}
+{"id":"clinc150:val:2692","text":"how much gas do i have left","kind":"in","y":3,"gold":"gas","src":"val:2692","norm":true}
+{"id":"clinc150:val:1053","text":"what is my tire pressure","kind":"in","y":12,"gold":"tire_pressure","src":"val:1053","norm":true}
+{"id":"clinc150:val:2327","text":"how do i get to the bus stop on foot","kind":"in","y":1,"gold":"directions","src":"val:2327","norm":true}
+{"id":"clinc150:val:900","text":"when is it time to change your oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:900","norm":true}
+{"id":"clinc150:val:1156","text":"look up uber to downtown","kind":"in","y":14,"gold":"uber","src":"val:1156","norm":true}
+{"id":"clinc150:val:2959","text":"how's the traffic looking if i headed to fred meyer","kind":"in","y":13,"gold":"traffic","src":"val:2959","norm":true}
+{"id":"clinc150:val:2948","text":"how does the traffic look on my way to work right now","kind":"in","y":13,"gold":"traffic","src":"val:2948","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1724","text":"at what point will i need to change my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1724","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1682","text":"what kind of gas is required for this car","kind":"in","y":4,"gold":"gas_type","src":"val:1682","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2697","text":"how much fuel do i need to get to buffalo","kind":"in","y":3,"gold":"gas","src":"val:2697","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2851","text":"how can i jump start my car","kind":"in","y":5,"gold":"jump_start","src":"val:2851","cands":[5,15],"norm":false}
+{"id":"clinc150:val:473","text":"i need a tutorial to learn how to change my oil, please","kind":"in","y":8,"gold":"oil_change_how","src":"val:473","cands":[8,15],"norm":false}
+{"id":"clinc150:val:898","text":"how many mpg does my car get","kind":"in","y":7,"gold":"mpg","src":"val:898","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2151","text":"i need to know the name of my current location for the tow truck","kind":"in","y":0,"gold":"current_location","src":"val:2151","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2013","text":"when did i last get my car checked","kind":"in","y":6,"gold":"last_maintenance","src":"val:2013","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1158","text":"are there any ubers available for two people i need it to go to the stadium on grand","kind":"in","y":14,"gold":"uber","src":"val:1158","cands":[14,15],"norm":false}
+{"id":"clinc150:val:616","text":"if going to lake placid, ny, how long would it be by bus","kind":"in","y":2,"gold":"distance","src":"val:616","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2942","text":"is the traffic bad going downtown right now","kind":"in","y":13,"gold":"traffic","src":"val:2942","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2003","text":"what was the date when my car was in the shop","kind":"in","y":6,"gold":"last_maintenance","src":"val:2003","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2150","text":"please tell me the address of my current location","kind":"in","y":0,"gold":"current_location","src":"val:2150","cands":[0,15],"norm":false}
+{"id":"clinc150:val:619","text":"how long would it take to get to mcdonald's in houston","kind":"in","y":2,"gold":"distance","src":"val:619","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1041","text":"check my tires' air levels please","kind":"in","y":12,"gold":"tire_pressure","src":"val:1041","cands":[12,15],"norm":false}
+{"id":"clinc150:val:476","text":"i want to figure out how to do an oil change on my car","kind":"in","y":8,"gold":"oil_change_how","src":"val:476","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1255","text":"find out where i can schedule to get my car's tires checked","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1255","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1155","text":"uber ride available from here to downtown","kind":"in","y":14,"gold":"uber","src":"val:1155","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2693","text":"how long before i'm on e","kind":"in","y":3,"gold":"gas","src":"val:2693","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2323","text":"i am in downtown austin where is the nearest airport","kind":"in","y":1,"gold":"directions","src":"val:2323","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2941","text":"what's the traffic like right now for my route to work","kind":"in","y":13,"gold":"traffic","src":"val:2941","cands":[13,15],"norm":false}
+{"id":"clinc150:val:899","text":"what's the mpg rating on my car","kind":"in","y":7,"gold":"mpg","src":"val:899","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2857","text":"my car battery died and i need help","kind":"in","y":5,"gold":"jump_start","src":"val:2857","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1681","text":"for this car, what kind of gas should i use","kind":"in","y":4,"gold":"gas_type","src":"val:1681","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1734","text":"when can i commute my tires next","kind":"in","y":11,"gold":"tire_change","src":"val:1734","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1259","text":"find me someone who can deal with my car's illuminated check engine light","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1259","cands":[10,15],"norm":false}
+{"id":"clinc150:val:465","text":"find step by step instructions on how to change my oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:465","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2338","text":"where is the nearest gas station","kind":"in","y":1,"gold":"directions","src":"val:2338","cands":[1,15],"norm":false}
+{"id":"clinc150:val:908","text":"when do i need to change my oil next","kind":"in","y":9,"gold":"oil_change_when","src":"val:908","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2005","text":"when was my last oil change","kind":"in","y":6,"gold":"last_maintenance","src":"val:2005","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2142","text":"you need all five answers","kind":"in","y":0,"gold":"current_location","src":"val:2142","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2008","text":"when was the last time my car was serviced","kind":"in","y":6,"gold":"last_maintenance","src":"val:2008","cands":[6,15],"norm":false}
+{"id":"clinc150:val:907","text":"am i ready for an oil change soon","kind":"in","y":9,"gold":"oil_change_when","src":"val:907","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1242","text":"i'd like to make an appointment to get my oil changed","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1242","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2687","text":"what amount of gas do i have left","kind":"in","y":3,"gold":"gas","src":"val:2687","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2854","text":"what do i need in order to jump start my car","kind":"in","y":5,"gold":"jump_start","src":"val:2854","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1057","text":"how much psi is in my car tires","kind":"in","y":12,"gold":"tire_pressure","src":"val:1057","cands":[12,15],"norm":false}
+{"id":"clinc150:val:891","text":"what is the mpg for this car","kind":"in","y":7,"gold":"mpg","src":"val:891","cands":[7,15],"norm":false}
+{"id":"clinc150:val:604","text":"how long will it take to get to tacoma","kind":"in","y":2,"gold":"distance","src":"val:604","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2159","text":"location currently, where","kind":"in","y":0,"gold":"current_location","src":"val:2159","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1696","text":"what octaine is recommended for this car","kind":"in","y":4,"gold":"gas_type","src":"val:1696","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1720","text":"tell me when to next change my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1720","cands":[11,15],"norm":false}
+{"id":"clinc150:val:478","text":"can you tell me how to change my oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:478","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2852","text":"show me instructions on how to jump start my car","kind":"in","y":5,"gold":"jump_start","src":"val:2852","cands":[5,15],"norm":false}
+{"id":"clinc150:val:608","text":"i need to know how long it will take me to get to the bank","kind":"in","y":2,"gold":"distance","src":"val:608","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1729","text":"figure out for me when i ought to change my tires next","kind":"in","y":11,"gold":"tire_change","src":"val:1729","cands":[11,15],"norm":false}
+{"id":"clinc150:val:911","text":"when do i need to change my motor oil next","kind":"in","y":9,"gold":"oil_change_when","src":"val:911","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2002","text":"when did i last get my car serviced","kind":"in","y":6,"gold":"last_maintenance","src":"val:2002","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1145","text":"call me an uber please, and make it for four people to go downtown","kind":"in","y":14,"gold":"uber","src":"val:1145","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2328","text":"how do i get to new york by bus","kind":"in","y":1,"gold":"directions","src":"val:2328","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2953","text":"is there any traffic on the road i take home from work right now, rt 40","kind":"in","y":13,"gold":"traffic","src":"val:2953","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1258","text":"help me find somewhere to schedule a check up on my car's tires","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1258","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2844","text":"how do i jump start a bad battery","kind":"in","y":5,"gold":"jump_start","src":"val:2844","cands":[5,15],"norm":false}
+{"id":"clinc150:val:618","text":"can you please tell me how long it will take to get to target in austin","kind":"in","y":2,"gold":"distance","src":"val:618","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1690","text":"my vehicle needs what kind of fuel","kind":"in","y":4,"gold":"gas_type","src":"val:1690","cands":[4,15],"norm":false}
+{"id":"clinc150:val:895","text":"what's the mpg of my car","kind":"in","y":7,"gold":"mpg","src":"val:895","cands":[7,15],"norm":false}
+{"id":"clinc150:val:916","text":"i need to know when to change oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:916","cands":[9,15],"norm":false}
+{"id":"clinc150:val:460","text":"procedure to change oil in car","kind":"in","y":8,"gold":"oil_change_how","src":"val:460","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2331","text":"how do i get to the bowling alley by foot","kind":"in","y":1,"gold":"directions","src":"val:2331","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2946","text":"is there heavy traffic on the way to the city","kind":"in","y":13,"gold":"traffic","src":"val:2946","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1733","text":"when could i get my tires changed next","kind":"in","y":11,"gold":"tire_change","src":"val:1733","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1044","text":"can you check and tell me if my tires have enough air","kind":"in","y":12,"gold":"tire_pressure","src":"val:1044","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1148","text":"schedule an uber to pick me up at home in an hour","kind":"in","y":14,"gold":"uber","src":"val:1148","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2681","text":"is my gas tank full or empty","kind":"in","y":3,"gold":"gas","src":"val:2681","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2001","text":"when was the last time my car was worked on","kind":"in","y":6,"gold":"last_maintenance","src":"val:2001","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2842","text":"how to jump start a car","kind":"in","y":5,"gold":"jump_start","src":"val:2842","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2684","text":"can you inform me of my gas amount","kind":"in","y":3,"gold":"gas","src":"val:2684","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2004","text":"how long since my car was in the shop","kind":"in","y":6,"gold":"last_maintenance","src":"val:2004","cands":[6,15],"norm":false}
+{"id":"clinc150:val:613","text":"how long to seattle on a bus","kind":"in","y":2,"gold":"distance","src":"val:613","cands":[2,15],"norm":false}
+{"id":"clinc150:val:902","text":"can you tell me when i should change my oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:902","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1683","text":"gas type needed for this car","kind":"in","y":4,"gold":"gas_type","src":"val:1683","cands":[4,15],"norm":false}
+{"id":"clinc150:val:467","text":"where can i find a page showing my how to change my oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:467","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1253","text":"is there any way to change the date of my oil change","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1253","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2330","text":"how do i get to the library by foot","kind":"in","y":1,"gold":"directions","src":"val:2330","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2945","text":"what's the traffic like going to central park","kind":"in","y":13,"gold":"traffic","src":"val:2945","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1055","text":"can you tell me how much air are in my car tires","kind":"in","y":12,"gold":"tire_pressure","src":"val:1055","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2695","text":"how much gas do i need to get to buffalo","kind":"in","y":3,"gold":"gas","src":"val:2695","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2958","text":"can you give me a traffic update for a trip to the grocery store","kind":"in","y":13,"gold":"traffic","src":"val:2958","cands":[13,15],"norm":false}
+{"id":"clinc150:val:904","text":"how long does it take before you have to change your oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:904","cands":[9,15],"norm":false}
+{"id":"clinc150:val:474","text":"what steps do i need to follow to change the oil in my car","kind":"in","y":8,"gold":"oil_change_how","src":"val:474","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1042","text":"please check my tires and let me know if i have sufficient air in them","kind":"in","y":12,"gold":"tire_pressure","src":"val:1042","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2326","text":"how do i get to the movie theater by bus","kind":"in","y":1,"gold":"directions","src":"val:2326","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1147","text":"are there any ubers available in my area right now","kind":"in","y":14,"gold":"uber","src":"val:1147","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1691","text":"what kind of fuel do i need to put in my car","kind":"in","y":4,"gold":"gas_type","src":"val:1691","cands":[4,15],"norm":false}
+{"id":"clinc150:val:890","text":"how many miles does this car get per gallon","kind":"in","y":7,"gold":"mpg","src":"val:890","cands":[7,15],"norm":false}
+{"id":"clinc150:val:609","text":"how long will it take for me to get to the gas station","kind":"in","y":2,"gold":"distance","src":"val:609","cands":[2,15],"norm":false}
+{"id":"clinc150:val:887","text":"what is the gas mileage on a 2012 ford fusion","kind":"in","y":7,"gold":"mpg","src":"val:887","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1157","text":"find me an uber to downtown","kind":"in","y":14,"gold":"uber","src":"val:1157","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2943","text":"how's the traffic this morning","kind":"in","y":13,"gold":"traffic","src":"val:2943","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2696","text":"do i have enough gas to get to buffalo","kind":"in","y":3,"gold":"gas","src":"val:2696","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1243","text":"i'd like to book the next availability for an oil change","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1243","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2152","text":"what is this place","kind":"in","y":0,"gold":"current_location","src":"val:2152","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1726","text":"do you know when the best time for me to change my tires next would be","kind":"in","y":11,"gold":"tire_change","src":"val:1726","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2321","text":"where is the closest red lobster to my location right now, which is 5th avenue","kind":"in","y":1,"gold":"directions","src":"val:2321","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2156","text":"what are my coordinates","kind":"in","y":0,"gold":"current_location","src":"val:2156","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1046","text":"what is the tire pressure of the car","kind":"in","y":12,"gold":"tire_pressure","src":"val:1046","cands":[12,15],"norm":false}
+{"id":"clinc150:val:892","text":"i need to know this car's mpg","kind":"in","y":7,"gold":"mpg","src":"val:892","cands":[7,15],"norm":false}
+{"id":"clinc150:val:461","text":"way to change car oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:461","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2691","text":"what's left in the tank","kind":"in","y":3,"gold":"gas","src":"val:2691","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2856","text":"who can jump off my dead car battery","kind":"in","y":5,"gold":"jump_start","src":"val:2856","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1722","text":"can you tell me when i ought to switch out my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1722","cands":[11,15],"norm":false}
+{"id":"clinc150:val:903","text":"when should i change my oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:903","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1159","text":"can you get uber for two people going to 27 moss lane","kind":"in","y":14,"gold":"uber","src":"val:1159","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1241","text":"could you book me an appointment for an oil change","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1241","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2336","text":"where can i find the nearest dollar store","kind":"in","y":1,"gold":"directions","src":"val:2336","cands":[1,15],"norm":false}
+{"id":"clinc150:val:884","text":"how's my gas mileage while driving through a city","kind":"in","y":7,"gold":"mpg","src":"val:884","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1054","text":"do my car tires have enough psi in them","kind":"in","y":12,"gold":"tire_pressure","src":"val:1054","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1693","text":"what's the required fuel type for my car","kind":"in","y":4,"gold":"gas_type","src":"val:1693","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2014","text":"when did i change my oil","kind":"in","y":6,"gold":"last_maintenance","src":"val:2014","cands":[6,15],"norm":false}
+{"id":"clinc150:val:603","text":"how long is it going to take me to get to bellevue","kind":"in","y":2,"gold":"distance","src":"val:603","cands":[2,15],"norm":false}
+{"id":"clinc150:val:914","text":"when should change oil tell me please","kind":"in","y":9,"gold":"oil_change_when","src":"val:914","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1735","text":"when is it time for a tire change","kind":"in","y":11,"gold":"tire_change","src":"val:1735","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2325","text":"where is the nearest walmart","kind":"in","y":1,"gold":"directions","src":"val:2325","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2845","text":"what steps do i need to take to jump start my car","kind":"in","y":5,"gold":"jump_start","src":"val:2845","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1257","text":"help me schedule maintenance for my car","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1257","cands":[10,15],"norm":false}
+{"id":"clinc150:val:894","text":"i would like to know the mpg for this car","kind":"in","y":7,"gold":"mpg","src":"val:894","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1695","text":"does this car take regular or diesel fuel","kind":"in","y":4,"gold":"gas_type","src":"val:1695","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2018","text":"how long since my oil had a refresh","kind":"in","y":6,"gold":"last_maintenance","src":"val:2018","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1045","text":"what is the car's tire pressure","kind":"in","y":12,"gold":"tire_pressure","src":"val:1045","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1151","text":"please call an uber for me","kind":"in","y":14,"gold":"uber","src":"val:1151","cands":[14,15],"norm":false}
+{"id":"clinc150:val:919","text":"at the point when should i get my oil changed straightaway","kind":"in","y":9,"gold":"oil_change_when","src":"val:919","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2952","text":"how is the traffic on rt 5 towards my work , community bank","kind":"in","y":13,"gold":"traffic","src":"val:2952","cands":[13,15],"norm":false}
+{"id":"clinc150:val:477","text":"can you teach me to change my oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:477","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2157","text":"where am i on gps","kind":"in","y":0,"gold":"current_location","src":"val:2157","cands":[0,15],"norm":false}
+{"id":"clinc150:val:466","text":"how do i change oil on a car","kind":"in","y":8,"gold":"oil_change_how","src":"val:466","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1737","text":"when are my tires due for changing","kind":"in","y":11,"gold":"tire_change","src":"val:1737","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1249","text":"schedule me an appointment to get my tires checked out","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1249","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1140","text":"i need you to schedule an uber pickup for me and three other people at 7pm to go to abe's pizza","kind":"in","y":14,"gold":"uber","src":"val:1140","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1056","text":"please give me the amount of pressure in my car tires","kind":"in","y":12,"gold":"tire_pressure","src":"val:1056","cands":[12,15],"norm":false}
+{"id":"clinc150:val:897","text":"tell me the mpg of my vehicle","kind":"in","y":7,"gold":"mpg","src":"val:897","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2141","text":"can you tell me where i am","kind":"in","y":0,"gold":"current_location","src":"val:2141","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1686","text":"can you tell me what kind of gas this car uses","kind":"in","y":4,"gold":"gas_type","src":"val:1686","cands":[4,15],"norm":false}
+{"id":"clinc150:val:611","text":"how many miles away am i from madison square garden","kind":"in","y":2,"gold":"distance","src":"val:611","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2322","text":"i am on main street now, where is the closest bus stop to me","kind":"in","y":1,"gold":"directions","src":"val:2322","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2949","text":"what does my commute look like","kind":"in","y":13,"gold":"traffic","src":"val:2949","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2855","text":"do i need jumper cables for my dead car battery","kind":"in","y":5,"gold":"jump_start","src":"val:2855","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2320","text":"where is the closest subway entrance to me to go to brooklyn","kind":"in","y":1,"gold":"directions","src":"val:2320","cands":[1,15],"norm":false}
+{"id":"clinc150:val:471","text":"i need to know how to change my oil and what kind of oil for a 2007 trailblazer","kind":"in","y":8,"gold":"oil_change_how","src":"val:471","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2840","text":"how can i jump start my car if my battery is dead","kind":"in","y":5,"gold":"jump_start","src":"val:2840","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1685","text":"what gas does this car take","kind":"in","y":4,"gold":"gas_type","src":"val:1685","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2690","text":"how much fuel do i have left","kind":"in","y":3,"gold":"gas","src":"val:2690","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2147","text":"so what are my current gps coordinates","kind":"in","y":0,"gold":"current_location","src":"val:2147","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1141","text":"send me an uber to arrive at 5pm at my house and there will be two people going to scully's downtown","kind":"in","y":14,"gold":"uber","src":"val:1141","cands":[14,15],"norm":false}
+{"id":"clinc150:val:909","text":"when do i need to change my motor oil again","kind":"in","y":9,"gold":"oil_change_when","src":"val:909","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1732","text":"when should i change these tires","kind":"in","y":11,"gold":"tire_change","src":"val:1732","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2699","text":"how much gas does it take to get to jackson","kind":"in","y":3,"gold":"gas","src":"val:2699","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2332","text":"how do i get to the fine arts center by foot","kind":"in","y":1,"gold":"directions","src":"val:2332","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1051","text":"is my tire pressure okay on my car","kind":"in","y":12,"gold":"tire_pressure","src":"val:1051","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2154","text":"where am i at currently","kind":"in","y":0,"gold":"current_location","src":"val:2154","cands":[0,15],"norm":false}
+{"id":"clinc150:val:470","text":"what kind of oil and how much do i need for my toyota tacoma truck and how do i do it","kind":"in","y":8,"gold":"oil_change_how","src":"val:470","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1244","text":"can i make an appointment for an oil change","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1244","cands":[10,15],"norm":false}
+{"id":"clinc150:val:883","text":"what kind of gas mileage does this car get when going through a city","kind":"in","y":7,"gold":"mpg","src":"val:883","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1150","text":"connect me with an uber","kind":"in","y":14,"gold":"uber","src":"val:1150","cands":[14,15],"norm":false}
+{"id":"clinc150:val:901","text":"how do you know if your oil needs changed","kind":"in","y":9,"gold":"oil_change_when","src":"val:901","cands":[9,15],"norm":false}
+{"id":"clinc150:val:617","text":"what is the average time it takes to get to target in los angeles","kind":"in","y":2,"gold":"distance","src":"val:617","cands":[2,15],"norm":false}
+{"id":"clinc150:val:915","text":"tell me when i should change me oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:915","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2019","text":"when was the car last services","kind":"in","y":6,"gold":"last_maintenance","src":"val:2019","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1248","text":"can you please make an appointment for me to get my tires checked out","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1248","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2698","text":"how much gas do you have will you make it to jackson","kind":"in","y":3,"gold":"gas","src":"val:2698","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1688","text":"what kind of fuel does my car use","kind":"in","y":4,"gold":"gas_type","src":"val:1688","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1043","text":"do my tires have enough air in them","kind":"in","y":12,"gold":"tire_pressure","src":"val:1043","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1739","text":"when should i change my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1739","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2955","text":"what will the traffic be like if i headed out to work right now","kind":"in","y":13,"gold":"traffic","src":"val:2955","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2146","text":"can you give me my gps coordinates","kind":"in","y":0,"gold":"current_location","src":"val:2146","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1059","text":"how much air are in my tires","kind":"in","y":12,"gold":"tire_pressure","src":"val:1059","cands":[12,15],"norm":false}
+{"id":"clinc150:val:880","text":"how well is the gas mileage while i'm in the city","kind":"in","y":7,"gold":"mpg","src":"val:880","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2158","text":"latitude and longitude please","kind":"in","y":0,"gold":"current_location","src":"val:2158","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1699","text":"what kind of gas does my car need","kind":"in","y":4,"gold":"gas_type","src":"val:1699","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1721","text":"when would be a wise time to replace my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1721","cands":[11,15],"norm":false}
+{"id":"clinc150:val:463","text":"how can i change car oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:463","cands":[8,15],"norm":false}
+{"id":"clinc150:val:910","text":"when do i need to change my motor oil","kind":"in","y":9,"gold":"oil_change_when","src":"val:910","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2686","text":"how many gallons of gas are in my car","kind":"in","y":3,"gold":"gas","src":"val:2686","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1153","text":"is there an uber going to downtown","kind":"in","y":14,"gold":"uber","src":"val:1153","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2841","text":"will a jump start work if my batter is dead","kind":"in","y":5,"gold":"jump_start","src":"val:2841","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2956","text":"what kind of traffic can i expect on the way to church","kind":"in","y":13,"gold":"traffic","src":"val:2956","cands":[13,15],"norm":false}
+{"id":"clinc150:val:615","text":"how long to washington dc on a bus","kind":"in","y":2,"gold":"distance","src":"val:615","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2012","text":"could you inform me of when i last got my car checked","kind":"in","y":6,"gold":"last_maintenance","src":"val:2012","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2957","text":"how's the traffic to work","kind":"in","y":13,"gold":"traffic","src":"val:2957","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2007","text":"when was the last time i took my car in","kind":"in","y":6,"gold":"last_maintenance","src":"val:2007","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1058","text":"what is the air pressure of my car tires","kind":"in","y":12,"gold":"tire_pressure","src":"val:1058","cands":[12,15],"norm":false}
+{"id":"clinc150:val:896","text":"get me info on my mpg","kind":"in","y":7,"gold":"mpg","src":"val:896","cands":[7,15],"norm":false}
+{"id":"clinc150:val:601","text":"travel time to bend, oregon","kind":"in","y":2,"gold":"distance","src":"val:601","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2149","text":"tell me what to enter into my gps for my current location","kind":"in","y":0,"gold":"current_location","src":"val:2149","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2689","text":"how much gas do i have","kind":"in","y":3,"gold":"gas","src":"val:2689","cands":[3,15],"norm":false}
+{"id":"clinc150:val:917","text":"how long until my oil needs to be changed","kind":"in","y":9,"gold":"oil_change_when","src":"val:917","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1697","text":"i need gas so what should i get","kind":"in","y":4,"gold":"gas_type","src":"val:1697","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2858","text":"can i get my car jumped for this dead battery","kind":"in","y":5,"gold":"jump_start","src":"val:2858","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1149","text":"call an uber and have it pick me up at my present location","kind":"in","y":14,"gold":"uber","src":"val:1149","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2333","text":"where is the closest target","kind":"in","y":1,"gold":"directions","src":"val:2333","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1247","text":"can i make an appointment to get my tires checked","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1247","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2155","text":"what location is this","kind":"in","y":0,"gold":"current_location","src":"val:2155","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2940","text":"is there much traffic between here and work right now","kind":"in","y":13,"gold":"traffic","src":"val:2940","cands":[13,15],"norm":false}
+{"id":"clinc150:val:886","text":"what's the gas mileage on a juke","kind":"in","y":7,"gold":"mpg","src":"val:886","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2680","text":"what is the gas level in my gas tank","kind":"in","y":3,"gold":"gas","src":"val:2680","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1246","text":"make me an appointment for a tire check","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1246","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2334","text":"how do i get to the grocery store by bus","kind":"in","y":1,"gold":"directions","src":"val:2334","cands":[1,15],"norm":false}
+{"id":"clinc150:val:600","text":"whats the travel time to redmond right now","kind":"in","y":2,"gold":"distance","src":"val:600","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1047","text":"how is the car tire pressure doing","kind":"in","y":12,"gold":"tire_pressure","src":"val:1047","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2848","text":"how might i go about jump starting a car","kind":"in","y":5,"gold":"jump_start","src":"val:2848","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2000","text":"on what day, month and year did i get new tires","kind":"in","y":6,"gold":"last_maintenance","src":"val:2000","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1725","text":"when would it be wise for me to swap out my tires","kind":"in","y":11,"gold":"tire_change","src":"val:1725","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1146","text":"i need an uber to come to my work at 5pm for three people going to the cineplex downtown","kind":"in","y":14,"gold":"uber","src":"val:1146","cands":[14,15],"norm":false}
+{"id":"clinc150:val:606","text":"how much time to drive to the closest bank","kind":"in","y":2,"gold":"distance","src":"val:606","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2010","text":"do you know when i last took my car to get checked","kind":"in","y":6,"gold":"last_maintenance","src":"val:2010","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1252","text":"my car needs maintenance but i don't know if i can schedule an appointment for that","kind":"in","y":10,"gold":"schedule_maintenance","src":"val:1252","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2843","text":"what do i need to jump start a battery","kind":"in","y":5,"gold":"jump_start","src":"val:2843","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1684","text":"please tell me what kind of gas this car needs","kind":"in","y":4,"gold":"gas_type","src":"val:1684","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1723","text":"when will my car next be due to get its tires changed","kind":"in","y":11,"gold":"tire_change","src":"val:1723","cands":[11,15],"norm":false}
+{"id":"clinc150:val:479","text":"can you find some instructions on how to change my oil","kind":"in","y":8,"gold":"oil_change_how","src":"val:479","cands":[8,15],"norm":false}

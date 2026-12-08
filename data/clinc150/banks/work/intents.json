@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "direct_deposit",
+  "label": "direct deposit",
+  "domain": "work"
+ },
+ {
+  "id": 1,
+  "name": "income",
+  "label": "income",
+  "domain": "work"
+ },
+ {
+  "id": 2,
+  "name": "insurance",
+  "label": "insurance",
+  "domain": "work"
+ },
+ {
+  "id": 3,
+  "name": "insurance_change",
+  "label": "insurance change",
+  "domain": "work"
+ },
+ {
+  "id": 4,
+  "name": "meeting_schedule",
+  "label": "meeting schedule",
+  "domain": "work"
+ },
+ {
+  "id": 5,
+  "name": "next_holiday",
+  "label": "next holiday",
+  "domain": "work"
+ },
+ {
+  "id": 6,
+  "name": "payday",
+  "label": "payday",
+  "domain": "work"
+ },
+ {
+  "id": 7,
+  "name": "pto_balance",
+  "label": "pto balance",
+  "domain": "work"
+ },
+ {
+  "id": 8,
+  "name": "pto_request",
+  "label": "pto request",
+  "domain": "work"
+ },
+ {
+  "id": 9,
+  "name": "pto_request_status",
+  "label": "pto request status",
+  "domain": "work"
+ },
+ {
+  "id": 10,
+  "name": "pto_used",
+  "label": "pto used",
+  "domain": "work"
+ },
+ {
+  "id": 11,
+  "name": "rollover_401k",
+  "label": "rollover 401k",
+  "domain": "work"
+ },
+ {
+  "id": 12,
+  "name": "schedule_meeting",
+  "label": "schedule meeting",
+  "domain": "work"
+ },
+ {
+  "id": 13,
+  "name": "taxes",
+  "label": "taxes",
+  "domain": "work"
+ },
+ {
+  "id": 14,
+  "name": "w2",
+  "label": "w2",
+  "domain": "work"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "account_blocked",
+  "label": "account blocked",
+  "domain": "banking"
+ },
+ {
+  "id": 1,
+  "name": "balance",
+  "label": "balance",
+  "domain": "banking"
+ },
+ {
+  "id": 2,
+  "name": "bill_balance",
+  "label": "bill balance",
+  "domain": "banking"
+ },
+ {
+  "id": 3,
+  "name": "bill_due",
+  "label": "bill due",
+  "domain": "banking"
+ },
+ {
+  "id": 4,
+  "name": "freeze_account",
+  "label": "freeze account",
+  "domain": "banking"
+ },
+ {
+  "id": 5,
+  "name": "interest_rate",
+  "label": "interest rate",
+  "domain": "banking"
+ },
+ {
+  "id": 6,
+  "name": "min_payment",
+  "label": "min payment",
+  "domain": "banking"
+ },
+ {
+  "id": 7,
+  "name": "order_checks",
+  "label": "order checks",
+  "domain": "banking"
+ },
+ {
+  "id": 8,
+  "name": "pay_bill",
+  "label": "pay bill",
+  "domain": "banking"
+ },
+ {
+  "id": 9,
+  "name": "pin_change",
+  "label": "pin change",
+  "domain": "banking"
+ },
+ {
+  "id": 10,
+  "name": "report_fraud",
+  "label": "report fraud",
+  "domain": "banking"
+ },
+ {
+  "id": 11,
+  "name": "routing",
+  "label": "routing",
+  "domain": "banking"
+ },
+ {
+  "id": 12,
+  "name": "spending_history",
+  "label": "spending history",
+  "domain": "banking"
+ },
+ {
+  "id": 13,
+  "name": "transactions",
+  "label": "transactions",
+  "domain": "banking"
+ },
+ {
+  "id": 14,
+  "name": "transfer",
+  "label": "transfer",
+  "domain": "banking"
+ }
+]

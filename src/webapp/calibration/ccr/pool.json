@@ -1,0 +1,7 @@
+{
+ "name": "clinc150/official-val/travel-bank15",
+ "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+ "source": "https://github.com/clinc/oos-eval",
+ "license": "CC BY 3.0 Unported (clinc/oos-eval repository LICENSE)",
+ "note": "The whole official validation split of the 15 travel intents (20 queries each); no selection."
+}

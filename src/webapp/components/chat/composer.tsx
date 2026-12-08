@@ -4,15 +4,14 @@ import { useState, type KeyboardEvent } from "react";
 import { ArrowUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FooterStatusPill } from "@/components/confidential/footer-status-pill";
+import { INTENTS } from "@/lib/ccr/intents";
 
 export function Composer({
   onSend,
   disabled,
-  eProcess,
 }: {
   onSend: (text: string) => void;
   disabled: boolean;
-  eProcess?: { turns: number; meanE: number; maxAttainableE: number; alarmFired: boolean };
 }) {
   const [value, setValue] = useState("");
 
@@ -37,7 +36,7 @@ export function Composer({
           value={value}
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={onKeyDown}
-          placeholder="Ask Gemma something…"
+          placeholder="Ask the support assistant… e.g. “freeze my account”"
           rows={1}
           className="max-h-32 flex-1 resize-none bg-transparent px-2 py-1.5 text-[15px] text-ink placeholder:text-muted focus:outline-none"
         />
@@ -48,10 +47,10 @@ export function Composer({
       </div>
       <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-muted">
         <span>
-          CPU-only inference inside the enclave (no AVX512, float32) runs at ~4 tokens/sec — replies stream in
-          slowly. That is the cost of keeping the model in encrypted memory.
+          CPU-only inference inside the enclave (no AVX512, float32): scoring the {INTENTS.length} intents takes about {Math.round((INTENTS.length + 1) * 0.38)} s and
+          replies stream at ~4 tokens/sec. That is the cost of keeping the model in encrypted memory.
         </span>
-        <FooterStatusPill eProcess={eProcess} />
+        <FooterStatusPill />
       </div>
     </div>
   );

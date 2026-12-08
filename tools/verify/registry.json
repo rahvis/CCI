@@ -1,0 +1,5 @@
+{
+  "v": "ccr-registry/1",
+  "issuers": ["https://sharedeus2.eus2.attest.azure.net"],
+  "entries": []
+}

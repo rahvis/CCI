@@ -1,0 +1,60 @@
+{"id":"clinc150:test:1224","text":"give me my credit rating","kind":"oos_unknown","y":-1,"gold":"credit_score","src":"test:1224"}
+{"id":"clinc150:test:1345","text":"whats the fuel economy of this car","kind":"oos_unknown","y":-1,"gold":"mpg","src":"test:1345"}
+{"id":"clinc150:test:2178","text":"can i make a phone call","kind":"oos_unknown","y":-1,"gold":"make_call","src":"test:2178"}
+{"id":"clinc150:test:3069","text":"tell me the ingredients for making tom yum","kind":"oos_unknown","y":-1,"gold":"ingredients_list","src":"test:3069"}
+{"id":"clinc150:test:4490","text":"i was in thailand and i could not use my card to buy snacks","kind":"oos_unknown","y":-1,"gold":"card_declined","src":"test:4490"}
+{"id":"clinc150:test:661","text":"i'm afraid i don't know how to answer that","kind":"oos_unknown","y":-1,"gold":"maybe","src":"test:661"}
+{"id":"clinc150:test:2869","text":"modify my account pin to 1234 on my checking account","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2869"}
+{"id":"clinc150:test:2534","text":"what type of fuel does this car utilize","kind":"oos_unknown","y":-1,"gold":"gas_type","src":"test:2534"}
+{"id":"clinc150:test:2545","text":"which gas type goes into this car","kind":"oos_unknown","y":-1,"gold":"gas_type","src":"test:2545"}
+{"id":"clinc150:test:149","text":"what's life mean to you","kind":"oos_unknown","y":-1,"gold":"meaning_of_life","src":"test:149"}
+{"id":"clinc150:test:3700","text":"can my credit limit be increased by 500 dollars","kind":"oos_unknown","y":-1,"gold":"credit_limit_change","src":"test:3700"}
+{"id":"clinc150:test:1382","text":"yes is my answer","kind":"oos_unknown","y":-1,"gold":"yes","src":"test:1382"}
+{"id":"clinc150:test:2209","text":"set alarm for noon","kind":"oos_unknown","y":-1,"gold":"alarm","src":"test:2209"}
+{"id":"clinc150:test:819","text":"please put my account on hold","kind":"oos_unknown","y":-1,"gold":"freeze_account","src":"test:819"}
+{"id":"clinc150:test:3984","text":"clear my calendar for april 20th","kind":"oos_unknown","y":-1,"gold":"calendar_update","src":"test:3984"}
+{"id":"clinc150:test:4000","text":"is it true your a real person","kind":"oos_unknown","y":-1,"gold":"are_you_a_bot","src":"test:4000"}
+{"id":"clinc150:test:3070","text":"i want to know the ingredients for making pizza","kind":"oos_unknown","y":-1,"gold":"ingredients_list","src":"test:3070"}
+{"id":"clinc150:test:545","text":"i want you to call me bailey","kind":"oos_unknown","y":-1,"gold":"change_user_name","src":"test:545"}
+{"id":"clinc150:test:1298","text":"pardon, i didn't hear you","kind":"oos_unknown","y":-1,"gold":"repeat","src":"test:1298"}
+{"id":"clinc150:test:2505","text":"meeting rooms open between one and three pm","kind":"oos_unknown","y":-1,"gold":"schedule_meeting","src":"test:2505"}
+{"id":"clinc150:test:1514","text":"what's on my list of things to remember","kind":"oos_unknown","y":-1,"gold":"reminder","src":"test:1514"}
+{"id":"clinc150:test:1126","text":"how do i pay my electric bill","kind":"oos_unknown","y":-1,"gold":"pay_bill","src":"test:1126"}
+{"id":"clinc150:test:3314","text":"what is the minimum i can pay on my phone bill","kind":"oos_unknown","y":-1,"gold":"min_payment","src":"test:3314"}
+{"id":"clinc150:test:2491","text":"would you please schedule a meeting room for 4:00 on thursday","kind":"oos_unknown","y":-1,"gold":"schedule_meeting","src":"test:2491"}
+{"id":"clinc150:test:138","text":"i would like information on the meaning of life","kind":"oos_unknown","y":-1,"gold":"meaning_of_life","src":"test:138"}
+{"id":"clinc150:test:3073","text":"what do i need to use to make lasagna","kind":"oos_unknown","y":-1,"gold":"ingredients_list","src":"test:3073"}
+{"id":"clinc150:test:3663","text":"what's the apr on my savings account","kind":"oos_unknown","y":-1,"gold":"interest_rate","src":"test:3663"}
+{"id":"clinc150:test:2857","text":"i would like to change the name on my first hawaiian bank account","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2857"}
+{"id":"clinc150:test:4460","text":"i'm out of all my checks can i get some new ones","kind":"oos_unknown","y":-1,"gold":"order_checks","src":"test:4460"}
+{"id":"clinc150:test:2524","text":"can you tell me this vehicles gas type","kind":"oos_unknown","y":-1,"gold":"gas_type","src":"test:2524"}
+{"id":"clinc150:test:756","text":"is there enough in my wells fargo account to buy some nike's","kind":"oos_unknown","y":-1,"gold":"balance","src":"test:756"}
+{"id":"clinc150:test:3316","text":"what is the minimum i can pay on my electric bill","kind":"oos_unknown","y":-1,"gold":"min_payment","src":"test:3316"}
+{"id":"clinc150:test:691","text":"what oil should i use for an oil change and how do i do it","kind":"oos_unknown","y":-1,"gold":"oil_change_how","src":"test:691"}
+{"id":"clinc150:test:101","text":"what does amicable mean","kind":"oos_unknown","y":-1,"gold":"definition","src":"test:101"}
+{"id":"clinc150:test:1167","text":"do i spend too much on beer","kind":"oos_unknown","y":-1,"gold":"spending_history","src":"test:1167"}
+{"id":"clinc150:test:3451","text":"give me vacation days remaining, please","kind":"oos_unknown","y":-1,"gold":"pto_balance","src":"test:3451"}
+{"id":"clinc150:test:3961","text":"please clear my calendar","kind":"oos_unknown","y":-1,"gold":"calendar_update","src":"test:3961"}
+{"id":"clinc150:test:3077","text":"what ingredients does agor agor need","kind":"oos_unknown","y":-1,"gold":"ingredients_list","src":"test:3077"}
+{"id":"clinc150:test:3870","text":"can i share my location with david","kind":"oos_unknown","y":-1,"gold":"share_location","src":"test:3870"}
+{"id":"clinc150:test:2179","text":"i need to make a call","kind":"oos_unknown","y":-1,"gold":"make_call","src":"test:2179"}
+{"id":"clinc150:test:2901","text":"it was nice to chat","kind":"oos_unknown","y":-1,"gold":"goodbye","src":"test:2901"}
+{"id":"clinc150:test:2911","text":"how do i unlock my bank account","kind":"oos_unknown","y":-1,"gold":"account_blocked","src":"test:2911"}
+{"id":"clinc150:test:3696","text":"i need to increase credit limit for my chase card","kind":"oos_unknown","y":-1,"gold":"credit_limit_change","src":"test:3696"}
+{"id":"clinc150:test:3013","text":"when was my last visit to the car shop","kind":"oos_unknown","y":-1,"gold":"last_maintenance","src":"test:3013"}
+{"id":"clinc150:test:2661","text":"i wanna know how long until the next day off","kind":"oos_unknown","y":-1,"gold":"next_holiday","src":"test:2661"}
+{"id":"clinc150:test:1131","text":"pay my gas bill with my checking account","kind":"oos_unknown","y":-1,"gold":"pay_bill","src":"test:1131"}
+{"id":"clinc150:test:2247","text":"what must i do today","kind":"oos_unknown","y":-1,"gold":"todo_list","src":"test:2247"}
+{"id":"clinc150:test:1122","text":"can you help me pay my bill","kind":"oos_unknown","y":-1,"gold":"pay_bill","src":"test:1122"}
+{"id":"clinc150:test:2290","text":"what do i need to do to get that tax form thing from my job","kind":"oos_unknown","y":-1,"gold":"w2","src":"test:2290"}
+{"id":"clinc150:test:2355","text":"i need to know the calorie content of spaghetti","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2355"}
+{"id":"clinc150:test:1723","text":"can i take an uber to the statue of liberty","kind":"oos_unknown","y":-1,"gold":"uber","src":"test:1723"}
+{"id":"clinc150:test:3608","text":"tell me what to call you","kind":"oos_unknown","y":-1,"gold":"what_is_your_name","src":"test:3608"}
+{"id":"clinc150:test:3177","text":"set the oven temperature to 350","kind":"oos_unknown","y":-1,"gold":"smart_home","src":"test:3177"}
+{"id":"clinc150:test:2693","text":"turn volume to 4","kind":"oos_unknown","y":-1,"gold":"change_volume","src":"test:2693"}
+{"id":"clinc150:test:61","text":"set a 2 minute timer","kind":"oos_unknown","y":-1,"gold":"timer","src":"test:61"}
+{"id":"clinc150:test:1219","text":"how can i locate my credit score","kind":"oos_unknown","y":-1,"gold":"credit_score","src":"test:1219"}
+{"id":"clinc150:test:3641","text":"i need a direct deposit","kind":"oos_unknown","y":-1,"gold":"direct_deposit","src":"test:3641"}
+{"id":"clinc150:test:524","text":"just toss a coin","kind":"oos_unknown","y":-1,"gold":"flip_coin","src":"test:524"}
+{"id":"clinc150:test:3543","text":"is everything ok today","kind":"oos_unknown","y":-1,"gold":"greeting","src":"test:3543"}
+{"id":"clinc150:test:458","text":"can you check if my credit card application has been processed","kind":"oos_unknown","y":-1,"gold":"application_status","src":"test:458"}

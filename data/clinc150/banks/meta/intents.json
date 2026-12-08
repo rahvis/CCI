@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "cancel",
+  "label": "cancel",
+  "domain": "meta"
+ },
+ {
+  "id": 1,
+  "name": "change_accent",
+  "label": "change accent",
+  "domain": "meta"
+ },
+ {
+  "id": 2,
+  "name": "change_ai_name",
+  "label": "change ai name",
+  "domain": "meta"
+ },
+ {
+  "id": 3,
+  "name": "change_language",
+  "label": "change language",
+  "domain": "meta"
+ },
+ {
+  "id": 4,
+  "name": "change_speed",
+  "label": "change speed",
+  "domain": "meta"
+ },
+ {
+  "id": 5,
+  "name": "change_user_name",
+  "label": "change user name",
+  "domain": "meta"
+ },
+ {
+  "id": 6,
+  "name": "change_volume",
+  "label": "change volume",
+  "domain": "meta"
+ },
+ {
+  "id": 7,
+  "name": "maybe",
+  "label": "maybe",
+  "domain": "meta"
+ },
+ {
+  "id": 8,
+  "name": "no",
+  "label": "no",
+  "domain": "meta"
+ },
+ {
+  "id": 9,
+  "name": "repeat",
+  "label": "repeat",
+  "domain": "meta"
+ },
+ {
+  "id": 10,
+  "name": "reset_settings",
+  "label": "reset settings",
+  "domain": "meta"
+ },
+ {
+  "id": 11,
+  "name": "sync_device",
+  "label": "sync device",
+  "domain": "meta"
+ },
+ {
+  "id": 12,
+  "name": "user_name",
+  "label": "user name",
+  "domain": "meta"
+ },
+ {
+  "id": 13,
+  "name": "whisper_mode",
+  "label": "whisper mode",
+  "domain": "meta"
+ },
+ {
+  "id": 14,
+  "name": "yes",
+  "label": "yes",
+  "domain": "meta"
+ }
+]

@@ -1,0 +1,225 @@
+{"id":"clinc150:test:3076","text":"what ingredients are in beef jerkey","kind":"in","y":8,"gold":"ingredients_list","src":"test:3076"}
+{"id":"clinc150:test:1661","text":"what are the nutrition facts for greek yogurt","kind":"in","y":10,"gold":"nutrition_info","src":"test:1661"}
+{"id":"clinc150:test:2800","text":"is it possible to make reservations at the new york restaurant","kind":"in","y":0,"gold":"accept_reservations","src":"test:2800"}
+{"id":"clinc150:test:2055","text":"i want to cook a lasagna please tell me how long it will take","kind":"in","y":4,"gold":"cook_time","src":"test:2055"}
+{"id":"clinc150:test:2033","text":"roughly how long can i leave bananas in the freezer before i have to throw them out","kind":"in","y":5,"gold":"food_last","src":"test:2033"}
+{"id":"clinc150:test:4319","text":"do you know what is for dinner","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4319"}
+{"id":"clinc150:test:2149","text":"is it okay to use applesauce instead of oil","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2149"}
+{"id":"clinc150:test:2414","text":"give me some feedback about the pasta at piada please","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2414"}
+{"id":"clinc150:test:2364","text":"can you see how many calories are in cream of mushroom soup","kind":"in","y":1,"gold":"calories","src":"test:2364"}
+{"id":"clinc150:test:797","text":"do we know if my reservation for john at bardenay was accepted","kind":"in","y":3,"gold":"confirm_reservation","src":"test:797"}
+{"id":"clinc150:test:4113","text":"i do not want my reservation anymore","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4113"}
+{"id":"clinc150:test:749","text":"i want to eat at seven in the restaurant for two people","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:749"}
+{"id":"clinc150:test:1071","text":"i need a list of good places to eat near me","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1071"}
+{"id":"clinc150:test:4321","text":"how do i go about cooking a 10lb turkey","kind":"in","y":11,"gold":"recipe","src":"test:4321"}
+{"id":"clinc150:test:2775","text":"i wanna know how busy denny's is at 5 am","kind":"in","y":6,"gold":"how_busy","src":"test:2775"}
+{"id":"clinc150:test:4136","text":"cancel my reservation for dinner tonight","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4136"}
+{"id":"clinc150:test:807","text":"i need to confirm the reservation for frank at chili's","kind":"in","y":3,"gold":"confirm_reservation","src":"test:807"}
+{"id":"clinc150:test:2069","text":"what are the minutes needed to cook the meal","kind":"in","y":4,"gold":"cook_time","src":"test:2069"}
+{"id":"clinc150:test:1054","text":"can you search recommended casual restaurants for tonight in philadelphia","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1054"}
+{"id":"clinc150:test:2425","text":"what kind of reviews does the olive garden have","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2425"}
+{"id":"clinc150:test:722","text":"reserve a table for 3 at 7 for olive garden","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:722"}
+{"id":"clinc150:test:3075","text":"tell me the ingredients to make an apple pie","kind":"in","y":8,"gold":"ingredients_list","src":"test:3075"}
+{"id":"clinc150:test:4324","text":"how do i make lasagna","kind":"in","y":11,"gold":"recipe","src":"test:4324"}
+{"id":"clinc150:test:4291","text":"i'm looking for a meal that's from the asian cuisine","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4291"}
+{"id":"clinc150:test:2777","text":"how busy is red robin around 5 pm","kind":"in","y":6,"gold":"how_busy","src":"test:2777"}
+{"id":"clinc150:test:2156","text":"could steak be used instead of chicken","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2156"}
+{"id":"clinc150:test:2808","text":"can applebees take reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2808"}
+{"id":"clinc150:test:2023","text":"how long will tofu last in the freezer before it expires","kind":"in","y":5,"gold":"food_last","src":"test:2023"}
+{"id":"clinc150:test:2341","text":"what kind of calories do chicken tenders have","kind":"in","y":1,"gold":"calories","src":"test:2341"}
+{"id":"clinc150:test:1668","text":"find the nutrition info for cucumbers for me","kind":"in","y":10,"gold":"nutrition_info","src":"test:1668"}
+{"id":"clinc150:test:4336","text":"can you get me recipes for eggs please","kind":"in","y":11,"gold":"recipe","src":"test:4336"}
+{"id":"clinc150:test:2403","text":"are ned's reviews good","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2403"}
+{"id":"clinc150:test:726","text":"get a table for me at 7 for 3 people at olive garden","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:726"}
+{"id":"clinc150:test:2145","text":"is it possible to use starch instead of flour","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2145"}
+{"id":"clinc150:test:4311","text":"i want to make something from ethiopia for dinner","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4311"}
+{"id":"clinc150:test:4134","text":"cancel my reservation for dinner this friday, please","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4134"}
+{"id":"clinc150:test:1677","text":"i would like nutrition facts for spaghetti carbonara","kind":"in","y":10,"gold":"nutrition_info","src":"test:1677"}
+{"id":"clinc150:test:2792","text":"check if bj's takes reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2792"}
+{"id":"clinc150:test:795","text":"will you call and check on my reservation for john at bardenay","kind":"in","y":3,"gold":"confirm_reservation","src":"test:795"}
+{"id":"clinc150:test:2011","text":"when does milk will go bad","kind":"in","y":5,"gold":"food_last","src":"test:2011"}
+{"id":"clinc150:test:2365","text":"the intake of calories it it bad","kind":"in","y":1,"gold":"calories","src":"test:2365"}
+{"id":"clinc150:test:3074","text":"how much flour do i need for a strawberry cake","kind":"in","y":8,"gold":"ingredients_list","src":"test:3074"}
+{"id":"clinc150:test:1060","text":"are there good clam places in cleveland","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1060"}
+{"id":"clinc150:test:2056","text":"how long will it take to cook a lasagna","kind":"in","y":4,"gold":"cook_time","src":"test:2056"}
+{"id":"clinc150:test:2786","text":"how long will i have to wait at cheesecake factory","kind":"in","y":6,"gold":"how_busy","src":"test:2786"}
+{"id":"clinc150:test:724","text":"at 7, i need a table for 3 at olive garden","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:724"}
+{"id":"clinc150:test:1069","text":"what are the best places to get shrimp in chicago","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1069"}
+{"id":"clinc150:test:788","text":"please confirm my reservation at brio for theodore","kind":"in","y":3,"gold":"confirm_reservation","src":"test:788"}
+{"id":"clinc150:test:4111","text":"i need to cancel my reservation for rob at red robin","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4111"}
+{"id":"clinc150:test:2345","text":"what is the calorie count for this milkshake","kind":"in","y":1,"gold":"calories","src":"test:2345"}
+{"id":"clinc150:test:4327","text":"how do you prepare taco","kind":"in","y":11,"gold":"recipe","src":"test:4327"}
+{"id":"clinc150:test:4317","text":"can you give me a american dinner suggestion","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4317"}
+{"id":"clinc150:test:1650","text":"tell me nutritional info for brocoli","kind":"in","y":10,"gold":"nutrition_info","src":"test:1650"}
+{"id":"clinc150:test:2030","text":"can i store bread in the freezer indefinitely and it will still be okay","kind":"in","y":5,"gold":"food_last","src":"test:2030"}
+{"id":"clinc150:test:3070","text":"i want to know the ingredients for making pizza","kind":"in","y":8,"gold":"ingredients_list","src":"test:3070"}
+{"id":"clinc150:test:2818","text":"do you have any idea if central needs reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2818"}
+{"id":"clinc150:test:2778","text":"so how busy is the outback steakhouse at 5 pm","kind":"in","y":6,"gold":"how_busy","src":"test:2778"}
+{"id":"clinc150:test:2401","text":"are the reviews ned get's good","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2401"}
+{"id":"clinc150:test:2157","text":"can i substitute butter for oil","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2157"}
+{"id":"clinc150:test:2067","text":"how long does it take to make mashed potatoes","kind":"in","y":4,"gold":"cook_time","src":"test:2067"}
+{"id":"clinc150:test:725","text":"i need a table for 3 at olive garden for 7","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:725"}
+{"id":"clinc150:test:1669","text":"what are the nutrition facts for carrots","kind":"in","y":10,"gold":"nutrition_info","src":"test:1669"}
+{"id":"clinc150:test:4292","text":"i'm feeling like a greek meal and need some suggestions","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4292"}
+{"id":"clinc150:test:2798","text":"i want to know if the new york restaurant takes reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2798"}
+{"id":"clinc150:test:1065","text":"can you suggest a french restaurant, please","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1065"}
+{"id":"clinc150:test:3062","text":"what ingredients are needed to make lasgana","kind":"in","y":8,"gold":"ingredients_list","src":"test:3062"}
+{"id":"clinc150:test:2424","text":"has the french laundry gotten good reviews lately","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2424"}
+{"id":"clinc150:test:2340","text":"number of calories in coke","kind":"in","y":1,"gold":"calories","src":"test:2340"}
+{"id":"clinc150:test:2014","text":"when is the milk date before used","kind":"in","y":5,"gold":"food_last","src":"test:2014"}
+{"id":"clinc150:test:4337","text":"show me how to make tuna casserole please","kind":"in","y":11,"gold":"recipe","src":"test:4337"}
+{"id":"clinc150:test:2761","text":"how busy is the cafe at 7:00","kind":"in","y":6,"gold":"how_busy","src":"test:2761"}
+{"id":"clinc150:test:2046","text":"what is the proper cooking time for this","kind":"in","y":4,"gold":"cook_time","src":"test:2046"}
+{"id":"clinc150:test:809","text":"is there a reservation for mark at mimis","kind":"in","y":3,"gold":"confirm_reservation","src":"test:809"}
+{"id":"clinc150:test:2141","text":"can i use oil instead of vinegar","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2141"}
+{"id":"clinc150:test:4114","text":"i need you to cancel my reservation for 5 at red robin","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4114"}
+{"id":"clinc150:test:2421","text":"how many stars does brasserie les halles have","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2421"}
+{"id":"clinc150:test:2134","text":"is it ok to use bananas instead of oranges in the recipe","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2134"}
+{"id":"clinc150:test:3083","text":"what ingredients are in filet mignon","kind":"in","y":8,"gold":"ingredients_list","src":"test:3083"}
+{"id":"clinc150:test:1076","text":"give me a list of places that serve the best wings in charlotte","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1076"}
+{"id":"clinc150:test:4349","text":"find a recipe for baked ziti","kind":"in","y":11,"gold":"recipe","src":"test:4349"}
+{"id":"clinc150:test:1666","text":"find the nutrition info for bell peppers for me","kind":"in","y":10,"gold":"nutrition_info","src":"test:1666"}
+{"id":"clinc150:test:2060","text":"how long should i boil eggs","kind":"in","y":4,"gold":"cook_time","src":"test:2060"}
+{"id":"clinc150:test:2363","text":"how many calories are in a taco","kind":"in","y":1,"gold":"calories","src":"test:2363"}
+{"id":"clinc150:test:781","text":"please confirm that i have a reservation for march 1st at 7","kind":"in","y":3,"gold":"confirm_reservation","src":"test:781"}
+{"id":"clinc150:test:2814","text":"any idea as to if taco bell takes reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2814"}
+{"id":"clinc150:test:4290","text":"what's a good italian meal","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4290"}
+{"id":"clinc150:test:4122","text":"i no longer want my reservation anymore","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4122"}
+{"id":"clinc150:test:747","text":"get reservations at olive garden for two at 7:00pm under michael","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:747"}
+{"id":"clinc150:test:2773","text":"is the wait more than an hour at the italian place","kind":"in","y":6,"gold":"how_busy","src":"test:2773"}
+{"id":"clinc150:test:2029","text":"what is the longest i can leave meatballs in sauce in the freezer before it is no longer safe to eat","kind":"in","y":5,"gold":"food_last","src":"test:2029"}
+{"id":"clinc150:test:2032","text":"what is the most time i can keep a burrito frozen for before it's no good to eat","kind":"in","y":5,"gold":"food_last","src":"test:2032"}
+{"id":"clinc150:test:4339","text":"please tell me a recipe for this meal","kind":"in","y":11,"gold":"recipe","src":"test:4339"}
+{"id":"clinc150:test:743","text":"make a reservation for 2 tonight at 7:00 at outback steakhouse","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:743"}
+{"id":"clinc150:test:785","text":"tell me whether or not i have a reservation at gramercy tavern for tad","kind":"in","y":3,"gold":"confirm_reservation","src":"test:785"}
+{"id":"clinc150:test:3088","text":"tell me all the things i need to buy to make pasta","kind":"in","y":8,"gold":"ingredients_list","src":"test:3088"}
+{"id":"clinc150:test:2815","text":"do you know if l'arpege will ask for reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2815"}
+{"id":"clinc150:test:4307","text":"do you have any ideas for a mexican meal","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4307"}
+{"id":"clinc150:test:2415","text":"how is gramercy tavern rated","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2415"}
+{"id":"clinc150:test:2765","text":"how long is the wait at fridays","kind":"in","y":6,"gold":"how_busy","src":"test:2765"}
+{"id":"clinc150:test:4112","text":"cancel my reservation for bob at red robin","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4112"}
+{"id":"clinc150:test:1063","text":"can you suggest a french restaurant","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1063"}
+{"id":"clinc150:test:2360","text":"can you check the amount of calories in a chicken sandwich","kind":"in","y":1,"gold":"calories","src":"test:2360"}
+{"id":"clinc150:test:1652","text":"tell me nutritional info for fish","kind":"in","y":10,"gold":"nutrition_info","src":"test:1652"}
+{"id":"clinc150:test:2062","text":"how long does it take to cook steaks","kind":"in","y":4,"gold":"cook_time","src":"test:2062"}
+{"id":"clinc150:test:2135","text":"can i use lettuce instead of rice","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2135"}
+{"id":"clinc150:test:2428","text":"does olive garden have good customer reviews","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2428"}
+{"id":"clinc150:test:2346","text":"how many calories does an orange have","kind":"in","y":1,"gold":"calories","src":"test:2346"}
+{"id":"clinc150:test:2040","text":"how long to grill thick steaks","kind":"in","y":4,"gold":"cook_time","src":"test:2040"}
+{"id":"clinc150:test:2809","text":"can i get reservations at applebees","kind":"in","y":0,"gold":"accept_reservations","src":"test:2809"}
+{"id":"clinc150:test:4326","text":"how do you prepare omelet","kind":"in","y":11,"gold":"recipe","src":"test:4326"}
+{"id":"clinc150:test:3080","text":"what do i need to buy for spaghetti","kind":"in","y":8,"gold":"ingredients_list","src":"test:3080"}
+{"id":"clinc150:test:4128","text":"i would like you to cancel the dinner reservation for williams at the palace tonight","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4128"}
+{"id":"clinc150:test:793","text":"are there reservation for joe and will","kind":"in","y":3,"gold":"confirm_reservation","src":"test:793"}
+{"id":"clinc150:test:4304","text":"thai food suggestions","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4304"}
+{"id":"clinc150:test:1654","text":"tell me nutritional info for beans","kind":"in","y":10,"gold":"nutrition_info","src":"test:1654"}
+{"id":"clinc150:test:1050","text":"please give me the name of a few good options for places to eat dinner tonight","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1050"}
+{"id":"clinc150:test:2019","text":"what is the expiration date for those eg","kind":"in","y":5,"gold":"food_last","src":"test:2019"}
+{"id":"clinc150:test:2782","text":"can you find out the waiting times for mr joes pizza","kind":"in","y":6,"gold":"how_busy","src":"test:2782"}
+{"id":"clinc150:test:2143","text":"can i use pasta sauce instead of tomato paste","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2143"}
+{"id":"clinc150:test:723","text":"will you reserve a table at olive garden for 3 people at 7","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:723"}
+{"id":"clinc150:test:4313","text":"i want to eat something from turkey","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4313"}
+{"id":"clinc150:test:2797","text":"can i reserve tables at the new york restaurant","kind":"in","y":0,"gold":"accept_reservations","src":"test:2797"}
+{"id":"clinc150:test:4329","text":"how do you cooked eggs","kind":"in","y":11,"gold":"recipe","src":"test:4329"}
+{"id":"clinc150:test:2789","text":"is there a long wait at chili's around 5:00","kind":"in","y":6,"gold":"how_busy","src":"test:2789"}
+{"id":"clinc150:test:1070","text":"what are the best restaurants open tonight","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1070"}
+{"id":"clinc150:test:740","text":"martins needs a table for 5 people at tropicana at 8pm precisely","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:740"}
+{"id":"clinc150:test:2404","text":"are the reviews for ned's good","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2404"}
+{"id":"clinc150:test:3063","text":"what is needed to make lasagna","kind":"in","y":8,"gold":"ingredients_list","src":"test:3063"}
+{"id":"clinc150:test:1664","text":"what are the nutrition facts for apple sauce","kind":"in","y":10,"gold":"nutrition_info","src":"test:1664"}
+{"id":"clinc150:test:2153","text":"will it still work if i use applesauce instead of oil","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2153"}
+{"id":"clinc150:test:2058","text":"how long does it take to prepare a lasagna","kind":"in","y":4,"gold":"cook_time","src":"test:2058"}
+{"id":"clinc150:test:2010","text":"how soon milk expires","kind":"in","y":5,"gold":"food_last","src":"test:2010"}
+{"id":"clinc150:test:4119","text":"i am not in need of my reservation anymore","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4119"}
+{"id":"clinc150:test:805","text":"please try to confirm my reservation for jim at barney's","kind":"in","y":3,"gold":"confirm_reservation","src":"test:805"}
+{"id":"clinc150:test:2348","text":"how many calories are in a burger","kind":"in","y":1,"gold":"calories","src":"test:2348"}
+{"id":"clinc150:test:4132","text":"i have to cancel my reservation after all, please","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4132"}
+{"id":"clinc150:test:2794","text":"will bj's take reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2794"}
+{"id":"clinc150:test:2048","text":"look up recipe time for this","kind":"in","y":4,"gold":"cook_time","src":"test:2048"}
+{"id":"clinc150:test:2352","text":"what is the calorie content in french fries","kind":"in","y":1,"gold":"calories","src":"test:2352"}
+{"id":"clinc150:test:2779","text":"tell me mr joes pizza average wait time","kind":"in","y":6,"gold":"how_busy","src":"test:2779"}
+{"id":"clinc150:test:732","text":"i need a table for two at the havana at nine","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:732"}
+{"id":"clinc150:test:4320","text":"what do i need to do to cook a chicken","kind":"in","y":11,"gold":"recipe","src":"test:4320"}
+{"id":"clinc150:test:3085","text":"what do i need to make pasta","kind":"in","y":8,"gold":"ingredients_list","src":"test:3085"}
+{"id":"clinc150:test:2142","text":"can i sub bacon for ham","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2142"}
+{"id":"clinc150:test:2429","text":"does olive garden have good reviews","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2429"}
+{"id":"clinc150:test:4295","text":"i'd like a meal suggestion from thailand","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4295"}
+{"id":"clinc150:test:1066","text":"can you suggest a thai restaurant, please","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1066"}
+{"id":"clinc150:test:1672","text":"tell me the nutrition info for a cup of milk","kind":"in","y":10,"gold":"nutrition_info","src":"test:1672"}
+{"id":"clinc150:test:806","text":"confirm my reservation for joe at hoss's","kind":"in","y":3,"gold":"confirm_reservation","src":"test:806"}
+{"id":"clinc150:test:2036","text":"milk will go bad in my fridge when","kind":"in","y":5,"gold":"food_last","src":"test:2036"}
+{"id":"clinc150:test:1061","text":"are there any good places in cleveland that serve clams","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1061"}
+{"id":"clinc150:test:4115","text":"please cancel my reservation for tim at jb's","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4115"}
+{"id":"clinc150:test:2132","text":"can i use apples instead of oranges in this recipe","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2132"}
+{"id":"clinc150:test:2368","text":"how many calories can i expect to be in fries","kind":"in","y":1,"gold":"calories","src":"test:2368"}
+{"id":"clinc150:test:2813","text":"do you know if taco bell takes reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2813"}
+{"id":"clinc150:test:2061","text":"how long should i bake a cake","kind":"in","y":4,"gold":"cook_time","src":"test:2061"}
+{"id":"clinc150:test:729","text":"can you reserve a table for 6 at red robin under the name mavrick at 5 clock","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:729"}
+{"id":"clinc150:test:2024","text":"does tofu last long in the freezer before it goes bad","kind":"in","y":5,"gold":"food_last","src":"test:2024"}
+{"id":"clinc150:test:4342","text":"can you find me a rice recipe","kind":"in","y":11,"gold":"recipe","src":"test:4342"}
+{"id":"clinc150:test:4300","text":"what are good thai dishes","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4300"}
+{"id":"clinc150:test:1674","text":"give me the nutritional details for a cup of yogurt","kind":"in","y":10,"gold":"nutrition_info","src":"test:1674"}
+{"id":"clinc150:test:3089","text":"what do i need to make brownies","kind":"in","y":8,"gold":"ingredients_list","src":"test:3089"}
+{"id":"clinc150:test:2409","text":"yum, pulled pork tacos at the buffet","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2409"}
+{"id":"clinc150:test:2766","text":"is the mexican place crowded at night","kind":"in","y":6,"gold":"how_busy","src":"test:2766"}
+{"id":"clinc150:test:789","text":"confirm my reservation for acero at 7","kind":"in","y":3,"gold":"confirm_reservation","src":"test:789"}
+{"id":"clinc150:test:1673","text":"what's the nutrition info for a cucumber","kind":"in","y":10,"gold":"nutrition_info","src":"test:1673"}
+{"id":"clinc150:test:2366","text":"how much is alorie intake","kind":"in","y":1,"gold":"calories","src":"test:2366"}
+{"id":"clinc150:test:2131","text":"can i use sugar instead of salt","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2131"}
+{"id":"clinc150:test:2052","text":"when can i expect meal of salmon to be finished","kind":"in","y":4,"gold":"cook_time","src":"test:2052"}
+{"id":"clinc150:test:2796","text":"tell me if the new york restaurant takes reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2796"}
+{"id":"clinc150:test:1078","text":"give me restaurant reccomendations","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1078"}
+{"id":"clinc150:test:4343","text":"can you find me a salsa recipe","kind":"in","y":11,"gold":"recipe","src":"test:4343"}
+{"id":"clinc150:test:2762","text":"would tio's be crowded at 7","kind":"in","y":6,"gold":"how_busy","src":"test:2762"}
+{"id":"clinc150:test:2034","text":"how long does chicken curry last in the freezer before it's spoiled","kind":"in","y":5,"gold":"food_last","src":"test:2034"}
+{"id":"clinc150:test:734","text":"i need a table at gemma for nine at two","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:734"}
+{"id":"clinc150:test:4117","text":"i don't need the reservation anymore","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4117"}
+{"id":"clinc150:test:3064","text":"what is needed to cook lasagna","kind":"in","y":8,"gold":"ingredients_list","src":"test:3064"}
+{"id":"clinc150:test:2418","text":"do people say per se is any good or not","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2418"}
+{"id":"clinc150:test:804","text":"i have a reservation for strip house for jennifer that i'd like to confirm","kind":"in","y":3,"gold":"confirm_reservation","src":"test:804"}
+{"id":"clinc150:test:4297","text":"can you give me a meal suggestion from the south","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4297"}
+{"id":"clinc150:test:4341","text":"can you find me a brisket recipe","kind":"in","y":11,"gold":"recipe","src":"test:4341"}
+{"id":"clinc150:test:3060","text":"what food do you need to make lasagna","kind":"in","y":8,"gold":"ingredients_list","src":"test:3060"}
+{"id":"clinc150:test:2774","text":"tell me how busy red robin is at 5 pm","kind":"in","y":6,"gold":"how_busy","src":"test:2774"}
+{"id":"clinc150:test:2158","text":"can i use red onions instead of white","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2158"}
+{"id":"clinc150:test:2057","text":"can you tell me how long it will take to cook a lasagna","kind":"in","y":4,"gold":"cook_time","src":"test:2057"}
+{"id":"clinc150:test:1658","text":"how healthy is a cheeseburger","kind":"in","y":10,"gold":"nutrition_info","src":"test:1658"}
+{"id":"clinc150:test:790","text":"please confirm that i have a reservation for 2/20 at 6:00 pm","kind":"in","y":3,"gold":"confirm_reservation","src":"test:790"}
+{"id":"clinc150:test:4314","text":"i need a good italian dish","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4314"}
+{"id":"clinc150:test:727","text":"reserve table for 5 at red robin under the name sara at 3","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:727"}
+{"id":"clinc150:test:1053","text":"show me some restaurants that have high reviews for eating out","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1053"}
+{"id":"clinc150:test:2351","text":"what is the calorie content in peanut butter","kind":"in","y":1,"gold":"calories","src":"test:2351"}
+{"id":"clinc150:test:2412","text":"what are people saying about chick-fil-a's chicken nuggets","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2412"}
+{"id":"clinc150:test:4110","text":"i do not actually need my reservation anymore","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4110"}
+{"id":"clinc150:test:2799","text":"does the new york restaurant take reservations","kind":"in","y":0,"gold":"accept_reservations","src":"test:2799"}
+{"id":"clinc150:test:2012","text":"how many days milk can be preserved","kind":"in","y":5,"gold":"food_last","src":"test:2012"}
+{"id":"clinc150:test:2803","text":"is it possible to get reservations at ihop","kind":"in","y":0,"gold":"accept_reservations","src":"test:2803"}
+{"id":"clinc150:test:4335","text":"show me ideas for hamburger","kind":"in","y":11,"gold":"recipe","src":"test:4335"}
+{"id":"clinc150:test:1678","text":"tell me spaghetti bolognese's nutrition facts","kind":"in","y":10,"gold":"nutrition_info","src":"test:1678"}
+{"id":"clinc150:test:2039","text":"how long can i keep milk in the fridge","kind":"in","y":5,"gold":"food_last","src":"test:2039"}
+{"id":"clinc150:test:4302","text":"can you recommend thai food","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4302"}
+{"id":"clinc150:test:2767","text":"are cool people at the bar at 9:00 pm","kind":"in","y":6,"gold":"how_busy","src":"test:2767"}
+{"id":"clinc150:test:721","text":"make a reservation for chik-fil-a at 3 o' clock please","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:721"}
+{"id":"clinc150:test:3061","text":"what ingredients do you need to make lasagna","kind":"in","y":8,"gold":"ingredients_list","src":"test:3061"}
+{"id":"clinc150:test:2407","text":"my favorite, beef tacos at the buffet","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2407"}
+{"id":"clinc150:test:1074","text":"where should i eat","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1074"}
+{"id":"clinc150:test:2068","text":"how long will it take to make an omelet","kind":"in","y":4,"gold":"cook_time","src":"test:2068"}
+{"id":"clinc150:test:796","text":"is my reservation set for john at bardenay","kind":"in","y":3,"gold":"confirm_reservation","src":"test:796"}
+{"id":"clinc150:test:4129","text":"i have to cancel my reservation after all","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4129"}
+{"id":"clinc150:test:2140","text":"will this recipe still be good if i use milk instead of eggs","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2140"}
+{"id":"clinc150:test:2343","text":"what's the calorie content of chicken nuggets","kind":"in","y":1,"gold":"calories","src":"test:2343"}
+{"id":"clinc150:test:1671","text":"what's the nutrition info for a pound of chicken","kind":"in","y":10,"gold":"nutrition_info","src":"test:1671"}
+{"id":"clinc150:test:2361","text":"what is the calorie count of a burrito","kind":"in","y":1,"gold":"calories","src":"test:2361"}
+{"id":"clinc150:test:737","text":"5 people are going to be at tropicana by 8pm, reserve the table under martins name please","kind":"in","y":12,"gold":"restaurant_reservation","src":"test:737"}
+{"id":"clinc150:test:2790","text":"can i do a reservation at sammy's crab shack","kind":"in","y":0,"gold":"accept_reservations","src":"test:2790"}
+{"id":"clinc150:test:2400","text":"does applebees have good reviews","kind":"in","y":13,"gold":"restaurant_reviews","src":"test:2400"}
+{"id":"clinc150:test:2025","text":"how many days later is it okay to eat curry that was in the fridge","kind":"in","y":5,"gold":"food_last","src":"test:2025"}
+{"id":"clinc150:test:4116","text":"i gotta cancel my reservation for barry at red robin","kind":"in","y":2,"gold":"cancel_reservation","src":"test:4116"}
+{"id":"clinc150:test:1062","text":"could you suggest a french restaurant, please","kind":"in","y":14,"gold":"restaurant_suggestion","src":"test:1062"}
+{"id":"clinc150:test:803","text":"i'd like to confirm the josh reservation at moe's","kind":"in","y":3,"gold":"confirm_reservation","src":"test:803"}
+{"id":"clinc150:test:4293","text":"indian cuisine suits me and i'd like a meal suggestion, please","kind":"in","y":9,"gold":"meal_suggestion","src":"test:4293"}
+{"id":"clinc150:test:4340","text":"can you find me a pork recipe","kind":"in","y":11,"gold":"recipe","src":"test:4340"}
+{"id":"clinc150:test:3066","text":"what ingredients are in tacos","kind":"in","y":8,"gold":"ingredients_list","src":"test:3066"}
+{"id":"clinc150:test:2054","text":"tell me how long it will take to prepare a lasagna","kind":"in","y":4,"gold":"cook_time","src":"test:2054"}
+{"id":"clinc150:test:2137","text":"is it possible to use baking soda instead of flour","kind":"in","y":7,"gold":"ingredient_substitution","src":"test:2137"}
+{"id":"clinc150:test:2781","text":"does mr joes pizza usually have a long wait","kind":"in","y":6,"gold":"how_busy","src":"test:2781"}

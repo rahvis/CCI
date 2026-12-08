@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "accept_reservations",
+  "label": "accept reservations",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 1,
+  "name": "calories",
+  "label": "calories",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 2,
+  "name": "cancel_reservation",
+  "label": "cancel reservation",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 3,
+  "name": "confirm_reservation",
+  "label": "confirm reservation",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 4,
+  "name": "cook_time",
+  "label": "cook time",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 5,
+  "name": "food_last",
+  "label": "food last",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 6,
+  "name": "how_busy",
+  "label": "how busy",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 7,
+  "name": "ingredient_substitution",
+  "label": "ingredient substitution",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 8,
+  "name": "ingredients_list",
+  "label": "ingredients list",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 9,
+  "name": "meal_suggestion",
+  "label": "meal suggestion",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 10,
+  "name": "nutrition_info",
+  "label": "nutrition info",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 11,
+  "name": "recipe",
+  "label": "recipe",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 12,
+  "name": "restaurant_reservation",
+  "label": "restaurant reservation",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 13,
+  "name": "restaurant_reviews",
+  "label": "restaurant reviews",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 14,
+  "name": "restaurant_suggestion",
+  "label": "restaurant suggestion",
+  "domain": "kitchen_and_dining"
+ }
+]

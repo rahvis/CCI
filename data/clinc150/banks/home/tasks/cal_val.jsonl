@@ -1,0 +1,300 @@
+{"id":"clinc150:val:2922","text":"since i ran out , order more bread","kind":"in","y":3,"gold":"order","src":"val:2922","norm":true}
+{"id":"clinc150:val:409","text":"do i have peanuts on my shopping list if not please add it","kind":"in","y":9,"gold":"shopping_list_update","src":"val:409","norm":true}
+{"id":"clinc150:val:1883","text":"was my order shipped here","kind":"in","y":4,"gold":"order_status","src":"val:1883","norm":true}
+{"id":"clinc150:val:1964","text":"is this a song that i dont know","kind":"in","y":14,"gold":"what_song","src":"val:1964","norm":true}
+{"id":"clinc150:val:2535","text":"check my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2535","norm":true}
+{"id":"clinc150:val:2110","text":"can you verify the doors are locked","kind":"in","y":10,"gold":"smart_home","src":"val:2110","norm":true}
+{"id":"clinc150:val:2649","text":"i have an appointment on the 5th put it on for 5pm","kind":"in","y":1,"gold":"calendar_update","src":"val:2649","norm":true}
+{"id":"clinc150:val:1391","text":"i need to set up a reminder for myself","kind":"in","y":7,"gold":"reminder_update","src":"val:1391","norm":true}
+{"id":"clinc150:val:402","text":"please add bananas to my shopping list unless i already did","kind":"in","y":9,"gold":"shopping_list_update","src":"val:402","norm":true}
+{"id":"clinc150:val:2533","text":"do i already have cereal on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2533","norm":true}
+{"id":"clinc150:val:1492","text":"is my todo list free","kind":"in","y":11,"gold":"todo_list","src":"val:1492","norm":true}
+{"id":"clinc150:val:981","text":"wipe my todo list please","kind":"in","y":12,"gold":"todo_list_update","src":"val:981","norm":true}
+{"id":"clinc150:val:2628","text":"please play the song that goes like america the beautiful","kind":"in","y":5,"gold":"play_music","src":"val:2628","norm":true}
+{"id":"clinc150:val:1893","text":"when will the clothes i ordered online arrive","kind":"in","y":4,"gold":"order_status","src":"val:1893","norm":true}
+{"id":"clinc150:val:1139","text":"read back my day for march 4th 2019","kind":"in","y":0,"gold":"calendar","src":"val:1139","norm":true}
+{"id":"clinc150:val:2536","text":"read my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2536","norm":true}
+{"id":"clinc150:val:1499","text":"is cleaning the garage on my to do list","kind":"in","y":11,"gold":"todo_list","src":"val:1499","norm":true}
+{"id":"clinc150:val:1003","text":"i want to hear my reminder list","kind":"in","y":6,"gold":"reminder","src":"val:1003","norm":true}
+{"id":"clinc150:val:665","text":"would you play the next song","kind":"in","y":2,"gold":"next_song","src":"val:665","norm":true}
+{"id":"clinc150:val:980","text":"can you cancel my todo list please","kind":"in","y":12,"gold":"todo_list_update","src":"val:980","norm":true}
+{"id":"clinc150:val:1009","text":"what was it i wanted to remember","kind":"in","y":6,"gold":"reminder","src":"val:1009","norm":true}
+{"id":"clinc150:val:678","text":"can you skip this song and go to the next one","kind":"in","y":2,"gold":"next_song","src":"val:678","norm":true}
+{"id":"clinc150:val:2731","text":"i want to put thank you on my playlist called relaxing jams","kind":"in","y":13,"gold":"update_playlist","src":"val:2731","norm":true}
+{"id":"clinc150:val:2633","text":"can i hear the beatles","kind":"in","y":5,"gold":"play_music","src":"val:2633","norm":true}
+{"id":"clinc150:val:1394","text":"i just put steaks on the grill remind me to check them at the right time","kind":"in","y":7,"gold":"reminder_update","src":"val:1394","norm":true}
+{"id":"clinc150:val:412","text":"i'm out of paper towels so will you put that on my shopping list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:412","norm":true}
+{"id":"clinc150:val:1894","text":"i ordered new sheets online when will they arrive","kind":"in","y":4,"gold":"order_status","src":"val:1894","norm":true}
+{"id":"clinc150:val:670","text":"i don't want to hear this song; skip it","kind":"in","y":2,"gold":"next_song","src":"val:670","norm":true}
+{"id":"clinc150:val:2723","text":"put song in springtime playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2723","norm":true}
+{"id":"clinc150:val:2656","text":"on the 22nd of this month, we need to clear our calendar so we can leave it open for mark to visit","kind":"in","y":1,"gold":"calendar_update","src":"val:2656","norm":true}
+{"id":"clinc150:val:2720","text":"add this song to travel","kind":"in","y":13,"gold":"update_playlist","src":"val:2720","norm":true}
+{"id":"clinc150:val:1965","text":"what's the name of this song","kind":"in","y":14,"gold":"what_song","src":"val:1965","norm":true}
+{"id":"clinc150:val:1485","text":"what do i need to do","kind":"in","y":11,"gold":"todo_list","src":"val:1485","norm":true}
+{"id":"clinc150:val:992","text":"i'm finished with my to do list","kind":"in","y":12,"gold":"todo_list_update","src":"val:992","norm":true}
+{"id":"clinc150:val:1015","text":"what is it i wanted to bear in mind","kind":"in","y":6,"gold":"reminder","src":"val:1015","norm":true}
+{"id":"clinc150:val:1487","text":"is there anything on my todo list for taking out the trash","kind":"in","y":11,"gold":"todo_list","src":"val:1487","norm":true}
+{"id":"clinc150:val:2645","text":"put cancel abc on my calendar for next thursday","kind":"in","y":1,"gold":"calendar_update","src":"val:2645","norm":true}
+{"id":"clinc150:val:1385","text":"set a reminder to pay my taxes","kind":"in","y":7,"gold":"reminder_update","src":"val:1385","norm":true}
+{"id":"clinc150:val:2531","text":"do i have butter on my list","kind":"in","y":8,"gold":"shopping_list","src":"val:2531","norm":true}
+{"id":"clinc150:val:2933","text":"please order an iphone7 for me","kind":"in","y":3,"gold":"order","src":"val:2933","norm":true}
+{"id":"clinc150:val:2624","text":"i am in the mood to listen to mack the knife","kind":"in","y":5,"gold":"play_music","src":"val:2624","norm":true}
+{"id":"clinc150:val:1006","text":"list the things i wanted to remember","kind":"in","y":6,"gold":"reminder","src":"val:1006","norm":true}
+{"id":"clinc150:val:1384","text":"remind me to write that letter","kind":"in","y":7,"gold":"reminder_update","src":"val:1384","norm":true}
+{"id":"clinc150:val:1978","text":"i need this song title","kind":"in","y":14,"gold":"what_song","src":"val:1978","norm":true}
+{"id":"clinc150:val:2644","text":"you can remove the brithday party from my calendar fpr january 15, 2019","kind":"in","y":1,"gold":"calendar_update","src":"val:2644","norm":true}
+{"id":"clinc150:val:417","text":"i'm out of laundry detergent so will you put that on my shopping list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:417","norm":true}
+{"id":"clinc150:val:2102","text":"the ac, could you tell me the temperature","kind":"in","y":10,"gold":"smart_home","src":"val:2102","norm":true}
+{"id":"clinc150:val:2722","text":"add song to my hype playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2722","norm":true}
+{"id":"clinc150:val:2921","text":"i ran out of bread, order more","kind":"in","y":3,"gold":"order","src":"val:2921","norm":true}
+{"id":"clinc150:val:2104","text":"what is it at, the ac temperature","kind":"in","y":10,"gold":"smart_home","src":"val:2104","norm":true}
+{"id":"clinc150:val:1123","text":"what is tuesday like on my calendar","kind":"in","y":0,"gold":"calendar","src":"val:1123","norm":true}
+{"id":"clinc150:val:1884","text":"was the order delivered","kind":"in","y":4,"gold":"order_status","src":"val:1884","norm":true}
+{"id":"clinc150:val:669","text":"would you skip this song","kind":"in","y":2,"gold":"next_song","src":"val:669","norm":true}
+{"id":"clinc150:val:2924","text":"make an order of bread because i am out","kind":"in","y":3,"gold":"order","src":"val:2924","norm":true}
+{"id":"clinc150:val:1976","text":"what is that tune","kind":"in","y":14,"gold":"what_song","src":"val:1976","norm":true}
+{"id":"clinc150:val:2112","text":"engage all the door locks","kind":"in","y":10,"gold":"smart_home","src":"val:2112","norm":true}
+{"id":"clinc150:val:991","text":"erase the items on my to do list","kind":"in","y":12,"gold":"todo_list_update","src":"val:991","norm":true}
+{"id":"clinc150:val:1134","text":"what appointments do i have on thursday the 14th","kind":"in","y":0,"gold":"calendar","src":"val:1134","norm":true}
+{"id":"clinc150:val:662","text":"would you skip past this song and just play what comes next","kind":"in","y":2,"gold":"next_song","src":"val:662","norm":true}
+{"id":"clinc150:val:2926","text":"order a case of coke from amazon","kind":"in","y":3,"gold":"order","src":"val:2926","norm":true}
+{"id":"clinc150:val:2100","text":"could you tell me the temperature of the ac","kind":"in","y":10,"gold":"smart_home","src":"val:2100","norm":true}
+{"id":"clinc150:val:1121","text":"can you check what is on my calendar for tuesday","kind":"in","y":0,"gold":"calendar","src":"val:1121","norm":true}
+{"id":"clinc150:val:1380","text":"remind me to call my mom","kind":"in","y":7,"gold":"reminder_update","src":"val:1380","norm":true}
+{"id":"clinc150:val:2537","text":"shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2537","norm":true}
+{"id":"clinc150:val:1488","text":"is cleaning the outside windows on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1488","norm":true}
+{"id":"clinc150:val:1975","text":"what's that song that is playing now","kind":"in","y":14,"gold":"what_song","src":"val:1975","norm":true}
+{"id":"clinc150:val:1002","text":"i want you to read my reminder list to me","kind":"in","y":6,"gold":"reminder","src":"val:1002","norm":true}
+{"id":"clinc150:val:2117","text":"secure the doors","kind":"in","y":10,"gold":"smart_home","src":"val:2117","norm":true}
+{"id":"clinc150:val:2936","text":"order all of my shopping list","kind":"in","y":3,"gold":"order","src":"val:2936","norm":true}
+{"id":"clinc150:val:987","text":"erase my to do list","kind":"in","y":12,"gold":"todo_list_update","src":"val:987","norm":true}
+{"id":"clinc150:val:2643","text":"you can remove the dinner party from my calendar for january 21, 2019","kind":"in","y":1,"gold":"calendar_update","src":"val:2643","norm":true}
+{"id":"clinc150:val:419","text":"i'd like you to add oranges to my shopping list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:419","norm":true}
+{"id":"clinc150:val:2637","text":"please play me the song that starts out with doo doo doo","kind":"in","y":5,"gold":"play_music","src":"val:2637","norm":true}
+{"id":"clinc150:val:2640","text":"you can remove the field trip from my calendar for march 12, 2019","kind":"in","y":1,"gold":"calendar_update","src":"val:2640","norm":true}
+{"id":"clinc150:val:1486","text":"did i put cutting the grass on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1486","norm":true}
+{"id":"clinc150:val:2524","text":"is it possible for you to read the things on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2524","norm":true}
+{"id":"clinc150:val:1007","text":"recall the things i wanted to remember","kind":"in","y":6,"gold":"reminder","src":"val:1007","norm":true}
+{"id":"clinc150:val:679","text":"what is the next song on this playlist","kind":"in","y":2,"gold":"next_song","src":"val:679","norm":true}
+{"id":"clinc150:val:1129","text":"do i have plans on 12/03/2019","kind":"in","y":0,"gold":"calendar","src":"val:1129","norm":true}
+{"id":"clinc150:val:1967","text":"what am i listening to right now","kind":"in","y":14,"gold":"what_song","src":"val:1967","norm":true}
+{"id":"clinc150:val:411","text":"i'm out of kleenex so will you put that on my shopping list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:411","norm":true}
+{"id":"clinc150:val:1388","text":"i need to be reminded","kind":"in","y":7,"gold":"reminder_update","src":"val:1388","norm":true}
+{"id":"clinc150:val:1896","text":"is my order at the delivery address","kind":"in","y":4,"gold":"order_status","src":"val:1896","norm":true}
+{"id":"clinc150:val:2734","text":"i want you to add the song i listen to to my summer playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2734","norm":true}
+{"id":"clinc150:val:1891","text":"have my goods been delivered yet","kind":"in","y":4,"gold":"order_status","src":"val:1891","norm":true}
+{"id":"clinc150:val:2631","text":"can you play the beatles","kind":"in","y":5,"gold":"play_music","src":"val:2631","norm":true}
+{"id":"clinc150:val:1132","text":"do i have anything scheduled for thursday the 14th","kind":"in","y":0,"gold":"calendar","src":"val:1132","norm":true}
+{"id":"clinc150:val:2737","text":"can you help me add the song i listen to to my clutch playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2737","norm":true}
+{"id":"clinc150:val:2623","text":"fetch the song smells like teen spirit and play it","kind":"in","y":5,"gold":"play_music","src":"val:2623","norm":true}
+{"id":"clinc150:val:982","text":"can you delete my todo list please","kind":"in","y":12,"gold":"todo_list_update","src":"val:982","norm":true}
+{"id":"clinc150:val:1493","text":"can you tell me if there is anything on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1493","cands":[11,15],"norm":false}
+{"id":"clinc150:val:986","text":"put laundry on my chore list","kind":"in","y":12,"gold":"todo_list_update","src":"val:986","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1392","text":"create a reminder","kind":"in","y":7,"gold":"reminder_update","src":"val:1392","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2735","text":"add what i listen to to my car ride playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2735","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2620","text":"let me hear the song sympathy for the devil","kind":"in","y":5,"gold":"play_music","src":"val:2620","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1019","text":"read all my reminders","kind":"in","y":6,"gold":"reminder","src":"val:1019","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1128","text":"where do i have to be on 12/03/2019","kind":"in","y":0,"gold":"calendar","src":"val:1128","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2642","text":"you can remove the play date from my calendar for feb 18, 2019","kind":"in","y":1,"gold":"calendar_update","src":"val:2642","cands":[1,15],"norm":false}
+{"id":"clinc150:val:661","text":"please skip this song and go to the next one instead","kind":"in","y":2,"gold":"next_song","src":"val:661","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1005","text":"i wanted to remember somethings, what was it","kind":"in","y":6,"gold":"reminder","src":"val:1005","cands":[6,15],"norm":false}
+{"id":"clinc150:val:677","text":"can i hear the song after this one","kind":"in","y":2,"gold":"next_song","src":"val:677","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1963","text":"what music is this","kind":"in","y":14,"gold":"what_song","src":"val:1963","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2103","text":"do you know the temperature of the ac","kind":"in","y":10,"gold":"smart_home","src":"val:2103","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2528","text":"did i include butter in my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2528","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2626","text":"play the song that goes like i like to move it, move it","kind":"in","y":5,"gold":"play_music","src":"val:2626","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2732","text":"can you put the currently playing track on my zen playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2732","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1491","text":"did i make a note on my todo list to mop the bathroom floor","kind":"in","y":11,"gold":"todo_list","src":"val:1491","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1895","text":"i ordered some new speakers, so when will they get here","kind":"in","y":4,"gold":"order_status","src":"val:1895","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1135","text":"is my day open for march 4th 2019","kind":"in","y":0,"gold":"calendar","src":"val:1135","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2932","text":"help me buy a black iphone7","kind":"in","y":3,"gold":"order","src":"val:2932","cands":[3,15],"norm":false}
+{"id":"clinc150:val:984","text":"please delete my todo list","kind":"in","y":12,"gold":"todo_list_update","src":"val:984","cands":[12,15],"norm":false}
+{"id":"clinc150:val:400","text":"i'm not sure if watermelon is on my shopping list, but if it isn't can you put it on there","kind":"in","y":9,"gold":"shopping_list_update","src":"val:400","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2647","text":"add my next doctor visit to my calendar","kind":"in","y":1,"gold":"calendar_update","src":"val:2647","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2109","text":"please turn the tv on","kind":"in","y":10,"gold":"smart_home","src":"val:2109","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1960","text":"whats this song","kind":"in","y":14,"gold":"what_song","src":"val:1960","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1014","text":"what things did i not want to forget","kind":"in","y":6,"gold":"reminder","src":"val:1014","cands":[6,15],"norm":false}
+{"id":"clinc150:val:676","text":"change this song it sucks so bad","kind":"in","y":2,"gold":"next_song","src":"val:676","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2738","text":"add what i am listening to to my road trip playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2738","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1133","text":"can you tell me what my calendar is like for thursday the 14th","kind":"in","y":0,"gold":"calendar","src":"val:1133","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1395","text":"don't let me forget to check the steak","kind":"in","y":7,"gold":"reminder_update","src":"val:1395","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2929","text":"order a disney gift card in the amount of five hundred dollars from costco","kind":"in","y":3,"gold":"order","src":"val:2929","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2650","text":"for friday, add a doctor's appointment to my calendar","kind":"in","y":1,"gold":"calendar_update","src":"val:2650","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1383","text":"i need a reminder to order cookies","kind":"in","y":7,"gold":"reminder_update","src":"val:1383","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2736","text":"please add what i listen to to my lolla playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2736","cands":[13,15],"norm":false}
+{"id":"clinc150:val:408","text":"i have no oranges, put them onto my list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:408","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2119","text":"post the living room lights on","kind":"in","y":10,"gold":"smart_home","src":"val:2119","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1974","text":"do you know the song on the speaker right now","kind":"in","y":14,"gold":"what_song","src":"val:1974","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2935","text":"for the shopping list, order everything","kind":"in","y":3,"gold":"order","src":"val:2935","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2636","text":"can i hear the song that starts out doo doo doo","kind":"in","y":5,"gold":"play_music","src":"val:2636","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1885","text":"what is the status of my purchase","kind":"in","y":4,"gold":"order_status","src":"val:1885","cands":[4,15],"norm":false}
+{"id":"clinc150:val:404","text":"would you be willing to add bread to my shopping list if i haven't already","kind":"in","y":9,"gold":"shopping_list_update","src":"val:404","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2927","text":"order dog food from walmart","kind":"in","y":3,"gold":"order","src":"val:2927","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1977","text":"tell me the title of the song playing","kind":"in","y":14,"gold":"what_song","src":"val:1977","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1122","text":"check what's on my calendar for tuesday","kind":"in","y":0,"gold":"calendar","src":"val:1122","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2646","text":"i need to add iep meeting to my calendar on april 15th","kind":"in","y":1,"gold":"calendar_update","src":"val:2646","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2113","text":"set all doors to locked","kind":"in","y":10,"gold":"smart_home","src":"val:2113","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1484","text":"will you please tell me my to do list","kind":"in","y":11,"gold":"todo_list","src":"val:1484","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1898","text":"is my order here","kind":"in","y":4,"gold":"order_status","src":"val:1898","cands":[4,15],"norm":false}
+{"id":"clinc150:val:989","text":"put laundry on my list of things to do","kind":"in","y":12,"gold":"todo_list_update","src":"val:989","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2534","text":"did i remember to add milk to my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2534","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1962","text":"cool song, what is it","kind":"in","y":14,"gold":"what_song","src":"val:1962","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1480","text":"repeat my to do list","kind":"in","y":11,"gold":"todo_list","src":"val:1480","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2934","text":"everything needs ordered off my list","kind":"in","y":3,"gold":"order","src":"val:2934","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2522","text":"can you read the things to me that are on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2522","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2621","text":"please start the song penny lane","kind":"in","y":5,"gold":"play_music","src":"val:2621","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1127","text":"what do i have going on for 12/03/2019","kind":"in","y":0,"gold":"calendar","src":"val:1127","cands":[0,15],"norm":false}
+{"id":"clinc150:val:998","text":"put wash the dog on my to do list please","kind":"in","y":12,"gold":"todo_list_update","src":"val:998","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1390","text":"can you set a reminder for me","kind":"in","y":7,"gold":"reminder_update","src":"val:1390","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1010","text":"what does my running list of stuff to do list","kind":"in","y":6,"gold":"reminder","src":"val:1010","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2101","text":"the temperature of the ac, what is it at","kind":"in","y":10,"gold":"smart_home","src":"val:2101","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1888","text":"has my purchase been delivered yet","kind":"in","y":4,"gold":"order_status","src":"val:1888","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2105","text":"i want you to turn the tv on","kind":"in","y":10,"gold":"smart_home","src":"val:2105","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2938","text":"purchase me the kyrie 4s","kind":"in","y":3,"gold":"order","src":"val:2938","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1138","text":"check my calendar for march 4th 2019, please","kind":"in","y":0,"gold":"calendar","src":"val:1138","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1013","text":"what are the things i wanted to recall","kind":"in","y":6,"gold":"reminder","src":"val:1013","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2538","text":"what do i need to buy","kind":"in","y":8,"gold":"shopping_list","src":"val:2538","cands":[8,15],"norm":false}
+{"id":"clinc150:val:406","text":"i don't have any more steak, please put that on my grocery list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:406","cands":[9,15],"norm":false}
+{"id":"clinc150:val:674","text":"needing you to play the next song","kind":"in","y":2,"gold":"next_song","src":"val:674","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2655","text":"mark my calendar that i will be meeting steven on march 5","kind":"in","y":1,"gold":"calendar_update","src":"val:2655","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2629","text":"please play the song that goes like this: jingle bells jingle bells jingle all the way","kind":"in","y":5,"gold":"play_music","src":"val:2629","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1399","text":"can i have a reminder set up","kind":"in","y":7,"gold":"reminder_update","src":"val:1399","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2114","text":"confirm the doors are locked","kind":"in","y":10,"gold":"smart_home","src":"val:2114","cands":[10,15],"norm":false}
+{"id":"clinc150:val:994","text":"please delete the items on my to do list","kind":"in","y":12,"gold":"todo_list_update","src":"val:994","cands":[12,15],"norm":false}
+{"id":"clinc150:val:660","text":"i want you to skip past this song to the next track","kind":"in","y":2,"gold":"next_song","src":"val:660","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1892","text":"i ordered new light bulbs online when will they get here","kind":"in","y":4,"gold":"order_status","src":"val:1892","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2721","text":"add song to media playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2721","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1131","text":"does my calendar show anything for thursday the 14th","kind":"in","y":0,"gold":"calendar","src":"val:1131","cands":[0,15],"norm":false}
+{"id":"clinc150:val:413","text":"i'm out of toilet paper so will you put that on my shopping list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:413","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1968","text":"what is the name of the song playing right now","kind":"in","y":14,"gold":"what_song","src":"val:1968","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2634","text":"do you have any of the beatles music","kind":"in","y":5,"gold":"play_music","src":"val:2634","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1483","text":"recite my to do list","kind":"in","y":11,"gold":"todo_list","src":"val:1483","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2923","text":"place an order for bread","kind":"in","y":3,"gold":"order","src":"val:2923","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2657","text":"can you remove that event from my calendar, please","kind":"in","y":1,"gold":"calendar_update","src":"val:2657","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1882","text":"was my order brought here","kind":"in","y":4,"gold":"order_status","src":"val:1882","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2539","text":"did i remember to put eggs on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2539","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1979","text":"what song am i hearing","kind":"in","y":14,"gold":"what_song","src":"val:1979","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2726","text":"please place this track on my driving mix","kind":"in","y":13,"gold":"update_playlist","src":"val:2726","cands":[13,15],"norm":false}
+{"id":"clinc150:val:988","text":"i need to do laundry later today","kind":"in","y":12,"gold":"todo_list_update","src":"val:988","cands":[12,15],"norm":false}
+{"id":"clinc150:val:414","text":"do i have graham crackers on my shopping list if not please add it","kind":"in","y":9,"gold":"shopping_list_update","src":"val:414","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2116","text":"check if the doors are locked","kind":"in","y":10,"gold":"smart_home","src":"val:2116","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1136","text":"is anything happening on march 4th 2019","kind":"in","y":0,"gold":"calendar","src":"val:1136","cands":[0,15],"norm":false}
+{"id":"clinc150:val:673","text":"i want the next song played","kind":"in","y":2,"gold":"next_song","src":"val:673","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1899","text":"when will my order arrive","kind":"in","y":4,"gold":"order_status","src":"val:1899","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1126","text":"do i have anything scheduled on my calendar for next tuesday","kind":"in","y":0,"gold":"calendar","src":"val:1126","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1000","text":"please read my reminder list","kind":"in","y":6,"gold":"reminder","src":"val:1000","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2630","text":"can you play music by the beatles","kind":"in","y":5,"gold":"play_music","src":"val:2630","cands":[5,15],"norm":false}
+{"id":"clinc150:val:668","text":"please skip this song for me","kind":"in","y":2,"gold":"next_song","src":"val:668","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1396","text":"set a reminder to check the steak","kind":"in","y":7,"gold":"reminder_update","src":"val:1396","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2530","text":"did i forget to put protein shakes on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2530","cands":[8,15],"norm":false}
+{"id":"clinc150:val:996","text":"add to my list of things to do: wash the dog","kind":"in","y":12,"gold":"todo_list_update","src":"val:996","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1497","text":"is vacuuming on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1497","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1490","text":"have i added anything to my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1490","cands":[11,15],"norm":false}
+{"id":"clinc150:val:983","text":"remove my todo list","kind":"in","y":12,"gold":"todo_list_update","src":"val:983","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1966","text":"what is the current tune","kind":"in","y":14,"gold":"what_song","src":"val:1966","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2641","text":"you can remove the wedding from my calendar for march 12, 2019","kind":"in","y":1,"gold":"calendar_update","src":"val:2641","cands":[1,15],"norm":false}
+{"id":"clinc150:val:418","text":"do i have cheese on my shopping list if not please add it","kind":"in","y":9,"gold":"shopping_list_update","src":"val:418","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2527","text":"is there lettuce on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2527","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2622","text":"i want to hear satisfaction","kind":"in","y":5,"gold":"play_music","src":"val:2622","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2730","text":"add games without frontiers to my week 5 playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2730","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1381","text":"set a reminder for me to request time off work around the holidays","kind":"in","y":7,"gold":"reminder_update","src":"val:1381","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1011","text":"what is on my to do list","kind":"in","y":6,"gold":"reminder","src":"val:1011","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2627","text":"can you play the song amazing grace and it goes like this, amazing grace how sweet the sound","kind":"in","y":5,"gold":"play_music","src":"val:2627","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1881","text":"did my order get here yet","kind":"in","y":4,"gold":"order_status","src":"val:1881","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2525","text":"did i add salt to my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2525","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2925","text":"order an amazon gift card from amazon in the amount of twenty dollars","kind":"in","y":3,"gold":"order","src":"val:2925","cands":[3,15],"norm":false}
+{"id":"clinc150:val:993","text":"i need laundry to be put on my list of things to do","kind":"in","y":12,"gold":"todo_list_update","src":"val:993","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1393","text":"remind me to check the steak","kind":"in","y":7,"gold":"reminder_update","src":"val:1393","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1012","text":"what is my plan for the day","kind":"in","y":6,"gold":"reminder","src":"val:1012","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1481","text":"what do i have to do","kind":"in","y":11,"gold":"todo_list","src":"val:1481","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2651","text":"can you add a doctor's appointment to friday's calendar","kind":"in","y":1,"gold":"calendar_update","src":"val:2651","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1130","text":"what's my schedule like for thursday the 14th","kind":"in","y":0,"gold":"calendar","src":"val:1130","cands":[0,15],"norm":false}
+{"id":"clinc150:val:664","text":"let's skip over this song and listen to the next tune instead","kind":"in","y":2,"gold":"next_song","src":"val:664","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2725","text":"put on bended knee on my reflection playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2725","cands":[13,15],"norm":false}
+{"id":"clinc150:val:407","text":"i'm out of apples, add that to my list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:407","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2111","text":"i'd like the lights in the garage to be turned on","kind":"in","y":10,"gold":"smart_home","src":"val:2111","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1498","text":"does my todo list have vacuuming on it","kind":"in","y":11,"gold":"todo_list","src":"val:1498","cands":[11,15],"norm":false}
+{"id":"clinc150:val:401","text":"is it possible to add grapes to my shopping list if they aren't on there already","kind":"in","y":9,"gold":"shopping_list_update","src":"val:401","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1120","text":"what is tuesday's calendar like","kind":"in","y":0,"gold":"calendar","src":"val:1120","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1897","text":"when is my order coming","kind":"in","y":4,"gold":"order_status","src":"val:1897","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2520","text":"will you please read the things on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2520","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2625","text":"can you play the song that sounds like thun thun thun","kind":"in","y":5,"gold":"play_music","src":"val:2625","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1004","text":"read my reminder list to me please","kind":"in","y":6,"gold":"reminder","src":"val:1004","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1386","text":"remind me to do something","kind":"in","y":7,"gold":"reminder_update","src":"val:1386","cands":[7,15],"norm":false}
+{"id":"clinc150:val:672","text":"i am needing the next song to be played","kind":"in","y":2,"gold":"next_song","src":"val:672","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1969","text":"what is that song called","kind":"in","y":14,"gold":"what_song","src":"val:1969","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2654","text":"add to friday's calendar a doctor's appointment","kind":"in","y":1,"gold":"calendar_update","src":"val:2654","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2930","text":"i want to buy an iphone7","kind":"in","y":3,"gold":"order","src":"val:2930","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2728","text":"i'd like to augment my workout playlist with this tune","kind":"in","y":13,"gold":"update_playlist","src":"val:2728","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1482","text":"instruct me what to do","kind":"in","y":11,"gold":"todo_list","src":"val:1482","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2532","text":"is waffles on my list for shopping","kind":"in","y":8,"gold":"shopping_list","src":"val:2532","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2739","text":"put this in my workout playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2739","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2648","text":"add swimming to my calendar today","kind":"in","y":1,"gold":"calendar_update","src":"val:2648","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1398","text":"set a reminder for me to request time off","kind":"in","y":7,"gold":"reminder_update","src":"val:1398","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1886","text":"track the status of my purchase","kind":"in","y":4,"gold":"order_status","src":"val:1886","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2632","text":"are you able to play beatles songs","kind":"in","y":5,"gold":"play_music","src":"val:2632","cands":[5,15],"norm":false}
+{"id":"clinc150:val:999","text":"add wash the dog to my list of things to do","kind":"in","y":12,"gold":"todo_list_update","src":"val:999","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1008","text":"what were those things i wanted to remember","kind":"in","y":6,"gold":"reminder","src":"val:1008","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1961","text":"nice song what is it","kind":"in","y":14,"gold":"what_song","src":"val:1961","cands":[14,15],"norm":false}
+{"id":"clinc150:val:405","text":"i'm out of cleaning supplies, remind me on my list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:405","cands":[9,15],"norm":false}
+{"id":"clinc150:val:403","text":"can you add apples to my shopping list if they aren't already on there","kind":"in","y":9,"gold":"shopping_list_update","src":"val:403","cands":[9,15],"norm":false}
+{"id":"clinc150:val:675","text":"next song please","kind":"in","y":2,"gold":"next_song","src":"val:675","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2733","text":"add welcome to the jungle to my workout mix","kind":"in","y":13,"gold":"update_playlist","src":"val:2733","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1887","text":"did my order get delivered","kind":"in","y":4,"gold":"order_status","src":"val:1887","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2639","text":"can you play the song that goes doo doo doo","kind":"in","y":5,"gold":"play_music","src":"val:2639","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2652","text":"add to my friday calendar a doctor's appointment","kind":"in","y":1,"gold":"calendar_update","src":"val:2652","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1124","text":"what appointments do i have tomorrow after 1:00pm","kind":"in","y":0,"gold":"calendar","src":"val:1124","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2108","text":"turn on the tv please","kind":"in","y":10,"gold":"smart_home","src":"val:2108","cands":[10,15],"norm":false}
+{"id":"clinc150:val:997","text":"please put wash the dog on my list of things to do","kind":"in","y":12,"gold":"todo_list_update","src":"val:997","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1389","text":"i need to make a reminder","kind":"in","y":7,"gold":"reminder_update","src":"val:1389","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1972","text":"what's the name of the song playing right now","kind":"in","y":14,"gold":"what_song","src":"val:1972","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2523","text":"can you read the things on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2523","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2724","text":"put we are the champions to my running playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2724","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1880","text":"was my order delivered","kind":"in","y":4,"gold":"order_status","src":"val:1880","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1496","text":"did i put vacuuming on my todo's","kind":"in","y":11,"gold":"todo_list","src":"val:1496","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2920","text":"order more bread please","kind":"in","y":3,"gold":"order","src":"val:2920","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1016","text":"what are the things that i wanted to keep in mind","kind":"in","y":6,"gold":"reminder","src":"val:1016","cands":[6,15],"norm":false}
+{"id":"clinc150:val:663","text":"i dont want to hear this song, just play the next one","kind":"in","y":2,"gold":"next_song","src":"val:663","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1397","text":"can you set a reminder for the current time tommorow","kind":"in","y":7,"gold":"reminder_update","src":"val:1397","cands":[7,15],"norm":false}
+{"id":"clinc150:val:985","text":"can you add laundry to my to do list","kind":"in","y":12,"gold":"todo_list_update","src":"val:985","cands":[12,15],"norm":false}
+{"id":"clinc150:val:667","text":"i need for you to skip this song","kind":"in","y":2,"gold":"next_song","src":"val:667","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2729","text":"i'd like to add this song to my relaxation playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2729","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1889","text":"has my purchase arrived yet","kind":"in","y":4,"gold":"order_status","src":"val:1889","cands":[4,15],"norm":false}
+{"id":"clinc150:val:415","text":"i'm out of clorox wipes so will you put that on my shopping list","kind":"in","y":9,"gold":"shopping_list_update","src":"val:415","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2115","text":"please turn on the hallway lights","kind":"in","y":10,"gold":"smart_home","src":"val:2115","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2635","text":"can you play the song that starts with doo doo doo","kind":"in","y":5,"gold":"play_music","src":"val:2635","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1971","text":"what's that song on the speaker now","kind":"in","y":14,"gold":"what_song","src":"val:1971","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2928","text":"order more paper towels from amazon","kind":"in","y":3,"gold":"order","src":"val:2928","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1137","text":"are there any active events for march 4th 2019","kind":"in","y":0,"gold":"calendar","src":"val:1137","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1489","text":"what do i have on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1489","cands":[11,15],"norm":false}
+{"id":"clinc150:val:990","text":"clear my to do list","kind":"in","y":12,"gold":"todo_list_update","src":"val:990","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2107","text":"will you please turn the tv on","kind":"in","y":10,"gold":"smart_home","src":"val:2107","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2653","text":"add a doctor's appointment to my calendar for friday","kind":"in","y":1,"gold":"calendar_update","src":"val:2653","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2727","text":"please add this song to my morning job playlist","kind":"in","y":13,"gold":"update_playlist","src":"val:2727","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2638","text":"please play the song that goes doo doo doo","kind":"in","y":5,"gold":"play_music","src":"val:2638","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1001","text":"read my reminder list back to me","kind":"in","y":6,"gold":"reminder","src":"val:1001","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2521","text":"what is on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2521","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2937","text":"order all items on the list","kind":"in","y":3,"gold":"order","src":"val:2937","cands":[3,15],"norm":false}
+{"id":"clinc150:val:410","text":"do i have soda on my shopping list if not please add it","kind":"in","y":9,"gold":"shopping_list_update","src":"val:410","cands":[9,15],"norm":false}
+{"id":"clinc150:val:995","text":"remind me to wash the dog, put on list of things to do","kind":"in","y":12,"gold":"todo_list_update","src":"val:995","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2526","text":"do i have toothpaste on my shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2526","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1018","text":"whats on my reminder list, read back","kind":"in","y":6,"gold":"reminder","src":"val:1018","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1973","text":"what song is playing right now","kind":"in","y":14,"gold":"what_song","src":"val:1973","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2658","text":"can you remove this event from my calendar","kind":"in","y":1,"gold":"calendar_update","src":"val:2658","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1382","text":"remind me to get an oil change","kind":"in","y":7,"gold":"reminder_update","src":"val:1382","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2118","text":"see if all the doors are locked","kind":"in","y":10,"gold":"smart_home","src":"val:2118","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1494","text":"do i have anything on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1494","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2931","text":"can you order an iphone7 for me with two-day free delivery","kind":"in","y":3,"gold":"order","src":"val:2931","cands":[3,15],"norm":false}
+{"id":"clinc150:val:671","text":"now, i want you to play the next song","kind":"in","y":2,"gold":"next_song","src":"val:671","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1890","text":"how far along is my purchase","kind":"in","y":4,"gold":"order_status","src":"val:1890","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1387","text":"you need to remind me to do something","kind":"in","y":7,"gold":"reminder_update","src":"val:1387","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1125","text":"what is the date of my next scheduled dentist appointment","kind":"in","y":0,"gold":"calendar","src":"val:1125","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2659","text":"can you remove this event from my calendar, please","kind":"in","y":1,"gold":"calendar_update","src":"val:2659","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2529","text":"did i put elbow noodles on the shopping list","kind":"in","y":8,"gold":"shopping_list","src":"val:2529","cands":[8,15],"norm":false}
+{"id":"clinc150:val:666","text":"i want you to skip this song","kind":"in","y":2,"gold":"next_song","src":"val:666","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1017","text":"tell me my reminder list","kind":"in","y":6,"gold":"reminder","src":"val:1017","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2106","text":"i need you to turn the tv on now","kind":"in","y":10,"gold":"smart_home","src":"val:2106","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1495","text":"did i put a car wash on my todo list","kind":"in","y":11,"gold":"todo_list","src":"val:1495","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1970","text":"name this song","kind":"in","y":14,"gold":"what_song","src":"val:1970","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2939","text":"aquire me them kyrie 4s","kind":"in","y":3,"gold":"order","src":"val:2939","cands":[3,15],"norm":false}
+{"id":"clinc150:val:416","text":"do i have tortillas on my shopping list if not please add it","kind":"in","y":9,"gold":"shopping_list_update","src":"val:416","cands":[9,15],"norm":false}

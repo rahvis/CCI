@@ -1,0 +1,40 @@
+{
+  "name": "cci-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --import tsx --test lib/ccr/core.test.ts lib/ccr/verify.test.ts lib/ccr/server/scorer.test.ts",
+    "build:verifier": "node scripts/build-verifier.mjs",
+    "test:verifier": "tsx scripts/test-verifier.ts",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node scripts/e2e-mock.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.1.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "jose": "^5.9.6",
+    "lucide-react": "^0.469.0",
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "autoprefixer": "^10.4.20",
+    "esbuild": "^0.24.2",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

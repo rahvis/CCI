@@ -1,18 +1,22 @@
 export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
 
 import { sseFrame } from "@/lib/sse";
-import { readSSELines } from "@/lib/vllm/stream";
-import { VLLM_CHAT_URL, VLLM_MODEL, FEATURE_LOGPROBS_SUPPORTED, TARGET_COVERAGE } from "@/lib/conformal/config";
-import { meanTop1Prob, heuristicConfidence, type TokenLogprob } from "@/lib/conformal/score";
-import { categorizeResponse } from "@/lib/conformal/categorize";
-import { decide } from "@/lib/conformal/decide";
-import { signResponse } from "@/lib/crypto/session-key";
-import type { ChatRequestBody, ConformalPrediction } from "@/lib/chat/types";
+import { certBytes, queryHash, routeScores, type Certificate } from "@/lib/ccr/core";
+import { sha256Hex } from "@/lib/ccr/hash";
+import { INTENTS } from "@/lib/ccr/intents";
+import { scoreQuery } from "@/lib/ccr/server/scorer";
+import { CLARIFY_TEXT, ESCALATE_TEXT, streamReply } from "@/lib/ccr/server/reply";
+import { signBytes } from "@/lib/ccr/server/session";
+import { getState, initCcr } from "@/lib/ccr/server/state";
+import { normalizeText } from "@/lib/ccr/text";
 
 const encoder = new TextEncoder();
+const MAX_QUERY_CHARS = 400;
+const g = globalThis as unknown as { __ccrInFlight?: number };
 
 export async function POST(req: Request) {
-  let body: ChatRequestBody;
+  let body: { message?: unknown; nonce?: unknown };
   try {
     body = await req.json();
   } catch {
@@ -21,127 +25,76 @@ export async function POST(req: Request) {
       headers: { "Content-Type": "text/event-stream" },
     });
   }
-
-  const message = (body.message ?? "").toString();
-  const history = Array.isArray(body.history) ? body.history : [];
+  const message = typeof body.message === "string" ? normalizeText(body.message) : "";
+  const nonce = typeof body.nonce === "string" ? body.nonce : "";
 
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
-      const enqueue = (event: string, data: unknown) => {
-        controller.enqueue(encoder.encode(sseFrame(event, data)));
-      };
-
-      // Categorization depends only on the user's message, so it's kicked
-      // off immediately, in parallel with the (slow, ~4 tok/s CPU)
-      // generation below, instead of waiting for generation to finish.
-      const categorizePromise = categorizeResponse(message).catch(() => null);
-
-      const started = Date.now();
-      let fullText = "";
-      const tokenLogprobs: TokenLogprob[] = [];
-      let sawLogprobs = false;
-
-      try {
-        const vllmResp = await fetch(VLLM_CHAT_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            model: VLLM_MODEL,
-            messages: [...history, { role: "user", content: message }],
-            max_tokens: 256,
-            stream: true,
-            ...(FEATURE_LOGPROBS_SUPPORTED ? { logprobs: true, top_logprobs: 5 } : {}),
-          }),
-        });
-
-        if (!vllmResp.ok || !vllmResp.body) {
-          const text = await vllmResp.text().catch(() => "");
-          enqueue("error", { error: `vLLM returned ${vllmResp.status}: ${text.slice(0, 500)}` });
-          controller.close();
-          return;
-        }
-
-        for await (const line of readSSELines(vllmResp)) {
-          if (!line.startsWith("data: ")) continue;
-          const chunk = line.slice(6).trim();
-          if (chunk === "[DONE]") break;
-          if (!chunk) continue;
-          let parsed: any;
-          try {
-            parsed = JSON.parse(chunk);
-          } catch {
-            continue;
-          }
-          const delta = parsed?.choices?.[0]?.delta;
-          const piece: string | undefined = delta?.content;
-          if (piece) {
-            fullText += piece;
-            enqueue("token", { t: piece });
-          }
-          const lpContent = parsed?.choices?.[0]?.logprobs?.content;
-          if (Array.isArray(lpContent)) {
-            sawLogprobs = true;
-            for (const entry of lpContent) {
-              if (typeof entry?.logprob === "number") {
-                tokenLogprobs.push({ token: entry.token, logprob: entry.logprob });
-              }
-            }
-          }
-        }
-      } catch (err) {
-        enqueue("error", { error: err instanceof Error ? err.message : String(err) });
+      const send = (event: string, data: unknown) => controller.enqueue(encoder.encode(sseFrame(event, data)));
+      const fail = (error: string) => {
+        send("error", { error });
         controller.close();
-        return;
+      };
+      void initCcr();
+      const st = getState();
+      if (!message || message.length > MAX_QUERY_CHARS) return fail(`message must be 1-${MAX_QUERY_CHARS} characters`);
+      if (!/^[0-9a-f]{32}$/.test(nonce)) return fail("missing or malformed request nonce");
+      if (st.phase === "calibrating" || st.phase === "starting") {
+        return fail(`The router is calibrating inside the enclave (${st.done}/${st.total || "…"}). Please retry in a few minutes.`);
       }
-
-      const elapsed = (Date.now() - started) / 1000;
-      const degraded = !sawLogprobs;
-      // exp(mean logprob) over the GENERATED tokens. A sequence likelihood, not
-      // conformal output, and named accordingly throughout.
-      const sequenceLikelihood = sawLogprobs ? meanTop1Prob(tokenLogprobs) : heuristicConfidence(fullText);
-
-      const categorizeResult = await categorizePromise;
-      let conformalPrediction: ConformalPrediction;
-      if (categorizeResult) {
-        conformalPrediction = decide(categorizeResult, sequenceLikelihood, {
-          degraded,
-          degradedReason: degraded ? "logprobs_unavailable" : undefined,
-        });
-      } else {
-        conformalPrediction = {
-          primitive_type: "General_QA",
-          sequence_likelihood: sequenceLikelihood,
-          calibrated_confidence: sequenceLikelihood,
-          target_coverage: TARGET_COVERAGE,
-          quantile_q_hat: 0,
-          prediction_set: [],
-          abstain: true,
-          abstain_reason: "CATEGORIZATION_UNAVAILABLE",
-          degraded: true,
-          degraded_reason: "categorization_call_failed",
-        };
-      }
-
-      let confidentialProof = null;
+      if (st.phase !== "ready" || !st.table) return fail(`The router is unavailable: ${st.error ?? st.phase}`);
+      if ((g.__ccrInFlight ?? 0) >= 2) return fail("The router is busy scoring another request; please retry in a moment.");
+      g.__ccrInFlight = (g.__ccrInFlight ?? 0) + 1;
+      const t0 = Date.now();
       try {
-        // The signature covers the conformal block and the calibration
-        // commitment, not just the text, so a tampered confidence value or a
-        // swapped threshold is detectable by the client.
-        confidentialProof = await signResponse(fullText, conformalPrediction);
-      } catch {
-        confidentialProof = null;
+        send("status", { phase: "scoring" });
+        const { s } = await scoreQuery(message);
+        const routed = routeScores(st.table, s);
+        send("status", { phase: "routed", decision: routed.decision });
+
+        let reply = "";
+        if (routed.decision === "answer") {
+          for await (const piece of streamReply(routed.intent, message)) {
+            reply += piece;
+            send("token", { t: piece });
+          }
+          if (!reply.trim()) {
+            reply = `Routed to "${INTENTS[routed.intent].label}".`;
+            send("token", { t: reply });
+          }
+        } else {
+          reply = routed.decision === "clarify" ? CLARIFY_TEXT : ESCALATE_TEXT;
+          send("token", { t: reply });
+        }
+
+        const cert: Certificate = {
+          v: "ccr/1",
+          nonce,
+          qh: await queryHash(nonce, message),
+          s,
+          decision: routed.decision,
+          set: routed.set,
+          intent: routed.intent,
+          reply_h: await sha256Hex(reply),
+          cfg: st.cfg as string,
+          root: st.root as string,
+          bind: st.binding as string,
+          ts: Math.floor(Date.now() / 1000),
+        };
+        send("proof", { certificate: cert, signature: signBytes(st.key, certBytes(cert)) });
+        const elapsed = (Date.now() - t0) / 1000;
+        const tokens = reply.split(/\s+/).filter(Boolean).length;
+        send("done", {
+          tokens,
+          elapsed_seconds: Math.round(elapsed * 10) / 10,
+          tokens_per_second: elapsed > 0 ? Math.round((tokens / elapsed) * 100) / 100 : null,
+        });
+        controller.close();
+      } catch (err) {
+        fail(err instanceof Error ? err.message : String(err));
+      } finally {
+        g.__ccrInFlight = Math.max(0, (g.__ccrInFlight ?? 1) - 1);
       }
-
-      enqueue("proof", { conformal_prediction: conformalPrediction, confidential_proof: confidentialProof });
-
-      const tokenCount = tokenLogprobs.length || fullText.split(/\s+/).filter(Boolean).length;
-      enqueue("done", {
-        tokens: tokenCount,
-        elapsed_seconds: Math.round(elapsed * 10) / 10,
-        tokens_per_second: elapsed > 0 ? Math.round((tokenCount / elapsed) * 100) / 100 : null,
-      });
-
-      controller.close();
     },
   });
 

@@ -1,0 +1,95 @@
+[banks] start banking dev_cal 20:14:47
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  20 passes   28.7 tok/s  elapsed    0.2 min  eta  0.11 h
+[scorer] 20/300 q  40 passes   28.8 tok/s  elapsed    0.4 min  eta  0.10 h
+[scorer] 30/300 q  60 passes   30.4 tok/s  elapsed    0.6 min  eta  0.09 h
+[scorer] 40/300 q  80 passes   29.5 tok/s  elapsed    0.8 min  eta  0.09 h
+[scorer] 50/300 q  100 passes   30.0 tok/s  elapsed    1.0 min  eta  0.08 h
+[scorer] 60/300 q  120 passes   29.9 tok/s  elapsed    1.2 min  eta  0.08 h
+[scorer] 70/300 q  140 passes   29.4 tok/s  elapsed    1.4 min  eta  0.08 h
+[scorer] 80/300 q  160 passes   29.8 tok/s  elapsed    1.6 min  eta  0.07 h
+[scorer] 90/300 q  180 passes   29.2 tok/s  elapsed    1.9 min  eta  0.07 h
+[scorer] 100/300 q  200 passes   29.7 tok/s  elapsed    2.0 min  eta  0.07 h
+[scorer] 110/300 q  220 passes   29.2 tok/s  elapsed    2.3 min  eta  0.07 h
+[scorer] 120/300 q  240 passes   28.8 tok/s  elapsed    2.5 min  eta  0.06 h
+[scorer] 130/300 q  260 passes   28.8 tok/s  elapsed    2.7 min  eta  0.06 h
+[scorer] 140/300 q  280 passes   29.3 tok/s  elapsed    2.9 min  eta  0.06 h
+[scorer] 150/300 q  300 passes   29.5 tok/s  elapsed    3.1 min  eta  0.05 h
+[scorer] 160/300 q  320 passes   29.5 tok/s  elapsed    3.3 min  eta  0.05 h
+[scorer] 170/300 q  340 passes   29.2 tok/s  elapsed    3.5 min  eta  0.05 h
+[scorer] 180/300 q  360 passes   29.0 tok/s  elapsed    3.7 min  eta  0.04 h
+[scorer] 190/300 q  380 passes   28.7 tok/s  elapsed    4.0 min  eta  0.04 h
+[scorer] 200/300 q  400 passes   28.8 tok/s  elapsed    4.2 min  eta  0.03 h
+[scorer] 210/300 q  420 passes   29.2 tok/s  elapsed    4.3 min  eta  0.03 h
+[scorer] 220/300 q  440 passes   29.0 tok/s  elapsed    4.6 min  eta  0.03 h
+[scorer] 230/300 q  460 passes   29.0 tok/s  elapsed    4.8 min  eta  0.02 h
+[scorer] 240/300 q  480 passes   28.8 tok/s  elapsed    5.0 min  eta  0.02 h
+[scorer] 250/300 q  500 passes   28.9 tok/s  elapsed    5.2 min  eta  0.02 h
+[scorer] 260/300 q  520 passes   28.9 tok/s  elapsed    5.4 min  eta  0.01 h
+[scorer] 270/300 q  540 passes   28.8 tok/s  elapsed    5.6 min  eta  0.01 h
+[scorer] 280/300 q  560 passes   29.0 tok/s  elapsed    5.8 min  eta  0.01 h
+[scorer] 290/300 q  580 passes   29.0 tok/s  elapsed    6.0 min  eta  0.00 h
+[scorer] 300/300 q  600 passes   28.9 tok/s  elapsed    6.2 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 600 passes, 10798 tok, 28.9 tok/s in 6.2 min
+[banks] start banking dev_eval 20:21:01
+[scorer] queries=45 done=0 to_do=45 labels=16
+[scorer] 10/45 q  160 passes   49.3 tok/s  elapsed    1.0 min  eta  0.06 h
+[scorer] 20/45 q  320 passes   49.5 tok/s  elapsed    1.9 min  eta  0.04 h
+[scorer] 30/45 q  480 passes   52.5 tok/s  elapsed    2.7 min  eta  0.02 h
+[scorer] 40/45 q  640 passes   51.7 tok/s  elapsed    3.7 min  eta  0.01 h
+[scorer] finished: wrote 45 q, 720 passes, 12828 tok, 52.1 tok/s in 4.1 min
+[banks] start banking dev_oos 20:25:08
+[scorer] queries=40 done=0 to_do=40 labels=16
+[scorer] 10/40 q  160 passes   47.4 tok/s  elapsed    0.8 min  eta  0.04 h
+[scorer] 20/40 q  320 passes   47.7 tok/s  elapsed    1.7 min  eta  0.03 h
+[scorer] 30/40 q  480 passes   51.4 tok/s  elapsed    2.5 min  eta  0.01 h
+[scorer] 40/40 q  640 passes   51.0 tok/s  elapsed    3.4 min  eta  0.00 h
+[scorer] finished: wrote 40 q, 640 passes, 10256 tok, 51.0 tok/s in 3.4 min
+[banks] start travel dev_cal 20:28:29
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  20 passes   28.5 tok/s  elapsed    0.2 min  eta  0.11 h
+[scorer] 20/300 q  40 passes   30.5 tok/s  elapsed    0.4 min  eta  0.10 h
+[scorer] 30/300 q  60 passes   30.6 tok/s  elapsed    0.6 min  eta  0.09 h
+[scorer] 40/300 q  80 passes   31.1 tok/s  elapsed    0.8 min  eta  0.09 h
+[scorer] 50/300 q  100 passes   31.2 tok/s  elapsed    1.1 min  eta  0.09 h
+[scorer] 60/300 q  120 passes   31.3 tok/s  elapsed    1.3 min  eta  0.09 h
+[scorer] 70/300 q  140 passes   30.1 tok/s  elapsed    1.5 min  eta  0.08 h
+[scorer] 80/300 q  160 passes   30.9 tok/s  elapsed    1.7 min  eta  0.08 h
+[scorer] 90/300 q  180 passes   31.0 tok/s  elapsed    2.0 min  eta  0.08 h
+[scorer] 100/300 q  200 passes   30.7 tok/s  elapsed    2.2 min  eta  0.07 h
+[scorer] 110/300 q  220 passes   31.3 tok/s  elapsed    2.4 min  eta  0.07 h
+[scorer] 120/300 q  240 passes   31.4 tok/s  elapsed    2.6 min  eta  0.06 h
+[scorer] 130/300 q  260 passes   31.0 tok/s  elapsed    2.8 min  eta  0.06 h
+[scorer] 140/300 q  280 passes   30.6 tok/s  elapsed    3.1 min  eta  0.06 h
+[scorer] 150/300 q  300 passes   30.7 tok/s  elapsed    3.3 min  eta  0.05 h
+[scorer] 160/300 q  320 passes   30.8 tok/s  elapsed    3.5 min  eta  0.05 h
+[scorer] 170/300 q  340 passes   30.6 tok/s  elapsed    3.7 min  eta  0.05 h
+[scorer] 180/300 q  360 passes   30.4 tok/s  elapsed    4.0 min  eta  0.04 h
+[scorer] 190/300 q  380 passes   30.3 tok/s  elapsed    4.2 min  eta  0.04 h
+[scorer] 200/300 q  400 passes   30.4 tok/s  elapsed    4.4 min  eta  0.04 h
+[scorer] 210/300 q  420 passes   30.6 tok/s  elapsed    4.6 min  eta  0.03 h
+[scorer] 220/300 q  440 passes   31.0 tok/s  elapsed    4.7 min  eta  0.03 h
+[scorer] 230/300 q  460 passes   31.1 tok/s  elapsed    5.0 min  eta  0.03 h
+[scorer] 240/300 q  480 passes   31.4 tok/s  elapsed    5.1 min  eta  0.02 h
+[scorer] 250/300 q  500 passes   31.4 tok/s  elapsed    5.4 min  eta  0.02 h
+[scorer] 260/300 q  520 passes   31.6 tok/s  elapsed    5.5 min  eta  0.01 h
+[scorer] 270/300 q  540 passes   31.5 tok/s  elapsed    5.7 min  eta  0.01 h
+[scorer] 280/300 q  560 passes   31.6 tok/s  elapsed    5.9 min  eta  0.01 h
+[scorer] 290/300 q  580 passes   31.5 tok/s  elapsed    6.2 min  eta  0.00 h
+[scorer] 300/300 q  600 passes   31.7 tok/s  elapsed    6.3 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 600 passes, 12066 tok, 31.7 tok/s in 6.3 min
+[banks] start travel dev_eval 20:34:50
+[scorer] queries=45 done=0 to_do=45 labels=16
+[scorer] 10/45 q  160 passes   52.2 tok/s  elapsed    1.0 min  eta  0.06 h
+[scorer] 20/45 q  320 passes   51.2 tok/s  elapsed    2.0 min  eta  0.04 h
+[scorer] 30/45 q  480 passes   53.3 tok/s  elapsed    3.1 min  eta  0.03 h
+[scorer] 40/45 q  640 passes   52.7 tok/s  elapsed    4.1 min  eta  0.01 h
+[scorer] finished: wrote 45 q, 720 passes, 14665 tok, 53.4 tok/s in 4.6 min
+[banks] start travel dev_oos 20:39:24
+[scorer] queries=40 done=0 to_do=40 labels=16
+[scorer] 10/40 q  160 passes   46.7 tok/s  elapsed    0.8 min  eta  0.04 h
+[scorer] 20/40 q  320 passes   46.8 tok/s  elapsed    1.6 min  eta  0.03 h
+[scorer] 30/40 q  480 passes   50.1 tok/s  elapsed    2.3 min  eta  0.01 h
+[scorer] 40/40 q  640 passes   50.0 tok/s  elapsed    3.2 min  eta  0.00 h
+[scorer] finished: wrote 40 q, 640 passes, 9608 tok, 50.0 tok/s in 3.2 min
+[banks] DEV_DONE 2026-12-08T20:42:37Z

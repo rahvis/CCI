@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CCR standalone verifier</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#0b2c4c}
+textarea{width:100%;height:12rem;font:12px ui-monospace,monospace}button{padding:.5rem 1rem;margin:.5rem 0}
+.c{padding:.35rem 0;border-bottom:1px solid #dfe6e7;word-break:break-word}code{background:#f1f0f7;padding:0 .25rem}</style></head>
+<body><h1>CCR standalone verifier</h1>
+<p>Paste the JSON from <b>Copy full proof JSON</b> in the demo. All checks run in this file: it contains no network
+code except the fetch of Microsoft's attestation keys, and its release registry is pinned at build time.
+Compare this file's SHA-256 with the published <code>SHA256SUMS</code>.</p>
+<textarea id="proof" placeholder="{ &quot;v&quot;: &quot;ccr-proof/1&quot;, ... }"></textarea><br>
+<button id="go">Verify</button><div id="out"></div>
+<script>/*__BUNDLE__*/</script></body></html>

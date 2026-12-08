@@ -1,0 +1,300 @@
+{"id":"clinc150:val:438","text":"what topics can you answer questions on","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:438","norm":true}
+{"id":"clinc150:val:201","text":"tell me a cool fact about reno","kind":"in","y":2,"gold":"fun_fact","src":"val:201","norm":true}
+{"id":"clinc150:val:439","text":"what kind of questions can you answer","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:439","norm":true}
+{"id":"clinc150:val:2491","text":"what are your hobbies siri","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2491","norm":true}
+{"id":"clinc150:val:1306","text":"thank you for your help","kind":"in","y":8,"gold":"thank_you","src":"val:1306","norm":true}
+{"id":"clinc150:val:1937","text":"farewell","kind":"in","y":3,"gold":"goodbye","src":"val:1937","norm":true}
+{"id":"clinc150:val:217","text":"read me some different cat trivia items","kind":"in","y":2,"gold":"fun_fact","src":"val:217","norm":true}
+{"id":"clinc150:val:1815","text":"i want the name of your boss","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1815","norm":true}
+{"id":"clinc150:val:2666","text":"could you be a real person","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2666","norm":true}
+{"id":"clinc150:val:2818","text":"how old are you ai","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2818","norm":true}
+{"id":"clinc150:val:1657","text":"do you have a cat or a dog","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1657","norm":true}
+{"id":"clinc150:val:2814","text":"in what year were you born","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2814","norm":true}
+{"id":"clinc150:val:2371","text":"hi, ai","kind":"in","y":4,"gold":"greeting","src":"val:2371","norm":true}
+{"id":"clinc150:val:80","text":"i want to know what the purpose of life is","kind":"in","y":6,"gold":"meaning_of_life","src":"val:80","norm":true}
+{"id":"clinc150:val:1921","text":"this was fun, see you around bye","kind":"in","y":3,"gold":"goodbye","src":"val:1921","norm":true}
+{"id":"clinc150:val:2677","text":"please tell me if you are a bot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2677","norm":true}
+{"id":"clinc150:val:202","text":"tell me something interesting about new york state","kind":"in","y":2,"gold":"fun_fact","src":"val:202","norm":true}
+{"id":"clinc150:val:2668","text":"are you a human being or a computer","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2668","norm":true}
+{"id":"clinc150:val:395","text":"what country are you from","kind":"in","y":12,"gold":"where_are_you_from","src":"val:395","norm":true}
+{"id":"clinc150:val:98","text":"do you think we have a higher calling","kind":"in","y":6,"gold":"meaning_of_life","src":"val:98","norm":true}
+{"id":"clinc150:val:1805","text":"do you work for a different person","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1805","norm":true}
+{"id":"clinc150:val:1642","text":"do you have animal companions","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1642","norm":true}
+{"id":"clinc150:val:591","text":"what manufactures you","kind":"in","y":14,"gold":"who_made_you","src":"val:591","norm":true}
+{"id":"clinc150:val:2496","text":"what are you're hobbies, ai","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2496","norm":true}
+{"id":"clinc150:val:1659","text":"does your family have any pets","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1659","norm":true}
+{"id":"clinc150:val:1319","text":"you have my sincere gratitude","kind":"in","y":8,"gold":"thank_you","src":"val:1319","norm":true}
+{"id":"clinc150:val:1809","text":"who is your supervisor","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1809","norm":true}
+{"id":"clinc150:val:587","text":"who is your manufacturer","kind":"in","y":14,"gold":"who_made_you","src":"val:587","norm":true}
+{"id":"clinc150:val:2486","text":"what are your hobbies","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2486","norm":true}
+{"id":"clinc150:val:210","text":"tell me a fun fact about the moon landing","kind":"in","y":2,"gold":"fun_fact","src":"val:210","norm":true}
+{"id":"clinc150:val:2400","text":"what may i call you","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2400","norm":true}
+{"id":"clinc150:val:2497","text":"what do you find fun","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2497","norm":true}
+{"id":"clinc150:val:436","text":"can i ask you all different types of questions","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:436","norm":true}
+{"id":"clinc150:val:92","text":"tell me the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:92","norm":true}
+{"id":"clinc150:val:1931","text":"it was lovely to speak with you, bye bye","kind":"in","y":3,"gold":"goodbye","src":"val:1931","norm":true}
+{"id":"clinc150:val:2805","text":"what day were you born","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2805","norm":true}
+{"id":"clinc150:val:2763","text":"i want to hear something hilarious","kind":"in","y":7,"gold":"tell_joke","src":"val:2763","norm":true}
+{"id":"clinc150:val:2417","text":"i'd like to know your name","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2417","norm":true}
+{"id":"clinc150:val:2812","text":"do you have an age","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2812","norm":true}
+{"id":"clinc150:val:1315","text":"i'm thankful","kind":"in","y":8,"gold":"thank_you","src":"val:1315","norm":true}
+{"id":"clinc150:val:396","text":"are you from here","kind":"in","y":12,"gold":"where_are_you_from","src":"val:396","norm":true}
+{"id":"clinc150:val:99","text":"why are humans on earth","kind":"in","y":6,"gold":"meaning_of_life","src":"val:99","norm":true}
+{"id":"clinc150:val:1655","text":"what do you have in the way of pets","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1655","norm":true}
+{"id":"clinc150:val:1301","text":"thanks for helping me","kind":"in","y":8,"gold":"thank_you","src":"val:1301","norm":true}
+{"id":"clinc150:val:2760","text":"what's the funniest thing you've got","kind":"in","y":7,"gold":"tell_joke","src":"val:2760","norm":true}
+{"id":"clinc150:val:1925","text":"i enjoyed speaking with you","kind":"in","y":3,"gold":"goodbye","src":"val:1925","norm":true}
+{"id":"clinc150:val:2669","text":"can you tell me if you are a real live person","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2669","norm":true}
+{"id":"clinc150:val:1651","text":"given a choice would you take a dog or a cat","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1651","norm":true}
+{"id":"clinc150:val:599","text":"who or what programmed you, do you know","kind":"in","y":14,"gold":"who_made_you","src":"val:599","norm":true}
+{"id":"clinc150:val:423","text":"what types of things can i ask the ai","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:423","norm":true}
+{"id":"clinc150:val:2414","text":"do you have a nickname","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2414","norm":true}
+{"id":"clinc150:val:387","text":"what place were you born","kind":"in","y":12,"gold":"where_are_you_from","src":"val:387","norm":true}
+{"id":"clinc150:val:581","text":"what company is responsible for your design","kind":"in","y":14,"gold":"who_made_you","src":"val:581","norm":true}
+{"id":"clinc150:val:1813","text":"do you work for a different employer","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1813","norm":true}
+{"id":"clinc150:val:1317","text":"you've been a big help","kind":"in","y":8,"gold":"thank_you","src":"val:1317","norm":true}
+{"id":"clinc150:val:2813","text":"i was wondering what age you are","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2813","norm":true}
+{"id":"clinc150:val:381","text":"where were you born as a kid","kind":"in","y":12,"gold":"where_are_you_from","src":"val:381","norm":true}
+{"id":"clinc150:val:2376","text":"hiya","kind":"in","y":4,"gold":"greeting","src":"val:2376","norm":true}
+{"id":"clinc150:val:384","text":"what place were you actually born at","kind":"in","y":12,"gold":"where_are_you_from","src":"val:384","norm":true}
+{"id":"clinc150:val:2660","text":"are you secretly real","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2660","norm":true}
+{"id":"clinc150:val:1808","text":"do you work for another individual","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1808","norm":true}
+{"id":"clinc150:val:2485","text":"what do you like to do in your free time","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2485","norm":true}
+{"id":"clinc150:val:96","text":"what do you think we are on earth for","kind":"in","y":6,"gold":"meaning_of_life","src":"val:96","norm":true}
+{"id":"clinc150:val:2361","text":"how ya been","kind":"in","y":4,"gold":"greeting","src":"val:2361","norm":true}
+{"id":"clinc150:val:1307","text":"i'm thankful for your help","kind":"in","y":8,"gold":"thank_you","src":"val:1307","norm":true}
+{"id":"clinc150:val:211","text":"what's a fun fact about axolotls","kind":"in","y":2,"gold":"fun_fact","src":"val:211","norm":true}
+{"id":"clinc150:val:2372","text":"good morning, ai","kind":"in","y":4,"gold":"greeting","src":"val:2372","norm":true}
+{"id":"clinc150:val:2779","text":"i want to hear jokes about toddlers","kind":"in","y":7,"gold":"tell_joke","src":"val:2779","norm":true}
+{"id":"clinc150:val:1648","text":"do you posses any types of pets","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1648","norm":true}
+{"id":"clinc150:val:2499","text":"what are your interests","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2499","norm":true}
+{"id":"clinc150:val:1812","text":"are you one of my employees","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1812","norm":true}
+{"id":"clinc150:val:433","text":"which kinds of info are you familiar with","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:433","norm":true}
+{"id":"clinc150:val:2403","text":"whats your name by the way","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2403","norm":true}
+{"id":"clinc150:val:598","text":"what company designed you","kind":"in","y":14,"gold":"who_made_you","src":"val:598","norm":true}
+{"id":"clinc150:val:2664","text":"do you consider yourself an artificial intelligence being","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2664","norm":true}
+{"id":"clinc150:val:82","text":"what do you think the purpose of life is","kind":"in","y":6,"gold":"meaning_of_life","src":"val:82","norm":true}
+{"id":"clinc150:val:2375","text":"hey","kind":"in","y":4,"gold":"greeting","src":"val:2375","norm":true}
+{"id":"clinc150:val:1938","text":"goodnight","kind":"in","y":3,"gold":"goodbye","src":"val:1938","norm":true}
+{"id":"clinc150:val:2762","text":"i want to hear anything you have that's funny","kind":"in","y":7,"gold":"tell_joke","src":"val:2762","norm":true}
+{"id":"clinc150:val:208","text":"give me a cool fact about puppies","kind":"in","y":2,"gold":"fun_fact","src":"val:208","norm":true}
+{"id":"clinc150:val:2416","text":"what do you call yourself","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2416","norm":true}
+{"id":"clinc150:val:2369","text":"hey what's up","kind":"in","y":4,"gold":"greeting","src":"val:2369","norm":true}
+{"id":"clinc150:val:1936","text":"it was a pleasure talking to you, goodbye now","kind":"in","y":3,"gold":"goodbye","src":"val:1936","norm":true}
+{"id":"clinc150:val:2775","text":"i want to hear doctor jokes","kind":"in","y":7,"gold":"tell_joke","src":"val:2775","norm":true}
+{"id":"clinc150:val:590","text":"who's your creator","kind":"in","y":14,"gold":"who_made_you","src":"val:590","norm":true}
+{"id":"clinc150:val:437","text":"can you answer all types of questions","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:437","norm":true}
+{"id":"clinc150:val:393","text":"where are you originally from before coming here","kind":"in","y":12,"gold":"where_are_you_from","src":"val:393","norm":true}
+{"id":"clinc150:val:2413","text":"do you mind if i ask your name","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2413","norm":true}
+{"id":"clinc150:val:2770","text":"could you tell me a good joke","kind":"in","y":7,"gold":"tell_joke","src":"val:2770","norm":true}
+{"id":"clinc150:val:2806","text":"what is your current age","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2806","norm":true}
+{"id":"clinc150:val:597","text":"where were you programmed","kind":"in","y":14,"gold":"who_made_you","src":"val:597","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1814","text":"who is your boss by the way","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1814","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1309","text":"i owe you one","kind":"in","y":8,"gold":"thank_you","src":"val:1309","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2766","text":"give me your best joke","kind":"in","y":7,"gold":"tell_joke","src":"val:2766","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2672","text":"would you be classified as a bot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2672","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2815","text":"what is your date of birth","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2815","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2404","text":"what's your name if i may ask","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2404","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2481","text":"tell me about your hobbies","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2481","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1646","text":"what animals await you at home","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1646","cands":[1,15],"norm":false}
+{"id":"clinc150:val:386","text":"where do you hale from","kind":"in","y":12,"gold":"where_are_you_from","src":"val:386","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2373","text":"how've you been","kind":"in","y":4,"gold":"greeting","src":"val:2373","cands":[4,15],"norm":false}
+{"id":"clinc150:val:83","text":"what is the purpose of existence","kind":"in","y":6,"gold":"meaning_of_life","src":"val:83","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1930","text":"it was lovely to speak with you","kind":"in","y":3,"gold":"goodbye","src":"val:1930","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2778","text":"can you tell me a joke about a lawyer","kind":"in","y":7,"gold":"tell_joke","src":"val:2778","cands":[7,15],"norm":false}
+{"id":"clinc150:val:594","text":"who formed thou","kind":"in","y":14,"gold":"who_made_you","src":"val:594","cands":[14,15],"norm":false}
+{"id":"clinc150:val:397","text":"were you made here","kind":"in","y":12,"gold":"where_are_you_from","src":"val:397","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2363","text":"heyo","kind":"in","y":4,"gold":"greeting","src":"val:2363","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1658","text":"what different pets do you have","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1658","cands":[1,15],"norm":false}
+{"id":"clinc150:val:88","text":"tell me all about the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:88","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2410","text":"what's the name you like to be called","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2410","cands":[11,15],"norm":false}
+{"id":"clinc150:val:421","text":"what kind of questions can i ask the ai","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:421","cands":[10,15],"norm":false}
+{"id":"clinc150:val:392","text":"where are you from oroginally","kind":"in","y":12,"gold":"where_are_you_from","src":"val:392","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1818","text":"tell me who your boss is","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1818","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1300","text":"that you so much for the help","kind":"in","y":8,"gold":"thank_you","src":"val:1300","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2761","text":"let me hear something funny","kind":"in","y":7,"gold":"tell_joke","src":"val:2761","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2489","text":"what do you do in your spare time siri","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2489","cands":[9,15],"norm":false}
+{"id":"clinc150:val:592","text":"who is the person responsible for creating you","kind":"in","y":14,"gold":"who_made_you","src":"val:592","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2411","text":"what's the name you were given","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2411","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1302","text":"thanks for helping me out today","kind":"in","y":8,"gold":"thank_you","src":"val:1302","cands":[8,15],"norm":false}
+{"id":"clinc150:val:424","text":"what kind of things can i ask the ai","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:424","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2407","text":"what exactly is your name","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2407","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2484","text":"what do you do as a hobby","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2484","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2817","text":"what is the year that were you born","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2817","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1927","text":"this was a nice chat, goodbye","kind":"in","y":3,"gold":"goodbye","src":"val:1927","cands":[3,15],"norm":false}
+{"id":"clinc150:val:214","text":"tell me an axolotl fact","kind":"in","y":2,"gold":"fun_fact","src":"val:214","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2377","text":"how's it hanging","kind":"in","y":4,"gold":"greeting","src":"val:2377","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2774","text":"what sort of jokes do you know","kind":"in","y":7,"gold":"tell_joke","src":"val:2774","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2367","text":"tell me how are you","kind":"in","y":4,"gold":"greeting","src":"val:2367","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2776","text":"do you know any jokes about librarians","kind":"in","y":7,"gold":"tell_joke","src":"val:2776","cands":[7,15],"norm":false}
+{"id":"clinc150:val:97","text":"what do you think life is really about","kind":"in","y":6,"gold":"meaning_of_life","src":"val:97","cands":[6,15],"norm":false}
+{"id":"clinc150:val:589","text":"what organization manufactures you","kind":"in","y":14,"gold":"who_made_you","src":"val:589","cands":[14,15],"norm":false}
+{"id":"clinc150:val:382","text":"tell me where you were created","kind":"in","y":12,"gold":"where_are_you_from","src":"val:382","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2816","text":"what year were you born in","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2816","cands":[5,15],"norm":false}
+{"id":"clinc150:val:204","text":"give me a cool fact about seattle","kind":"in","y":2,"gold":"fun_fact","src":"val:204","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1933","text":"a pleasure as always to speak with you, bye","kind":"in","y":3,"gold":"goodbye","src":"val:1933","cands":[3,15],"norm":false}
+{"id":"clinc150:val:432","text":"what are the different subjects that you know","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:432","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2665","text":"can you act and think like a real person","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2665","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2412","text":"can i ask your name","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2412","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2777","text":"tell me a funny joke about men","kind":"in","y":7,"gold":"tell_joke","src":"val:2777","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1311","text":"appreciated","kind":"in","y":8,"gold":"thank_you","src":"val:1311","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2405","text":"what is your name by chance","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2405","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2802","text":"what's your birthday","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2802","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1807","text":"who you work for, please","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1807","cands":[13,15],"norm":false}
+{"id":"clinc150:val:94","text":"what is the meaning behind life, do you think","kind":"in","y":6,"gold":"meaning_of_life","src":"val:94","cands":[6,15],"norm":false}
+{"id":"clinc150:val:205","text":"tell me something interesting about elephants","kind":"in","y":2,"gold":"fun_fact","src":"val:205","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1653","text":"do you own a cat or do you own a dog","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1653","cands":[1,15],"norm":false}
+{"id":"clinc150:val:390","text":"where you from","kind":"in","y":12,"gold":"where_are_you_from","src":"val:390","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1935","text":"i enjoyed our talk, goodbye","kind":"in","y":3,"gold":"goodbye","src":"val:1935","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2366","text":"how you are","kind":"in","y":4,"gold":"greeting","src":"val:2366","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2663","text":"i would like to know if you are an artificial intelligence being","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2663","cands":[0,15],"norm":false}
+{"id":"clinc150:val:430","text":"what are you capable of answering","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:430","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1922","text":"until next time","kind":"in","y":3,"gold":"goodbye","src":"val:1922","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1643","text":"do you have any animals","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1643","cands":[1,15],"norm":false}
+{"id":"clinc150:val:588","text":"who makes you","kind":"in","y":14,"gold":"who_made_you","src":"val:588","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2801","text":"how old are you in 2019","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2801","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1313","text":"thanks, you've helped me","kind":"in","y":8,"gold":"thank_you","src":"val:1313","cands":[8,15],"norm":false}
+{"id":"clinc150:val:81","text":"i want to hear what you think life's purpose is about","kind":"in","y":6,"gold":"meaning_of_life","src":"val:81","cands":[6,15],"norm":false}
+{"id":"clinc150:val:428","text":"what all can i ask you","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:428","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2662","text":"you could tell me if you were real","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2662","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2378","text":"hi","kind":"in","y":4,"gold":"greeting","src":"val:2378","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1810","text":"do you work for a different individual","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1810","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2764","text":"tell me your funniest joke","kind":"in","y":7,"gold":"tell_joke","src":"val:2764","cands":[7,15],"norm":false}
+{"id":"clinc150:val:385","text":"what place do you come from","kind":"in","y":12,"gold":"where_are_you_from","src":"val:385","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1305","text":"thanks for your help","kind":"in","y":8,"gold":"thank_you","src":"val:1305","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2402","text":"your name is","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2402","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2768","text":"tell me something to make me laugh","kind":"in","y":7,"gold":"tell_joke","src":"val:2768","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2811","text":"hey how old are you","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2811","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1920","text":"see ya!","kind":"in","y":3,"gold":"goodbye","src":"val:1920","cands":[3,15],"norm":false}
+{"id":"clinc150:val:206","text":"tell me something interesting about dogs","kind":"in","y":2,"gold":"fun_fact","src":"val:206","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2671","text":"are you an actual human","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2671","cands":[0,15],"norm":false}
+{"id":"clinc150:val:580","text":"who is your designer","kind":"in","y":14,"gold":"who_made_you","src":"val:580","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1816","text":"specify who your boss is","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1816","cands":[13,15],"norm":false}
+{"id":"clinc150:val:85","text":"i'd like to know the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:85","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2492","text":"what do you do for fun alexa","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2492","cands":[9,15],"norm":false}
+{"id":"clinc150:val:398","text":"where did you come from","kind":"in","y":12,"gold":"where_are_you_from","src":"val:398","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2364","text":"are you good","kind":"in","y":4,"gold":"greeting","src":"val:2364","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1654","text":"do you own any animals","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1654","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1641","text":"what pets are with you","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1641","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1314","text":"thanks, i appreciate it","kind":"in","y":8,"gold":"thank_you","src":"val:1314","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2379","text":"hello","kind":"in","y":4,"gold":"greeting","src":"val:2379","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2483","text":"what recreational activities do you enjoy","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2483","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2406","text":"what is your names","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2406","cands":[11,15],"norm":false}
+{"id":"clinc150:val:435","text":"which subjects can you tell me about","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:435","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1800","text":"do you work for another person","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1800","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2661","text":"i would like to know if you are a robot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2661","cands":[0,15],"norm":false}
+{"id":"clinc150:val:585","text":"what is the company that made you","kind":"in","y":14,"gold":"who_made_you","src":"val:585","cands":[14,15],"norm":false}
+{"id":"clinc150:val:391","text":"where are you from if i may ask","kind":"in","y":12,"gold":"where_are_you_from","src":"val:391","cands":[12,15],"norm":false}
+{"id":"clinc150:val:203","text":"give me a cool fact about new orleans","kind":"in","y":2,"gold":"fun_fact","src":"val:203","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2488","text":"when you have free time, what do you do","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2488","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2670","text":"am i speaking with a real person","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2670","cands":[0,15],"norm":false}
+{"id":"clinc150:val:209","text":"give me a cool fact about lsd","kind":"in","y":2,"gold":"fun_fact","src":"val:209","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1929","text":"good talk, see you later","kind":"in","y":3,"gold":"goodbye","src":"val:1929","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1819","text":"who do you say you work for","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1819","cands":[13,15],"norm":false}
+{"id":"clinc150:val:427","text":"what am i allowed to ask you","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:427","cands":[10,15],"norm":false}
+{"id":"clinc150:val:583","text":"what firm is responsible for your design","kind":"in","y":14,"gold":"who_made_you","src":"val:583","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2360","text":"how ya doin","kind":"in","y":4,"gold":"greeting","src":"val:2360","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2769","text":"i'm in the mood for a joke","kind":"in","y":7,"gold":"tell_joke","src":"val:2769","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1656","text":"which type of pet would you rather possess, a cat or a dog","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1656","cands":[1,15],"norm":false}
+{"id":"clinc150:val:200","text":"tell me something interesting about lake tahoe","kind":"in","y":2,"gold":"fun_fact","src":"val:200","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2498","text":"which hobbies do you like","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2498","cands":[9,15],"norm":false}
+{"id":"clinc150:val:389","text":"let me know when you were made","kind":"in","y":12,"gold":"where_are_you_from","src":"val:389","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2362","text":"hows are ya","kind":"in","y":4,"gold":"greeting","src":"val:2362","cands":[4,15],"norm":false}
+{"id":"clinc150:val:87","text":"what is life's purpose","kind":"in","y":6,"gold":"meaning_of_life","src":"val:87","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2419","text":"can i have your name","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2419","cands":[11,15],"norm":false}
+{"id":"clinc150:val:582","text":"who is responsible for your design","kind":"in","y":14,"gold":"who_made_you","src":"val:582","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2678","text":"are you a robot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2678","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2808","text":"what you age on your last birthday","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2808","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1811","text":"who you work for","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1811","cands":[13,15],"norm":false}
+{"id":"clinc150:val:431","text":"what kinds of subjects do you know about","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:431","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2773","text":"do you know any good jokes you would like to share","kind":"in","y":7,"gold":"tell_joke","src":"val:2773","cands":[7,15],"norm":false}
+{"id":"clinc150:val:213","text":"give me harry potter trivia","kind":"in","y":2,"gold":"fun_fact","src":"val:213","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1308","text":"i am glad that you did that","kind":"in","y":8,"gold":"thank_you","src":"val:1308","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2368","text":"hi what's up","kind":"in","y":4,"gold":"greeting","src":"val:2368","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2401","text":"what was your name again","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2401","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1803","text":"who are you employed by","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1803","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1928","text":"this was a nice conversation","kind":"in","y":3,"gold":"goodbye","src":"val:1928","cands":[3,15],"norm":false}
+{"id":"clinc150:val:425","text":"what can i ask the ai","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:425","cands":[10,15],"norm":false}
+{"id":"clinc150:val:388","text":"where are you from before you got here","kind":"in","y":12,"gold":"where_are_you_from","src":"val:388","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2482","text":"are you involved in hobbies","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2482","cands":[9,15],"norm":false}
+{"id":"clinc150:val:84","text":"what do you think our purpose is in life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:84","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2819","text":"are you 16 years old","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2819","cands":[5,15],"norm":false}
+{"id":"clinc150:val:207","text":"give me a cool fact about potatoes","kind":"in","y":2,"gold":"fun_fact","src":"val:207","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1647","text":"what creatures do you keep for love","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1647","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2772","text":"have you heard any great jokes lately","kind":"in","y":7,"gold":"tell_joke","src":"val:2772","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1939","text":"have a good day","kind":"in","y":3,"gold":"goodbye","src":"val:1939","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2493","text":"what activities do you enjoy","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2493","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2674","text":"would you say you are a bot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2674","cands":[0,15],"norm":false}
+{"id":"clinc150:val:90","text":"do you have any ideas on the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:90","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2374","text":"wassup","kind":"in","y":4,"gold":"greeting","src":"val:2374","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2810","text":"how many years have you been living","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2810","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2409","text":"what is your given name","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2409","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1802","text":"who is your superior, please","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1802","cands":[13,15],"norm":false}
+{"id":"clinc150:val:434","text":"what kind of information do you know","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:434","cands":[10,15],"norm":false}
+{"id":"clinc150:val:215","text":"i need a spider fact","kind":"in","y":2,"gold":"fun_fact","src":"val:215","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1652","text":"what are the pets you have","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1652","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2487","text":"what hobbies do you have","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2487","cands":[9,15],"norm":false}
+{"id":"clinc150:val:596","text":"who programmed you","kind":"in","y":14,"gold":"who_made_you","src":"val:596","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2667","text":"clear something up, are you a robot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2667","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1932","text":"thank you for the chat, goodbye","kind":"in","y":3,"gold":"goodbye","src":"val:1932","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2771","text":"do you have any funny jokes you can tell","kind":"in","y":7,"gold":"tell_joke","src":"val:2771","cands":[7,15],"norm":false}
+{"id":"clinc150:val:86","text":"what's your opinion on the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:86","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1303","text":"thanks for the assist","kind":"in","y":8,"gold":"thank_you","src":"val:1303","cands":[8,15],"norm":false}
+{"id":"clinc150:val:426","text":"what questions can you answer","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:426","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1649","text":"do you have any dogs or cats","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1649","cands":[1,15],"norm":false}
+{"id":"clinc150:val:586","text":"who are you manufactured by","kind":"in","y":14,"gold":"who_made_you","src":"val:586","cands":[14,15],"norm":false}
+{"id":"clinc150:val:219","text":"read me cat trivia","kind":"in","y":2,"gold":"fun_fact","src":"val:219","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2418","text":"your name please","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2418","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1923","text":"i enjoyed our talk, bye","kind":"in","y":3,"gold":"goodbye","src":"val:1923","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2803","text":"were you born in the 80s","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2803","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2765","text":"do you have any funny jokes","kind":"in","y":7,"gold":"tell_joke","src":"val:2765","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1318","text":"special thanks to you","kind":"in","y":8,"gold":"thank_you","src":"val:1318","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1806","text":"who are you employed by, please","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1806","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1934","text":"thank you for chatting with me, bye","kind":"in","y":3,"gold":"goodbye","src":"val:1934","cands":[3,15],"norm":false}
+{"id":"clinc150:val:420","text":"what categories of questions can you answer","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:420","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2370","text":"hey how's it going","kind":"in","y":4,"gold":"greeting","src":"val:2370","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2767","text":"tell my something funny","kind":"in","y":7,"gold":"tell_joke","src":"val:2767","cands":[7,15],"norm":false}
+{"id":"clinc150:val:380","text":"what place were you born at","kind":"in","y":12,"gold":"where_are_you_from","src":"val:380","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1640","text":"what type of pet is in your home","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1640","cands":[1,15],"norm":false}
+{"id":"clinc150:val:595","text":"who conjured you","kind":"in","y":14,"gold":"who_made_you","src":"val:595","cands":[14,15],"norm":false}
+{"id":"clinc150:val:91","text":"do you know the deeper meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:91","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2675","text":"i am curious to know if you are a bot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2675","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2415","text":"what do you go by","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2415","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2480","text":"do you have hobbies","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2480","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2800","text":"what is your age again","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2800","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1316","text":"you have my gratitude","kind":"in","y":8,"gold":"thank_you","src":"val:1316","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1926","text":"peace out!","kind":"in","y":3,"gold":"goodbye","src":"val:1926","cands":[3,15],"norm":false}
+{"id":"clinc150:val:399","text":"you were made where","kind":"in","y":12,"gold":"where_are_you_from","src":"val:399","cands":[12,15],"norm":false}
+{"id":"clinc150:val:212","text":"tell me a fact about the maned wolf","kind":"in","y":2,"gold":"fun_fact","src":"val:212","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2807","text":"how old are you as of today","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2807","cands":[5,15],"norm":false}
+{"id":"clinc150:val:394","text":"what's your home town","kind":"in","y":12,"gold":"where_are_you_from","src":"val:394","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2490","text":"what hobbies do you have alexa","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2490","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1312","text":"i am happy you did that for me","kind":"in","y":8,"gold":"thank_you","src":"val:1312","cands":[8,15],"norm":false}
+{"id":"clinc150:val:93","text":"can you tell me, what is the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:93","cands":[6,15],"norm":false}
+{"id":"clinc150:val:429","text":"what are you capable of doing and answering","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:429","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2676","text":"are you an actual live person","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2676","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1801","text":"who is your supervisor, please","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1801","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2809","text":"how many birthdays have you had","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2809","cands":[5,15],"norm":false}
+{"id":"clinc150:val:584","text":"who were you created by","kind":"in","y":14,"gold":"who_made_you","src":"val:584","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1650","text":"what types of furry companions do you have","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1650","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2804","text":"how old were you on your most recent birthday","kind":"in","y":5,"gold":"how_old_are_you","src":"val:2804","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2494","text":"what do you do with your free time","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2494","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2408","text":"what's the name i should use to talk to you","kind":"in","y":11,"gold":"what_is_your_name","src":"val:2408","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1804","text":"who is your superior","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1804","cands":[13,15],"norm":false}
+{"id":"clinc150:val:383","text":"what place were you made at","kind":"in","y":12,"gold":"where_are_you_from","src":"val:383","cands":[12,15],"norm":false}
+{"id":"clinc150:val:422","text":"can you tell me what i can ask the ai","kind":"in","y":10,"gold":"what_can_i_ask_you","src":"val:422","cands":[10,15],"norm":false}
+{"id":"clinc150:val:218","text":"find me cat trivia now please","kind":"in","y":2,"gold":"fun_fact","src":"val:218","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1644","text":"what type of animal is living in your home","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1644","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1310","text":"i appreciate you doing that","kind":"in","y":8,"gold":"thank_you","src":"val:1310","cands":[8,15],"norm":false}
+{"id":"clinc150:val:593","text":"who brought you into existence","kind":"in","y":14,"gold":"who_made_you","src":"val:593","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2679","text":"can you tell me what kind of life form you are","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2679","cands":[0,15],"norm":false}
+{"id":"clinc150:val:95","text":"what is our purpose","kind":"in","y":6,"gold":"meaning_of_life","src":"val:95","cands":[6,15],"norm":false}
+{"id":"clinc150:val:89","text":"tell me your thoughts about the meaning of life","kind":"in","y":6,"gold":"meaning_of_life","src":"val:89","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1924","text":"this was a nice chat","kind":"in","y":3,"gold":"goodbye","src":"val:1924","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1645","text":"what types of pets do you keep","kind":"in","y":1,"gold":"do_you_have_pets","src":"val:1645","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1304","text":"thank you for the help","kind":"in","y":8,"gold":"thank_you","src":"val:1304","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1817","text":"provide me the name of your boss","kind":"in","y":13,"gold":"who_do_you_work_for","src":"val:1817","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2365","text":"how is it going my friend","kind":"in","y":4,"gold":"greeting","src":"val:2365","cands":[4,15],"norm":false}
+{"id":"clinc150:val:216","text":"show me trivia about cats","kind":"in","y":2,"gold":"fun_fact","src":"val:216","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2673","text":"would it be accurate to call you a bot","kind":"in","y":0,"gold":"are_you_a_bot","src":"val:2673","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2495","text":"what are you interested in","kind":"in","y":9,"gold":"what_are_your_hobbies","src":"val:2495","cands":[9,15],"norm":false}

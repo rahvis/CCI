@@ -1,0 +1,45 @@
+{"id":"clinc150:train:12858","text":"how much do i owe on my cable bill","kind":"in","y":2,"gold":"bill_balance","src":"train:12858"}
+{"id":"clinc150:train:9762","text":"why would a hold have been placed on my checking account","kind":"in","y":0,"gold":"account_blocked","src":"train:9762"}
+{"id":"clinc150:train:10326","text":"how do i report fraud on my discover card","kind":"in","y":10,"gold":"report_fraud","src":"train:10326"}
+{"id":"clinc150:train:12233","text":"i need the interest rate on my capital one account","kind":"in","y":5,"gold":"interest_rate","src":"train:12233"}
+{"id":"clinc150:train:3458","text":"what was my last transaction","kind":"in","y":13,"gold":"transactions","src":"train:3458"}
+{"id":"clinc150:train:11083","text":"what's the minimum payment for my internet bill","kind":"in","y":6,"gold":"min_payment","src":"train:11083"}
+{"id":"clinc150:train:2578","text":"what is the balance of my bank of american account","kind":"in","y":1,"gold":"balance","src":"train:2578"}
+{"id":"clinc150:train:3899","text":"how much have i spent on food in the past week","kind":"in","y":12,"gold":"spending_history","src":"train:3899"}
+{"id":"clinc150:train:3708","text":"pay my electric bill from my amex account","kind":"in","y":8,"gold":"pay_bill","src":"train:3708"}
+{"id":"clinc150:train:104","text":"put $20000 into my checking account from my savings account","kind":"in","y":14,"gold":"transfer","src":"train:104"}
+{"id":"clinc150:train:9530","text":"change my amex account pin to 1234","kind":"in","y":9,"gold":"pin_change","src":"train:9530"}
+{"id":"clinc150:train:7706","text":"how much is my water bill","kind":"in","y":3,"gold":"bill_due","src":"train:7706"}
+{"id":"clinc150:train:2715","text":"can you put a stop on my bank account, please","kind":"in","y":4,"gold":"freeze_account","src":"train:2715"}
+{"id":"clinc150:train:14866","text":"i have no more checks, how can i order more","kind":"in","y":7,"gold":"order_checks","src":"train:14866"}
+{"id":"clinc150:train:8113","text":"what's bank of america's routing number","kind":"in","y":11,"gold":"routing","src":"train:8113"}
+{"id":"clinc150:train:11069","text":"what is the bare minimum for my truck payment","kind":"in","y":6,"gold":"min_payment","src":"train:11069"}
+{"id":"clinc150:train:7722","text":"i cant remember when my bill is due","kind":"in","y":3,"gold":"bill_due","src":"train:7722"}
+{"id":"clinc150:train:9527","text":"what is the procedure for getting a new pin number","kind":"in","y":9,"gold":"pin_change","src":"train:9527"}
+{"id":"clinc150:train:3497","text":"bring up my most recent purchases","kind":"in","y":13,"gold":"transactions","src":"train:3497"}
+{"id":"clinc150:train:9769","text":"i am confused because my account seems to have been blocked for no reason","kind":"in","y":0,"gold":"account_blocked","src":"train:9769"}
+{"id":"clinc150:train:14876","text":"i need to order more checks for my usbank account","kind":"in","y":7,"gold":"order_checks","src":"train:14876"}
+{"id":"clinc150:train:2590","text":"is there enough money in my discover account for a vacation","kind":"in","y":1,"gold":"balance","src":"train:2590"}
+{"id":"clinc150:train:10372","text":"it seems someone conducted a fraudulent transaction on my account","kind":"in","y":10,"gold":"report_fraud","src":"train:10372"}
+{"id":"clinc150:train:3863","text":"how much have i lately spent on eating out","kind":"in","y":12,"gold":"spending_history","src":"train:3863"}
+{"id":"clinc150:train:3719","text":"please go ahead and make my student loan payment","kind":"in","y":8,"gold":"pay_bill","src":"train:3719"}
+{"id":"clinc150:train:12894","text":"how much is my groceries and gas bill","kind":"in","y":2,"gold":"bill_balance","src":"train:12894"}
+{"id":"clinc150:train:197","text":"put a hundred dollars in my ally account from bluebird","kind":"in","y":14,"gold":"transfer","src":"train:197"}
+{"id":"clinc150:train:8105","text":"where do i go to find my routing number for southpoint","kind":"in","y":11,"gold":"routing","src":"train:8105"}
+{"id":"clinc150:train:2721","text":"can you freeze my account","kind":"in","y":4,"gold":"freeze_account","src":"train:2721"}
+{"id":"clinc150:train:12249","text":"do you know what the interest rate is on my account","kind":"in","y":5,"gold":"interest_rate","src":"train:12249"}
+{"id":"clinc150:train:8117","text":"how do i find axos bank's routing number","kind":"in","y":11,"gold":"routing","src":"train:8117"}
+{"id":"clinc150:train:2531","text":"what is my current balance on my home equity line of credit","kind":"in","y":1,"gold":"balance","src":"train:2531"}
+{"id":"clinc150:train:3431","text":"i would like to hear all transactions made on my amex for the last ten days","kind":"in","y":13,"gold":"transactions","src":"train:3431"}
+{"id":"clinc150:train:12256","text":"is my savings interest rate too high","kind":"in","y":5,"gold":"interest_rate","src":"train:12256"}
+{"id":"clinc150:train:9597","text":"i'd like to change my pin number for my savings account","kind":"in","y":9,"gold":"pin_change","src":"train:9597"}
+{"id":"clinc150:train:14812","text":"can you order me more checks at wells fargo","kind":"in","y":7,"gold":"order_checks","src":"train:14812"}
+{"id":"clinc150:train:12847","text":"my dte bill is how much","kind":"in","y":2,"gold":"bill_balance","src":"train:12847"}
+{"id":"clinc150:train:124","text":"transfer two hundred dollars between my portfolio and my money market account","kind":"in","y":14,"gold":"transfer","src":"train:124"}
+{"id":"clinc150:train:9712","text":"can you find out why is my bank account frozen","kind":"in","y":0,"gold":"account_blocked","src":"train:9712"}
+{"id":"clinc150:train:7719","text":"what is the due date of my att bill","kind":"in","y":3,"gold":"bill_due","src":"train:7719"}
+{"id":"clinc150:train:2774","text":"can you please put a stop on my bank account","kind":"in","y":4,"gold":"freeze_account","src":"train:2774"}
+{"id":"clinc150:train:11011","text":"tell me the minimum payment of my bill","kind":"in","y":6,"gold":"min_payment","src":"train:11011"}
+{"id":"clinc150:train:3895","text":"what's my going out to eat tab this month vs last month","kind":"in","y":12,"gold":"spending_history","src":"train:3895"}
+{"id":"clinc150:train:10355","text":"i have a fraudulent transaction from wal mart on my account right now","kind":"in","y":10,"gold":"report_fraud","src":"train:10355"}
+{"id":"clinc150:train:3763","text":"i want to pay my electric bill","kind":"in","y":8,"gold":"pay_bill","src":"train:3763"}

@@ -1,0 +1,60 @@
+{"id":"clinc150:test:1485","text":"get rid of my to do list","kind":"oos_unknown","y":-1,"gold":"todo_list_update","src":"test:1485"}
+{"id":"clinc150:test:80","text":"can i get a timer set","kind":"oos_unknown","y":-1,"gold":"timer","src":"test:80"}
+{"id":"clinc150:test:746","text":"please reserve a table for two at olive garden at 7:00pm for michael","kind":"oos_unknown","y":-1,"gold":"restaurant_reservation","src":"test:746"}
+{"id":"clinc150:test:420","text":"i need you to tell me what time it is in new york now","kind":"oos_unknown","y":-1,"gold":"time","src":"test:420"}
+{"id":"clinc150:test:1851","text":"tell me how many days off i have taken so far","kind":"oos_unknown","y":-1,"gold":"pto_used","src":"test:1851"}
+{"id":"clinc150:test:2221","text":"let me hear my todo list","kind":"oos_unknown","y":-1,"gold":"todo_list","src":"test:2221"}
+{"id":"clinc150:test:999","text":"skip to next track","kind":"oos_unknown","y":-1,"gold":"next_song","src":"test:999"}
+{"id":"clinc150:test:721","text":"make a reservation for chik-fil-a at 3 o' clock please","kind":"oos_unknown","y":-1,"gold":"restaurant_reservation","src":"test:721"}
+{"id":"clinc150:test:1336","text":"what is the city mpg on this car","kind":"oos_unknown","y":-1,"gold":"mpg","src":"test:1336"}
+{"id":"clinc150:test:4166","text":"i want to hear something funny about politicsi","kind":"oos_unknown","y":-1,"gold":"tell_joke","src":"test:4166"}
+{"id":"clinc150:test:1173","text":"can you let me know if my vacation was approved","kind":"oos_unknown","y":-1,"gold":"pto_request_status","src":"test:1173"}
+{"id":"clinc150:test:2473","text":"tell me any animals that you have as pets","kind":"oos_unknown","y":-1,"gold":"do_you_have_pets","src":"test:2473"}
+{"id":"clinc150:test:2855","text":"i would like to change the name on my checking account","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2855"}
+{"id":"clinc150:test:3836","text":"i'd like to send a text to jack, say \"hi","kind":"oos_unknown","y":-1,"gold":"text","src":"test:3836"}
+{"id":"clinc150:test:412","text":"how long before the replacement card is mailed to me","kind":"oos_unknown","y":-1,"gold":"replacement_card_duration","src":"test:412"}
+{"id":"clinc150:test:2025","text":"how many days later is it okay to eat curry that was in the fridge","kind":"oos_unknown","y":-1,"gold":"food_last","src":"test:2025"}
+{"id":"clinc150:test:1585","text":"what is the pressure of my tires","kind":"oos_unknown","y":-1,"gold":"tire_pressure","src":"test:1585"}
+{"id":"clinc150:test:3728","text":"would you tell me about your hobbies","kind":"oos_unknown","y":-1,"gold":"what_are_your_hobbies","src":"test:3728"}
+{"id":"clinc150:test:4224","text":"what's your age right now","kind":"oos_unknown","y":-1,"gold":"how_old_are_you","src":"test:4224"}
+{"id":"clinc150:test:3505","text":"show me the nearest gas station","kind":"oos_unknown","y":-1,"gold":"directions","src":"test:3505"}
+{"id":"clinc150:test:1815","text":"how many carry ons can i take on a flight with delta to seattle","kind":"oos_unknown","y":-1,"gold":"carry_on","src":"test:1815"}
+{"id":"clinc150:test:1726","text":"please call an uber for 6 people to go to amazon's southside warehouse","kind":"oos_unknown","y":-1,"gold":"uber","src":"test:1726"}
+{"id":"clinc150:test:2340","text":"number of calories in coke","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2340"}
+{"id":"clinc150:test:3811","text":"text dave, i'll be there soon","kind":"oos_unknown","y":-1,"gold":"text","src":"test:3811"}
+{"id":"clinc150:test:3479","text":"how many sick days do i have","kind":"oos_unknown","y":-1,"gold":"pto_balance","src":"test:3479"}
+{"id":"clinc150:test:2711","text":"do you take your orders from me","kind":"oos_unknown","y":-1,"gold":"who_do_you_work_for","src":"test:2711"}
+{"id":"clinc150:test:3426","text":"what shots do i need if i'm travelling to odessa","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3426"}
+{"id":"clinc150:test:1692","text":"have i gotten around to adding the bike ride to my calendar yet","kind":"oos_unknown","y":-1,"gold":"calendar","src":"test:1692"}
+{"id":"clinc150:test:4499","text":"why didn't my card work","kind":"oos_unknown","y":-1,"gold":"card_declined","src":"test:4499"}
+{"id":"clinc150:test:4479","text":"i was trying to buy food at publix but my card got declined","kind":"oos_unknown","y":-1,"gold":"card_declined","src":"test:4479"}
+{"id":"clinc150:test:3491","text":"where is the nearest fry's","kind":"oos_unknown","y":-1,"gold":"directions","src":"test:3491"}
+{"id":"clinc150:test:2903","text":"ok good chatting goodbye","kind":"oos_unknown","y":-1,"gold":"goodbye","src":"test:2903"}
+{"id":"clinc150:test:792","text":"can you confirm the reservation at fleming's for jane","kind":"oos_unknown","y":-1,"gold":"confirm_reservation","src":"test:792"}
+{"id":"clinc150:test:3954","text":"play a song","kind":"oos_unknown","y":-1,"gold":"play_music","src":"test:3954"}
+{"id":"clinc150:test:2349","text":"rolls have how many calories","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2349"}
+{"id":"clinc150:test:3755","text":"i need a flight on delta from los angeles to seattle","kind":"oos_unknown","y":-1,"gold":"book_flight","src":"test:3755"}
+{"id":"clinc150:test:2389","text":"i can't use my card because it's damaged badly","kind":"oos_unknown","y":-1,"gold":"damaged_card","src":"test:2389"}
+{"id":"clinc150:test:2100","text":"i need to tell you about my lost card","kind":"oos_unknown","y":-1,"gold":"report_lost_card","src":"test:2100"}
+{"id":"clinc150:test:447","text":"what time is it in california","kind":"oos_unknown","y":-1,"gold":"time","src":"test:447"}
+{"id":"clinc150:test:4293","text":"indian cuisine suits me and i'd like a meal suggestion, please","kind":"oos_unknown","y":-1,"gold":"meal_suggestion","src":"test:4293"}
+{"id":"clinc150:test:2213","text":"set an alarm for 5am","kind":"oos_unknown","y":-1,"gold":"alarm","src":"test:2213"}
+{"id":"clinc150:test:3556","text":"hey, what's new","kind":"oos_unknown","y":-1,"gold":"greeting","src":"test:3556"}
+{"id":"clinc150:test:833","text":"are you able to put a stop on my bank account","kind":"oos_unknown","y":-1,"gold":"freeze_account","src":"test:833"}
+{"id":"clinc150:test:1352","text":"when is my car due for its next oil change","kind":"oos_unknown","y":-1,"gold":"oil_change_when","src":"test:1352"}
+{"id":"clinc150:test:57","text":"make an immediate transfer of ten thousand from money market to checking","kind":"oos_unknown","y":-1,"gold":"transfer","src":"test:57"}
+{"id":"clinc150:test:3263","text":"how does the weather feel","kind":"oos_unknown","y":-1,"gold":"weather","src":"test:3263"}
+{"id":"clinc150:test:1721","text":"can i get an uber to drive me to the movies","kind":"oos_unknown","y":-1,"gold":"uber","src":"test:1721"}
+{"id":"clinc150:test:2980","text":"what are the transaction fees associated with my discover card if i am in rome","kind":"oos_unknown","y":-1,"gold":"international_fees","src":"test:2980"}
+{"id":"clinc150:test:3496","text":"where is the nearest circuit city","kind":"oos_unknown","y":-1,"gold":"directions","src":"test:3496"}
+{"id":"clinc150:test:3860","text":"what are my total bills this month","kind":"oos_unknown","y":-1,"gold":"bill_balance","src":"test:3860"}
+{"id":"clinc150:test:90","text":"define antebellum","kind":"oos_unknown","y":-1,"gold":"definition","src":"test:90"}
+{"id":"clinc150:test:1578","text":"how low are my tires right now on air","kind":"oos_unknown","y":-1,"gold":"tire_pressure","src":"test:1578"}
+{"id":"clinc150:test:523","text":"i want you to flip a coin i choose heads","kind":"oos_unknown","y":-1,"gold":"flip_coin","src":"test:523"}
+{"id":"clinc150:test:1502","text":"what were you supposed to remind me of","kind":"oos_unknown","y":-1,"gold":"reminder","src":"test:1502"}
+{"id":"clinc150:test:4204","text":"when is your birthday","kind":"oos_unknown","y":-1,"gold":"how_old_are_you","src":"test:4204"}
+{"id":"clinc150:test:3184","text":"i would like to book a place to stay in phoenix from the 5th to the 9th of march","kind":"oos_unknown","y":-1,"gold":"book_hotel","src":"test:3184"}
+{"id":"clinc150:test:4357","text":"what's my salary","kind":"oos_unknown","y":-1,"gold":"income","src":"test:4357"}
+{"id":"clinc150:test:2174","text":"can you call alexa","kind":"oos_unknown","y":-1,"gold":"make_call","src":"test:2174"}
+{"id":"clinc150:test:218","text":"are there travel alerts for the us","kind":"oos_unknown","y":-1,"gold":"travel_alert","src":"test:218"}
+{"id":"clinc150:test:377","text":"look up when my payday is supposed to be","kind":"oos_unknown","y":-1,"gold":"payday","src":"test:377"}

@@ -1,0 +1,60 @@
+{"id":"clinc150:test:1786","text":"in 5 days from today, what will the date be","kind":"oos_unknown","y":-1,"gold":"date","src":"test:1786"}
+{"id":"clinc150:test:830","text":"put a freeze on my account","kind":"oos_unknown","y":-1,"gold":"freeze_account","src":"test:830"}
+{"id":"clinc150:test:481","text":"what's the status of my virgin airlines flight","kind":"oos_unknown","y":-1,"gold":"flight_status","src":"test:481"}
+{"id":"clinc150:test:2497","text":"i need assistance scheduling a meeting","kind":"oos_unknown","y":-1,"gold":"schedule_meeting","src":"test:2497"}
+{"id":"clinc150:test:3349","text":"go to whisper mode until my morning alarm goes off","kind":"oos_unknown","y":-1,"gold":"whisper_mode","src":"test:3349"}
+{"id":"clinc150:test:810","text":"can you freeze my bank account","kind":"oos_unknown","y":-1,"gold":"freeze_account","src":"test:810"}
+{"id":"clinc150:test:1593","text":"no that isn't right","kind":"oos_unknown","y":-1,"gold":"no","src":"test:1593"}
+{"id":"clinc150:test:496","text":"i need for you to get me the status of my american airlines flight","kind":"oos_unknown","y":-1,"gold":"flight_status","src":"test:496"}
+{"id":"clinc150:test:3855","text":"what are my bills this month","kind":"oos_unknown","y":-1,"gold":"bill_balance","src":"test:3855"}
+{"id":"clinc150:test:3016","text":"how long has it been since i last took my car to the shop","kind":"oos_unknown","y":-1,"gold":"last_maintenance","src":"test:3016"}
+{"id":"clinc150:test:152","text":"i am interested in a new insurance plan","kind":"oos_unknown","y":-1,"gold":"insurance_change","src":"test:152"}
+{"id":"clinc150:test:178","text":"how do i switch insurance plans","kind":"oos_unknown","y":-1,"gold":"insurance_change","src":"test:178"}
+{"id":"clinc150:test:1419","text":"tell me some fun tourist attractions in london","kind":"oos_unknown","y":-1,"gold":"travel_suggestion","src":"test:1419"}
+{"id":"clinc150:test:902","text":"how many minutes will it take to get to the empire state building in manhattan","kind":"oos_unknown","y":-1,"gold":"distance","src":"test:902"}
+{"id":"clinc150:test:3511","text":"how do you spell aaron","kind":"oos_unknown","y":-1,"gold":"spelling","src":"test:3511"}
+{"id":"clinc150:test:4212","text":"whens your birthday","kind":"oos_unknown","y":-1,"gold":"how_old_are_you","src":"test:4212"}
+{"id":"clinc150:test:3864","text":"how much do i have to pay this month","kind":"oos_unknown","y":-1,"gold":"bill_balance","src":"test:3864"}
+{"id":"clinc150:test:1799","text":"today is what day of the week","kind":"oos_unknown","y":-1,"gold":"date","src":"test:1799"}
+{"id":"clinc150:test:1615","text":"no, you are wrong","kind":"oos_unknown","y":-1,"gold":"no","src":"test:1615"}
+{"id":"clinc150:test:2352","text":"what is the calorie content in french fries","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2352"}
+{"id":"clinc150:test:2248","text":"is make a hair appointment on my todo list right now","kind":"oos_unknown","y":-1,"gold":"todo_list","src":"test:2248"}
+{"id":"clinc150:test:4090","text":"i want this song on my pregame playlist","kind":"oos_unknown","y":-1,"gold":"update_playlist","src":"test:4090"}
+{"id":"clinc150:test:1998","text":"can you roll a four sided die and tell me the result","kind":"oos_unknown","y":-1,"gold":"roll_dice","src":"test:1998"}
+{"id":"clinc150:test:3321","text":"what is the minimum i can pay on my water bill","kind":"oos_unknown","y":-1,"gold":"min_payment","src":"test:3321"}
+{"id":"clinc150:test:3769","text":"find me a flight from seattle to detroit for less than 200 dollars","kind":"oos_unknown","y":-1,"gold":"book_flight","src":"test:3769"}
+{"id":"clinc150:test:517","text":"ai, please flip a simulated coin","kind":"oos_unknown","y":-1,"gold":"flip_coin","src":"test:517"}
+{"id":"clinc150:test:3507","text":"i need to know where the hospital closest to me is","kind":"oos_unknown","y":-1,"gold":"directions","src":"test:3507"}
+{"id":"clinc150:test:74","text":"give me a 10 minute timer","kind":"oos_unknown","y":-1,"gold":"timer","src":"test:74"}
+{"id":"clinc150:test:4262","text":"how can i go about jump starting my car","kind":"oos_unknown","y":-1,"gold":"jump_start","src":"test:4262"}
+{"id":"clinc150:test:2941","text":"what is this song name","kind":"oos_unknown","y":-1,"gold":"what_song","src":"test:2941"}
+{"id":"clinc150:test:2878","text":"how do i change the account pin number for me","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2878"}
+{"id":"clinc150:test:4452","text":"please mail me more checkbooks","kind":"oos_unknown","y":-1,"gold":"order_checks","src":"test:4452"}
+{"id":"clinc150:test:768","text":"how much cash do i have in my bank accounts","kind":"oos_unknown","y":-1,"gold":"balance","src":"test:768"}
+{"id":"clinc150:test:3219","text":"where am i located on the map","kind":"oos_unknown","y":-1,"gold":"current_location","src":"test:3219"}
+{"id":"clinc150:test:1074","text":"where should i eat","kind":"oos_unknown","y":-1,"gold":"restaurant_suggestion","src":"test:1074"}
+{"id":"clinc150:test:3384","text":"stop it now!","kind":"oos_unknown","y":-1,"gold":"cancel","src":"test:3384"}
+{"id":"clinc150:test:2769","text":"how long before i can eat at chic fil a","kind":"oos_unknown","y":-1,"gold":"how_busy","src":"test:2769"}
+{"id":"clinc150:test:3424","text":"do i need to get any shots before i travel to spain","kind":"oos_unknown","y":-1,"gold":"vaccines","src":"test:3424"}
+{"id":"clinc150:test:3071","text":"let me know the ingredients i will need for pasta making","kind":"oos_unknown","y":-1,"gold":"ingredients_list","src":"test:3071"}
+{"id":"clinc150:test:1145","text":"what have i spent on fast food recently","kind":"oos_unknown","y":-1,"gold":"spending_history","src":"test:1145"}
+{"id":"clinc150:test:589","text":"where were you thought of","kind":"oos_unknown","y":-1,"gold":"where_are_you_from","src":"test:589"}
+{"id":"clinc150:test:2360","text":"can you check the amount of calories in a chicken sandwich","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2360"}
+{"id":"clinc150:test:384","text":"when will my next paycheck be coming","kind":"oos_unknown","y":-1,"gold":"payday","src":"test:384"}
+{"id":"clinc150:test:2275","text":"turn to the voice of the woman","kind":"oos_unknown","y":-1,"gold":"change_accent","src":"test:2275"}
+{"id":"clinc150:test:4442","text":"can i get some more checkbooks mailed to me, please","kind":"oos_unknown","y":-1,"gold":"order_checks","src":"test:4442"}
+{"id":"clinc150:test:66","text":"start the timer","kind":"oos_unknown","y":-1,"gold":"timer","src":"test:66"}
+{"id":"clinc150:test:4239","text":"book a car rental to miami florida today","kind":"oos_unknown","y":-1,"gold":"car_rental","src":"test:4239"}
+{"id":"clinc150:test:1875","text":"can i get someone to check my check engine light","kind":"oos_unknown","y":-1,"gold":"schedule_maintenance","src":"test:1875"}
+{"id":"clinc150:test:1955","text":"i apprecaite the help from you","kind":"oos_unknown","y":-1,"gold":"thank_you","src":"test:1955"}
+{"id":"clinc150:test:1814","text":"how many carry ons can i take on a flight with southwestern to tampa","kind":"oos_unknown","y":-1,"gold":"carry_on","src":"test:1814"}
+{"id":"clinc150:test:2359","text":"how many calories are in a cheeseburger","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2359"}
+{"id":"clinc150:test:257","text":"it it possible to take pto from the 8th to the 11th","kind":"oos_unknown","y":-1,"gold":"pto_request","src":"test:257"}
+{"id":"clinc150:test:1550","text":"can you not talk so fast","kind":"oos_unknown","y":-1,"gold":"change_speed","src":"test:1550"}
+{"id":"clinc150:test:875","text":"which company made you","kind":"oos_unknown","y":-1,"gold":"who_made_you","src":"test:875"}
+{"id":"clinc150:test:3810","text":"text chrissy, i'm on my way","kind":"oos_unknown","y":-1,"gold":"text","src":"test:3810"}
+{"id":"clinc150:test:1544","text":"speed up your talking","kind":"oos_unknown","y":-1,"gold":"change_speed","src":"test:1544"}
+{"id":"clinc150:test:2188","text":"call mom","kind":"oos_unknown","y":-1,"gold":"make_call","src":"test:2188"}
+{"id":"clinc150:test:3658","text":"i'd like to set up direct deposit","kind":"oos_unknown","y":-1,"gold":"direct_deposit","src":"test:3658"}
+{"id":"clinc150:test:193","text":"do you know my phone's location","kind":"oos_unknown","y":-1,"gold":"find_phone","src":"test:193"}
+{"id":"clinc150:test:1594","text":"that's not correct","kind":"oos_unknown","y":-1,"gold":"no","src":"test:1594"}

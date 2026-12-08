@@ -1,49 +1,33 @@
 import { Check } from "lucide-react";
-import type { ConformalPrediction } from "@/lib/chat/types";
+import { SPEC } from "@/lib/ccr/spec";
+import { menuView } from "@/lib/ccr/core";
+import { INTENTS, domainName, intentName } from "@/lib/ccr/intents";
+import type { VerifyView } from "@/lib/ccr/verify";
 
-export function DifferentialSet({ cp }: { cp: ConformalPrediction }) {
-  const inSet = cp.prediction_set.filter((e) => e.in_set);
+/** CLARIFY outcome: several intents cannot be ruled out. The set contains the true intent with probability >= 1 - alpha. */
+export function DifferentialSet({ view }: { view: VerifyView }) {
+  const menu = menuView(view.set, view.p.map((x) => ({ num: x, den: 1 })));
+  const pct = Math.round((1 - SPEC.alpha) * 100);
   return (
     <div className="mt-2 rounded-md border border-hairline bg-peach/40 p-3">
       <div className="text-[11px] uppercase tracking-[0.12em] text-muted">
-        Conformal prediction set C(x) · coverage {Math.round(cp.target_coverage * 100)}%
+        Conformal set C(x) · coverage {pct}% · {view.set.length} intents
       </div>
       <ul className="mt-2 space-y-1.5">
-        {cp.prediction_set.map((entry) => (
-          <li
-            key={entry.label}
-            className={`flex items-center justify-between rounded-sm px-2 py-1 text-sm ${
-              entry.in_set ? "bg-paper text-ink" : "text-muted/70"
-            }`}
-          >
+        {menu.items.map((i) => (
+          <li key={i} className="flex items-center justify-between rounded-sm bg-paper px-2 py-1 text-sm text-ink">
             <span className="flex items-center gap-2">
-              {entry.in_set ? (
-                <Check className="h-3.5 w-3.5 text-verified-green" />
-              ) : (
-                <span className="h-3.5 w-3.5" />
-              )}
-              {entry.label}
+              <Check className="h-3.5 w-3.5 text-verified-green" />
+              {intentName(i)} <span className="text-xs text-muted">· {domainName(INTENTS[i].domain)}</span>
             </span>
-            <span className="flex items-center gap-2 font-mono text-xs">
-              {(() => {
-                const va = cp.venn_abers?.intervals.find((i) => i.label === entry.label);
-                return va ? (
-                  <span className="text-muted/80" title="Venn-Abers interval; its width reflects how much calibration data supports this score">
-                    [{(va.p0 * 100).toFixed(0)}–{(va.p1 * 100).toFixed(0)}]
-                  </span>
-                ) : null;
-              })()}
-              <span>{(entry.probability * 100).toFixed(1)}%</span>
-            </span>
+            <span className="font-mono text-xs">p={view.p[i].toFixed(2)}</span>
           </li>
         ))}
       </ul>
       <div className="mt-2 text-xs text-muted">
-        Calibrated set size: {inSet.length} candidate{inSet.length === 1 ? "" : "s"} satisfy the 1−α bound.
-        {cp.venn_abers && (
-          <> Bracketed ranges are Venn-Abers intervals (n={cp.venn_abers.calibration_n}); a wide
-          range means the calibration set says little about that score.</>
-        )}
+        {menu.more > 0 ? `Showing the ${menu.items.length} most plausible; ${menu.more} more stay in the set. ` : ""}
+        Every intent in the set has a conformal p-value above {SPEC.alpha}; the true intent is among them with probability at
+        least {pct}%.
       </div>
     </div>
   );

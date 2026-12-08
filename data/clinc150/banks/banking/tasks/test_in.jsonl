@@ -1,0 +1,225 @@
+{"id":"clinc150:test:1149","text":"how much money have i spent on fast food lately","kind":"in","y":12,"gold":"spending_history","src":"test:1149"}
+{"id":"clinc150:test:3849","text":"what is the cost of my rent and water bills","kind":"in","y":2,"gold":"bill_balance","src":"test:3849"}
+{"id":"clinc150:test:2853","text":"i don't remember the pin number to my card","kind":"in","y":9,"gold":"pin_change","src":"test:2853"}
+{"id":"clinc150:test:3104","text":"i think this transaction is bogus","kind":"in","y":10,"gold":"report_fraud","src":"test:3104"}
+{"id":"clinc150:test:829","text":"freeze my account for me","kind":"in","y":4,"gold":"freeze_account","src":"test:829"}
+{"id":"clinc150:test:1131","text":"pay my gas bill with my checking account","kind":"in","y":8,"gold":"pay_bill","src":"test:1131"}
+{"id":"clinc150:test:3318","text":"what is the lowest amount i can pay for my hospital bill","kind":"in","y":6,"gold":"min_payment","src":"test:3318"}
+{"id":"clinc150:test:2336","text":"when is my electricity due date","kind":"in","y":3,"gold":"bill_due","src":"test:2336"}
+{"id":"clinc150:test:3676","text":"i need my checking account's interest rate","kind":"in","y":5,"gold":"interest_rate","src":"test:3676"}
+{"id":"clinc150:test:46","text":"send twelve dollars between cabelas and bank of london accounts, please","kind":"in","y":14,"gold":"transfer","src":"test:46"}
+{"id":"clinc150:test:1037","text":"show what i have spent things on","kind":"in","y":13,"gold":"transactions","src":"test:1037"}
+{"id":"clinc150:test:2432","text":"tell me my routing number at my bank, community trust","kind":"in","y":11,"gold":"routing","src":"test:2432"}
+{"id":"clinc150:test:2919","text":"are there any problems with my bank account","kind":"in","y":0,"gold":"account_blocked","src":"test:2919"}
+{"id":"clinc150:test:750","text":"what are my coffers at","kind":"in","y":1,"gold":"balance","src":"test:750"}
+{"id":"clinc150:test:4468","text":"how do i order more checkbooks for my well's fargo account","kind":"in","y":7,"gold":"order_checks","src":"test:4468"}
+{"id":"clinc150:test:3664","text":"what interest rate am i getting from bank of america","kind":"in","y":5,"gold":"interest_rate","src":"test:3664"}
+{"id":"clinc150:test:3117","text":"i have a false charge on my account from mcdonald's","kind":"in","y":10,"gold":"report_fraud","src":"test:3117"}
+{"id":"clinc150:test:1034","text":"what have i spent things on","kind":"in","y":13,"gold":"transactions","src":"test:1034"}
+{"id":"clinc150:test:753","text":"how much do i have in my bank accounts","kind":"in","y":1,"gold":"balance","src":"test:753"}
+{"id":"clinc150:test:2878","text":"how do i change the account pin number for me","kind":"in","y":9,"gold":"pin_change","src":"test:2878"}
+{"id":"clinc150:test:3867","text":"whens my insurance due and how much does it cost","kind":"in","y":2,"gold":"bill_balance","src":"test:3867"}
+{"id":"clinc150:test:4450","text":"can you overnight me a few checkbooks","kind":"in","y":7,"gold":"order_checks","src":"test:4450"}
+{"id":"clinc150:test:1120","text":"i am going to need help paying my rent bill","kind":"in","y":8,"gold":"pay_bill","src":"test:1120"}
+{"id":"clinc150:test:30","text":"can you please provide me with assistance in moving money from one account to another","kind":"in","y":14,"gold":"transfer","src":"test:30"}
+{"id":"clinc150:test:3317","text":"what is the minimum i can pay on my gas bill","kind":"in","y":6,"gold":"min_payment","src":"test:3317"}
+{"id":"clinc150:test:2434","text":"give me the routing number of my checking account at my main bank, first commerce","kind":"in","y":11,"gold":"routing","src":"test:2434"}
+{"id":"clinc150:test:2332","text":"when do i have to pay my internet","kind":"in","y":3,"gold":"bill_due","src":"test:2332"}
+{"id":"clinc150:test:2912","text":"can you unlock my bank account","kind":"in","y":0,"gold":"account_blocked","src":"test:2912"}
+{"id":"clinc150:test:1147","text":"how much fast food have i bought recently","kind":"in","y":12,"gold":"spending_history","src":"test:1147"}
+{"id":"clinc150:test:837","text":"i need my bank account frozen","kind":"in","y":4,"gold":"freeze_account","src":"test:837"}
+{"id":"clinc150:test:762","text":"can you tell me my bank balance","kind":"in","y":1,"gold":"balance","src":"test:762"}
+{"id":"clinc150:test:2869","text":"modify my account pin to 1234 on my checking account","kind":"in","y":9,"gold":"pin_change","src":"test:2869"}
+{"id":"clinc150:test:1159","text":"looking at the past month, what did i spend total","kind":"in","y":12,"gold":"spending_history","src":"test:1159"}
+{"id":"clinc150:test:3688","text":"what interest rate does my checking account come with","kind":"in","y":5,"gold":"interest_rate","src":"test:3688"}
+{"id":"clinc150:test:835","text":"i am hoping you can put a stop on my bank account","kind":"in","y":4,"gold":"freeze_account","src":"test:835"}
+{"id":"clinc150:test:49","text":"transfer four and sixty seven dollars from bank of oklahoma checking to security bank account","kind":"in","y":14,"gold":"transfer","src":"test:49"}
+{"id":"clinc150:test:3843","text":"how much do you think my rent and electric bills are","kind":"in","y":2,"gold":"bill_balance","src":"test:3843"}
+{"id":"clinc150:test:1121","text":"i want to pay my bill","kind":"in","y":8,"gold":"pay_bill","src":"test:1121"}
+{"id":"clinc150:test:2316","text":"how do i locate the due date for my bug bill","kind":"in","y":3,"gold":"bill_due","src":"test:2316"}
+{"id":"clinc150:test:2451","text":"where can i find routing number for pnc","kind":"in","y":11,"gold":"routing","src":"test:2451"}
+{"id":"clinc150:test:4447","text":"am i able to order more checkbooks for my chase account","kind":"in","y":7,"gold":"order_checks","src":"test:4447"}
+{"id":"clinc150:test:3094","text":"i have to report fraudulent activity the bank of america card","kind":"in","y":10,"gold":"report_fraud","src":"test:3094"}
+{"id":"clinc150:test:1024","text":"i want to see all transactions in the past month for all accounts","kind":"in","y":13,"gold":"transactions","src":"test:1024"}
+{"id":"clinc150:test:3323","text":"tell me the minimum i can pay on my utilities bill","kind":"in","y":6,"gold":"min_payment","src":"test:3323"}
+{"id":"clinc150:test:2930","text":"reasons that us bank would place a hold on my account","kind":"in","y":0,"gold":"account_blocked","src":"test:2930"}
+{"id":"clinc150:test:39","text":"i would like to distribute some money between my accounts","kind":"in","y":14,"gold":"transfer","src":"test:39"}
+{"id":"clinc150:test:1152","text":"tell me how much money i've spent on fast food in the past week","kind":"in","y":12,"gold":"spending_history","src":"test:1152"}
+{"id":"clinc150:test:3687","text":"what amount of interest does my checking account at chase earn","kind":"in","y":5,"gold":"interest_rate","src":"test:3687"}
+{"id":"clinc150:test:2929","text":"why does us bank have a hold on my account","kind":"in","y":0,"gold":"account_blocked","src":"test:2929"}
+{"id":"clinc150:test:2864","text":"can you make 1234 the pin for my savings account","kind":"in","y":9,"gold":"pin_change","src":"test:2864"}
+{"id":"clinc150:test:764","text":"will you tell me my bank balance","kind":"in","y":1,"gold":"balance","src":"test:764"}
+{"id":"clinc150:test:3100","text":"this charge is bs","kind":"in","y":10,"gold":"report_fraud","src":"test:3100"}
+{"id":"clinc150:test:3328","text":"what is the minimum payment on my water bill","kind":"in","y":6,"gold":"min_payment","src":"test:3328"}
+{"id":"clinc150:test:1040","text":"how much was my last target trip","kind":"in","y":13,"gold":"transactions","src":"test:1040"}
+{"id":"clinc150:test:4441","text":"could i get some more checkbooks sent to me","kind":"in","y":7,"gold":"order_checks","src":"test:4441"}
+{"id":"clinc150:test:836","text":"please put a freeze on my banking account","kind":"in","y":4,"gold":"freeze_account","src":"test:836"}
+{"id":"clinc150:test:1135","text":"today is the day i should pay my electric bill","kind":"in","y":8,"gold":"pay_bill","src":"test:1135"}
+{"id":"clinc150:test:2330","text":"is the bill due today","kind":"in","y":3,"gold":"bill_due","src":"test:2330"}
+{"id":"clinc150:test:2447","text":"i need a routing number","kind":"in","y":11,"gold":"routing","src":"test:2447"}
+{"id":"clinc150:test:3865","text":"tell me my water bill please","kind":"in","y":2,"gold":"bill_balance","src":"test:3865"}
+{"id":"clinc150:test:1125","text":"pull up my electric bill, i want to pay it","kind":"in","y":8,"gold":"pay_bill","src":"test:1125"}
+{"id":"clinc150:test:2335","text":"what day of the month do i have to pay my mortgage","kind":"in","y":3,"gold":"bill_due","src":"test:2335"}
+{"id":"clinc150:test:3671","text":"how much interest is my nfcu accrueing","kind":"in","y":5,"gold":"interest_rate","src":"test:3671"}
+{"id":"clinc150:test:3105","text":"i don't remember buying this","kind":"in","y":10,"gold":"report_fraud","src":"test:3105"}
+{"id":"clinc150:test:825","text":"block my american saving bank for now","kind":"in","y":4,"gold":"freeze_account","src":"test:825"}
+{"id":"clinc150:test:2850","text":"i'm struggling to remind myself the pin number to my card","kind":"in","y":9,"gold":"pin_change","src":"test:2850"}
+{"id":"clinc150:test:37","text":"i need to make a transfer of my money","kind":"in","y":14,"gold":"transfer","src":"test:37"}
+{"id":"clinc150:test:3301","text":"what is the lowest amount i must pay on my verizon bill","kind":"in","y":6,"gold":"min_payment","src":"test:3301"}
+{"id":"clinc150:test:4440","text":"can i get some more checkbooks sent to me, please","kind":"in","y":7,"gold":"order_checks","src":"test:4440"}
+{"id":"clinc150:test:1143","text":"how much have i spent on tires this month","kind":"in","y":12,"gold":"spending_history","src":"test:1143"}
+{"id":"clinc150:test:766","text":"how much money do i have in my various bank accounts","kind":"in","y":1,"gold":"balance","src":"test:766"}
+{"id":"clinc150:test:2934","text":"there seems to be an issue with my account","kind":"in","y":0,"gold":"account_blocked","src":"test:2934"}
+{"id":"clinc150:test:3868","text":"how much is the car bill this month","kind":"in","y":2,"gold":"bill_balance","src":"test:3868"}
+{"id":"clinc150:test:1045","text":"please review my recent visa card transaction","kind":"in","y":13,"gold":"transactions","src":"test:1045"}
+{"id":"clinc150:test:2436","text":"what's my routing number","kind":"in","y":11,"gold":"routing","src":"test:2436"}
+{"id":"clinc150:test:3842","text":"how much do i owe visa","kind":"in","y":2,"gold":"bill_balance","src":"test:3842"}
+{"id":"clinc150:test:1112","text":"help me get my gas bill paid","kind":"in","y":8,"gold":"pay_bill","src":"test:1112"}
+{"id":"clinc150:test:3678","text":"what's the interest rate on my savings account","kind":"in","y":5,"gold":"interest_rate","src":"test:3678"}
+{"id":"clinc150:test:774","text":"how much does my bank account have","kind":"in","y":1,"gold":"balance","src":"test:774"}
+{"id":"clinc150:test:2925","text":"why is my checking account not working","kind":"in","y":0,"gold":"account_blocked","src":"test:2925"}
+{"id":"clinc150:test:4457","text":"how do i order some more checks for my chase account","kind":"in","y":7,"gold":"order_checks","src":"test:4457"}
+{"id":"clinc150:test:3312","text":"what is the minimum i can pay on my credit card bill","kind":"in","y":6,"gold":"min_payment","src":"test:3312"}
+{"id":"clinc150:test:832","text":"i need to put a stop on my bank account","kind":"in","y":4,"gold":"freeze_account","src":"test:832"}
+{"id":"clinc150:test:1027","text":"are you able to find my recent transactions for me","kind":"in","y":13,"gold":"transactions","src":"test:1027"}
+{"id":"clinc150:test:1141","text":"how many dollars have i spent on coffee this month","kind":"in","y":12,"gold":"spending_history","src":"test:1141"}
+{"id":"clinc150:test:2338","text":"when does my gas bill need paid by","kind":"in","y":3,"gold":"bill_due","src":"test:2338"}
+{"id":"clinc150:test:2854","text":"i do not recall the pin number to my card","kind":"in","y":9,"gold":"pin_change","src":"test:2854"}
+{"id":"clinc150:test:3119","text":"there has been unauthorized use of my visa","kind":"in","y":10,"gold":"report_fraud","src":"test:3119"}
+{"id":"clinc150:test:2456","text":"what is the location that td bank has their routing number listed","kind":"in","y":11,"gold":"routing","src":"test:2456"}
+{"id":"clinc150:test:43","text":"can you please help me move $100 from my checking to saving account","kind":"in","y":14,"gold":"transfer","src":"test:43"}
+{"id":"clinc150:test:1164","text":"what did i spend on beer last month","kind":"in","y":12,"gold":"spending_history","src":"test:1164"}
+{"id":"clinc150:test:2863","text":"make 1234 the pin on my savings account","kind":"in","y":9,"gold":"pin_change","src":"test:2863"}
+{"id":"clinc150:test:834","text":"please put a stop on my bank account","kind":"in","y":4,"gold":"freeze_account","src":"test:834"}
+{"id":"clinc150:test:775","text":"tell me the current account balance","kind":"in","y":1,"gold":"balance","src":"test:775"}
+{"id":"clinc150:test:3841","text":"what is the amount due on my visa","kind":"in","y":2,"gold":"bill_balance","src":"test:3841"}
+{"id":"clinc150:test:2457","text":"where would the routing number for first utah be located","kind":"in","y":11,"gold":"routing","src":"test:2457"}
+{"id":"clinc150:test:3300","text":"i must pay verizon what minimum amount on my bill","kind":"in","y":6,"gold":"min_payment","src":"test:3300"}
+{"id":"clinc150:test:57","text":"make an immediate transfer of ten thousand from money market to checking","kind":"in","y":14,"gold":"transfer","src":"test:57"}
+{"id":"clinc150:test:3112","text":"i think someone jacked my bank account","kind":"in","y":10,"gold":"report_fraud","src":"test:3112"}
+{"id":"clinc150:test:1031","text":"i need information about my recent transaction","kind":"in","y":13,"gold":"transactions","src":"test:1031"}
+{"id":"clinc150:test:2310","text":"when is my electric bill due by","kind":"in","y":3,"gold":"bill_due","src":"test:2310"}
+{"id":"clinc150:test:3673","text":"where do i go to find the interest rate on my savings account","kind":"in","y":5,"gold":"interest_rate","src":"test:3673"}
+{"id":"clinc150:test:1130","text":"charge my internet bill to the corporate account","kind":"in","y":8,"gold":"pay_bill","src":"test:1130"}
+{"id":"clinc150:test:2924","text":"why is there a delay on my checking account","kind":"in","y":0,"gold":"account_blocked","src":"test:2924"}
+{"id":"clinc150:test:4454","text":"i'd like more checkbooks mailed to me","kind":"in","y":7,"gold":"order_checks","src":"test:4454"}
+{"id":"clinc150:test:2326","text":"i need to know when my electricity bill is due","kind":"in","y":3,"gold":"bill_due","src":"test:2326"}
+{"id":"clinc150:test:35","text":"can i move some money around","kind":"in","y":14,"gold":"transfer","src":"test:35"}
+{"id":"clinc150:test:3097","text":"my account shows a transaction that i didn't make from foot locker","kind":"in","y":10,"gold":"report_fraud","src":"test:3097"}
+{"id":"clinc150:test:3847","text":"how much is my water and sewer","kind":"in","y":2,"gold":"bill_balance","src":"test:3847"}
+{"id":"clinc150:test:2452","text":"what is the routing number for pnc","kind":"in","y":11,"gold":"routing","src":"test:2452"}
+{"id":"clinc150:test:1038","text":"how much have i spent on my debit card this month","kind":"in","y":13,"gold":"transactions","src":"test:1038"}
+{"id":"clinc150:test:2911","text":"how do i unlock my bank account","kind":"in","y":0,"gold":"account_blocked","src":"test:2911"}
+{"id":"clinc150:test:3681","text":"i need to get the interest rate of my savings account","kind":"in","y":5,"gold":"interest_rate","src":"test:3681"}
+{"id":"clinc150:test:1160","text":"have i gone over my chocolate budget lately","kind":"in","y":12,"gold":"spending_history","src":"test:1160"}
+{"id":"clinc150:test:2870","text":"tell me the pin number for my checking account","kind":"in","y":9,"gold":"pin_change","src":"test:2870"}
+{"id":"clinc150:test:818","text":"please allow my account to freeze","kind":"in","y":4,"gold":"freeze_account","src":"test:818"}
+{"id":"clinc150:test:755","text":"what do i have in my bank accounts right now","kind":"in","y":1,"gold":"balance","src":"test:755"}
+{"id":"clinc150:test:3321","text":"what is the minimum i can pay on my water bill","kind":"in","y":6,"gold":"min_payment","src":"test:3321"}
+{"id":"clinc150:test:1129","text":"pay my utility bill from my bank account","kind":"in","y":8,"gold":"pay_bill","src":"test:1129"}
+{"id":"clinc150:test:4467","text":"what do i do to order new checkbooks for my well's fargo account","kind":"in","y":7,"gold":"order_checks","src":"test:4467"}
+{"id":"clinc150:test:4451","text":"send me more checkbooks please","kind":"in","y":7,"gold":"order_checks","src":"test:4451"}
+{"id":"clinc150:test:2917","text":"do you know why my bank account is frozen","kind":"in","y":0,"gold":"account_blocked","src":"test:2917"}
+{"id":"clinc150:test:33","text":"i would like help moving money from one account to another","kind":"in","y":14,"gold":"transfer","src":"test:33"}
+{"id":"clinc150:test:757","text":"do i have enough in my wells fargo account to get some nike's","kind":"in","y":1,"gold":"balance","src":"test:757"}
+{"id":"clinc150:test:2315","text":"tell me where i can find my exterminator bill's due date","kind":"in","y":3,"gold":"bill_due","src":"test:2315"}
+{"id":"clinc150:test:3845","text":"i need to know the price of my car payment and insurance please","kind":"in","y":2,"gold":"bill_balance","src":"test:3845"}
+{"id":"clinc150:test:2858","text":"i would like to change the name on my first bankcard account","kind":"in","y":9,"gold":"pin_change","src":"test:2858"}
+{"id":"clinc150:test:1144","text":"how much have i been spending on booze this month","kind":"in","y":12,"gold":"spending_history","src":"test:1144"}
+{"id":"clinc150:test:1134","text":"today my electric bill will be paid, or should be","kind":"in","y":8,"gold":"pay_bill","src":"test:1134"}
+{"id":"clinc150:test:3308","text":"what is my minimum payment and when is it due","kind":"in","y":6,"gold":"min_payment","src":"test:3308"}
+{"id":"clinc150:test:823","text":"please block my discover account immediately","kind":"in","y":4,"gold":"freeze_account","src":"test:823"}
+{"id":"clinc150:test:3686","text":"what does my checking account at chase earn in interest","kind":"in","y":5,"gold":"interest_rate","src":"test:3686"}
+{"id":"clinc150:test:2433","text":"what is the routing number of my checking account at first national bankj","kind":"in","y":11,"gold":"routing","src":"test:2433"}
+{"id":"clinc150:test:1039","text":"how much have i spent on my bank card sine i last paid my bill","kind":"in","y":13,"gold":"transactions","src":"test:1039"}
+{"id":"clinc150:test:3116","text":"i saw a fraudulent transaction","kind":"in","y":10,"gold":"report_fraud","src":"test:3116"}
+{"id":"clinc150:test:2450","text":"can you please read me the routing number to pnc","kind":"in","y":11,"gold":"routing","src":"test:2450"}
+{"id":"clinc150:test:2314","text":"what's the due date for my netflix subscription","kind":"in","y":3,"gold":"bill_due","src":"test:2314"}
+{"id":"clinc150:test:2873","text":"does my checking account have a pin number","kind":"in","y":9,"gold":"pin_change","src":"test:2873"}
+{"id":"clinc150:test:38","text":"can i move some money between my two accounts","kind":"in","y":14,"gold":"transfer","src":"test:38"}
+{"id":"clinc150:test:1156","text":"would you say i've spent too much money on chips as of late","kind":"in","y":12,"gold":"spending_history","src":"test:1156"}
+{"id":"clinc150:test:1136","text":"my electric bill should be paid today","kind":"in","y":8,"gold":"pay_bill","src":"test:1136"}
+{"id":"clinc150:test:3662","text":"is there somewhere my personal loan displays the interest rate i'm paying on it","kind":"in","y":5,"gold":"interest_rate","src":"test:3662"}
+{"id":"clinc150:test:3857","text":"has my electricity bill increased this month how much","kind":"in","y":2,"gold":"bill_balance","src":"test:3857"}
+{"id":"clinc150:test:2939","text":"how come my chase account has a hold on it","kind":"in","y":0,"gold":"account_blocked","src":"test:2939"}
+{"id":"clinc150:test:4461","text":"i'm out of my checks i need some new ones","kind":"in","y":7,"gold":"order_checks","src":"test:4461"}
+{"id":"clinc150:test:815","text":"i need to lock my account right now!","kind":"in","y":4,"gold":"freeze_account","src":"test:815"}
+{"id":"clinc150:test:3316","text":"what is the minimum i can pay on my electric bill","kind":"in","y":6,"gold":"min_payment","src":"test:3316"}
+{"id":"clinc150:test:3110","text":"there's a false charge on my account from mcdonald's","kind":"in","y":10,"gold":"report_fraud","src":"test:3110"}
+{"id":"clinc150:test:1028","text":"i made a transaction recently","kind":"in","y":13,"gold":"transactions","src":"test:1028"}
+{"id":"clinc150:test:771","text":"whats my bank accounts look like","kind":"in","y":1,"gold":"balance","src":"test:771"}
+{"id":"clinc150:test:1029","text":"what was my recent transaction","kind":"in","y":13,"gold":"transactions","src":"test:1029"}
+{"id":"clinc150:test:2862","text":"make 1234 a new pin for my savings account","kind":"in","y":9,"gold":"pin_change","src":"test:2862"}
+{"id":"clinc150:test:3320","text":"what is the minimum i can pay on my cell phone bill","kind":"in","y":6,"gold":"min_payment","src":"test:3320"}
+{"id":"clinc150:test:2453","text":"i need x's routing number","kind":"in","y":11,"gold":"routing","src":"test:2453"}
+{"id":"clinc150:test:758","text":"do i have money in my wells fargo account for nike's","kind":"in","y":1,"gold":"balance","src":"test:758"}
+{"id":"clinc150:test:2926","text":"what could cause a hold on my savings account","kind":"in","y":0,"gold":"account_blocked","src":"test:2926"}
+{"id":"clinc150:test:3860","text":"what are my total bills this month","kind":"in","y":2,"gold":"bill_balance","src":"test:3860"}
+{"id":"clinc150:test:2319","text":"i need to know where my due date is for my lawn bill","kind":"in","y":3,"gold":"bill_due","src":"test:2319"}
+{"id":"clinc150:test:3108","text":"do i have a fraudulent transaction on my account","kind":"in","y":10,"gold":"report_fraud","src":"test:3108"}
+{"id":"clinc150:test:1137","text":"i need to pay my visa","kind":"in","y":8,"gold":"pay_bill","src":"test:1137"}
+{"id":"clinc150:test:831","text":"could you please put a stop on my bank account","kind":"in","y":4,"gold":"freeze_account","src":"test:831"}
+{"id":"clinc150:test:45","text":"transfer seventeen dollars from rbs to woodforest account, please","kind":"in","y":14,"gold":"transfer","src":"test:45"}
+{"id":"clinc150:test:3677","text":"tell me the interest for my savings account","kind":"in","y":5,"gold":"interest_rate","src":"test:3677"}
+{"id":"clinc150:test:4466","text":"do you know how i order more checks for my well's fargo account","kind":"in","y":7,"gold":"order_checks","src":"test:4466"}
+{"id":"clinc150:test:1157","text":"looking at this week only, have i overspent on hoagies","kind":"in","y":12,"gold":"spending_history","src":"test:1157"}
+{"id":"clinc150:test:2927","text":"what caused a hold on my us bank account","kind":"in","y":0,"gold":"account_blocked","src":"test:2927"}
+{"id":"clinc150:test:1047","text":"what transactions did i make on electronics this morning after 6am","kind":"in","y":13,"gold":"transactions","src":"test:1047"}
+{"id":"clinc150:test:3106","text":"i have a bs transaction from ebay on my account","kind":"in","y":10,"gold":"report_fraud","src":"test:3106"}
+{"id":"clinc150:test:4452","text":"please mail me more checkbooks","kind":"in","y":7,"gold":"order_checks","src":"test:4452"}
+{"id":"clinc150:test:772","text":"how much moola is in my bank accounts","kind":"in","y":1,"gold":"balance","src":"test:772"}
+{"id":"clinc150:test:3663","text":"what's the apr on my savings account","kind":"in","y":5,"gold":"interest_rate","src":"test:3663"}
+{"id":"clinc150:test:2322","text":"tell me the last day i can pay my gas bill","kind":"in","y":3,"gold":"bill_due","src":"test:2322"}
+{"id":"clinc150:test:1117","text":"i need a hand getting this gas bill paid","kind":"in","y":8,"gold":"pay_bill","src":"test:1117"}
+{"id":"clinc150:test:2443","text":"where should i go to find the routing number for well's fargo","kind":"in","y":11,"gold":"routing","src":"test:2443"}
+{"id":"clinc150:test:58","text":"i'd like to transfer $400 from household to savings account","kind":"in","y":14,"gold":"transfer","src":"test:58"}
+{"id":"clinc150:test:3309","text":"is there a minimum payment i can make","kind":"in","y":6,"gold":"min_payment","src":"test:3309"}
+{"id":"clinc150:test:2857","text":"i would like to change the name on my first hawaiian bank account","kind":"in","y":9,"gold":"pin_change","src":"test:2857"}
+{"id":"clinc150:test:1166","text":"how much have i spent on video games recently","kind":"in","y":12,"gold":"spending_history","src":"test:1166"}
+{"id":"clinc150:test:839","text":"would you freeze my bank account","kind":"in","y":4,"gold":"freeze_account","src":"test:839"}
+{"id":"clinc150:test:3855","text":"what are my bills this month","kind":"in","y":2,"gold":"bill_balance","src":"test:3855"}
+{"id":"clinc150:test:3314","text":"what is the minimum i can pay on my phone bill","kind":"in","y":6,"gold":"min_payment","src":"test:3314"}
+{"id":"clinc150:test:813","text":"stop all access to my account","kind":"in","y":4,"gold":"freeze_account","src":"test:813"}
+{"id":"clinc150:test:1042","text":"what was my recent transaction on my visa card","kind":"in","y":13,"gold":"transactions","src":"test:1042"}
+{"id":"clinc150:test:3090","text":"i want to report fraudulent activity on my navy federal card","kind":"in","y":10,"gold":"report_fraud","src":"test:3090"}
+{"id":"clinc150:test:2936","text":"can you check what the problem with my account is, it seems to b e blocked","kind":"in","y":0,"gold":"account_blocked","src":"test:2936"}
+{"id":"clinc150:test:763","text":"will you let me know my bank balance","kind":"in","y":1,"gold":"balance","src":"test:763"}
+{"id":"clinc150:test:1146","text":"how much total have i spent on fast food lately","kind":"in","y":12,"gold":"spending_history","src":"test:1146"}
+{"id":"clinc150:test:1127","text":"i want to pay my electric bill, can you do it for me","kind":"in","y":8,"gold":"pay_bill","src":"test:1127"}
+{"id":"clinc150:test:2860","text":"change the pin on my savings account to 1234","kind":"in","y":9,"gold":"pin_change","src":"test:2860"}
+{"id":"clinc150:test:2320","text":"where can i find when my car payment bill is due","kind":"in","y":3,"gold":"bill_due","src":"test:2320"}
+{"id":"clinc150:test:4455","text":"how do i order some more checks for my bank of the west account","kind":"in","y":7,"gold":"order_checks","src":"test:4455"}
+{"id":"clinc150:test:3862","text":"how much is my telephone bill this month","kind":"in","y":2,"gold":"bill_balance","src":"test:3862"}
+{"id":"clinc150:test:3667","text":"how do i find the interest rate for my checking account","kind":"in","y":5,"gold":"interest_rate","src":"test:3667"}
+{"id":"clinc150:test:2459","text":"what is chase bank's routing number","kind":"in","y":11,"gold":"routing","src":"test:2459"}
+{"id":"clinc150:test:53","text":"repeat what the weather will be like","kind":"in","y":14,"gold":"transfer","src":"test:53"}
+{"id":"clinc150:test:1043","text":"what is the last transaction on my visa card","kind":"in","y":13,"gold":"transactions","src":"test:1043"}
+{"id":"clinc150:test:822","text":"my account at the bank needs to be frozen","kind":"in","y":4,"gold":"freeze_account","src":"test:822"}
+{"id":"clinc150:test:2458","text":"tell me what my savings account routing number is","kind":"in","y":11,"gold":"routing","src":"test:2458"}
+{"id":"clinc150:test:34","text":"i would like assistance moving money from one account to another","kind":"in","y":14,"gold":"transfer","src":"test:34"}
+{"id":"clinc150:test:1142","text":"what have i spent on food this month","kind":"in","y":12,"gold":"spending_history","src":"test:1142"}
+{"id":"clinc150:test:3668","text":"what interest rate am i getting from citrix","kind":"in","y":5,"gold":"interest_rate","src":"test:3668"}
+{"id":"clinc150:test:2311","text":"when is my car insurance bill due","kind":"in","y":3,"gold":"bill_due","src":"test:2311"}
+{"id":"clinc150:test:3302","text":"at a minimum, what must i pay on my verizon bill","kind":"in","y":6,"gold":"min_payment","src":"test:3302"}
+{"id":"clinc150:test:3861","text":"what will i be paying for utilities this month","kind":"in","y":2,"gold":"bill_balance","src":"test:3861"}
+{"id":"clinc150:test:2875","text":"change the code of my savings account to be 1234","kind":"in","y":9,"gold":"pin_change","src":"test:2875"}
+{"id":"clinc150:test:2916","text":"check with my bank to see why my account is frozen","kind":"in","y":0,"gold":"account_blocked","src":"test:2916"}
+{"id":"clinc150:test:3102","text":"i have a fraudulent buy from dave's video on my account","kind":"in","y":10,"gold":"report_fraud","src":"test:3102"}
+{"id":"clinc150:test:1138","text":"pay $175 on my visa","kind":"in","y":8,"gold":"pay_bill","src":"test:1138"}
+{"id":"clinc150:test:761","text":"would you tell me my bank balance","kind":"in","y":1,"gold":"balance","src":"test:761"}
+{"id":"clinc150:test:4462","text":"can i get some new checks i'm out of mine","kind":"in","y":7,"gold":"order_checks","src":"test:4462"}
+{"id":"clinc150:test:1158","text":"do i overspend when it comes to fast food","kind":"in","y":12,"gold":"spending_history","src":"test:1158"}
+{"id":"clinc150:test:4465","text":"may i order more checks for my well's fargo account","kind":"in","y":7,"gold":"order_checks","src":"test:4465"}
+{"id":"clinc150:test:2856","text":"i would like to change the name on my credit card account","kind":"in","y":9,"gold":"pin_change","src":"test:2856"}
+{"id":"clinc150:test:3095","text":"i seem to have a purchase that i didn't make from olive garden on my account","kind":"in","y":10,"gold":"report_fraud","src":"test:3095"}
+{"id":"clinc150:test:3327","text":"what is the minimum payable amount for my rent bill this month","kind":"in","y":6,"gold":"min_payment","src":"test:3327"}
+{"id":"clinc150:test:3683","text":"what's my savings account interest rate","kind":"in","y":5,"gold":"interest_rate","src":"test:3683"}
+{"id":"clinc150:test:2331","text":"is the bill due","kind":"in","y":3,"gold":"bill_due","src":"test:2331"}
+{"id":"clinc150:test:3850","text":"how much are my rent and cable","kind":"in","y":2,"gold":"bill_balance","src":"test:3850"}
+{"id":"clinc150:test:54","text":"i would like to put 100 dollars from the checking into the savings account now","kind":"in","y":14,"gold":"transfer","src":"test:54"}
+{"id":"clinc150:test:2923","text":"why can't i use my money market account","kind":"in","y":0,"gold":"account_blocked","src":"test:2923"}
+{"id":"clinc150:test:773","text":"what the numerical number inside my bank accounts","kind":"in","y":1,"gold":"balance","src":"test:773"}
+{"id":"clinc150:test:2430","text":"i need my routing number for my checking account at bb&t bank","kind":"in","y":11,"gold":"routing","src":"test:2430"}
+{"id":"clinc150:test:1046","text":"how many transactions do i have on flower shops from last wednesday between 2pm and 7pm","kind":"in","y":13,"gold":"transactions","src":"test:1046"}
+{"id":"clinc150:test:1119","text":"i have to pay my water bill but need help doing it","kind":"in","y":8,"gold":"pay_bill","src":"test:1119"}
+{"id":"clinc150:test:811","text":"i want to freeze my bank account","kind":"in","y":4,"gold":"freeze_account","src":"test:811"}

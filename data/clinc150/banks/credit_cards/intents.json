@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "application_status",
+  "label": "application status",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 1,
+  "name": "apr",
+  "label": "apr",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 2,
+  "name": "card_declined",
+  "label": "card declined",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 3,
+  "name": "credit_limit",
+  "label": "credit limit",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 4,
+  "name": "credit_limit_change",
+  "label": "credit limit change",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 5,
+  "name": "credit_score",
+  "label": "credit score",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 6,
+  "name": "damaged_card",
+  "label": "damaged card",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 7,
+  "name": "expiration_date",
+  "label": "expiration date",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 8,
+  "name": "improve_credit_score",
+  "label": "improve credit score",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 9,
+  "name": "international_fees",
+  "label": "international fees",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 10,
+  "name": "new_card",
+  "label": "new card",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 11,
+  "name": "redeem_rewards",
+  "label": "redeem rewards",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 12,
+  "name": "replacement_card_duration",
+  "label": "replacement card duration",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 13,
+  "name": "report_lost_card",
+  "label": "report lost card",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 14,
+  "name": "rewards_balance",
+  "label": "rewards balance",
+  "domain": "credit_cards"
+ }
+]

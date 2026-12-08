@@ -1,0 +1,9 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.DS_Store
+*.tsbuildinfo
+.env*.local

@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "current_location",
+  "label": "current location",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 1,
+  "name": "directions",
+  "label": "directions",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 2,
+  "name": "distance",
+  "label": "distance",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 3,
+  "name": "gas",
+  "label": "gas",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 4,
+  "name": "gas_type",
+  "label": "gas type",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 5,
+  "name": "jump_start",
+  "label": "jump start",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 6,
+  "name": "last_maintenance",
+  "label": "last maintenance",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 7,
+  "name": "mpg",
+  "label": "mpg",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 8,
+  "name": "oil_change_how",
+  "label": "oil change how",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 9,
+  "name": "oil_change_when",
+  "label": "oil change when",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 10,
+  "name": "schedule_maintenance",
+  "label": "schedule maintenance",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 11,
+  "name": "tire_change",
+  "label": "tire change",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 12,
+  "name": "tire_pressure",
+  "label": "tire pressure",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 13,
+  "name": "traffic",
+  "label": "traffic",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 14,
+  "name": "uber",
+  "label": "uber",
+  "domain": "auto_and_commute"
+ }
+]

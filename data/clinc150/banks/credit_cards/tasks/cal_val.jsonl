@@ -1,0 +1,300 @@
+{"id":"clinc150:val:1597","text":"my card was destroyed when my house burned down and i need a replacement","kind":"in","y":6,"gold":"damaged_card","src":"val:1597","norm":true}
+{"id":"clinc150:val:1999","text":"if i use my card in england will it cost me extra","kind":"in","y":9,"gold":"international_fees","src":"val:1999","norm":true}
+{"id":"clinc150:val:836","text":"how would i apply for an american express","kind":"in","y":10,"gold":"new_card","src":"val:836","norm":true}
+{"id":"clinc150:val:2709","text":"when will my card go rotten","kind":"in","y":7,"gold":"expiration_date","src":"val:2709","norm":true}
+{"id":"clinc150:val:1831","text":"what is my credit limit on my discover card","kind":"in","y":3,"gold":"credit_limit","src":"val:1831","norm":true}
+{"id":"clinc150:val:2995","text":"i was at walmart trying to buy toilet paper and my card got declined","kind":"in","y":2,"gold":"card_declined","src":"val:2995","norm":true}
+{"id":"clinc150:val:318","text":"when will my credit card application be reviewed","kind":"in","y":0,"gold":"application_status","src":"val:318","norm":true}
+{"id":"clinc150:val:2618","text":"how do i get rewards from my visa card","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2618","norm":true}
+{"id":"clinc150:val:1833","text":"how much can i buy on my discover card","kind":"in","y":3,"gold":"credit_limit","src":"val:1833","norm":true}
+{"id":"clinc150:val:1993","text":"will i be charged if i use my card in japan","kind":"in","y":9,"gold":"international_fees","src":"val:1993","norm":true}
+{"id":"clinc150:val:191","text":"how can i make sure that my credit score does not decrease","kind":"in","y":8,"gold":"improve_credit_score","src":"val:191","norm":true}
+{"id":"clinc150:val:1830","text":"tell me the highest amount i can spend on my discover card","kind":"in","y":3,"gold":"credit_limit","src":"val:1830","norm":true}
+{"id":"clinc150:val:824","text":"tell me how i can apply for a chase credit card","kind":"in","y":10,"gold":"new_card","src":"val:824","norm":true}
+{"id":"clinc150:val:1080","text":"is the apr on my card that ends 1234 what it should be based on my credit score","kind":"in","y":1,"gold":"apr","src":"val:1080","norm":true}
+{"id":"clinc150:val:1419","text":"my card is lost and i need to know how to report it","kind":"in","y":13,"gold":"report_lost_card","src":"val:1419","norm":true}
+{"id":"clinc150:val:1594","text":"i ruined my card when it got washed","kind":"in","y":6,"gold":"damaged_card","src":"val:1594","norm":true}
+{"id":"clinc150:val:1985","text":"will i be charged if i use my card in russia","kind":"in","y":9,"gold":"international_fees","src":"val:1985","norm":true}
+{"id":"clinc150:val:837","text":"what do i need to do to apply for a visa card","kind":"in","y":10,"gold":"new_card","src":"val:837","norm":true}
+{"id":"clinc150:val:809","text":"what's my current credit rating","kind":"in","y":5,"gold":"credit_score","src":"val:809","norm":true}
+{"id":"clinc150:val:185","text":"what are the top 10 ways to build my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:185","norm":true}
+{"id":"clinc150:val:2476","text":"raise my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2476","norm":true}
+{"id":"clinc150:val:2984","text":"my card was declined at mcdonald's and i want to know why","kind":"in","y":2,"gold":"card_declined","src":"val:2984","norm":true}
+{"id":"clinc150:val:729","text":"what is my gymboree card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:729","norm":true}
+{"id":"clinc150:val:1980","text":"does my visa have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1980","norm":true}
+{"id":"clinc150:val:2616","text":"how can i cash in my visa rewards","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2616","norm":true}
+{"id":"clinc150:val:1402","text":"my card was stolen, how do i report this","kind":"in","y":13,"gold":"report_lost_card","src":"val:1402","norm":true}
+{"id":"clinc150:val:831","text":"i need to apply for a new credit card that will match my needs","kind":"in","y":10,"gold":"new_card","src":"val:831","norm":true}
+{"id":"clinc150:val:272","text":"will i have to wait a long time to receive my new credit card after i lost my old one","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:272","norm":true}
+{"id":"clinc150:val:1586","text":"my card has a burn on it","kind":"in","y":6,"gold":"damaged_card","src":"val:1586","norm":true}
+{"id":"clinc150:val:2701","text":"tell me the expiration date on my visa credit card please","kind":"in","y":7,"gold":"expiration_date","src":"val:2701","norm":true}
+{"id":"clinc150:val:2467","text":"i want to increase my credit limit to 5000 dollars","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2467","norm":true}
+{"id":"clinc150:val:813","text":"do you know what my precise credit score is","kind":"in","y":5,"gold":"credit_score","src":"val:813","norm":true}
+{"id":"clinc150:val:1837","text":"what's my credit limit","kind":"in","y":3,"gold":"credit_limit","src":"val:1837","norm":true}
+{"id":"clinc150:val:263","text":"how long before my updated cc takes to arrive","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:263","norm":true}
+{"id":"clinc150:val:1089","text":"what is my card's apr","kind":"in","y":1,"gold":"apr","src":"val:1089","norm":true}
+{"id":"clinc150:val:832","text":"show me some options for new credit cards that i can apply for, please","kind":"in","y":10,"gold":"new_card","src":"val:832","norm":true}
+{"id":"clinc150:val:1599","text":"i accidentally shredded my card","kind":"in","y":6,"gold":"damaged_card","src":"val:1599","norm":true}
+{"id":"clinc150:val:307","text":"check the status of my credit card application please","kind":"in","y":0,"gold":"application_status","src":"val:307","norm":true}
+{"id":"clinc150:val:192","text":"what is the best way to insure that my credit score doesn't decrease","kind":"in","y":8,"gold":"improve_credit_score","src":"val:192","norm":true}
+{"id":"clinc150:val:1086","text":"how good is my card's apr","kind":"in","y":1,"gold":"apr","src":"val:1086","norm":true}
+{"id":"clinc150:val:265","text":"what is the length of time it takes a new card to get mailed to me","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:265","norm":true}
+{"id":"clinc150:val:2603","text":"where i can use credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2603","norm":true}
+{"id":"clinc150:val:195","text":"what is the best thing for me to do to improve my credit score quickly","kind":"in","y":8,"gold":"improve_credit_score","src":"val:195","norm":true}
+{"id":"clinc150:val:1824","text":"can you tell me what the limit is on my capital one card","kind":"in","y":3,"gold":"credit_limit","src":"val:1824","norm":true}
+{"id":"clinc150:val:314","text":"at what point will the review of my credit card application be completed","kind":"in","y":0,"gold":"application_status","src":"val:314","norm":true}
+{"id":"clinc150:val:1087","text":"what is the apr on my first bank card account","kind":"in","y":1,"gold":"apr","src":"val:1087","norm":true}
+{"id":"clinc150:val:2706","text":"when will my visa expire","kind":"in","y":7,"gold":"expiration_date","src":"val:2706","norm":true}
+{"id":"clinc150:val:1590","text":"i broke my card trying to do a magic trick","kind":"in","y":6,"gold":"damaged_card","src":"val:1590","norm":true}
+{"id":"clinc150:val:2473","text":"i would like my credit limit increased to 5000 dollars","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2473","norm":true}
+{"id":"clinc150:val:1091","text":"i want to know the apr on my capital one card","kind":"in","y":1,"gold":"apr","src":"val:1091","norm":true}
+{"id":"clinc150:val:730","text":"what is my old navy card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:730","norm":true}
+{"id":"clinc150:val:196","text":"how can i safeguard my credit score from dropping","kind":"in","y":8,"gold":"improve_credit_score","src":"val:196","norm":true}
+{"id":"clinc150:val:1998","text":"using my card in tulsa won't cause me to be charged extra will it","kind":"in","y":9,"gold":"international_fees","src":"val:1998","norm":true}
+{"id":"clinc150:val:181","text":"what will help my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:181","norm":true}
+{"id":"clinc150:val:274","text":"will my new credit card be here this week","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:274","norm":true}
+{"id":"clinc150:val:826","text":"i want to apply for a wells fargo credit card","kind":"in","y":10,"gold":"new_card","src":"val:826","norm":true}
+{"id":"clinc150:val:817","text":"how high is my credit score","kind":"in","y":5,"gold":"credit_score","src":"val:817","norm":true}
+{"id":"clinc150:val:732","text":"how do i check my rewards for my chase card","kind":"in","y":14,"gold":"rewards_balance","src":"val:732","norm":true}
+{"id":"clinc150:val:2612","text":"i have credit card points, how do i redeem them","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2612","norm":true}
+{"id":"clinc150:val:1400","text":"i want to report a stolen card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1400","norm":true}
+{"id":"clinc150:val:2462","text":"how can i make a change to my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2462","norm":true}
+{"id":"clinc150:val:1988","text":"i'd like to know if my capital one credit card have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1988","norm":true}
+{"id":"clinc150:val:311","text":"can you check on the status of my credit card application","kind":"in","y":0,"gold":"application_status","src":"val:311","norm":true}
+{"id":"clinc150:val:2987","text":"tell me why my card was declined","kind":"in","y":2,"gold":"card_declined","src":"val:2987","norm":true}
+{"id":"clinc150:val:1092","text":"how does my card's apr compare to others","kind":"in","y":1,"gold":"apr","src":"val:1092","norm":true}
+{"id":"clinc150:val:811","text":"how is my credit looking","kind":"in","y":5,"gold":"credit_score","src":"val:811","norm":true}
+{"id":"clinc150:val:2707","text":"will my debit card go bad any time soon","kind":"in","y":7,"gold":"expiration_date","src":"val:2707","norm":true}
+{"id":"clinc150:val:819","text":"what's my latest credit score","kind":"in","y":5,"gold":"credit_score","src":"val:819","norm":true}
+{"id":"clinc150:val:260","text":"what's the time of arrival on my new credit card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:260","norm":true}
+{"id":"clinc150:val:1827","text":"explain what my credit limit is","kind":"in","y":3,"gold":"credit_limit","src":"val:1827","norm":true}
+{"id":"clinc150:val:807","text":"who tracks my credit score","kind":"in","y":5,"gold":"credit_score","src":"val:807","norm":true}
+{"id":"clinc150:val:1583","text":"my card isn't working because its destroyed","kind":"in","y":6,"gold":"damaged_card","src":"val:1583","norm":true}
+{"id":"clinc150:val:313","text":"can you let me know if my visa card has been approved","kind":"in","y":0,"gold":"application_status","src":"val:313","norm":true}
+{"id":"clinc150:val:262","text":"is it a short time before i receive my new credit card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:262","norm":true}
+{"id":"clinc150:val:1418","text":"i need the information on how to report a lost card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1418","norm":true}
+{"id":"clinc150:val:2994","text":"why was my card declined just now when i tried to buy a jeep at carmax","kind":"in","y":2,"gold":"card_declined","src":"val:2994","norm":true}
+{"id":"clinc150:val:1407","text":"if my card was stolen, where do i report it","kind":"in","y":13,"gold":"report_lost_card","src":"val:1407","norm":true}
+{"id":"clinc150:val:2715","text":"when do i need a new credit card","kind":"in","y":7,"gold":"expiration_date","src":"val:2715","norm":true}
+{"id":"clinc150:val:726","text":"tell me the points on my delta rewards card","kind":"in","y":14,"gold":"rewards_balance","src":"val:726","norm":true}
+{"id":"clinc150:val:2985","text":"i need to know why you declined my card yesterday","kind":"in","y":2,"gold":"card_declined","src":"val:2985","norm":true}
+{"id":"clinc150:val:727","text":"how many points on my chase unlimited card","kind":"in","y":14,"gold":"rewards_balance","src":"val:727","norm":true}
+{"id":"clinc150:val:2604","text":"redeem credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2604","norm":true}
+{"id":"clinc150:val:2700","text":"what is the date that my visa card expires","kind":"in","y":7,"gold":"expiration_date","src":"val:2700","norm":true}
+{"id":"clinc150:val:300","text":"what is the present status of my credit card application","kind":"in","y":0,"gold":"application_status","src":"val:300","norm":true}
+{"id":"clinc150:val:2472","text":"my credit limit needs to me changed","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2472","norm":true}
+{"id":"clinc150:val:2602","text":"cash in my credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2602","norm":true}
+{"id":"clinc150:val:735","text":"what is my maurices card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:735","norm":true}
+{"id":"clinc150:val:2460","text":"how do i change my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2460","norm":true}
+{"id":"clinc150:val:1404","text":"if i lost my card how do i report it","kind":"in","y":13,"gold":"report_lost_card","src":"val:1404","norm":true}
+{"id":"clinc150:val:2999","text":"i was just at target and they declined my card and i can't understand why","kind":"in","y":2,"gold":"card_declined","src":"val:2999","norm":true}
+{"id":"clinc150:val:2611","text":"how do i cash in credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2611","cands":[11,15],"norm":false}
+{"id":"clinc150:val:812","text":"how do i locate my credit rating","kind":"in","y":5,"gold":"credit_score","src":"val:812","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2464","text":"how do i increse my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2464","cands":[4,15],"norm":false}
+{"id":"clinc150:val:189","text":"how do i prevent my credit score from dropping","kind":"in","y":8,"gold":"improve_credit_score","src":"val:189","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1410","text":"i lost a card and i need to report it","kind":"in","y":13,"gold":"report_lost_card","src":"val:1410","cands":[13,15],"norm":false}
+{"id":"clinc150:val:739","text":"how many points have i earned with my chase card","kind":"in","y":14,"gold":"rewards_balance","src":"val:739","cands":[14,15],"norm":false}
+{"id":"clinc150:val:271","text":"what is the time frame for receiving a new credit card if my original one gets lost","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:271","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1099","text":"do you know the apr on my chase credit card","kind":"in","y":1,"gold":"apr","src":"val:1099","cands":[1,15],"norm":false}
+{"id":"clinc150:val:278","text":"when will i get my replacement card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:278","cands":[12,15],"norm":false}
+{"id":"clinc150:val:814","text":"how can i request my credit score","kind":"in","y":5,"gold":"credit_score","src":"val:814","cands":[5,15],"norm":false}
+{"id":"clinc150:val:304","text":"what is the status of my credit card application looking like","kind":"in","y":0,"gold":"application_status","src":"val:304","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2474","text":"i would like to change my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2474","cands":[4,15],"norm":false}
+{"id":"clinc150:val:197","text":"do i have options on how to improve my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:197","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1405","text":"how do i report a stolen card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1405","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1584","text":"my card is messed up from carding my door","kind":"in","y":6,"gold":"damaged_card","src":"val:1584","cands":[6,15],"norm":false}
+{"id":"clinc150:val:725","text":"how many points do i have with my american express","kind":"in","y":14,"gold":"rewards_balance","src":"val:725","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2997","text":"do you know why my card was declined at target i can't figure out why","kind":"in","y":2,"gold":"card_declined","src":"val:2997","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1982","text":"does my american express card have any international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1982","cands":[9,15],"norm":false}
+{"id":"clinc150:val:829","text":"i want to apply for a new credit card","kind":"in","y":10,"gold":"new_card","src":"val:829","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2716","text":"in what month does my credit card expire","kind":"in","y":7,"gold":"expiration_date","src":"val:2716","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1081","text":"on my citi card, the one that ends 1234, what's the apr","kind":"in","y":1,"gold":"apr","src":"val:1081","cands":[1,15],"norm":false}
+{"id":"clinc150:val:736","text":"how do i check my rewards for my capital one card","kind":"in","y":14,"gold":"rewards_balance","src":"val:736","cands":[14,15],"norm":false}
+{"id":"clinc150:val:305","text":"pull up my credit card application's current status","kind":"in","y":0,"gold":"application_status","src":"val:305","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2610","text":"what should i use the points from my credit card on","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2610","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2717","text":"when is my credit card set to expire","kind":"in","y":7,"gold":"expiration_date","src":"val:2717","cands":[7,15],"norm":false}
+{"id":"clinc150:val:805","text":"where do i go to look at my credit score","kind":"in","y":5,"gold":"credit_score","src":"val:805","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2989","text":"i need to know why my credit card transaction was declined","kind":"in","y":2,"gold":"card_declined","src":"val:2989","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2463","text":"can i make a change to my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2463","cands":[4,15],"norm":false}
+{"id":"clinc150:val:276","text":"what is the eta on getting a replacement card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:276","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2714","text":"what month does my card close","kind":"in","y":7,"gold":"expiration_date","src":"val:2714","cands":[7,15],"norm":false}
+{"id":"clinc150:val:738","text":"how many points have i earned with my amex card","kind":"in","y":14,"gold":"rewards_balance","src":"val:738","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1416","text":"what is the route to take to report a lost card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1416","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1088","text":"what is the apr on my chase card","kind":"in","y":1,"gold":"apr","src":"val:1088","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2607","text":"please redeem my credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2607","cands":[11,15],"norm":false}
+{"id":"clinc150:val:269","text":"after losing a credit card, how long does it take to get a new one","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:269","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1821","text":"could you tell me the limit on my chase credit card","kind":"in","y":3,"gold":"credit_limit","src":"val:1821","cands":[3,15],"norm":false}
+{"id":"clinc150:val:303","text":"how far along is my credit card application","kind":"in","y":0,"gold":"application_status","src":"val:303","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1588","text":"my card is scuffed up and won't work","kind":"in","y":6,"gold":"damaged_card","src":"val:1588","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1820","text":"what is the limit on my victoria's secret card","kind":"in","y":3,"gold":"credit_limit","src":"val:1820","cands":[3,15],"norm":false}
+{"id":"clinc150:val:186","text":"how can i build up my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:186","cands":[8,15],"norm":false}
+{"id":"clinc150:val:315","text":"can you check if my mastercard application has been reviewed yet","kind":"in","y":0,"gold":"application_status","src":"val:315","cands":[0,15],"norm":false}
+{"id":"clinc150:val:801","text":"look up my fico credit score","kind":"in","y":5,"gold":"credit_score","src":"val:801","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2983","text":"my debit card was rejected at ella's and i want to know why","kind":"in","y":2,"gold":"card_declined","src":"val:2983","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1090","text":"what is the apr on my american express","kind":"in","y":1,"gold":"apr","src":"val:1090","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2468","text":"could my credit be increased to 5000 dollars","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2468","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1414","text":"spirit mastercard card was taken","kind":"in","y":13,"gold":"report_lost_card","src":"val:1414","cands":[13,15],"norm":false}
+{"id":"clinc150:val:199","text":"show me a plan to help my credit score rating","kind":"in","y":8,"gold":"improve_credit_score","src":"val:199","cands":[8,15],"norm":false}
+{"id":"clinc150:val:302","text":"in what status is my credit card application currently in","kind":"in","y":0,"gold":"application_status","src":"val:302","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2988","text":"tell me why my card was declined at auto zone, why","kind":"in","y":2,"gold":"card_declined","src":"val:2988","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2619","text":"how do i get my rewards from my visa card","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2619","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1587","text":"my card is impaired and i can't use it","kind":"in","y":6,"gold":"damaged_card","src":"val:1587","cands":[6,15],"norm":false}
+{"id":"clinc150:val:822","text":"i would like to know more about getting a new credit card","kind":"in","y":10,"gold":"new_card","src":"val:822","cands":[10,15],"norm":false}
+{"id":"clinc150:val:731","text":"how do i check my rewards for my maurices card","kind":"in","y":14,"gold":"rewards_balance","src":"val:731","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2711","text":"when is my cards end month","kind":"in","y":7,"gold":"expiration_date","src":"val:2711","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1986","text":"will i be charged if i use my card in china","kind":"in","y":9,"gold":"international_fees","src":"val:1986","cands":[9,15],"norm":false}
+{"id":"clinc150:val:734","text":"how do i check my rewards for my old navy card","kind":"in","y":14,"gold":"rewards_balance","src":"val:734","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2712","text":"what month does my card stop working","kind":"in","y":7,"gold":"expiration_date","src":"val:2712","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2469","text":"i need my credit limit changed","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2469","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2615","text":"how to cash in visa card rewards","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2615","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1409","text":"report a card lost for me","kind":"in","y":13,"gold":"report_lost_card","src":"val:1409","cands":[13,15],"norm":false}
+{"id":"clinc150:val:816","text":"is my credit good enough to get a new card","kind":"in","y":5,"gold":"credit_score","src":"val:816","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1822","text":"i need to know what my limit is on my american express card","kind":"in","y":3,"gold":"credit_limit","src":"val:1822","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2992","text":"my card just got declined when i was in home depot buying tile","kind":"in","y":2,"gold":"card_declined","src":"val:2992","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1995","text":"while in tulsa, if i use my card, would i be charged more","kind":"in","y":9,"gold":"international_fees","src":"val:1995","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1981","text":"are there international transaction fees associated with my td bank card","kind":"in","y":9,"gold":"international_fees","src":"val:1981","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1593","text":"i broke my card when i bent my wallet","kind":"in","y":6,"gold":"damaged_card","src":"val:1593","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2719","text":"tell me when my credit card expires","kind":"in","y":7,"gold":"expiration_date","src":"val:2719","cands":[7,15],"norm":false}
+{"id":"clinc150:val:804","text":"what's my current credit score","kind":"in","y":5,"gold":"credit_score","src":"val:804","cands":[5,15],"norm":false}
+{"id":"clinc150:val:839","text":"assist me in getting a new credit card","kind":"in","y":10,"gold":"new_card","src":"val:839","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2981","text":"my card was rejected at shakey's and i am wondering why","kind":"in","y":2,"gold":"card_declined","src":"val:2981","cands":[2,15],"norm":false}
+{"id":"clinc150:val:720","text":"whats the reward balance for my visa","kind":"in","y":14,"gold":"rewards_balance","src":"val:720","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1098","text":"what does my credit card charge for their annual percentage rate","kind":"in","y":1,"gold":"apr","src":"val:1098","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2461","text":"how can up my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2461","cands":[4,15],"norm":false}
+{"id":"clinc150:val:279","text":"will it take more than a month to get a new card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:279","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1403","text":"i need to report a stolen card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1403","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1401","text":"my card is lost, i would like to report it","kind":"in","y":13,"gold":"report_lost_card","src":"val:1401","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2470","text":"the credit limit i have needs to be changed","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2470","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1828","text":"give me my credit limit","kind":"in","y":3,"gold":"credit_limit","src":"val:1828","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1989","text":"does my capital one credit card have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1989","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2708","text":"what is my expiration data for my card","kind":"in","y":7,"gold":"expiration_date","src":"val:2708","cands":[7,15],"norm":false}
+{"id":"clinc150:val:838","text":"how does one apply for a master card","kind":"in","y":10,"gold":"new_card","src":"val:838","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1592","text":"i broke my card scraping snow off the windshield","kind":"in","y":6,"gold":"damaged_card","src":"val:1592","cands":[6,15],"norm":false}
+{"id":"clinc150:val:316","text":"has my visa card application been approved yet","kind":"in","y":0,"gold":"application_status","src":"val:316","cands":[0,15],"norm":false}
+{"id":"clinc150:val:180","text":"what are some ways to raise my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:180","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2991","text":"i was in target about to buy a chair when my card got declined","kind":"in","y":2,"gold":"card_declined","src":"val:2991","cands":[2,15],"norm":false}
+{"id":"clinc150:val:267","text":"how much time does it take a new card to get mailed to me","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:267","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2605","text":"how to use credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2605","cands":[11,15],"norm":false}
+{"id":"clinc150:val:808","text":"how bad is my current credit score","kind":"in","y":5,"gold":"credit_score","src":"val:808","cands":[5,15],"norm":false}
+{"id":"clinc150:val:724","text":"what's my visa cards balance for rewards","kind":"in","y":14,"gold":"rewards_balance","src":"val:724","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2608","text":"redeem my credit card rewards into my account","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2608","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2998","text":"i can't figure out why my card was declined at target","kind":"in","y":2,"gold":"card_declined","src":"val:2998","cands":[2,15],"norm":false}
+{"id":"clinc150:val:277","text":"show tracking information on my replacement credit card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:277","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1984","text":"does my western union card have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1984","cands":[9,15],"norm":false}
+{"id":"clinc150:val:301","text":"what is the current status of my credit card application","kind":"in","y":0,"gold":"application_status","src":"val:301","cands":[0,15],"norm":false}
+{"id":"clinc150:val:810","text":"where's my credit score","kind":"in","y":5,"gold":"credit_score","src":"val:810","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1825","text":"i have to know the credit limit","kind":"in","y":3,"gold":"credit_limit","src":"val:1825","cands":[3,15],"norm":false}
+{"id":"clinc150:val:835","text":"where can i apply for a black amex card","kind":"in","y":10,"gold":"new_card","src":"val:835","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1406","text":"what is the process of reporting a lost card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1406","cands":[13,15],"norm":false}
+{"id":"clinc150:val:833","text":"what new credit card should i submit an application for","kind":"in","y":10,"gold":"new_card","src":"val:833","cands":[10,15],"norm":false}
+{"id":"clinc150:val:183","text":"what can i do to get a better credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:183","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1093","text":"is my card's apr good","kind":"in","y":1,"gold":"apr","src":"val:1093","cands":[1,15],"norm":false}
+{"id":"clinc150:val:723","text":"can you tell me my visa's reward balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:723","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2713","text":"my card will work until what month","kind":"in","y":7,"gold":"expiration_date","src":"val:2713","cands":[7,15],"norm":false}
+{"id":"clinc150:val:319","text":"please let me know if my discover card application has been approved","kind":"in","y":0,"gold":"application_status","src":"val:319","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2609","text":"help with credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2609","cands":[11,15],"norm":false}
+{"id":"clinc150:val:818","text":"can you tell me my credit rating","kind":"in","y":5,"gold":"credit_score","src":"val:818","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1596","text":"my card got dropped in the shredded and i need it replaced","kind":"in","y":6,"gold":"damaged_card","src":"val:1596","cands":[6,15],"norm":false}
+{"id":"clinc150:val:268","text":"how soon does it take a card new card to get mailed to me","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:268","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1413","text":"my disney visa card is stolen","kind":"in","y":13,"gold":"report_lost_card","src":"val:1413","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2465","text":"is there a way to increase the limit of my credit to 5000 dollars","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2465","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1834","text":"how much can i spend on my discover card","kind":"in","y":3,"gold":"credit_limit","src":"val:1834","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2996","text":"target declined my card and i don't know why","kind":"in","y":2,"gold":"card_declined","src":"val:2996","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1412","text":"amazon visa card is stolen","kind":"in","y":13,"gold":"report_lost_card","src":"val:1412","cands":[13,15],"norm":false}
+{"id":"clinc150:val:722","text":"i need know know the reward balance for my visa","kind":"in","y":14,"gold":"rewards_balance","src":"val:722","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2703","text":"do you know the expiration date that is on my visa card","kind":"in","y":7,"gold":"expiration_date","src":"val:2703","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2986","text":"my card was rejected at the zoo, could you tell me why","kind":"in","y":2,"gold":"card_declined","src":"val:2986","cands":[2,15],"norm":false}
+{"id":"clinc150:val:317","text":"please let me know how my credit card application is going","kind":"in","y":0,"gold":"application_status","src":"val:317","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1097","text":"is my apr high","kind":"in","y":1,"gold":"apr","src":"val:1097","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2617","text":"how do you get your visa card rewards","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2617","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2479","text":"can you help me increase my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2479","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1996","text":"say that i am in tulsa, will i be charged even more if i use my card","kind":"in","y":9,"gold":"international_fees","src":"val:1996","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1829","text":"i need to know the credit limit","kind":"in","y":3,"gold":"credit_limit","src":"val:1829","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1585","text":"my card was in my pocket and bent","kind":"in","y":6,"gold":"damaged_card","src":"val:1585","cands":[6,15],"norm":false}
+{"id":"clinc150:val:261","text":"tell me the duration it takes to get a new cc","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:261","cands":[12,15],"norm":false}
+{"id":"clinc150:val:823","text":"who should i apply for a credit card for","kind":"in","y":10,"gold":"new_card","src":"val:823","cands":[10,15],"norm":false}
+{"id":"clinc150:val:802","text":"relate to me what my credit score is","kind":"in","y":5,"gold":"credit_score","src":"val:802","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1992","text":"i would really like to know if my capital one credit card have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1992","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2982","text":"was there a problem with my card yesterday","kind":"in","y":2,"gold":"card_declined","src":"val:2982","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1580","text":"my card was damaged by bleach","kind":"in","y":6,"gold":"damaged_card","src":"val:1580","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1082","text":"has the apr on my card changed and what is it now","kind":"in","y":1,"gold":"apr","src":"val:1082","cands":[1,15],"norm":false}
+{"id":"clinc150:val:198","text":"what steps can i take to improve my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:198","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2705","text":"will i need to renew my credit card soon","kind":"in","y":7,"gold":"expiration_date","src":"val:2705","cands":[7,15],"norm":false}
+{"id":"clinc150:val:310","text":"has my credit card application been approved yet","kind":"in","y":0,"gold":"application_status","src":"val:310","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1838","text":"what's the limit for my credit","kind":"in","y":3,"gold":"credit_limit","src":"val:1838","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1589","text":"my card seems to not work because its blemished","kind":"in","y":6,"gold":"damaged_card","src":"val:1589","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1839","text":"i would like to know the limit for my credit","kind":"in","y":3,"gold":"credit_limit","src":"val:1839","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1417","text":"can you show me how to report a lost card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1417","cands":[13,15],"norm":false}
+{"id":"clinc150:val:266","text":"about how long does it usually take a new card to get mailed to me","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:266","cands":[12,15],"norm":false}
+{"id":"clinc150:val:827","text":"how do i go about applying for a macy's credit card","kind":"in","y":10,"gold":"new_card","src":"val:827","cands":[10,15],"norm":false}
+{"id":"clinc150:val:721","text":"for my visa what's my reward balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:721","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2718","text":"i need to know when my credit card is going to expire","kind":"in","y":7,"gold":"expiration_date","src":"val:2718","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2475","text":"can i increase my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2475","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2601","text":"convert my credit card points to cash","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2601","cands":[11,15],"norm":false}
+{"id":"clinc150:val:194","text":"what is the best way to keep my credit score from going down","kind":"in","y":8,"gold":"improve_credit_score","src":"val:194","cands":[8,15],"norm":false}
+{"id":"clinc150:val:308","text":"has my card application successfully gone through","kind":"in","y":0,"gold":"application_status","src":"val:308","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1582","text":"my card is ruined and isn't working","kind":"in","y":6,"gold":"damaged_card","src":"val:1582","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1826","text":"what exactly is my credit limit","kind":"in","y":3,"gold":"credit_limit","src":"val:1826","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1085","text":"what is the apr on my citibank card","kind":"in","y":1,"gold":"apr","src":"val:1085","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2993","text":"i was trying to buy a chainsaw at the tractor store and they said my card was declined","kind":"in","y":2,"gold":"card_declined","src":"val:2993","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1990","text":"will i be charged if i use my card in vietnam","kind":"in","y":9,"gold":"international_fees","src":"val:1990","cands":[9,15],"norm":false}
+{"id":"clinc150:val:193","text":"what things can i do to increase my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:193","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2471","text":"can you help me change my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2471","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2614","text":"i would like to find out how to cash out cred card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2614","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1411","text":"i have a card that was lost i need to report","kind":"in","y":13,"gold":"report_lost_card","src":"val:1411","cands":[13,15],"norm":false}
+{"id":"clinc150:val:733","text":"what is my amazon card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:733","cands":[14,15],"norm":false}
+{"id":"clinc150:val:828","text":"i want to put in an application for a line of a credit card how do i do that","kind":"in","y":10,"gold":"new_card","src":"val:828","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2704","text":"can you find the expiration date and tell me what it is that is on my visa credit card","kind":"in","y":7,"gold":"expiration_date","src":"val:2704","cands":[7,15],"norm":false}
+{"id":"clinc150:val:728","text":"what is my kohls card's rewards balance","kind":"in","y":14,"gold":"rewards_balance","src":"val:728","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2990","text":"why was my credit card not accepted","kind":"in","y":2,"gold":"card_declined","src":"val:2990","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2478","text":"i'd like to increase my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2478","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1987","text":"i wanna know if my capital one credit card have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1987","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2606","text":"what can i buy with credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2606","cands":[11,15],"norm":false}
+{"id":"clinc150:val:190","text":"how should i go about improving my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:190","cands":[8,15],"norm":false}
+{"id":"clinc150:val:821","text":"can you suggest a few credit cards that have good rewards points","kind":"in","y":10,"gold":"new_card","src":"val:821","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1084","text":"can you tell me the status of my card's apr","kind":"in","y":1,"gold":"apr","src":"val:1084","cands":[1,15],"norm":false}
+{"id":"clinc150:val:270","text":"if i lose my credit card, will i get a replacement immediately","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:270","cands":[12,15],"norm":false}
+{"id":"clinc150:val:803","text":"can you share my credit score with me","kind":"in","y":5,"gold":"credit_score","src":"val:803","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1094","text":"can you tell me how good my card's apr is","kind":"in","y":1,"gold":"apr","src":"val:1094","cands":[1,15],"norm":false}
+{"id":"clinc150:val:309","text":"go to the credit card site and check if my application has gone through","kind":"in","y":0,"gold":"application_status","src":"val:309","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1994","text":"will i get charged extra for using my card while in tulsa","kind":"in","y":9,"gold":"international_fees","src":"val:1994","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1591","text":"when my house burned down, so did my card","kind":"in","y":6,"gold":"damaged_card","src":"val:1591","cands":[6,15],"norm":false}
+{"id":"clinc150:val:834","text":"can i apply for a paypal master card","kind":"in","y":10,"gold":"new_card","src":"val:834","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1835","text":"what's my credit limit for my visa card","kind":"in","y":3,"gold":"credit_limit","src":"val:1835","cands":[3,15],"norm":false}
+{"id":"clinc150:val:188","text":"what are some easy ways to make my credit score better","kind":"in","y":8,"gold":"improve_credit_score","src":"val:188","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2466","text":"i would like to have my credit increased to 5000 dollars","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2466","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2600","text":"cash in my credit card rewards","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2600","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1581","text":"my card was cut by my kid","kind":"in","y":6,"gold":"damaged_card","src":"val:1581","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1823","text":"how high is my spending limit on my wells fargo card","kind":"in","y":3,"gold":"credit_limit","src":"val:1823","cands":[3,15],"norm":false}
+{"id":"clinc150:val:264","text":"how long does it take a new card to arrive in the mail to me","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:264","cands":[12,15],"norm":false}
+{"id":"clinc150:val:182","text":"are there any videos on how to repair my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:182","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1415","text":"what are the steps to take to report a lost card","kind":"in","y":13,"gold":"report_lost_card","src":"val:1415","cands":[13,15],"norm":false}
+{"id":"clinc150:val:825","text":"tell me about the chase credit card application process","kind":"in","y":10,"gold":"new_card","src":"val:825","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1083","text":"let me know my card's apr","kind":"in","y":1,"gold":"apr","src":"val:1083","cands":[1,15],"norm":false}
+{"id":"clinc150:val:806","text":"what's my credit rating right now","kind":"in","y":5,"gold":"credit_score","src":"val:806","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1997","text":"if i am in tulsa, will i get charged extra if i use my card","kind":"in","y":9,"gold":"international_fees","src":"val:1997","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2477","text":"increase my credit limit","kind":"in","y":4,"gold":"credit_limit_change","src":"val:2477","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1991","text":"i need to know if my capital one credit card have international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1991","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2702","text":"tell me when my credit card from visa expires please","kind":"in","y":7,"gold":"expiration_date","src":"val:2702","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1096","text":"what is a good apr","kind":"in","y":1,"gold":"apr","src":"val:1096","cands":[1,15],"norm":false}
+{"id":"clinc150:val:815","text":"do you know my credit rating number","kind":"in","y":5,"gold":"credit_score","src":"val:815","cands":[5,15],"norm":false}
+{"id":"clinc150:val:830","text":"i need a new credit card, show me suggestions","kind":"in","y":10,"gold":"new_card","src":"val:830","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1836","text":"i need to know my credit's limit","kind":"in","y":3,"gold":"credit_limit","src":"val:1836","cands":[3,15],"norm":false}
+{"id":"clinc150:val:737","text":"how do i check my rewards for my target card","kind":"in","y":14,"gold":"rewards_balance","src":"val:737","cands":[14,15],"norm":false}
+{"id":"clinc150:val:187","text":"how can i build my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:187","cands":[8,15],"norm":false}
+{"id":"clinc150:val:312","text":"i would like to know if my visa card application has been approved","kind":"in","y":0,"gold":"application_status","src":"val:312","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1408","text":"i lost my card, how do i report it","kind":"in","y":13,"gold":"report_lost_card","src":"val:1408","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2980","text":"is there a reason my card was declined","kind":"in","y":2,"gold":"card_declined","src":"val:2980","cands":[2,15],"norm":false}
+{"id":"clinc150:val:273","text":"how long should i expect to wait for my replacement credit card","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:273","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1595","text":"how can i get a new card that got melted in the sun","kind":"in","y":6,"gold":"damaged_card","src":"val:1595","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1598","text":"i accidentally caught my card on fire","kind":"in","y":6,"gold":"damaged_card","src":"val:1598","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1832","text":"how much spending power is on my discover card","kind":"in","y":3,"gold":"credit_limit","src":"val:1832","cands":[3,15],"norm":false}
+{"id":"clinc150:val:275","text":"how long does it usually take for a new credit card to come","kind":"in","y":12,"gold":"replacement_card_duration","src":"val:275","cands":[12,15],"norm":false}
+{"id":"clinc150:val:820","text":"who has the best credit card offering for a college student","kind":"in","y":10,"gold":"new_card","src":"val:820","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2710","text":"will my card expire on a certain month","kind":"in","y":7,"gold":"expiration_date","src":"val:2710","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1983","text":"does my new bank card have any international transaction fees","kind":"in","y":9,"gold":"international_fees","src":"val:1983","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1095","text":"what is my card's apr and is it good","kind":"in","y":1,"gold":"apr","src":"val:1095","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2613","text":"where do i redeem my credit card points","kind":"in","y":11,"gold":"redeem_rewards","src":"val:2613","cands":[11,15],"norm":false}
+{"id":"clinc150:val:800","text":"please lookup my experion credit score","kind":"in","y":5,"gold":"credit_score","src":"val:800","cands":[5,15],"norm":false}
+{"id":"clinc150:val:184","text":"will getting a credit card help my credit score","kind":"in","y":8,"gold":"improve_credit_score","src":"val:184","cands":[8,15],"norm":false}
+{"id":"clinc150:val:306","text":"has my credit card application processed yet","kind":"in","y":0,"gold":"application_status","src":"val:306","cands":[0,15],"norm":false}

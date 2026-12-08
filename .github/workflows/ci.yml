@@ -1,0 +1,36 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e "analysis[dev]"
+      - run: cd analysis && pytest -q
+  service:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: unit tests, typecheck, build
+        run: |
+          cd src/webapp
+          npm ci
+          npm run typecheck
+          npm test
+          npm run build
+      - name: standalone verifier is reproducible and works
+        run: |
+          cd src/webapp
+          npm run build:verifier
+          npm run test:verifier
+          (cd ../../tools/verify/dist && sha256sum -c SHA256SUMS)
+      - name: end to end with the mock model server
+        run: cd src/webapp && npm run test:e2e

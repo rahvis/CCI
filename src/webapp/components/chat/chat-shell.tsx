@@ -7,6 +7,7 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { MessageList } from "@/components/chat/message-list";
 import { Composer } from "@/components/chat/composer";
 import { streamChat } from "@/lib/chat/use-chat-stream";
+import { rememberBundle } from "@/lib/ccr/client";
 import {
   loadSessions,
   saveSessions,
@@ -82,21 +83,6 @@ export function ChatShell({ initialSidebarCollapsed }: { initialSidebarCollapsed
 
   const activeSession = sessions.find((s) => s.id === activeSessionId) ?? null;
 
-  // Session-level e-process, derived from the per-turn e-values already carried
-  // in the signed proof blocks. Merged by arithmetic mean, which is the only
-  // rule valid under this system's dependence structure: the per-turn values
-  // share one frozen calibration set, so the running product is not a test
-  // martingale here. See lib/conformal/evalue.ts.
-  const eProcess = (() => {
-    const es = (activeSession?.messages ?? [])
-      .map((m) => m.conformalPrediction?.e_value)
-      .filter((e): e is NonNullable<typeof e> => Boolean(e));
-    if (es.length === 0) return undefined;
-    const meanE = es.reduce((a, e) => a + e.e_value, 0) / es.length;
-    const maxAttainableE = es[es.length - 1].e_max_attainable;
-    return { turns: es.length, meanE, maxAttainableE, alarmFired: meanE >= 10 };
-  })();
-
   const sendMessage = useCallback(
     async (text: string) => {
       if (streamingId) return;
@@ -109,7 +95,7 @@ export function ChatShell({ initialSidebarCollapsed }: { initialSidebarCollapsed
 
       const userMsg: ChatMessage = { id: uuid(), role: "user", content: text, createdAt: now };
       const assistantId = uuid();
-      const assistantMsg: ChatMessage = { id: assistantId, role: "assistant", content: "", createdAt: now };
+      const assistantMsg: ChatMessage = { id: assistantId, role: "assistant", content: "", createdAt: now, query: text };
 
       let working: ChatSession = {
         ...base,
@@ -130,11 +116,10 @@ export function ChatShell({ initialSidebarCollapsed }: { initialSidebarCollapsed
             working = patchMessage(working, assistantId, { content: accumulated });
             setSessions((prev) => upsertSession(prev, working));
           } else if (ev.type === "proof") {
-            working = patchMessage(working, assistantId, {
-              conformalPrediction: ev.conformalPrediction,
-              confidentialProof: ev.confidentialProof ?? undefined,
-            });
+            working = patchMessage(working, assistantId, { ccr: ev.proof });
             setSessions((prev) => upsertSession(prev, working));
+            // keep the evidence + table of the session that produced this response, for later verification
+            void rememberBundle(ev.proof.certificate.bind);
           } else if (ev.type === "error") {
             working = patchMessage(working, assistantId, { error: ev.error });
             setSessions((prev) => upsertSession(prev, working));
@@ -181,13 +166,13 @@ export function ChatShell({ initialSidebarCollapsed }: { initialSidebarCollapsed
               </button>
             </SheetTrigger>
           </Sheet>
-          <span className="truncate text-sm font-semibold text-ink">Conformal Confidential Inference</span>
+          <span className="truncate text-sm font-semibold text-ink">Certified Conformal Routing</span>
         </div>
 
         <div className="flex-1 overflow-y-auto scrollbar-thin">
           {hydrated && <MessageList messages={activeSession?.messages ?? []} streamingId={streamingId} />}
         </div>
-        <Composer onSend={sendMessage} disabled={streamingId !== null} eProcess={eProcess} />
+        <Composer onSend={sendMessage} disabled={streamingId !== null} />
       </div>
     </div>
   );

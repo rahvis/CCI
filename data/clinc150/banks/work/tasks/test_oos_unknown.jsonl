@@ -1,0 +1,60 @@
+{"id":"clinc150:test:427","text":"what time is it right now in adelaide, australia","kind":"oos_unknown","y":-1,"gold":"time","src":"test:427"}
+{"id":"clinc150:test:1674","text":"give me the nutritional details for a cup of yogurt","kind":"oos_unknown","y":-1,"gold":"nutrition_info","src":"test:1674"}
+{"id":"clinc150:test:7","text":"how would one say cruiser in china","kind":"oos_unknown","y":-1,"gold":"translate","src":"test:7"}
+{"id":"clinc150:test:1366","text":"when do you think i ought to change the oil in my car next","kind":"oos_unknown","y":-1,"gold":"oil_change_when","src":"test:1366"}
+{"id":"clinc150:test:4187","text":"i'm going to start calling you joe","kind":"oos_unknown","y":-1,"gold":"change_ai_name","src":"test:4187"}
+{"id":"clinc150:test:4474","text":"i was at publix trying to buy some food but my card wouldnt work","kind":"oos_unknown","y":-1,"gold":"card_declined","src":"test:4474"}
+{"id":"clinc150:test:71","text":"set a timer","kind":"oos_unknown","y":-1,"gold":"timer","src":"test:71"}
+{"id":"clinc150:test:4230","text":"i need to rent an suv in charlestown for the first week in june who do you suggest","kind":"oos_unknown","y":-1,"gold":"car_rental","src":"test:4230"}
+{"id":"clinc150:test:4306","text":"do you have any recommendations for korean","kind":"oos_unknown","y":-1,"gold":"meal_suggestion","src":"test:4306"}
+{"id":"clinc150:test:1362","text":"when should i get my oil changed","kind":"oos_unknown","y":-1,"gold":"oil_change_when","src":"test:1362"}
+{"id":"clinc150:test:3681","text":"i need to get the interest rate of my savings account","kind":"oos_unknown","y":-1,"gold":"interest_rate","src":"test:3681"}
+{"id":"clinc150:test:558","text":"ai, address me as deb when speaking to me","kind":"oos_unknown","y":-1,"gold":"change_user_name","src":"test:558"}
+{"id":"clinc150:test:2858","text":"i would like to change the name on my first bankcard account","kind":"oos_unknown","y":-1,"gold":"pin_change","src":"test:2858"}
+{"id":"clinc150:test:433","text":"what is the current time in dallas","kind":"oos_unknown","y":-1,"gold":"time","src":"test:433"}
+{"id":"clinc150:test:2150","text":"if i use applesauce instead of oil, will that mess it up","kind":"oos_unknown","y":-1,"gold":"ingredient_substitution","src":"test:2150"}
+{"id":"clinc150:test:3718","text":"how do i adjust my credit limit","kind":"oos_unknown","y":-1,"gold":"credit_limit_change","src":"test:3718"}
+{"id":"clinc150:test:2377","text":"my card became damaged when i dropped it in the parking lot and it got ran over","kind":"oos_unknown","y":-1,"gold":"damaged_card","src":"test:2377"}
+{"id":"clinc150:test:4393","text":"order me some doritos, please","kind":"oos_unknown","y":-1,"gold":"order","src":"test:4393"}
+{"id":"clinc150:test:3117","text":"i have a false charge on my account from mcdonald's","kind":"oos_unknown","y":-1,"gold":"report_fraud","src":"test:3117"}
+{"id":"clinc150:test:2794","text":"will bj's take reservations","kind":"oos_unknown","y":-1,"gold":"accept_reservations","src":"test:2794"}
+{"id":"clinc150:test:974","text":"what is the timezone for la","kind":"oos_unknown","y":-1,"gold":"timezone","src":"test:974"}
+{"id":"clinc150:test:56","text":"i need $360 transfered from savings to checking account","kind":"oos_unknown","y":-1,"gold":"transfer","src":"test:56"}
+{"id":"clinc150:test:3065","text":"give me a recipe for tacos","kind":"oos_unknown","y":-1,"gold":"ingredients_list","src":"test:3065"}
+{"id":"clinc150:test:2688","text":"louder please","kind":"oos_unknown","y":-1,"gold":"change_volume","src":"test:2688"}
+{"id":"clinc150:test:3993","text":"let me know if you are a human or are a computer","kind":"oos_unknown","y":-1,"gold":"are_you_a_bot","src":"test:3993"}
+{"id":"clinc150:test:4414","text":"can you tell me the traffic situation from philadelphia to the new jersey turnpike","kind":"oos_unknown","y":-1,"gold":"traffic","src":"test:4414"}
+{"id":"clinc150:test:5","text":"how does one say wonderful in german","kind":"oos_unknown","y":-1,"gold":"translate","src":"test:5"}
+{"id":"clinc150:test:3815","text":"tell jim i'm coming home soon","kind":"oos_unknown","y":-1,"gold":"text","src":"test:3815"}
+{"id":"clinc150:test:1248","text":"is it possible for me to get a better credit card","kind":"oos_unknown","y":-1,"gold":"new_card","src":"test:1248"}
+{"id":"clinc150:test:830","text":"put a freeze on my account","kind":"oos_unknown","y":-1,"gold":"freeze_account","src":"test:830"}
+{"id":"clinc150:test:4083","text":"in my motivational playlist include the song rap god","kind":"oos_unknown","y":-1,"gold":"update_playlist","src":"test:4083"}
+{"id":"clinc150:test:2532","text":"what fuel do i put in this car","kind":"oos_unknown","y":-1,"gold":"gas_type","src":"test:2532"}
+{"id":"clinc150:test:3942","text":"play the song that goes, \"starships were meant to fly","kind":"oos_unknown","y":-1,"gold":"play_music","src":"test:3942"}
+{"id":"clinc150:test:3158","text":"how is the temperature at ac","kind":"oos_unknown","y":-1,"gold":"smart_home","src":"test:3158"}
+{"id":"clinc150:test:4033","text":"how many gallons do i have left in my gas tank","kind":"oos_unknown","y":-1,"gold":"gas","src":"test:4033"}
+{"id":"clinc150:test:4394","text":"place an order for my entire shopping list","kind":"oos_unknown","y":-1,"gold":"order","src":"test:4394"}
+{"id":"clinc150:test:2884","text":"bye bye then","kind":"oos_unknown","y":-1,"gold":"goodbye","src":"test:2884"}
+{"id":"clinc150:test:3373","text":"stop the process","kind":"oos_unknown","y":-1,"gold":"cancel","src":"test:3373"}
+{"id":"clinc150:test:4003","text":"are you really real","kind":"oos_unknown","y":-1,"gold":"are_you_a_bot","src":"test:4003"}
+{"id":"clinc150:test:405","text":"how long before my new card is mailed to me","kind":"oos_unknown","y":-1,"gold":"replacement_card_duration","src":"test:405"}
+{"id":"clinc150:test:753","text":"how much do i have in my bank accounts","kind":"oos_unknown","y":-1,"gold":"balance","src":"test:753"}
+{"id":"clinc150:test:2778","text":"so how busy is the outback steakhouse at 5 pm","kind":"oos_unknown","y":-1,"gold":"how_busy","src":"test:2778"}
+{"id":"clinc150:test:2809","text":"can i get reservations at applebees","kind":"oos_unknown","y":-1,"gold":"accept_reservations","src":"test:2809"}
+{"id":"clinc150:test:1113","text":"pay my con edison bill using my capital one account","kind":"oos_unknown","y":-1,"gold":"pay_bill","src":"test:1113"}
+{"id":"clinc150:test:356","text":"i want to talk english","kind":"oos_unknown","y":-1,"gold":"change_language","src":"test:356"}
+{"id":"clinc150:test:1793","text":"what's tomorrow's date","kind":"oos_unknown","y":-1,"gold":"date","src":"test:1793"}
+{"id":"clinc150:test:1139","text":"i'd like to pay $4735 to my water bill","kind":"oos_unknown","y":-1,"gold":"pay_bill","src":"test:1139"}
+{"id":"clinc150:test:4150","text":"tell me a joke about the subject of sailing","kind":"oos_unknown","y":-1,"gold":"tell_joke","src":"test:4150"}
+{"id":"clinc150:test:2680","text":"please lower the sound","kind":"oos_unknown","y":-1,"gold":"change_volume","src":"test:2680"}
+{"id":"clinc150:test:2397","text":"i would like to report a damaged card that was burnt","kind":"oos_unknown","y":-1,"gold":"damaged_card","src":"test:2397"}
+{"id":"clinc150:test:2364","text":"can you see how many calories are in cream of mushroom soup","kind":"oos_unknown","y":-1,"gold":"calories","src":"test:2364"}
+{"id":"clinc150:test:1538","text":"slow down your voice","kind":"oos_unknown","y":-1,"gold":"change_speed","src":"test:1538"}
+{"id":"clinc150:test:1861","text":"find out the next available date and time i can go to get my oil changed please","kind":"oos_unknown","y":-1,"gold":"schedule_maintenance","src":"test:1861"}
+{"id":"clinc150:test:934","text":"what do you think my name is","kind":"oos_unknown","y":-1,"gold":"user_name","src":"test:934"}
+{"id":"clinc150:test:3914","text":"what are the steps to get my rewards for my visa card","kind":"oos_unknown","y":-1,"gold":"redeem_rewards","src":"test:3914"}
+{"id":"clinc150:test:988","text":"what time is it in phoenix","kind":"oos_unknown","y":-1,"gold":"timezone","src":"test:988"}
+{"id":"clinc150:test:3123","text":"i wanna know how many pounds are in 10 kilos","kind":"oos_unknown","y":-1,"gold":"measurement_conversion","src":"test:3123"}
+{"id":"clinc150:test:3103","text":"i have a crap transaction from guitar center on my account","kind":"oos_unknown","y":-1,"gold":"report_fraud","src":"test:3103"}
+{"id":"clinc150:test:4313","text":"i want to eat something from turkey","kind":"oos_unknown","y":-1,"gold":"meal_suggestion","src":"test:4313"}
+{"id":"clinc150:test:3017","text":"when did i take my car to the shop last","kind":"oos_unknown","y":-1,"gold":"last_maintenance","src":"test:3017"}

@@ -1,0 +1,302 @@
+[
+ {
+  "id": 0,
+  "name": "current_location",
+  "label": "current location",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 1,
+  "name": "distance",
+  "label": "distance",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 2,
+  "name": "jump_start",
+  "label": "jump start",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 3,
+  "name": "last_maintenance",
+  "label": "last maintenance",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 4,
+  "name": "traffic",
+  "label": "traffic",
+  "domain": "auto_and_commute"
+ },
+ {
+  "id": 5,
+  "name": "balance",
+  "label": "balance",
+  "domain": "banking"
+ },
+ {
+  "id": 6,
+  "name": "bill_balance",
+  "label": "bill balance",
+  "domain": "banking"
+ },
+ {
+  "id": 7,
+  "name": "freeze_account",
+  "label": "freeze account",
+  "domain": "banking"
+ },
+ {
+  "id": 8,
+  "name": "interest_rate",
+  "label": "interest rate",
+  "domain": "banking"
+ },
+ {
+  "id": 9,
+  "name": "transactions",
+  "label": "transactions",
+  "domain": "banking"
+ },
+ {
+  "id": 10,
+  "name": "apr",
+  "label": "apr",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 11,
+  "name": "credit_score",
+  "label": "credit score",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 12,
+  "name": "new_card",
+  "label": "new card",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 13,
+  "name": "replacement_card_duration",
+  "label": "replacement card duration",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 14,
+  "name": "rewards_balance",
+  "label": "rewards balance",
+  "domain": "credit_cards"
+ },
+ {
+  "id": 15,
+  "name": "next_song",
+  "label": "next song",
+  "domain": "home"
+ },
+ {
+  "id": 16,
+  "name": "order_status",
+  "label": "order status",
+  "domain": "home"
+ },
+ {
+  "id": 17,
+  "name": "play_music",
+  "label": "play music",
+  "domain": "home"
+ },
+ {
+  "id": 18,
+  "name": "reminder_update",
+  "label": "reminder update",
+  "domain": "home"
+ },
+ {
+  "id": 19,
+  "name": "update_playlist",
+  "label": "update playlist",
+  "domain": "home"
+ },
+ {
+  "id": 20,
+  "name": "cancel_reservation",
+  "label": "cancel reservation",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 21,
+  "name": "confirm_reservation",
+  "label": "confirm reservation",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 22,
+  "name": "cook_time",
+  "label": "cook time",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 23,
+  "name": "food_last",
+  "label": "food last",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 24,
+  "name": "nutrition_info",
+  "label": "nutrition info",
+  "domain": "kitchen_and_dining"
+ },
+ {
+  "id": 25,
+  "name": "change_ai_name",
+  "label": "change ai name",
+  "domain": "meta"
+ },
+ {
+  "id": 26,
+  "name": "reset_settings",
+  "label": "reset settings",
+  "domain": "meta"
+ },
+ {
+  "id": 27,
+  "name": "sync_device",
+  "label": "sync device",
+  "domain": "meta"
+ },
+ {
+  "id": 28,
+  "name": "user_name",
+  "label": "user name",
+  "domain": "meta"
+ },
+ {
+  "id": 29,
+  "name": "yes",
+  "label": "yes",
+  "domain": "meta"
+ },
+ {
+  "id": 30,
+  "name": "are_you_a_bot",
+  "label": "are you a bot",
+  "domain": "small_talk"
+ },
+ {
+  "id": 31,
+  "name": "fun_fact",
+  "label": "fun fact",
+  "domain": "small_talk"
+ },
+ {
+  "id": 32,
+  "name": "goodbye",
+  "label": "goodbye",
+  "domain": "small_talk"
+ },
+ {
+  "id": 33,
+  "name": "who_do_you_work_for",
+  "label": "who do you work for",
+  "domain": "small_talk"
+ },
+ {
+  "id": 34,
+  "name": "who_made_you",
+  "label": "who made you",
+  "domain": "small_talk"
+ },
+ {
+  "id": 35,
+  "name": "carry_on",
+  "label": "carry on",
+  "domain": "travel"
+ },
+ {
+  "id": 36,
+  "name": "flight_status",
+  "label": "flight status",
+  "domain": "travel"
+ },
+ {
+  "id": 37,
+  "name": "lost_luggage",
+  "label": "lost luggage",
+  "domain": "travel"
+ },
+ {
+  "id": 38,
+  "name": "travel_suggestion",
+  "label": "travel suggestion",
+  "domain": "travel"
+ },
+ {
+  "id": 39,
+  "name": "vaccines",
+  "label": "vaccines",
+  "domain": "travel"
+ },
+ {
+  "id": 40,
+  "name": "make_call",
+  "label": "make call",
+  "domain": "utility"
+ },
+ {
+  "id": 41,
+  "name": "roll_dice",
+  "label": "roll dice",
+  "domain": "utility"
+ },
+ {
+  "id": 42,
+  "name": "time",
+  "label": "time",
+  "domain": "utility"
+ },
+ {
+  "id": 43,
+  "name": "timer",
+  "label": "timer",
+  "domain": "utility"
+ },
+ {
+  "id": 44,
+  "name": "weather",
+  "label": "weather",
+  "domain": "utility"
+ },
+ {
+  "id": 45,
+  "name": "income",
+  "label": "income",
+  "domain": "work"
+ },
+ {
+  "id": 46,
+  "name": "pto_balance",
+  "label": "pto balance",
+  "domain": "work"
+ },
+ {
+  "id": 47,
+  "name": "pto_request_status",
+  "label": "pto request status",
+  "domain": "work"
+ },
+ {
+  "id": 48,
+  "name": "pto_used",
+  "label": "pto used",
+  "domain": "work"
+ },
+ {
+  "id": 49,
+  "name": "taxes",
+  "label": "taxes",
+  "domain": "work"
+ }
+]

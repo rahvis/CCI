@@ -1,0 +1,300 @@
+{"id":"clinc150:val:1464","text":"please add alarms at 430am and 1030am","kind":"in","y":0,"gold":"alarm","src":"val:1464","norm":true}
+{"id":"clinc150:val:135","text":"i need to know my phone's location","kind":"in","y":4,"gold":"find_phone","src":"val:135","norm":true}
+{"id":"clinc150:val:1451","text":"initiate a call to robert","kind":"in","y":6,"gold":"make_call","src":"val:1451","norm":true}
+{"id":"clinc150:val:2587","text":"share my location with apple","kind":"in","y":9,"gold":"share_location","src":"val:2587","norm":true}
+{"id":"clinc150:val:2347","text":"please tell me how to spell umbrella","kind":"in","y":10,"gold":"spelling","src":"val:2347","norm":true}
+{"id":"clinc150:val:354","text":"please flip the coin","kind":"in","y":5,"gold":"flip_coin","src":"val:354","norm":true}
+{"id":"clinc150:val:1163","text":"can you divide 100 by 20","kind":"in","y":1,"gold":"calculator","src":"val:1163","norm":true}
+{"id":"clinc150:val:58","text":"set 60 minutes for oven please","kind":"in","y":13,"gold":"timer","src":"val:58","norm":true}
+{"id":"clinc150:val:284","text":"what is the time in london","kind":"in","y":12,"gold":"time","src":"val:284","norm":true}
+{"id":"clinc150:val:1164","text":"can you subract 36 from 5","kind":"in","y":1,"gold":"calculator","src":"val:1164","norm":true}
+{"id":"clinc150:val:1472","text":"please set an alarm for me","kind":"in","y":0,"gold":"alarm","src":"val:1472","norm":true}
+{"id":"clinc150:val:68","text":"tell me the meaning of condemnation","kind":"in","y":3,"gold":"definition","src":"val:68","norm":true}
+{"id":"clinc150:val:357","text":"flip me a coin","kind":"in","y":5,"gold":"flip_coin","src":"val:357","norm":true}
+{"id":"clinc150:val:2559","text":"robbie needs to know aboutthis so would you text robbie to let them know","kind":"in","y":11,"gold":"text","src":"val:2559","norm":true}
+{"id":"clinc150:val:1197","text":"tell me what today's date is","kind":"in","y":2,"gold":"date","src":"val:1197","norm":true}
+{"id":"clinc150:val:79","text":"tell me please what paean means","kind":"in","y":3,"gold":"definition","src":"val:79","norm":true}
+{"id":"clinc150:val:298","text":"what time is it now in michigan","kind":"in","y":12,"gold":"time","src":"val:298","norm":true}
+{"id":"clinc150:val:1453","text":"call contact aj","kind":"in","y":6,"gold":"make_call","src":"val:1453","norm":true}
+{"id":"clinc150:val:2357","text":"what is the correct spelling for malignant","kind":"in","y":10,"gold":"spelling","src":"val:2357","norm":true}
+{"id":"clinc150:val:350","text":"please go ahead and flip a coin","kind":"in","y":5,"gold":"flip_coin","src":"val:350","norm":true}
+{"id":"clinc150:val:45","text":"10 minutes is the setting for the timer","kind":"in","y":13,"gold":"timer","src":"val:45","norm":true}
+{"id":"clinc150:val:2586","text":"can you send my exact location to laura","kind":"in","y":9,"gold":"share_location","src":"val:2586","norm":true}
+{"id":"clinc150:val:2588","text":"share my location with google","kind":"in","y":9,"gold":"share_location","src":"val:2588","norm":true}
+{"id":"clinc150:val:59","text":"please make the timer for cooking for for 2 hours","kind":"in","y":13,"gold":"timer","src":"val:59","norm":true}
+{"id":"clinc150:val:1165","text":"can you add 5 and 89","kind":"in","y":1,"gold":"calculator","src":"val:1165","norm":true}
+{"id":"clinc150:val:66","text":"please define erection for me","kind":"in","y":3,"gold":"definition","src":"val:66","norm":true}
+{"id":"clinc150:val:1450","text":"please initiate a phone call to my boss","kind":"in","y":6,"gold":"make_call","src":"val:1450","norm":true}
+{"id":"clinc150:val:1473","text":"please set me an alarm","kind":"in","y":0,"gold":"alarm","src":"val:1473","norm":true}
+{"id":"clinc150:val:125","text":"what did i do with my phone","kind":"in","y":4,"gold":"find_phone","src":"val:125","norm":true}
+{"id":"clinc150:val:341","text":"flip a heads or tails coin i pick heads","kind":"in","y":5,"gold":"flip_coin","src":"val:341","norm":true}
+{"id":"clinc150:val:1339","text":"i need you to roll a dice that has six sides and tell me what it lands on","kind":"in","y":8,"gold":"roll_dice","src":"val:1339","norm":true}
+{"id":"clinc150:val:51","text":"i need a timer set please","kind":"in","y":13,"gold":"timer","src":"val:51","norm":true}
+{"id":"clinc150:val:1441","text":"please call mark","kind":"in","y":6,"gold":"make_call","src":"val:1441","norm":true}
+{"id":"clinc150:val:1185","text":"would you let me know what date it will be in 3 days","kind":"in","y":2,"gold":"date","src":"val:1185","norm":true}
+{"id":"clinc150:val:2342","text":"tell me how to spell the word dessert","kind":"in","y":10,"gold":"spelling","src":"val:2342","norm":true}
+{"id":"clinc150:val:1325","text":"can you roll a dice with 8 sides","kind":"in","y":8,"gold":"roll_dice","src":"val:1325","norm":true}
+{"id":"clinc150:val:1171","text":"what is the square root of 8814","kind":"in","y":1,"gold":"calculator","src":"val:1171","norm":true}
+{"id":"clinc150:val:50","text":"i need you to create a timer","kind":"in","y":13,"gold":"timer","src":"val:50","norm":true}
+{"id":"clinc150:val:2163","text":"what's the forecast for the day","kind":"in","y":14,"gold":"weather","src":"val:2163","norm":true}
+{"id":"clinc150:val:2544","text":"text john with the message 'where are you","kind":"in","y":11,"gold":"text","src":"val:2544","norm":true}
+{"id":"clinc150:val:358","text":"i want you to flip a coin now","kind":"in","y":5,"gold":"flip_coin","src":"val:358","norm":true}
+{"id":"clinc150:val:1468","text":"set my alarm for five tomorrow morning, please","kind":"in","y":0,"gold":"alarm","src":"val:1468","norm":true}
+{"id":"clinc150:val:1335","text":"roll that dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1335","norm":true}
+{"id":"clinc150:val:123","text":"help me find my phone please","kind":"in","y":4,"gold":"find_phone","src":"val:123","norm":true}
+{"id":"clinc150:val:1320","text":"i would like you to roll a dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1320","norm":true}
+{"id":"clinc150:val:2173","text":"what's the humidity today","kind":"in","y":14,"gold":"weather","src":"val:2173","norm":true}
+{"id":"clinc150:val:347","text":"please flip a coin","kind":"in","y":5,"gold":"flip_coin","src":"val:347","norm":true}
+{"id":"clinc150:val:1175","text":"what is 543 times 344","kind":"in","y":1,"gold":"calculator","src":"val:1175","norm":true}
+{"id":"clinc150:val:121","text":"please help me find my lost phone","kind":"in","y":4,"gold":"find_phone","src":"val:121","norm":true}
+{"id":"clinc150:val:70","text":"tell me the meaning of hegemony","kind":"in","y":3,"gold":"definition","src":"val:70","norm":true}
+{"id":"clinc150:val:2171","text":"what is the weather in atlanta","kind":"in","y":14,"gold":"weather","src":"val:2171","norm":true}
+{"id":"clinc150:val:2085","text":"give me celcius to fahrenheit","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2085","norm":true}
+{"id":"clinc150:val:286","text":"what time of day is it in london","kind":"in","y":12,"gold":"time","src":"val:286","norm":true}
+{"id":"clinc150:val:1196","text":"what date will it be 7 days from now","kind":"in","y":2,"gold":"date","src":"val:1196","norm":true}
+{"id":"clinc150:val:2170","text":"what will be the weather tomorrow","kind":"in","y":14,"gold":"weather","src":"val:2170","norm":true}
+{"id":"clinc150:val:130","text":"do you know where my cellphone is","kind":"in","y":4,"gold":"find_phone","src":"val:130","norm":true}
+{"id":"clinc150:val:1322","text":"can you roll a dice for me","kind":"in","y":8,"gold":"roll_dice","src":"val:1322","norm":true}
+{"id":"clinc150:val:1444","text":"can we call mark","kind":"in","y":6,"gold":"make_call","src":"val:1444","norm":true}
+{"id":"clinc150:val:2096","text":"how many ounces in a cup","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2096","norm":true}
+{"id":"clinc150:val:2092","text":"how many teaspoons in one tablespoon","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2092","norm":true}
+{"id":"clinc150:val:1478","text":"can you set up alarms for one in the afternoon and ten at night","kind":"in","y":0,"gold":"alarm","src":"val:1478","norm":true}
+{"id":"clinc150:val:2359","text":"how should i spell malignant","kind":"in","y":10,"gold":"spelling","src":"val:2359","norm":true}
+{"id":"clinc150:val:2598","text":"give my gps location to jason","kind":"in","y":9,"gold":"share_location","src":"val:2598","norm":true}
+{"id":"clinc150:val:296","text":"how late is it now in ourense","kind":"in","y":12,"gold":"time","src":"val:296","norm":true}
+{"id":"clinc150:val:69","text":"define monetary for me please","kind":"in","y":3,"gold":"definition","src":"val:69","norm":true}
+{"id":"clinc150:val:2160","text":"what's is the current weather forecast","kind":"in","y":14,"gold":"weather","src":"val:2160","norm":true}
+{"id":"clinc150:val:54","text":"could you set up a timer for me","kind":"in","y":13,"gold":"timer","src":"val:54","norm":true}
+{"id":"clinc150:val:1474","text":"set me an alarm now","kind":"in","y":0,"gold":"alarm","src":"val:1474","norm":true}
+{"id":"clinc150:val:288","text":"what time of day is it","kind":"in","y":12,"gold":"time","src":"val:288","norm":true}
+{"id":"clinc150:val:122","text":"i need your help finding my lost phone","kind":"in","y":4,"gold":"find_phone","src":"val:122","norm":true}
+{"id":"clinc150:val:2349","text":"how is the word umbrella spelled","kind":"in","y":10,"gold":"spelling","src":"val:2349","norm":true}
+{"id":"clinc150:val:2581","text":"i'd like to share my location with stephanie","kind":"in","y":9,"gold":"share_location","src":"val:2581","norm":true}
+{"id":"clinc150:val:2557","text":"write a text to kim saying no","kind":"in","y":11,"gold":"text","src":"val:2557","norm":true}
+{"id":"clinc150:val:1186","text":"tell me the date it will be 5 days from now","kind":"in","y":2,"gold":"date","src":"val:1186","norm":true}
+{"id":"clinc150:val:1166","text":"multiply 7 and 42","kind":"in","y":1,"gold":"calculator","src":"val:1166","norm":true}
+{"id":"clinc150:val:1327","text":"roll a 10 sided dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1327","norm":true}
+{"id":"clinc150:val:2168","text":"is it going to rain tomorrow","kind":"in","y":14,"gold":"weather","src":"val:2168","norm":true}
+{"id":"clinc150:val:1454","text":"call aj now","kind":"in","y":6,"gold":"make_call","src":"val:1454","norm":true}
+{"id":"clinc150:val:2555","text":"i need leslie to be texted saying have a good day","kind":"in","y":11,"gold":"text","src":"val:2555","norm":true}
+{"id":"clinc150:val:1183","text":"what day of the week are we on","kind":"in","y":2,"gold":"date","src":"val:1183","norm":true}
+{"id":"clinc150:val:2088","text":"how do i convert a cup to ml","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2088","norm":true}
+{"id":"clinc150:val:2591","text":"steve needs to know my location","kind":"in","y":9,"gold":"share_location","src":"val:2591","norm":true}
+{"id":"clinc150:val:1194","text":"what date will it be 6 days from now","kind":"in","y":2,"gold":"date","src":"val:1194","norm":true}
+{"id":"clinc150:val:2095","text":"how many ounces in a liter","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2095","norm":true}
+{"id":"clinc150:val:2549","text":"send message to carl, you suck","kind":"in","y":11,"gold":"text","src":"val:2549","norm":true}
+{"id":"clinc150:val:282","text":"what hour is it in london","kind":"in","y":12,"gold":"time","src":"val:282","norm":true}
+{"id":"clinc150:val:2353","text":"how to spell doctor","kind":"in","y":10,"gold":"spelling","src":"val:2353","norm":true}
+{"id":"clinc150:val:2556","text":"i want a text sent to bob saying i will be late","kind":"in","y":11,"gold":"text","src":"val:2556","norm":true}
+{"id":"clinc150:val:77","text":"i need to know what dominate means","kind":"in","y":3,"gold":"definition","src":"val:77","norm":true}
+{"id":"clinc150:val:2098","text":"how many teaspoons in an ounce","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2098","norm":true}
+{"id":"clinc150:val:287","text":"tell me what time it is","kind":"in","y":12,"gold":"time","src":"val:287","cands":[12,15],"norm":false}
+{"id":"clinc150:val:49","text":"please set a timer to go off in 45 minutes","kind":"in","y":13,"gold":"timer","src":"val:49","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2545","text":"please send a text to danny saying that i'm running late","kind":"in","y":11,"gold":"text","src":"val:2545","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1199","text":"what is the current date","kind":"in","y":2,"gold":"date","src":"val:1199","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2178","text":"how cold is it in wisconsin today","kind":"in","y":14,"gold":"weather","src":"val:2178","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2084","text":"i need to know how many teaspoons are equivalent to two tablesppons","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2084","cands":[7,15],"norm":false}
+{"id":"clinc150:val:60","text":"may i please have a definition for the work churlish","kind":"in","y":3,"gold":"definition","src":"val:60","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1334","text":"i need a roll on a 6 sided dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1334","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2582","text":"i would like brenda to have my location","kind":"in","y":9,"gold":"share_location","src":"val:2582","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2354","text":"spell doctor","kind":"in","y":10,"gold":"spelling","src":"val:2354","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2177","text":"what's the chance of rain","kind":"in","y":14,"gold":"weather","src":"val:2177","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1458","text":"can you call michelle on the home phone","kind":"in","y":6,"gold":"make_call","src":"val:1458","cands":[6,15],"norm":false}
+{"id":"clinc150:val:136","text":"help locate my phone","kind":"in","y":4,"gold":"find_phone","src":"val:136","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1190","text":"let me know what today's date is","kind":"in","y":2,"gold":"date","src":"val:1190","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2097","text":"how many ml's are in a gallon","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2097","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1329","text":"roll a 6 sided dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1329","cands":[8,15],"norm":false}
+{"id":"clinc150:val:124","text":"tell me where i left my phone","kind":"in","y":4,"gold":"find_phone","src":"val:124","cands":[4,15],"norm":false}
+{"id":"clinc150:val:346","text":"flip a coin now","kind":"in","y":5,"gold":"flip_coin","src":"val:346","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1461","text":"i want you to set alarms for 2pm and 3pm","kind":"in","y":0,"gold":"alarm","src":"val:1461","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1321","text":"please roll a 10 sided die and tell me what number it is","kind":"in","y":8,"gold":"roll_dice","src":"val:1321","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2174","text":"what was the temperature yesterday","kind":"in","y":14,"gold":"weather","src":"val:2174","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1459","text":"siri, call jacob","kind":"in","y":6,"gold":"make_call","src":"val:1459","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2547","text":"text mollie saying 'i am on my way","kind":"in","y":11,"gold":"text","src":"val:2547","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1177","text":"what is the derivative of x squared plus 5","kind":"in","y":1,"gold":"calculator","src":"val:1177","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2596","text":"share with current location with ben","kind":"in","y":9,"gold":"share_location","src":"val:2596","cands":[9,15],"norm":false}
+{"id":"clinc150:val:53","text":"i need a timer that is set at 1 hour exactly","kind":"in","y":13,"gold":"timer","src":"val:53","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2352","text":"please spell doctor","kind":"in","y":10,"gold":"spelling","src":"val:2352","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2091","text":"how many tablespoons is 5 teaspoons","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2091","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1471","text":"set an alarm for me please","kind":"in","y":0,"gold":"alarm","src":"val:1471","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1332","text":"give a 6 sided dice a roll for me","kind":"in","y":8,"gold":"roll_dice","src":"val:1332","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2543","text":"send joe a text","kind":"in","y":11,"gold":"text","src":"val:2543","cands":[11,15],"norm":false}
+{"id":"clinc150:val:73","text":"please define institutional racism","kind":"in","y":3,"gold":"definition","src":"val:73","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2179","text":"can you tell the temperature it will tomorrow","kind":"in","y":14,"gold":"weather","src":"val:2179","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1173","text":"what is 13 times 57","kind":"in","y":1,"gold":"calculator","src":"val:1173","cands":[1,15],"norm":false}
+{"id":"clinc150:val:285","text":"i need to know what time it is","kind":"in","y":12,"gold":"time","src":"val:285","cands":[12,15],"norm":false}
+{"id":"clinc150:val:126","text":"can you tell me where my phone is","kind":"in","y":4,"gold":"find_phone","src":"val:126","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2080","text":"what is the total number of pints in two quarts","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2080","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1188","text":"i need to know the date it will be 4 days from now","kind":"in","y":2,"gold":"date","src":"val:1188","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2164","text":"i need to know the weather","kind":"in","y":14,"gold":"weather","src":"val:2164","cands":[14,15],"norm":false}
+{"id":"clinc150:val:343","text":"please flip a coin - i call heads","kind":"in","y":5,"gold":"flip_coin","src":"val:343","cands":[5,15],"norm":false}
+{"id":"clinc150:val:131","text":"i have lost my phone","kind":"in","y":4,"gold":"find_phone","src":"val:131","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1330","text":"please roll this 8 sided dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1330","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2090","text":"convert 2 cups to liters","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2090","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1467","text":"set my alarm for six tomorrow morning","kind":"in","y":0,"gold":"alarm","src":"val:1467","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1192","text":"what date will it be 8 days from now","kind":"in","y":2,"gold":"date","src":"val:1192","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2550","text":"let carl know that he sucks","kind":"in","y":11,"gold":"text","src":"val:2550","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2341","text":"how do you spell dessert","kind":"in","y":10,"gold":"spelling","src":"val:2341","cands":[10,15],"norm":false}
+{"id":"clinc150:val:283","text":"what's the time","kind":"in","y":12,"gold":"time","src":"val:283","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2358","text":"how would i go about spelling malignant","kind":"in","y":10,"gold":"spelling","src":"val:2358","cands":[10,15],"norm":false}
+{"id":"clinc150:val:75","text":"what does distinguish mean","kind":"in","y":3,"gold":"definition","src":"val:75","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2593","text":"share my location with steve","kind":"in","y":9,"gold":"share_location","src":"val:2593","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1160","text":"help me solve this math equation","kind":"in","y":1,"gold":"calculator","src":"val:1160","cands":[1,15],"norm":false}
+{"id":"clinc150:val:293","text":"what time is it in the pacific standard time","kind":"in","y":12,"gold":"time","src":"val:293","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2172","text":"what is the weather in tokyo","kind":"in","y":14,"gold":"weather","src":"val:2172","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2558","text":"send a text to mom saying i'm on my way","kind":"in","y":11,"gold":"text","src":"val:2558","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2094","text":"how many gallons is 50 liters","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2094","cands":[7,15],"norm":false}
+{"id":"clinc150:val:133","text":"tell me my phone's location","kind":"in","y":4,"gold":"find_phone","src":"val:133","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2551","text":"message carl, you suck","kind":"in","y":11,"gold":"text","src":"val:2551","cands":[11,15],"norm":false}
+{"id":"clinc150:val:2592","text":"i'd like to send steve my location","kind":"in","y":9,"gold":"share_location","src":"val:2592","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1178","text":"can you factor x squared plus 4 x plus 4","kind":"in","y":1,"gold":"calculator","src":"val:1178","cands":[1,15],"norm":false}
+{"id":"clinc150:val:56","text":"set up a 52 minute timer","kind":"in","y":13,"gold":"timer","src":"val:56","cands":[13,15],"norm":false}
+{"id":"clinc150:val:72","text":"define ambivalence for me please","kind":"in","y":3,"gold":"definition","src":"val:72","cands":[3,15],"norm":false}
+{"id":"clinc150:val:291","text":"what time is it over in pacific time","kind":"in","y":12,"gold":"time","src":"val:291","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1475","text":"create alarms for 8 pm and 9 pm","kind":"in","y":0,"gold":"alarm","src":"val:1475","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2167","text":"i need to know today's forecast","kind":"in","y":14,"gold":"weather","src":"val:2167","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2086","text":"what's the equivalent of 1 cup to pounds","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2086","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1184","text":"in 4 days, what date will it be","kind":"in","y":2,"gold":"date","src":"val:1184","cands":[2,15],"norm":false}
+{"id":"clinc150:val:348","text":"i need you to flip a coin","kind":"in","y":5,"gold":"flip_coin","src":"val:348","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1456","text":"call aj please","kind":"in","y":6,"gold":"make_call","src":"val:1456","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2093","text":"how many ounces is 2 and half cups","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2093","cands":[7,15],"norm":false}
+{"id":"clinc150:val:61","text":"i want to know what trenchant means","kind":"in","y":3,"gold":"definition","src":"val:61","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1448","text":"can you get a call started to martha","kind":"in","y":6,"gold":"make_call","src":"val:1448","cands":[6,15],"norm":false}
+{"id":"clinc150:val:340","text":"flip a normal coin","kind":"in","y":5,"gold":"flip_coin","src":"val:340","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1466","text":"set my alarm for eight tomorrow, please","kind":"in","y":0,"gold":"alarm","src":"val:1466","cands":[0,15],"norm":false}
+{"id":"clinc150:val:138","text":"track down my phone for me","kind":"in","y":4,"gold":"find_phone","src":"val:138","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2351","text":"tell me how to spell doctor","kind":"in","y":10,"gold":"spelling","src":"val:2351","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1193","text":"what date will it be 9 days from now","kind":"in","y":2,"gold":"date","src":"val:1193","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1324","text":"roll a 6 sided die and tell me the result","kind":"in","y":8,"gold":"roll_dice","src":"val:1324","cands":[8,15],"norm":false}
+{"id":"clinc150:val:280","text":"what time is it in france","kind":"in","y":12,"gold":"time","src":"val:280","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2585","text":"can you share my location with roger","kind":"in","y":9,"gold":"share_location","src":"val:2585","cands":[9,15],"norm":false}
+{"id":"clinc150:val:2165","text":"weather forecast please","kind":"in","y":14,"gold":"weather","src":"val:2165","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1198","text":"is today monday","kind":"in","y":2,"gold":"date","src":"val:1198","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2541","text":"i need to text joe","kind":"in","y":11,"gold":"text","src":"val:2541","cands":[11,15],"norm":false}
+{"id":"clinc150:val:41","text":"i'd like to set a new timer","kind":"in","y":13,"gold":"timer","src":"val:41","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2082","text":"what is the correct amount of ounces in a pound","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2082","cands":[7,15],"norm":false}
+{"id":"clinc150:val:74","text":"define antagonist for me please","kind":"in","y":3,"gold":"definition","src":"val:74","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2594","text":"i need to send my location to my friend steve","kind":"in","y":9,"gold":"share_location","src":"val:2594","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1449","text":"please call felicity","kind":"in","y":6,"gold":"make_call","src":"val:1449","cands":[6,15],"norm":false}
+{"id":"clinc150:val:294","text":"what is the time in paris now","kind":"in","y":12,"gold":"time","src":"val:294","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1179","text":"is 126 divisible by 8","kind":"in","y":1,"gold":"calculator","src":"val:1179","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2344","text":"how to spell: dessert","kind":"in","y":10,"gold":"spelling","src":"val:2344","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2087","text":"i need kilograms to milligrams","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2087","cands":[7,15],"norm":false}
+{"id":"clinc150:val:281","text":"what's the time in london right now","kind":"in","y":12,"gold":"time","src":"val:281","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2548","text":"i need you to text mickey saying 'can we reschedule","kind":"in","y":11,"gold":"text","src":"val:2548","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1191","text":"i would like to get today's date","kind":"in","y":2,"gold":"date","src":"val:1191","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2350","text":"how is doctor spelled","kind":"in","y":10,"gold":"spelling","src":"val:2350","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1443","text":"let me call mark","kind":"in","y":6,"gold":"make_call","src":"val:1443","cands":[6,15],"norm":false}
+{"id":"clinc150:val:43","text":"10 minutes is what the timer should be set at","kind":"in","y":13,"gold":"timer","src":"val:43","cands":[13,15],"norm":false}
+{"id":"clinc150:val:64","text":"can you define the word schadenfreude","kind":"in","y":3,"gold":"definition","src":"val:64","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1476","text":"i need an alarm set for ten pm and midnight","kind":"in","y":0,"gold":"alarm","src":"val:1476","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2597","text":"show my gps location to brittany","kind":"in","y":9,"gold":"share_location","src":"val:2597","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1195","text":"what date will it be 5 days from now","kind":"in","y":2,"gold":"date","src":"val:1195","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2595","text":"give arianna my current location","kind":"in","y":9,"gold":"share_location","src":"val:2595","cands":[9,15],"norm":false}
+{"id":"clinc150:val:353","text":"i wanna flip a coin","kind":"in","y":5,"gold":"flip_coin","src":"val:353","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1477","text":"make an alarm for one and two in the morning","kind":"in","y":0,"gold":"alarm","src":"val:1477","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1169","text":"what is the square root of 888","kind":"in","y":1,"gold":"calculator","src":"val:1169","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1452","text":"dial the last number that called me","kind":"in","y":6,"gold":"make_call","src":"val:1452","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2552","text":"tell carl that he sucks","kind":"in","y":11,"gold":"text","src":"val:2552","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1323","text":"please roll a dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1323","cands":[8,15],"norm":false}
+{"id":"clinc150:val:52","text":"create a timer that is set to go off after 25 mins","kind":"in","y":13,"gold":"timer","src":"val:52","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2340","text":"spell: dessert","kind":"in","y":10,"gold":"spelling","src":"val:2340","cands":[10,15],"norm":false}
+{"id":"clinc150:val:134","text":"where would my phone be","kind":"in","y":4,"gold":"find_phone","src":"val:134","cands":[4,15],"norm":false}
+{"id":"clinc150:val:355","text":"please flip the coin over ai","kind":"in","y":5,"gold":"flip_coin","src":"val:355","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2546","text":"text mom saying happy birthday","kind":"in","y":11,"gold":"text","src":"val:2546","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1463","text":"set an alarm for 235pm and another an hour later","kind":"in","y":0,"gold":"alarm","src":"val:1463","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2599","text":"share my gps with tom","kind":"in","y":9,"gold":"share_location","src":"val:2599","cands":[9,15],"norm":false}
+{"id":"clinc150:val:292","text":"what time is in over there in pacific standard time","kind":"in","y":12,"gold":"time","src":"val:292","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2348","text":"how do you spell umbrella","kind":"in","y":10,"gold":"spelling","src":"val:2348","cands":[10,15],"norm":false}
+{"id":"clinc150:val:1170","text":"what is 87 divided by 4","kind":"in","y":1,"gold":"calculator","src":"val:1170","cands":[1,15],"norm":false}
+{"id":"clinc150:val:67","text":"what does idiosyncratic mean","kind":"in","y":3,"gold":"definition","src":"val:67","cands":[3,15],"norm":false}
+{"id":"clinc150:val:42","text":"help me set a timer please","kind":"in","y":13,"gold":"timer","src":"val:42","cands":[13,15],"norm":false}
+{"id":"clinc150:val:57","text":"please set up a timer for me","kind":"in","y":13,"gold":"timer","src":"val:57","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2175","text":"what's today's high and low","kind":"in","y":14,"gold":"weather","src":"val:2175","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1326","text":"can you roll a dice with 6 sides","kind":"in","y":8,"gold":"roll_dice","src":"val:1326","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2553","text":"inform carl that he is an awful human being","kind":"in","y":11,"gold":"text","src":"val:2553","cands":[11,15],"norm":false}
+{"id":"clinc150:val:351","text":"flip the coin ai","kind":"in","y":5,"gold":"flip_coin","src":"val:351","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1168","text":"add up 8 and 7","kind":"in","y":1,"gold":"calculator","src":"val:1168","cands":[1,15],"norm":false}
+{"id":"clinc150:val:71","text":"what does indignation mean","kind":"in","y":3,"gold":"definition","src":"val:71","cands":[3,15],"norm":false}
+{"id":"clinc150:val:127","text":"what happened to my cellphone","kind":"in","y":4,"gold":"find_phone","src":"val:127","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1455","text":"call aj","kind":"in","y":6,"gold":"make_call","src":"val:1455","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1189","text":"let me know what date it will be in 3 days","kind":"in","y":2,"gold":"date","src":"val:1189","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1465","text":"set my alarm for quarter after six tomorrow","kind":"in","y":0,"gold":"alarm","src":"val:1465","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1338","text":"i need to make a quick decision, so roll a dice!","kind":"in","y":8,"gold":"roll_dice","src":"val:1338","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2346","text":"please spell the word umbrella","kind":"in","y":10,"gold":"spelling","src":"val:2346","cands":[10,15],"norm":false}
+{"id":"clinc150:val:2099","text":"how many teaspoons make up in 1 tablespoon","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2099","cands":[7,15],"norm":false}
+{"id":"clinc150:val:2590","text":"send my current location to steve, please","kind":"in","y":9,"gold":"share_location","src":"val:2590","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1180","text":"give me the date","kind":"in","y":2,"gold":"date","src":"val:1180","cands":[2,15],"norm":false}
+{"id":"clinc150:val:297","text":"what is the current time right now in hollywood","kind":"in","y":12,"gold":"time","src":"val:297","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2540","text":"send a text to joe","kind":"in","y":11,"gold":"text","src":"val:2540","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1167","text":"what is the sum of 3, 7, 9, and 24","kind":"in","y":1,"gold":"calculator","src":"val:1167","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1442","text":"i want to call mark","kind":"in","y":6,"gold":"make_call","src":"val:1442","cands":[6,15],"norm":false}
+{"id":"clinc150:val:342","text":"flip a coin, i choose heads","kind":"in","y":5,"gold":"flip_coin","src":"val:342","cands":[5,15],"norm":false}
+{"id":"clinc150:val:120","text":"please help me in finding my phone","kind":"in","y":4,"gold":"find_phone","src":"val:120","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1162","text":"can you multiply 45 by 23","kind":"in","y":1,"gold":"calculator","src":"val:1162","cands":[1,15],"norm":false}
+{"id":"clinc150:val:76","text":"what is the meaning of word alliance","kind":"in","y":3,"gold":"definition","src":"val:76","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1331","text":"i want you to roll a 5 sided dice for me","kind":"in","y":8,"gold":"roll_dice","src":"val:1331","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1440","text":"call alex","kind":"in","y":6,"gold":"make_call","src":"val:1440","cands":[6,15],"norm":false}
+{"id":"clinc150:val:55","text":"will you start a timer for me","kind":"in","y":13,"gold":"timer","src":"val:55","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2089","text":"give me kilograms to pounds","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2089","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1181","text":"tell me the date","kind":"in","y":2,"gold":"date","src":"val:1181","cands":[2,15],"norm":false}
+{"id":"clinc150:val:2166","text":"what's today's weather","kind":"in","y":14,"gold":"weather","src":"val:2166","cands":[14,15],"norm":false}
+{"id":"clinc150:val:359","text":"i call tails and you call heads on this coin flip i need you to do","kind":"in","y":5,"gold":"flip_coin","src":"val:359","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2542","text":"text joe","kind":"in","y":11,"gold":"text","src":"val:2542","cands":[11,15],"norm":false}
+{"id":"clinc150:val:47","text":"set the timer for 10 minutes","kind":"in","y":13,"gold":"timer","src":"val:47","cands":[13,15],"norm":false}
+{"id":"clinc150:val:132","text":"help me, i don't know where my phone is","kind":"in","y":4,"gold":"find_phone","src":"val:132","cands":[4,15],"norm":false}
+{"id":"clinc150:val:1447","text":"i want to call up jan","kind":"in","y":6,"gold":"make_call","src":"val:1447","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1470","text":"set me an alarm right now","kind":"in","y":0,"gold":"alarm","src":"val:1470","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2583","text":"let lisa know where i am now","kind":"in","y":9,"gold":"share_location","src":"val:2583","cands":[9,15],"norm":false}
+{"id":"clinc150:val:349","text":"flip coin ai","kind":"in","y":5,"gold":"flip_coin","src":"val:349","cands":[5,15],"norm":false}
+{"id":"clinc150:val:65","text":"what does unsavory mean","kind":"in","y":3,"gold":"definition","src":"val:65","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2345","text":"can you spell the word umbrella for me","kind":"in","y":10,"gold":"spelling","src":"val:2345","cands":[10,15],"norm":false}
+{"id":"clinc150:val:295","text":"time in manhattan","kind":"in","y":12,"gold":"time","src":"val:295","cands":[12,15],"norm":false}
+{"id":"clinc150:val:2081","text":"can you tell me the number of ounces in a quart","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2081","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1172","text":"what is 89 divided by 3","kind":"in","y":1,"gold":"calculator","src":"val:1172","cands":[1,15],"norm":false}
+{"id":"clinc150:val:128","text":"do you remember where i left my cellphone","kind":"in","y":4,"gold":"find_phone","src":"val:128","cands":[4,15],"norm":false}
+{"id":"clinc150:val:356","text":"i'm wanting you to flip a coin","kind":"in","y":5,"gold":"flip_coin","src":"val:356","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2356","text":"tell me how to spell malignant","kind":"in","y":10,"gold":"spelling","src":"val:2356","cands":[10,15],"norm":false}
+{"id":"clinc150:val:290","text":"what time is it in pacific standard time","kind":"in","y":12,"gold":"time","src":"val:290","cands":[12,15],"norm":false}
+{"id":"clinc150:val:44","text":"the timer should have 10 minutes set to it","kind":"in","y":13,"gold":"timer","src":"val:44","cands":[13,15],"norm":false}
+{"id":"clinc150:val:78","text":"what is the definition of the word migrate","kind":"in","y":3,"gold":"definition","src":"val:78","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1469","text":"set an alarm for four thirty tomorrow, please","kind":"in","y":0,"gold":"alarm","src":"val:1469","cands":[0,15],"norm":false}
+{"id":"clinc150:val:1328","text":"roll an 8 sided dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1328","cands":[8,15],"norm":false}
+{"id":"clinc150:val:2161","text":"tell me the forecast","kind":"in","y":14,"gold":"weather","src":"val:2161","cands":[14,15],"norm":false}
+{"id":"clinc150:val:2355","text":"malignant is spelled how exactly","kind":"in","y":10,"gold":"spelling","src":"val:2355","cands":[10,15],"norm":false}
+{"id":"clinc150:val:40","text":"create a new timer","kind":"in","y":13,"gold":"timer","src":"val:40","cands":[13,15],"norm":false}
+{"id":"clinc150:val:299","text":"what's the clock say","kind":"in","y":12,"gold":"time","src":"val:299","cands":[12,15],"norm":false}
+{"id":"clinc150:val:1161","text":"i need your assistance to solve this math problem","kind":"in","y":1,"gold":"calculator","src":"val:1161","cands":[1,15],"norm":false}
+{"id":"clinc150:val:2580","text":"give my location to stan","kind":"in","y":9,"gold":"share_location","src":"val:2580","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1336","text":"please roll that dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1336","cands":[8,15],"norm":false}
+{"id":"clinc150:val:63","text":"can you tell me what a septuagenarian is","kind":"in","y":3,"gold":"definition","src":"val:63","cands":[3,15],"norm":false}
+{"id":"clinc150:val:2554","text":"send robert a text from me telling him okay","kind":"in","y":11,"gold":"text","src":"val:2554","cands":[11,15],"norm":false}
+{"id":"clinc150:val:1460","text":"i'd like alarms set for 11am and 132pm","kind":"in","y":0,"gold":"alarm","src":"val:1460","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2169","text":"what is the weather outside","kind":"in","y":14,"gold":"weather","src":"val:2169","cands":[14,15],"norm":false}
+{"id":"clinc150:val:139","text":"my phone is lost and i need help finding it","kind":"in","y":4,"gold":"find_phone","src":"val:139","cands":[4,15],"norm":false}
+{"id":"clinc150:val:345","text":"please flip coin ai","kind":"in","y":5,"gold":"flip_coin","src":"val:345","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1445","text":"call back my mom please","kind":"in","y":6,"gold":"make_call","src":"val:1445","cands":[6,15],"norm":false}
+{"id":"clinc150:val:2343","text":"what is the correct spelling of the word: dessert","kind":"in","y":10,"gold":"spelling","src":"val:2343","cands":[10,15],"norm":false}
+{"id":"clinc150:val:344","text":"can you flip a coin i pick heads","kind":"in","y":5,"gold":"flip_coin","src":"val:344","cands":[5,15],"norm":false}
+{"id":"clinc150:val:2083","text":"how many tablespoons are there in half of a cup","kind":"in","y":7,"gold":"measurement_conversion","src":"val:2083","cands":[7,15],"norm":false}
+{"id":"clinc150:val:1182","text":"which day is it today","kind":"in","y":2,"gold":"date","src":"val:1182","cands":[2,15],"norm":false}
+{"id":"clinc150:val:1462","text":"i need alarm for both 4am and 7am","kind":"in","y":0,"gold":"alarm","src":"val:1462","cands":[0,15],"norm":false}
+{"id":"clinc150:val:62","text":"what is the meaning of fascism","kind":"in","y":3,"gold":"definition","src":"val:62","cands":[3,15],"norm":false}
+{"id":"clinc150:val:1176","text":"what is seventeen plus three","kind":"in","y":1,"gold":"calculator","src":"val:1176","cands":[1,15],"norm":false}
+{"id":"clinc150:val:129","text":"where is my cellphone","kind":"in","y":4,"gold":"find_phone","src":"val:129","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2584","text":"i want david to know where i'm at","kind":"in","y":9,"gold":"share_location","src":"val:2584","cands":[9,15],"norm":false}
+{"id":"clinc150:val:1333","text":"complete a roll on a 4 sided dice","kind":"in","y":8,"gold":"roll_dice","src":"val:1333","cands":[8,15],"norm":false}
+{"id":"clinc150:val:289","text":"what time is it in the pacific timezone","kind":"in","y":12,"gold":"time","src":"val:289","cands":[12,15],"norm":false}
+{"id":"clinc150:val:46","text":"the timer is calculated for 10 minutes","kind":"in","y":13,"gold":"timer","src":"val:46","cands":[13,15],"norm":false}
+{"id":"clinc150:val:2176","text":"what's the weather today","kind":"in","y":14,"gold":"weather","src":"val:2176","cands":[14,15],"norm":false}
+{"id":"clinc150:val:1446","text":"start a call to cynthia","kind":"in","y":6,"gold":"make_call","src":"val:1446","cands":[6,15],"norm":false}
+{"id":"clinc150:val:1457","text":"call my friend aj","kind":"in","y":6,"gold":"make_call","src":"val:1457","cands":[6,15],"norm":false}
+{"id":"clinc150:val:137","text":"can you find me my phone","kind":"in","y":4,"gold":"find_phone","src":"val:137","cands":[4,15],"norm":false}
+{"id":"clinc150:val:2162","text":"what's the weather like","kind":"in","y":14,"gold":"weather","src":"val:2162","cands":[14,15],"norm":false}
+{"id":"clinc150:val:48","text":"can you set a 30 second timer","kind":"in","y":13,"gold":"timer","src":"val:48","cands":[13,15],"norm":false}
+{"id":"clinc150:val:1174","text":"can you tell me the square root of pi","kind":"in","y":1,"gold":"calculator","src":"val:1174","cands":[1,15],"norm":false}
+{"id":"clinc150:val:1187","text":"would you let me know today's date","kind":"in","y":2,"gold":"date","src":"val:1187","cands":[2,15],"norm":false}
+{"id":"clinc150:val:352","text":"please flip coin","kind":"in","y":5,"gold":"flip_coin","src":"val:352","cands":[5,15],"norm":false}
+{"id":"clinc150:val:1337","text":"roll the dice now","kind":"in","y":8,"gold":"roll_dice","src":"val:1337","cands":[8,15],"norm":false}
+{"id":"clinc150:val:1479","text":"set an alarm for 05:00 and one for 16:00","kind":"in","y":0,"gold":"alarm","src":"val:1479","cands":[0,15],"norm":false}
+{"id":"clinc150:val:2589","text":"send mike my exact location","kind":"in","y":9,"gold":"share_location","src":"val:2589","cands":[9,15],"norm":false}

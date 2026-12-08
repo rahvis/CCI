@@ -1,0 +1,270 @@
+{
+ "dataset": "clinc150",
+ "design": "domain-banks",
+ "seed": 20261129,
+ "plan": {
+  "dev_cal_per_intent": 20,
+  "dev_eval_per_intent": 3,
+  "dev_oos": 40,
+  "cal_norm_per_intent": 6,
+  "test_in_per_intent": 15,
+  "test_oos_native": 60,
+  "test_oos_unknown": 60
+ },
+ "dev_banks": [
+  "banking",
+  "travel"
+ ],
+ "pool_banks": [
+  "banking",
+  "credit_cards",
+  "travel"
+ ],
+ "generic_label": "general request",
+ "license": "CC BY 3.0 Unported (clinc/oos-eval repository LICENSE)",
+ "source": "https://github.com/clinc/oos-eval",
+ "raw_sha256": {
+  "LICENSE": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+  "data_full.json": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+  "domains.json": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a"
+ },
+ "banks": {
+  "auto_and_commute": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "f1331dfd00a0348eea9acb24198edb6ceb58b09ea321e6318175399daed049c1",
+    "test_in.jsonl": "19dd167b5bb23e8d23caed5608c68c6b48ca5a6d47072ef6c656f8276851dd8a",
+    "test_oos_native.jsonl": "2afa5f6f4f770fcf7efb192acbae9c349b19d65c2134fd40e83698bfd60e085a",
+    "test_oos_unknown.jsonl": "779ecd42d7058c33366d9581ce1e50d59d8b9b4bab1ae1b0157e601ab2251b5d"
+   }
+  },
+  "banking": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60,
+    "dev_cal": 300,
+    "dev_eval": 45,
+    "dev_oos": 40,
+    "pool_train": 1500
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60,
+    "dev_cal": 0,
+    "dev_eval": 45,
+    "dev_oos": 40,
+    "pool_train": 0
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "2183367d2c492c4588047ba8008710dad768425094dcd4064ca88f83cd1f96b9",
+    "test_in.jsonl": "bc2d553a403e14d50ddde69739ab668de6c90d8efbbed5cf38e6bac94e3f73c6",
+    "test_oos_native.jsonl": "0d72ca788fe6ac21016b68d104b721265d2b3f787b4920138ec4e14e7ae52553",
+    "test_oos_unknown.jsonl": "33d587a107234eb4d8a6835828bcc054dac930136998913f0500d9993fc5178a",
+    "dev_cal.jsonl": "7dffddcc8ba4924029a6964a5503312018d3bb02bbd7d1ac0eea3a3fda26c3b6",
+    "dev_eval.jsonl": "12ec75fd0bec2d6d9b29518fc28a83b465029604de162a0fe7b1c7484a5b68f1",
+    "dev_oos.jsonl": "f9aad477140c7d172df10a88cfc202be2b5cf77cab9d1511eb5a528e7e683ed0",
+    "pool_train.jsonl": "f38cc9dd417e5e2a0a4c3569621819932abd6ca7ed0e5f3c3b0327f1584bbf74"
+   }
+  },
+  "credit_cards": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60,
+    "pool_train": 1500
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60,
+    "pool_train": 0
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "eefa3a98481c9c380a7f86be0a338002fc140973f0699b06bc255d1ea9f70bfa",
+    "test_in.jsonl": "7d18818c2ea65d617e625d7c0d534ec65dccc162b733811d86dc6acdcc6a6e7d",
+    "test_oos_native.jsonl": "acb4cbe1ac053ac8c5775153a6892cdd676fb7d442f403088df1563a263780b7",
+    "test_oos_unknown.jsonl": "6fb9b15c768cff14476899fdeebee66d5c0745e4d3e1a654c1b89408de1ed7a3",
+    "pool_train.jsonl": "17f1c5db5401e0a5706896c947bc469bf862918cdface67e2ea442c5c8ff498a"
+   }
+  },
+  "home": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "2747b9c60a6f73a3154e2dfe55990d2268f8be944fc33e8b686497405785aca7",
+    "test_in.jsonl": "b57ec6beb1c35941cb2c4ddd77ba9e8da44bd604b9d8673d25bb8eb7cfa5ee71",
+    "test_oos_native.jsonl": "447083ea6fd15513cefaf380dba8c270101350696f5e451d4f0cccb0a48c0702",
+    "test_oos_unknown.jsonl": "87bd3c3944bf0048d22ee11aaaec210910377fe0976d0967b1f982987e4ba7f6"
+   }
+  },
+  "kitchen_and_dining": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "61d452bb3521048e040e359ad753171d6c454091dc53624bffc89afdc321aa47",
+    "test_in.jsonl": "c587875c00672f920613cdb5664bd261faa7dae8adeaf4a3edd6cc8c17c52e96",
+    "test_oos_native.jsonl": "94d9fe69383c3d021a6a2cee7449d7887850883ab07ab2c143296aac8349ec42",
+    "test_oos_unknown.jsonl": "f14bd493c361c3424cf50ccb3d8119cd9438bb0902696b99ed9947f94567a4f4"
+   }
+  },
+  "meta": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "2b91ea049e56ffc7085c0c641ac613efae45026f1af65ebad3f2d9902f237851",
+    "test_in.jsonl": "db24c31aeb9a1fe8459fe8862d3ac43e955ed3dddfc22d034139c9b8124a1d37",
+    "test_oos_native.jsonl": "76bb8489f43f17c22f52ef65cdd2d875402cc63bc5b351e954825fc3171f436c",
+    "test_oos_unknown.jsonl": "910858e8ec1cf21e0054c686919547026e121f52f6cfd557f32acb28a8ce21f1"
+   }
+  },
+  "small_talk": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "71a271ffe5a640e75b635de628e302c245883ae3c423530a6e9dbad29acf3f70",
+    "test_in.jsonl": "f4b3b72bd2475377f806ec00f614f67dbc7c674b7c5b4d8e9b833559b9d82109",
+    "test_oos_native.jsonl": "887710633323bfaf6426d5d9ff8dc5e29d78c84909d8cd81b2bd1cfe23668cd8",
+    "test_oos_unknown.jsonl": "4d2125bd69789cad30c7a672541376e4760be297ea38567bbfac0f7ccbbaa62d"
+   }
+  },
+  "travel": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60,
+    "dev_cal": 300,
+    "dev_eval": 45,
+    "dev_oos": 40,
+    "pool_train": 1500
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60,
+    "dev_cal": 0,
+    "dev_eval": 45,
+    "dev_oos": 40,
+    "pool_train": 0
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "12c6abec65c2b1d97ff02af362f0e192eab9aa7e441b8d0b4c1c7e92766ca714",
+    "test_in.jsonl": "8ca7b41bd302cefaf50ed3dc80234c8315624d408eee0f58101c9198807e5a76",
+    "test_oos_native.jsonl": "14d02423717baf1ea2824306343298c0dcb64e4b5a030319bb5fbc03659cf695",
+    "test_oos_unknown.jsonl": "128991b03690a870ef9bfeceabdd0c72ccd96b01c41d8c1f8746343c0783e710",
+    "dev_cal.jsonl": "6f23ed51a546788fb58cc6288c83278701a94843f53b2a2ff903d552ca8c1c88",
+    "dev_eval.jsonl": "f9c7b5b8f85cd2605337a540d3e838e3f366b8cb997cd67ba4cfdf065c54c172",
+    "dev_oos.jsonl": "297e22456167c452490abddb60773b34792ce0db2be271be7cf030be987d0aab",
+    "pool_train.jsonl": "38ce95463513b33cdc52a8bcffbade8be1902013e02199573671225211f7d949"
+   }
+  },
+  "utility": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "87eafe8c38de7d60f5f78777b977a34f908c043799675997d0b0532b44650cb4",
+    "test_in.jsonl": "877d097391ddd882f334359fcb98edc1d68d2ab4437488f58d0ca18c893df2ee",
+    "test_oos_native.jsonl": "40b503a35028c4c9b36dba04392f5ce623457f118efd7f677a8a6ae8f740eec1",
+    "test_oos_unknown.jsonl": "75d7ccba690a14db1b2d75443ef440ef28aefb5793b6d79d15d66410aaef82ab"
+   }
+  },
+  "work": {
+   "K": 15,
+   "counts": {
+    "cal_val": 300,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "all_k_queries": {
+    "cal_val": 90,
+    "test_in": 225,
+    "test_oos_native": 60,
+    "test_oos_unknown": 60
+   },
+   "task_sha256": {
+    "cal_val.jsonl": "ddd4ccbea32327f5d479e4377f4707cc537a0eafdca7be78ca858a19f47a485d",
+    "test_in.jsonl": "8a89a352e79785923e7e1fc45b0f55e6b522de4c2d3eae16ca85c7a4793082c8",
+    "test_oos_native.jsonl": "61675921183831d489ba7d3ea56dfea6bb58e660962f5c2a21cbbdaa8be25130",
+    "test_oos_unknown.jsonl": "4c68b084fc0755d5ebd80266d4d47ce67a603e1e1ab730c3c39c4cec77b042f2"
+   }
+  }
+ }
+}

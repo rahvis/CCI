@@ -1,0 +1,92 @@
+[
+ {
+  "id": 0,
+  "name": "calendar",
+  "label": "calendar",
+  "domain": "home"
+ },
+ {
+  "id": 1,
+  "name": "calendar_update",
+  "label": "calendar update",
+  "domain": "home"
+ },
+ {
+  "id": 2,
+  "name": "next_song",
+  "label": "next song",
+  "domain": "home"
+ },
+ {
+  "id": 3,
+  "name": "order",
+  "label": "order",
+  "domain": "home"
+ },
+ {
+  "id": 4,
+  "name": "order_status",
+  "label": "order status",
+  "domain": "home"
+ },
+ {
+  "id": 5,
+  "name": "play_music",
+  "label": "play music",
+  "domain": "home"
+ },
+ {
+  "id": 6,
+  "name": "reminder",
+  "label": "reminder",
+  "domain": "home"
+ },
+ {
+  "id": 7,
+  "name": "reminder_update",
+  "label": "reminder update",
+  "domain": "home"
+ },
+ {
+  "id": 8,
+  "name": "shopping_list",
+  "label": "shopping list",
+  "domain": "home"
+ },
+ {
+  "id": 9,
+  "name": "shopping_list_update",
+  "label": "shopping list update",
+  "domain": "home"
+ },
+ {
+  "id": 10,
+  "name": "smart_home",
+  "label": "smart home",
+  "domain": "home"
+ },
+ {
+  "id": 11,
+  "name": "todo_list",
+  "label": "todo list",
+  "domain": "home"
+ },
+ {
+  "id": 12,
+  "name": "todo_list_update",
+  "label": "todo list update",
+  "domain": "home"
+ },
+ {
+  "id": 13,
+  "name": "update_playlist",
+  "label": "update playlist",
+  "domain": "home"
+ },
+ {
+  "id": 14,
+  "name": "what_song",
+  "label": "what song",
+  "domain": "home"
+ }
+]
