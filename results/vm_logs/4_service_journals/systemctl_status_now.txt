@@ -1,0 +1,62 @@
+##### systemctl status vllm
+● vllm.service - vLLM OpenAI-compatible inference server (Gemma-1B)
+     Loaded: loaded (/etc/systemd/system/vllm.service; enabled; vendor preset: enabled)
+    Drop-In: /etc/systemd/system/vllm.service.d
+             └─oom.conf
+     Active: active (running) since Wed 2026-12-09 05:38:40 UTC; 12h ago
+   Main PID: 972052 (vllm)
+      Tasks: 85 (limit: 17923)
+     Memory: 12.3G
+        CPU: 2h 32min 33.258s
+     CGroup: /system.slice/vllm.service
+             ├─972052 /opt/cci/venv/bin/python3.11 /opt/cci/venv/bin/vllm serve /opt/cci/model --served-model-name gemma-1b --host 127.0.0.1 --port 8000 --dtype float32 --max-model-len 4096 --block-size 32 --enforce-eager
+             ├─972077 /opt/cci/venv/bin/python3.11 -c "from multiprocessing.resource_tracker import main;main(32)"
+             ├─972078 VLLM::EngineCore "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+             └─972151 VLLM::Worker "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+
+Dec 09 17:01:38 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO:     127.0.0.1:58724 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+Dec 09 17:01:46 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO 12-09 17:01:46 [loggers.py:320] Engine 000: Avg prompt throughput: 25.0 tokens/s, Avg generation throughput: 3.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, CPU KV cache usage: 0.0%, Prefix cache hit rate: 79.6%
+Dec 09 17:01:56 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO 12-09 17:01:56 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, CPU KV cache usage: 0.0%, Prefix cache hit rate: 79.6%
+Dec 09 17:20:56 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO 12-09 17:20:56 [loggers.py:320] Engine 000: Avg prompt throughput: 1.3 tokens/s, Avg generation throughput: 0.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, CPU KV cache usage: 0.0%, Prefix cache hit rate: 79.6%
+Dec 09 17:20:57 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO:     127.0.0.1:41732 - "POST /v1/completions HTTP/1.1" 200 OK
+Dec 09 17:20:57 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO:     127.0.0.1:41748 - "POST /v1/completions HTTP/1.1" 200 OK
+Dec 09 17:21:05 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO:     127.0.0.1:41732 - "POST /v1/completions HTTP/1.1" 200 OK
+Dec 09 17:21:05 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO:     127.0.0.1:41748 - "POST /v1/completions HTTP/1.1" 200 OK
+Dec 09 17:21:06 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO 12-09 17:21:06 [loggers.py:320] Engine 000: Avg prompt throughput: 42.9 tokens/s, Avg generation throughput: 3.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, CPU KV cache usage: 0.0%, Prefix cache hit rate: 79.6%
+Dec 09 17:21:16 cci-gemma-vm vllm[972052]: (APIServer pid=972052) INFO 12-09 17:21:16 [loggers.py:320] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, CPU KV cache usage: 0.0%, Prefix cache hit rate: 79.6%
+
+##### systemctl status cci-webapp
+● cci-webapp.service - CCI Next.js chat webapp (Conformal Confidential Inference demo)
+     Loaded: loaded (/etc/systemd/system/cci-webapp.service; enabled; vendor preset: enabled)
+    Drop-In: /etc/systemd/system/cci-webapp.service.d
+             └─ccr.conf
+     Active: active (running) since Wed 2026-12-09 05:39:25 UTC; 12h ago
+   Main PID: 972234 (next-server (v1)
+      Tasks: 11 (limit: 17923)
+     Memory: 99.4M
+        CPU: 23.618s
+     CGroup: /system.slice/cci-webapp.service
+             └─972234 "next-server (v15.5.25)" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" "" ""
+
+Dec 09 05:39:25 cci-gemma-vm systemd[1]: Started CCI Next.js chat webapp (Conformal Confidential Inference demo).
+Dec 09 05:39:25 cci-gemma-vm node[972234]:    ▲ Next.js 15.5.25
+Dec 09 05:39:25 cci-gemma-vm node[972234]:    - Local:        http://127.0.0.1:3000
+Dec 09 05:39:25 cci-gemma-vm node[972234]:    - Network:      http://127.0.0.1:3000
+Dec 09 05:39:25 cci-gemma-vm node[972234]:  ✓ Starting...
+Dec 09 05:39:25 cci-gemma-vm node[972234]:  ✓ Ready in 184ms
+
+##### systemctl status cci-tls-proxy
+● cci-tls-proxy.service - CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp
+     Loaded: loaded (/etc/systemd/system/cci-tls-proxy.service; disabled; vendor preset: enabled)
+     Active: active (running) since Wed 2026-12-09 05:51:04 UTC; 12h ago
+   Main PID: 974199 (node)
+      Tasks: 7 (limit: 17923)
+     Memory: 19.6M
+        CPU: 5.119s
+     CGroup: /system.slice/cci-tls-proxy.service
+             └─974199 /usr/bin/node /opt/cci/tls-proxy/server.js
+
+Dec 09 05:51:04 cci-gemma-vm systemd[1]: Started CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+Dec 09 05:51:04 cci-gemma-vm node[974199]: TLS proxy listening on :443 -> 127.0.0.1:3000
+Dec 09 05:51:04 cci-gemma-vm node[974199]: HTTP -> HTTPS redirect listening on :80
+

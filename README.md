@@ -55,7 +55,7 @@ Full numbers with bootstrap CIs: `results/ccr/results.json`. Pre-registration: `
 | `tools/verify/` | **standalone verifier** (Node CLI + single-file offline HTML), hash-pinned, with the release registry |
 | `analysis/` | Python package `ccr`: data builder, scorer client, p-values, baselines, floor, selection attack, experiments, tests |
 | `data/clinc150/` | official CLINC150 files (CC BY 3.0), the derived task files of the ten domain banks (`banks/`) and of the first K = 50 design's development gate (`k50_gate/`), with SHA-256 sums |
-| `results/` | raw log-probabilities from the confidential VM, analysis outputs, logs |
+| `results/` | raw log-probabilities from the confidential VM, analysis outputs, logs; `results/vm_logs/` = sanitised logs and evidence of everything that ran on the VM (its `README.md` and `REDACTIONS.md`) |
 | `docs/CERTIFICATE.md` | exact certificate/proof format, so anyone can write an independent verifier |
 | `infra/` | VM bootstrap, **deploy from this repository**, model manifest, Azure hardware-binding spike |
 

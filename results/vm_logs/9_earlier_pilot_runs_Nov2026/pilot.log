@@ -1,0 +1,31 @@
+[scorer] fmt=channel K=20 queries=30 done=0 to_do=30 chunks/query=3 parallel=3
+[scorer] 10/30 queries  3280 tok   50.3 tok/s  elapsed    1.1 min  eta  0.04 h
+[scorer] 20/30 queries  6540 tok   50.4 tok/s  elapsed    2.2 min  eta  0.02 h
+[scorer] 30/30 queries  9800 tok   49.8 tok/s  elapsed    3.3 min  eta  0.00 h
+[scorer] finished: wrote 30 queries, 9800 tokens, 49.8 tok/s in 3.3 min (complete or budget reached)
+[scorer] fmt=direct K=20 queries=30 done=0 to_do=30 chunks/query=3 parallel=3
+[scorer] 10/30 queries  3280 tok   50.5 tok/s  elapsed    1.1 min  eta  0.04 h
+[scorer] 20/30 queries  6540 tok   50.0 tok/s  elapsed    2.2 min  eta  0.02 h
+[scorer] 30/30 queries  9800 tok   50.3 tok/s  elapsed    3.3 min  eta  0.00 h
+[scorer] finished: wrote 30 queries, 9800 tokens, 50.3 tok/s in 3.3 min (complete or budget reached)
+[scorer] fmt=channel_desc K=20 queries=30 done=0 to_do=30 chunks/query=3 parallel=3
+[scorer] 10/30 queries  3880 tok   52.3 tok/s  elapsed    1.2 min  eta  0.04 h
+[scorer] 20/30 queries  7740 tok   52.2 tok/s  elapsed    2.5 min  eta  0.02 h
+[scorer] 30/30 queries  11600 tok   51.7 tok/s  elapsed    3.7 min  eta  0.00 h
+[scorer] finished: wrote 30 queries, 11600 tokens, 51.7 tok/s in 3.7 min (complete or budget reached)
+[scorer] fmt=channel K=20 queries=30 done=0 to_do=30 chunks/query=3 parallel=3
+[scorer] 10/30 queries  4200 tok   53.1 tok/s  elapsed    1.3 min  eta  0.04 h
+[scorer] 20/30 queries  7820 tok   50.6 tok/s  elapsed    2.6 min  eta  0.02 h
+[scorer] 30/30 queries  11920 tok   51.5 tok/s  elapsed    3.9 min  eta  0.00 h
+[scorer] finished: wrote 30 queries, 11920 tokens, 51.5 tok/s in 3.9 min (complete or budget reached)
+[scorer] fmt=direct K=20 queries=30 done=0 to_do=30 chunks/query=3 parallel=3
+[scorer] 10/30 queries  4200 tok   52.6 tok/s  elapsed    1.3 min  eta  0.04 h
+[scorer] 20/30 queries  7820 tok   52.7 tok/s  elapsed    2.5 min  eta  0.02 h
+[scorer] 30/30 queries  11920 tok   53.5 tok/s  elapsed    3.7 min  eta  0.00 h
+[scorer] finished: wrote 30 queries, 11920 tokens, 53.5 tok/s in 3.7 min (complete or budget reached)
+[scorer] fmt=channel_desc K=20 queries=30 done=0 to_do=30 chunks/query=3 parallel=3
+[scorer] 10/30 queries  4800 tok   56.6 tok/s  elapsed    1.4 min  eta  0.05 h
+[scorer] 20/30 queries  9020 tok   54.9 tok/s  elapsed    2.7 min  eta  0.02 h
+[scorer] 30/30 queries  13720 tok   55.5 tok/s  elapsed    4.1 min  eta  0.00 h
+[scorer] finished: wrote 30 queries, 13720 tokens, 55.5 tok/s in 4.1 min (complete or budget reached)
+PILOT_DONE 2026-11-29T23:23:53Z

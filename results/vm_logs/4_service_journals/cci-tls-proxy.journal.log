@@ -1,0 +1,23 @@
+2026-09-21T10:09:00+0000 cci-gemma-vm systemd[1]: Started CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-09-21T10:09:00+0000 cci-gemma-vm node[232481]: TLS proxy listening on :443 -> 127.0.0.1:3000
+2026-09-21T10:09:00+0000 cci-gemma-vm node[232481]: HTTP -> HTTPS redirect listening on :80
+2026-12-08T20:49:24+0000 cci-gemma-vm systemd[1]: Stopping CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp...
+2026-12-08T20:49:24+0000 cci-gemma-vm systemd[1]: cci-tls-proxy.service: Deactivated successfully.
+2026-12-08T20:49:24+0000 cci-gemma-vm systemd[1]: Stopped CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-12-08T20:49:24+0000 cci-gemma-vm systemd[1]: cci-tls-proxy.service: Consumed 5min 24.591s CPU time.
+2026-12-08T20:49:24+0000 cci-gemma-vm systemd[1]: Started CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-12-08T20:49:24+0000 cci-gemma-vm node[959536]: TLS proxy listening on :443 -> 127.0.0.1:3000
+2026-12-08T20:49:24+0000 cci-gemma-vm node[959536]: HTTP -> HTTPS redirect listening on :80
+2026-12-09T05:39:25+0000 cci-gemma-vm systemd[1]: Stopping CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp...
+2026-12-09T05:39:25+0000 cci-gemma-vm systemd[1]: cci-tls-proxy.service: Deactivated successfully.
+2026-12-09T05:39:25+0000 cci-gemma-vm systemd[1]: Stopped CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-12-09T05:39:25+0000 cci-gemma-vm systemd[1]: cci-tls-proxy.service: Consumed 2.782s CPU time.
+2026-12-09T05:39:25+0000 cci-gemma-vm systemd[1]: Started CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-12-09T05:39:25+0000 cci-gemma-vm node[972236]: TLS proxy listening on :443 -> 127.0.0.1:3000
+2026-12-09T05:39:25+0000 cci-gemma-vm node[972236]: HTTP -> HTTPS redirect listening on :80
+2026-12-09T05:51:04+0000 cci-gemma-vm systemd[1]: Stopping CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp...
+2026-12-09T05:51:04+0000 cci-gemma-vm systemd[1]: cci-tls-proxy.service: Deactivated successfully.
+2026-12-09T05:51:04+0000 cci-gemma-vm systemd[1]: Stopped CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-12-09T05:51:04+0000 cci-gemma-vm systemd[1]: Started CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp.
+2026-12-09T05:51:04+0000 cci-gemma-vm node[974199]: TLS proxy listening on :443 -> 127.0.0.1:3000
+2026-12-09T05:51:04+0000 cci-gemma-vm node[974199]: HTTP -> HTTPS redirect listening on :80

@@ -1,0 +1,30 @@
+0x1400001:
+  name: 000be863f1cc5b6951ebbd1b5f9ebbab6b15570b2842e81518cff8098f67b76ff494
+  hash algorithm:
+    friendly: sha256
+    value: 0xB
+  attributes:
+    friendly: authwrite|ownerread|authread|no_da|written|platformcreate
+    value: 0x4000662
+  size: 2900
+
+0x1400002:
+  name: 000bbba9ec9fc870ef750ea917b28a3723b95c3454fd0fb8ddd7aed015762b98b647
+  hash algorithm:
+    friendly: sha256
+    value: 0xB
+  attributes:
+    friendly: ownerwrite|authwrite|ownerread|authread|no_da|written
+    value: 0x6000622
+  size: 64
+
+0x1c101d0:
+  name: 000b89ebb79a2c13dc25234a259f4fff8fddb410c8776adfb8ff4975b81c07944b26
+  hash algorithm:
+    friendly: sha256
+    value: 0xB
+  attributes:
+    friendly: authwrite|ownerread|authread|no_da|written|platformcreate
+    value: 0x4000662
+  size: 4096
+

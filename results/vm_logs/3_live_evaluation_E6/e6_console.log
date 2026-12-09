@@ -1,0 +1,50 @@
+[live] 1/200 routed in 5.127446041442454s total 5.1s decision=clarify
+[live] 11/200 routed in 7.07640933804214s total 7.1s decision=clarify
+[live] 21/200 routed in 6.874925624579191s total 6.9s decision=clarify
+[live] 31/200 routed in 5.227497886866331s total 5.2s decision=clarify
+[live] 41/200 routed in 5.829958096146584s total 5.8s decision=clarify
+[live] 51/200 routed in 5.646311827935278s total 5.6s decision=clarify
+[live] 61/200 routed in 5.591690266504884s total 5.6s decision=clarify
+[live] 71/200 routed in 5.821174637414515s total 5.8s decision=clarify
+[live] 81/200 routed in 6.050335102714598s total 6.1s decision=clarify
+[live] 91/200 routed in 5.243699244223535s total 5.2s decision=clarify
+[live] 101/200 routed in 7.421612033620477s total 7.4s decision=clarify
+[live] 111/200 routed in 6.082785164006054s total 6.1s decision=clarify
+[live] 121/200 routed in 7.454045394435525s total 10.9s decision=answer
+[live] 131/200 routed in 5.919686341658235s total 5.9s decision=clarify
+[live] 141/200 routed in 5.346629025414586s total 5.3s decision=clarify
+[live] 151/200 routed in 7.6093149818480015s total 10.1s decision=answer
+[live] 161/200 routed in 6.051049315370619s total 6.1s decision=clarify
+[live] 171/200 routed in 5.847836999222636s total 5.8s decision=clarify
+[live] 181/200 routed in 6.861809145659208s total 6.9s decision=clarify
+[live] 191/200 routed in 7.374876823276281s total 10.7s decision=answer
+{
+ "n_requests": 200,
+ "n_errors": 0,
+ "n_retries": 0,
+ "n_consistency": 200,
+ "decision_agreement": 1.0,
+ "table_entries": 300,
+ "table_max_abs_diff": 1,
+ "table_median_abs_diff": 0.0,
+ "table_entries_diff_gt_1e4": 0,
+ "score_fixed_point_max_abs_diff": 1,
+ "score_fixed_point_median_abs_diff": 0.0,
+ "latency_score_p50_s": 5.8159828977659345,
+ "latency_score_p95_s": 8.590444577997548,
+ "latency_answer_p50_s": 11.29359698947519,
+ "latency_answer_p95_s": 13.537617768812925,
+ "latency_nonanswer_p50_s": 5.67936617648229,
+ "certificate_bytes": 609,
+ "table_bytes": 2752,
+ "verify_ms_p50": 28.81614863872528,
+ "verify_ms_wall_p50": 53.97458467632532,
+ "node_startup_ms": 25.15843603760004,
+ "verdicts": {
+  "GREEN": 200
+ },
+ "binding_path": "hardware-user-data",
+ "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
+ "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
+ "calibration_minutes": 5.533333333333333
+}

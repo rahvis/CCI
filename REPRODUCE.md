@@ -57,3 +57,12 @@ python analysis/scripts/ccr_live_eval.py --base https://127.0.0.1 --cert /opt/cc
 ## 4. Python <-> TypeScript parity
 `analysis/scripts/ccr_parity_vectors.py` writes `src/webapp/lib/ccr/parity.json`; `npm test` checks that the TypeScript
 service reproduces canonical JSON, hashes, text normalisation, fixed-point conversion, p-values and decisions exactly.
+
+## 5. Logs and evidence of the VM runs
+`results/vm_logs/` holds the logs of everything that ran on the confidential VM (scoring queues, deployments, the live evaluation, service journals, system logs, configuration as
+deployed, attestation artifacts) as a sanitised copy: see its `README.md` and `REDACTIONS.md`. Two checks:
+```bash
+cd results/scores && sha256sum -c ../vm_logs/1_scoring_runs/score_files.sha256       # the released score files are what the VM produced
+mkdir /tmp/proofs && tar xzf results/vm_logs/3_live_evaluation_E6/live_outputs/proofs.tar.gz -C /tmp/proofs
+node tools/verify/dist/ccr-verify.mjs /tmp/proofs/proofs/0101.json --registry tools/verify/registry.json   # one of the 200 live responses: result: GREEN
+```

@@ -1,0 +1,84 @@
+##### systemctl cat vllm
+# /etc/systemd/system/vllm.service
+[Unit]
+Description=vLLM OpenAI-compatible inference server (Gemma-1B)
+After=network-online.target
+
+[Service]
+Type=simple
+Environment=VLLM_CPU_KVCACHE_SPACE=4
+Environment=VLLM_CPU_OMP_THREADS_BIND=nobind
+Environment=OMP_NUM_THREADS=3
+Environment=VLLM_CPU_NUM_OF_RESERVED_CPU=1
+Environment=VLLM_CPU_DISABLE_AVX512=true
+ExecStart=/opt/cci/venv/bin/vllm serve /opt/cci/model   --served-model-name gemma-1b   --host 127.0.0.1 --port 8000   --dtype float32 --max-model-len 4096   --block-size 32 --enforce-eager
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/vllm.service.d/oom.conf
+[Service]
+OOMScoreAdjust=-900
+
+##### systemctl cat cci-webapp
+# /etc/systemd/system/cci-webapp.service
+[Unit]
+Description=CCI Next.js chat webapp (Conformal Confidential Inference demo)
+After=network-online.target vllm.service
+Wants=vllm.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/cci/webapp
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+Environment=VLLM_CHAT_URL=http://127.0.0.1:8000/v1/chat/completions
+Environment=VLLM_COMPLETIONS_URL=http://127.0.0.1:8000/v1/completions
+Environment=VLLM_MODEL=gemma-1b
+Environment=MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net
+Environment=ATTESTATION_BIN=/usr/local/bin/AttestationClient
+ExecStart=/usr/bin/node /opt/cci/webapp/server.js
+Restart=on-failure
+RestartSec=3
+OOMScoreAdjust=100
+
+[Install]
+WantedBy=multi-user.target
+
+# /etc/systemd/system/cci-webapp.service.d/ccr.conf
+[Service]
+Environment=CCR_CODE_TREE=e153dc47bba5d76bd0a400f52b5236828f7c3464
+Environment=CCR_VLLM_VERSION=0.1.dev1+g3918f3c5a.d20260921.cpu
+Environment=CCR_MODEL_MANIFEST=/opt/cci/model/ccr-model.json
+Environment=CCR_DTYPE=float32
+Environment=NODE_ENV=production
+
+##### systemctl cat cci-tls-proxy
+# /etc/systemd/system/cci-tls-proxy.service
+[Unit]
+Description=CCI TLS-terminating reverse proxy (self-signed cert) -> Next.js webapp
+After=network-online.target cci-webapp.service
+Wants=cci-webapp.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/cci/tls-proxy
+Environment=TLS_DIR=/opt/cci/tls
+Environment=BACKEND_HOST=127.0.0.1
+Environment=BACKEND_PORT=3000
+Environment=HTTPS_PORT=443
+Environment=HTTP_PORT=80
+ExecStart=/usr/bin/node /opt/cci/tls-proxy/server.js
+Restart=on-failure
+RestartSec=3
+OOMScoreAdjust=100
+
+[Install]
+WantedBy=multi-user.target
+

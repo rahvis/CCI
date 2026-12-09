@@ -1,0 +1,284 @@
+
+Start-Date: 2026-12-01  06:23:10
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: rsyslog:amd64 (8.2112.0-2ubuntu2.5, 8.2112.0-2ubuntu2.6)
+End-Date: 2026-12-01  06:23:13
+
+Start-Date: 2026-12-02  06:14:07
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: rsync:amd64 (3.2.7-0ubuntu0.22.04.7, 3.2.8-0ubuntu0.22.04.1)
+End-Date: 2026-12-02  06:14:09
+
+Start-Date: 2026-12-02  06:14:14
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libexpat1:amd64 (2.4.7-1ubuntu0.10, 2.4.7-1ubuntu0.11), libexpat1-dev:amd64 (2.4.7-1ubuntu0.10, 2.4.7-1ubuntu0.11)
+End-Date: 2026-12-02  06:14:15
+
+Start-Date: 2026-12-02  06:14:19
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libsasl2-modules:amd64 (2.1.27+dfsg2-3ubuntu1.2, 2.1.27+dfsg2-3ubuntu1.3), libsasl2-2:amd64 (2.1.27+dfsg2-3ubuntu1.2, 2.1.27+dfsg2-3ubuntu1.3), libsasl2-modules-db:amd64 (2.1.27+dfsg2-3ubuntu1.2, 2.1.27+dfsg2-3ubuntu1.3)
+End-Date: 2026-12-02  06:14:20
+
+Start-Date: 2026-12-02  06:14:24
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libevent-pthreads-2.1-7:amd64 (2.1.12-stable-1ubuntu0.2, 2.1.12-stable-1ubuntu0.3), libevent-extra-2.1-7:amd64 (2.1.12-stable-1ubuntu0.2, 2.1.12-stable-1ubuntu0.3), libevent-2.1-7:amd64 (2.1.12-stable-1ubuntu0.2, 2.1.12-stable-1ubuntu0.3), libevent-openssl-2.1-7:amd64 (2.1.12-stable-1ubuntu0.2, 2.1.12-stable-1ubuntu0.3), libevent-core-2.1-7:amd64 (2.1.12-stable-1ubuntu0.2, 2.1.12-stable-1ubuntu0.3), libevent-dev:amd64 (2.1.12-stable-1ubuntu0.2, 2.1.12-stable-1ubuntu0.3)
+End-Date: 2026-12-02  06:14:25
+
+Start-Date: 2026-12-02  06:14:29
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libicu-dev:amd64 (70.1-2, 70.1-2ubuntu1.1), libicu70:amd64 (70.1-2, 70.1-2ubuntu1.1), icu-devtools:amd64 (70.1-2, 70.1-2ubuntu1.1)
+End-Date: 2026-12-02  06:14:31
+
+Start-Date: 2026-12-02  06:14:36
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: ca-certificates:amd64 (20260816ubuntu0.22.04.2, 20261130ubuntu0.22.04.1)
+End-Date: 2026-12-02  06:14:41
+
+Start-Date: 2026-12-02  06:14:45
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libslang2:amd64 (2.3.2-5build4, 2.3.2-5ubuntu0.1)
+End-Date: 2026-12-02  06:14:45
+
+Start-Date: 2026-12-03  06:22:37
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: jq:amd64 (1.6-2.1ubuntu3.2, 1.6-2.1ubuntu3.3), libjq1:amd64 (1.6-2.1ubuntu3.2, 1.6-2.1ubuntu3.3)
+End-Date: 2026-12-03  06:22:38
+
+Start-Date: 2026-12-03  06:22:42
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: git:amd64 (1:2.34.1-1ubuntu1.18, 1:2.34.1-1ubuntu1.20)
+End-Date: 2026-12-03  06:22:43
+
+Start-Date: 2026-12-03  06:22:47
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: git-man:amd64 (1:2.34.1-1ubuntu1.18, 1:2.34.1-1ubuntu1.20)
+End-Date: 2026-12-03  06:22:48
+
+Start-Date: 2026-12-04  06:01:06
+Commandline: /usr/bin/unattended-upgrade
+Install: linux-image-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-modules-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-azure-fde-6.8-tools-6.8.0-1072:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-azure-fde-6.8-cloud-tools-6.8.0-1072:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-azure-fde-6.8-headers-6.8.0-1072:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-headers-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-cloud-tools-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1, automatic), linux-tools-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1, automatic)
+Upgrade: linux-cloud-tools-azure-fde:amd64 (6.8.0-1071.78~22.04.1, 6.8.0-1072.79~22.04.1), linux-tools-azure-fde:amd64 (6.8.0-1071.78~22.04.1, 6.8.0-1072.79~22.04.1), linux-headers-azure-fde:amd64 (6.8.0-1071.78~22.04.1, 6.8.0-1072.79~22.04.1), linux-azure-fde:amd64 (6.8.0-1071.78~22.04.1, 6.8.0-1072.79~22.04.1), linux-image-azure-fde:amd64 (6.8.0-1071.78~22.04.1, 6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-04  06:01:37
+
+Start-Date: 2026-12-04  06:01:42
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libgpgme11:amd64 (1.16.0-1.2ubuntu4.2, 1.16.0-1.2ubuntu4.3)
+End-Date: 2026-12-04  06:01:43
+
+Start-Date: 2026-12-04  06:01:47
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libwbclient0:amd64 (2:4.15.13+dfsg-0ubuntu1.13, 2:4.15.13+dfsg-0ubuntu1.14)
+End-Date: 2026-12-04  06:01:48
+
+Start-Date: 2026-12-04  06:01:53
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libtiff5:amd64 (4.3.0-6ubuntu0.14, 4.3.0-6ubuntu0.15)
+End-Date: 2026-12-04  06:01:53
+
+Start-Date: 2026-12-04  06:01:57
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: rsyslog:amd64 (8.2112.0-2ubuntu2.6, 8.2112.0-2ubuntu2.7)
+End-Date: 2026-12-04  06:01:59
+
+Start-Date: 2026-12-04  06:02:03
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: openssl:amd64 (3.0.2-0ubuntu1.30, 3.0.2-0ubuntu1.31)
+End-Date: 2026-12-04  06:02:03
+
+Start-Date: 2026-12-04  06:02:08
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libsasl2-modules-db:amd64 (2.1.27+dfsg2-3ubuntu1.3, 2.1.27+dfsg2-3ubuntu1.4)
+End-Date: 2026-12-04  06:02:08
+
+Start-Date: 2026-12-04  06:02:12
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libssl3:amd64 (3.0.2-0ubuntu1.30, 3.0.2-0ubuntu1.31)
+End-Date: 2026-12-04  06:02:13
+
+Start-Date: 2026-12-04  06:02:17
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libsasl2-modules:amd64 (2.1.27+dfsg2-3ubuntu1.3, 2.1.27+dfsg2-3ubuntu1.4)
+End-Date: 2026-12-04  06:02:17
+
+Start-Date: 2026-12-04  06:02:21
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libsasl2-2:amd64 (2.1.27+dfsg2-3ubuntu1.3, 2.1.27+dfsg2-3ubuntu1.4)
+End-Date: 2026-12-04  06:02:21
+
+Start-Date: 2026-12-04  06:02:25
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libnghttp2-14:amd64 (1.43.0-1ubuntu0.4, 1.43.0-1ubuntu0.5)
+End-Date: 2026-12-04  06:02:26
+
+Start-Date: 2026-12-04  06:02:30
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-azure-fde-6.8-headers-6.8.0-1071:amd64 (6.8.0-1071.78~22.04.1), linux-headers-6.8.0-1071-azure-fde:amd64 (6.8.0-1071.78~22.04.1)
+End-Date: 2026-12-04  06:02:33
+
+Start-Date: 2026-12-04  06:02:36
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-cloud-tools-6.8.0-1071-azure-fde:amd64 (6.8.0-1071.78~22.04.1)
+End-Date: 2026-12-04  06:02:37
+
+Start-Date: 2026-12-04  06:02:40
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-azure-fde-6.8-tools-6.8.0-1071:amd64 (6.8.0-1071.78~22.04.1), linux-tools-6.8.0-1071-azure-fde:amd64 (6.8.0-1071.78~22.04.1)
+End-Date: 2026-12-04  06:02:40
+
+Start-Date: 2026-12-04  06:02:44
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-image-6.8.0-1071-azure-fde:amd64 (6.8.0-1071.78~22.04.1)
+End-Date: 2026-12-04  06:02:59
+
+Start-Date: 2026-12-04  06:03:03
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-modules-6.8.0-1071-azure-fde:amd64 (6.8.0-1071.78~22.04.1)
+End-Date: 2026-12-04  06:03:03
+
+Start-Date: 2026-12-04  06:03:07
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-azure-fde-6.8-cloud-tools-6.8.0-1071:amd64 (6.8.0-1071.78~22.04.1)
+End-Date: 2026-12-04  06:03:07
+
+Start-Date: 2026-12-05  06:55:59
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libperl5.34:amd64 (5.34.0-3ubuntu1.10, 5.34.0-3ubuntu1.11), perl:amd64 (5.34.0-3ubuntu1.10, 5.34.0-3ubuntu1.11), perl-base:amd64 (5.34.0-3ubuntu1.10, 5.34.0-3ubuntu1.11), perl-modules-5.34:amd64 (5.34.0-3ubuntu1.10, 5.34.0-3ubuntu1.11)
+End-Date: 2026-12-05  06:56:01
+
+Start-Date: 2026-12-05  06:56:05
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libsqlite3-0:amd64 (3.37.2-2ubuntu0.8, 3.37.2-2ubuntu0.10)
+End-Date: 2026-12-05  06:56:06
+
+Start-Date: 2026-12-08  06:31:09
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: python3.10:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19), libexpat1:amd64 (2.4.7-1ubuntu0.11, 2.4.7-1ubuntu0.12), libpython3.10-minimal:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19), libpython3.10-stdlib:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19), libpython3.10:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19), libpython3.10-dev:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19), python3.10-dev:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19), libexpat1-dev:amd64 (2.4.7-1ubuntu0.11, 2.4.7-1ubuntu0.12), python3.10-minimal:amd64 (3.10.12-1~22.04.18, 3.10.12-1~22.04.19)
+End-Date: 2026-12-08  06:31:13
+
+Start-Date: 2026-12-08  06:31:18
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libopeniscsiusr:amd64 (2.1.5-1ubuntu1.1, 2.1.5-1ubuntu1.4)
+End-Date: 2026-12-08  06:31:18
+
+Start-Date: 2026-12-08  06:31:22
+Commandline: /usr/bin/unattended-upgrade
+Install: linux-tools-6.8.0-1075-azure-fde:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-azure-fde-6.8-tools-6.8.0-1075:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-modules-6.8.0-1075-azure-fde:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-azure-fde-6.8-cloud-tools-6.8.0-1075:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-azure-fde-6.8-headers-6.8.0-1075:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-image-6.8.0-1075-azure-fde:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-headers-6.8.0-1075-azure-fde:amd64 (6.8.0-1075.82~22.04.1, automatic), linux-cloud-tools-6.8.0-1075-azure-fde:amd64 (6.8.0-1075.82~22.04.1, automatic)
+Upgrade: linux-cloud-tools-azure-fde:amd64 (6.8.0-1072.79~22.04.1, 6.8.0-1075.82~22.04.1), linux-tools-azure-fde:amd64 (6.8.0-1072.79~22.04.1, 6.8.0-1075.82~22.04.1), linux-headers-azure-fde:amd64 (6.8.0-1072.79~22.04.1, 6.8.0-1075.82~22.04.1), linux-azure-fde:amd64 (6.8.0-1072.79~22.04.1, 6.8.0-1075.82~22.04.1), linux-image-azure-fde:amd64 (6.8.0-1072.79~22.04.1, 6.8.0-1075.82~22.04.1)
+End-Date: 2026-12-08  06:31:53
+
+Start-Date: 2026-12-08  06:31:58
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libparted-fs-resize0:amd64 (3.4-2build1, 3.4-2ubuntu0.1), parted:amd64 (3.4-2build1, 3.4-2ubuntu0.1), libparted2:amd64 (3.4-2build1, 3.4-2ubuntu0.1)
+End-Date: 2026-12-08  06:31:59
+
+Start-Date: 2026-12-08  06:32:03
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libdbus-1-3:amd64 (1.12.20-2ubuntu4.1, 1.12.20-2ubuntu4.2), dbus:amd64 (1.12.20-2ubuntu4.1, 1.12.20-2ubuntu4.2)
+End-Date: 2026-12-08  06:32:04
+
+Start-Date: 2026-12-08  06:32:09
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: dbus-user-session:amd64 (1.12.20-2ubuntu4.1, 1.12.20-2ubuntu4.2)
+End-Date: 2026-12-08  06:32:09
+
+Start-Date: 2026-12-08  06:32:13
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libicu-dev:amd64 (70.1-2ubuntu1.1, 70.1-2ubuntu1.2), libicu70:amd64 (70.1-2ubuntu1.1, 70.1-2ubuntu1.2), icu-devtools:amd64 (70.1-2ubuntu1.1, 70.1-2ubuntu1.2)
+End-Date: 2026-12-08  06:32:15
+
+Start-Date: 2026-12-08  06:32:19
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: linux-tools-common:amd64 (5.15.0-204.214, 5.15.0-208.218)
+End-Date: 2026-12-08  06:32:20
+
+Start-Date: 2026-12-08  06:32:23
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: passwd:amd64 (1:4.8.1-2ubuntu2.2, 1:4.8.1-2ubuntu2.3)
+End-Date: 2026-12-08  06:32:24
+
+Start-Date: 2026-12-08  06:32:28
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: open-iscsi:amd64 (2.1.5-1ubuntu1.1, 2.1.5-1ubuntu1.4)
+End-Date: 2026-12-08  06:32:31
+
+Start-Date: 2026-12-08  06:32:35
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: linux-cloud-tools-common:amd64 (5.15.0-204.214, 5.15.0-208.218)
+End-Date: 2026-12-08  06:32:36
+
+Start-Date: 2026-12-08  06:32:40
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: login:amd64 (1:4.8.1-2ubuntu2.2, 1:4.8.1-2ubuntu2.3)
+End-Date: 2026-12-08  06:32:41
+
+Start-Date: 2026-12-08  06:32:45
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: linux-libc-dev:amd64 (5.15.0-204.214, 5.15.0-208.218)
+End-Date: 2026-12-08  06:32:45
+
+Start-Date: 2026-12-08  06:32:50
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-image-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1), linux-modules-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-08  06:33:05
+
+Start-Date: 2026-12-08  06:33:09
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-cloud-tools-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-08  06:33:10
+
+Start-Date: 2026-12-08  06:33:15
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-azure-fde-6.8-tools-6.8.0-1072:amd64 (6.8.0-1072.79~22.04.1), linux-tools-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-08  06:33:16
+
+Start-Date: 2026-12-08  06:33:20
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-azure-fde-6.8-cloud-tools-6.8.0-1072:amd64 (6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-08  06:33:21
+
+Start-Date: 2026-12-08  06:33:24
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-headers-6.8.0-1072-azure-fde:amd64 (6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-08  06:33:25
+
+Start-Date: 2026-12-08  06:33:29
+Commandline: /usr/bin/unattended-upgrade
+Remove: linux-azure-fde-6.8-headers-6.8.0-1072:amd64 (6.8.0-1072.79~22.04.1)
+End-Date: 2026-12-08  06:33:32
+
+Start-Date: 2026-12-08  19:19:59
+Commandline: apt-get install -y tpm2-tools
+Requested-By: azureuser (1000)
+Install: libtss2-tctildr0:amd64 (3.2.0-1ubuntu1.1, automatic), tpm2-tools:amd64 (5.2-1build1)
+End-Date: 2026-12-08  19:20:00
+
+Start-Date: 2026-12-09  06:09:45
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libexpat1:amd64 (2.4.7-1ubuntu0.12, 2.4.7-1ubuntu0.13), libexpat1-dev:amd64 (2.4.7-1ubuntu0.12, 2.4.7-1ubuntu0.13)
+End-Date: 2026-12-09  06:09:46
+
+Start-Date: 2026-12-09  06:09:50
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: libtinfo6:amd64 (6.3-2ubuntu0.3, 6.3-2ubuntu0.4), libncursesw6:amd64 (6.3-2ubuntu0.3, 6.3-2ubuntu0.4), libncurses6:amd64 (6.3-2ubuntu0.3, 6.3-2ubuntu0.4)
+End-Date: 2026-12-09  06:09:51
+
+Start-Date: 2026-12-09  06:09:56
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: ncurses-term:amd64 (6.3-2ubuntu0.3, 6.3-2ubuntu0.4)
+End-Date: 2026-12-09  06:09:57
+
+Start-Date: 2026-12-09  06:10:01
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: ncurses-base:amd64 (6.3-2ubuntu0.3, 6.3-2ubuntu0.4)
+End-Date: 2026-12-09  06:10:02
+
+Start-Date: 2026-12-09  06:10:06
+Commandline: /usr/bin/unattended-upgrade
+Upgrade: ncurses-bin:amd64 (6.3-2ubuntu0.3, 6.3-2ubuntu0.4)
+End-Date: 2026-12-09  06:10:07
+
+Start-Date: 2026-12-09  15:53:35
+Commandline: apt-get install -y -q python3.10-venv
+Requested-By: azureuser (1000)
+Install: python3.10-venv:amd64 (3.10.12-1~22.04.19)
+End-Date: 2026-12-09  15:53:35

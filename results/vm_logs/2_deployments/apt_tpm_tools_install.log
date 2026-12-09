@@ -1,0 +1,62 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  python3-pip-whl python3-setuptools-whl
+Use 'sudo apt autoremove' to remove them.
+The following additional packages will be installed:
+  libtss2-tctildr0
+The following NEW packages will be installed:
+  libtss2-tctildr0 tpm2-tools
+0 upgraded, 2 newly installed, 0 to remove and 36 not upgraded.
+Need to get 630 kB of archives.
+After this operation, 1498 kB of additional disk space will be used.
+Get:1 http://azure.archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtss2-tctildr0 amd64 3.2.0-1ubuntu1.1 [16.3 kB]
+Get:2 http://azure.archive.ubuntu.com/ubuntu jammy/universe amd64 tpm2-tools amd64 5.2-1build1 [613 kB]
+Fetched 630 kB in 0s (13.2 MB/s)
+Selecting previously unselected package libtss2-tctildr0:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 131621 files and directories currently installed.)
+Preparing to unpack .../libtss2-tctildr0_3.2.0-1ubuntu1.1_amd64.deb ...
+Unpacking libtss2-tctildr0:amd64 (3.2.0-1ubuntu1.1) ...
+Selecting previously unselected package tpm2-tools.
+Preparing to unpack .../tpm2-tools_5.2-1build1_amd64.deb ...
+Unpacking tpm2-tools (5.2-1build1) ...
+Setting up libtss2-tctildr0:amd64 (3.2.0-1ubuntu1.1) ...
+Setting up tpm2-tools (5.2-1build1) ...
+Processing triggers for man-db (2.10.2-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+
+Failed to retrieve available kernel versions.
+
+Services to be restarted:
+ systemctl restart cci-tls-proxy.service
+ systemctl restart cci-webapp.service
+ systemctl restart chrony.service
+ systemctl restart cron.service
+ systemctl restart irqbalance.service
+ systemctl restart packagekit.service
+ systemctl restart polkit.service
+ systemctl restart serial-getty@ttyS0.service
+ systemctl restart ssh.service
+ systemctl restart systemd-journald.service
+ /etc/needrestart/restart.d/systemd-manager
+ systemctl restart systemd-networkd.service
+ systemctl restart systemd-resolved.service
+ systemctl restart systemd-udevd.service
+ systemctl restart uuidd.service
+ systemctl restart vllm.service
+ systemctl restart walinuxagent.service
+
+Service restarts being deferred:
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart getty@tty1.service
+ systemctl restart networkd-dispatcher.service
+ systemctl restart systemd-logind.service
+ systemctl restart unattended-upgrades.service
+ systemctl restart user@1000.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.

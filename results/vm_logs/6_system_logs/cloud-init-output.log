@@ -1,0 +1,83 @@
+Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init-local' at Mon, 21 Sep 2026 00:45:01 +0000. Up 9.03 seconds.
+Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init' at Mon, 21 Sep 2026 00:45:04 +0000. Up 11.86 seconds.
+ci-info: +++++++++++++++++++++++++++++++++++++++Net device info+++++++++++++++++++++++++++++++++++++++
+ci-info: +--------+------+------------------------------+---------------+--------+-------------------+
+ci-info: | Device |  Up  |           Address            |      Mask     | Scope  |     Hw-Address    |
+ci-info: +--------+------+------------------------------+---------------+--------+-------------------+
+ci-info: |  eth0  | True |          10.20.1.4           | <redacted-ipv4-4629> | global | <redacted-mac-0001> |
+ci-info: |  eth0  | True | fe80::7eed:8dff:fe1b:9206/64 |       .       |  link  | <redacted-mac-0001> |
+ci-info: |   lo   | True |          127.0.0.1           |   <redacted-ipv4-4630>   |  host  |         .         |
+ci-info: |   lo   | True |           ::1/128            |       .       |  host  |         .         |
+ci-info: +--------+------+------------------------------+---------------+--------+-------------------+
+ci-info: +++++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++++
+ci-info: +-------+-----------------+-----------+-----------------+-----------+-------+
+ci-info: | Route |   Destination   |  Gateway  |     Genmask     | Interface | Flags |
+ci-info: +-------+-----------------+-----------+-----------------+-----------+-------+
+ci-info: |   0   |     0.0.0.0     | 10.20.1.1 |     0.0.0.0     |    eth0   |   UG  |
+ci-info: |   1   |    10.20.1.0    |  0.0.0.0  |  <redacted-ipv4-4629>  |    eth0   |   U   |
+ci-info: |   2   |    10.20.1.1    |  0.0.0.0  | 255.255.255.255 |    eth0   |   UH  |
+ci-info: |   3   |  168.63.129.16  | 10.20.1.1 | 255.255.255.255 |    eth0   |  UGH  |
+ci-info: |   4   | 169.254.169.254 | 10.20.1.1 | 255.255.255.255 |    eth0   |  UGH  |
+ci-info: +-------+-----------------+-----------+-----------------+-----------+-------+
+ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+ci-info: +-------+-------------+---------+-----------+-------+
+ci-info: | Route | Destination | Gateway | Interface | Flags |
+ci-info: +-------+-------------+---------+-----------+-------+
+ci-info: |   1   |  fe80::/64  |    ::   |    eth0   |   U   |
+ci-info: |   3   |    local    |    ::   |    eth0   |   U   |
+ci-info: |   4   |  multicast  |    ::   |    eth0   |   U   |
+ci-info: +-------+-------------+---------+-----------+-------+
+Generating public/private rsa key pair.
+Your identification has been saved in /etc/ssh/ssh_host_rsa_key
+Your public key has been saved in /etc/ssh/ssh_host_rsa_key.pub
+The key fingerprint is:
+SHA256:<redacted-fingerprint> root@cci-gemma-vm
+The key's randomart image is:
++---[RSA 3072]----+
+|        oo.      |
+|       . + ...   |
+|        = +.ooo E|
+|       . + o+=*o |
+|        S ..oO=o |
+|         . ==o+o |
+|          O =*...|
+|         = =+o+  |
+|        ..++oo.  |
++----[SHA256]-----+
+Generating public/private ecdsa key pair.
+Your identification has been saved in /etc/ssh/ssh_host_ecdsa_key
+Your public key has been saved in /etc/ssh/ssh_host_ecdsa_key.pub
+The key fingerprint is:
+SHA256:<redacted-fingerprint> root@cci-gemma-vm
+The key's randomart image is:
++---[ECDSA 256]---+
+|   .+XX.E.       |
+|    +B*Bo.       |
+| = = .==+.       |
+|. O  ..o+        |
+|   o o +S.       |
+|    o * + .      |
+|     + +.+       |
+|      =o ..      |
+|      .o. ..     |
++----[SHA256]-----+
+Generating public/private ed25519 key pair.
+Your identification has been saved in /etc/ssh/ssh_host_ed25519_key
+Your public key has been saved in /etc/ssh/ssh_host_ed25519_key.pub
+The key fingerprint is:
+SHA256:<redacted-fingerprint> root@cci-gemma-vm
+The key's randomart image is:
++--[ED25519 256]--+
+|+++=.            |
+|*=o+o            |
+|*o*              |
+|=@ . .           |
+|*.* . o So       |
+| +.B.o .E .      |
+|. B.ooo+ o       |
+|.. +..o          |
+|.o+.             |
++----[SHA256]-----+
+Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:config' at Mon, 21 Sep 2026 00:45:14 +0000. Up 22.02 seconds.
+Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:final' at Mon, 21 Sep 2026 00:45:16 +0000. Up 23.39 seconds.
+Cloud-init v. 26.1-0ubuntu1~22.04.1 finished at Mon, 21 Sep 2026 00:45:16 +0000. Datasource DataSourceAzure [seed=/dev/sr0].  Up 23.54 seconds

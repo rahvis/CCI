@@ -1,0 +1,85 @@
+Dec  8 19:19:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/true
+Dec  8 19:19:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt-get install -y tpm2-tools
+Dec  8 19:20:05 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/tpm2_nvreadpublic
+Dec  8 19:20:25 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvread 0x1400001 -C o -s 2900
+Dec  8 19:20:31 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvdefine 0x1400002 -C o -s 64 -a ownerread|ownerwrite|authread|authwrite|no_da
+Dec  8 19:20:31 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvreadpublic 0x1400002
+Dec  8 19:20:35 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvwrite 0x1400002 -C o -i ud.bin
+Dec  8 19:20:37 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvread 0x1400001 -C o -s 2900
+Dec  8 19:20:51 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ccr-spike-nonce -o token
+Dec  8 19:20:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ccr-spike-nonce -o token
+Dec  8 19:21:06 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvread 0x1400001 -C o -s 2900
+Dec  8 19:35:10 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/mkdir -p /opt/cci/webapp-dev
+Dec  8 19:35:10 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/rm -rf /opt/cci/webapp-dev
+Dec  8 19:35:10 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/tar xzf /tmp/ccr-dev.tgz -C /opt/cci/webapp-dev
+Dec  8 19:35:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/pkill -f webapp-dev/server.js
+Dec  8 19:35:29 cci-gemma-vm sudo: azureuser : PWD=/opt/cci/webapp-dev ; USER=root ; COMMAND=/usr/bin/env PORT=3100 HOSTNAME=127.0.0.1 NODE_ENV=production CCR_CAL_LIMIT=40 CCR_CODE_TREE=dev-instance CCR_VLLM_VERSION=0.1.dev1 MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net ATTESTATION_BIN=/usr/local/bin/AttestationClient setsid nohup node server.js
+Dec  8 19:38:26 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/pkill -f [w]ebapp-dev/server.js
+Dec  8 19:38:27 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/rm -rf /opt/cci/webapp-dev /tmp/ccr-dev.tgz
+Dec  8 19:50:30 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/mkdir -p /opt/cci/webapp-dev
+Dec  8 19:50:30 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/rm -rf /opt/cci/webapp-dev
+Dec  8 19:50:30 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/tar xzf /tmp/ccr-dev.tgz -C /opt/cci/webapp-dev
+Dec  8 19:50:31 cci-gemma-vm sudo: azureuser : PWD=/opt/cci/webapp-dev ; USER=root ; COMMAND=/usr/bin/env PORT=3100 HOSTNAME=127.0.0.1 NODE_ENV=production CCR_CAL_LIMIT=300 CCR_CODE_TREE=dev-instance CCR_VLLM_VERSION=0.1.dev1 MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net ATTESTATION_BIN=/usr/local/bin/AttestationClient setsid nohup node server.js
+Dec  8 19:50:43 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 940170
+Dec  8 19:50:43 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  8 19:50:45 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  8 19:50:45 cci-gemma-vm sudo: azureuser : PWD=/opt/cci/webapp-dev ; USER=root ; COMMAND=/usr/bin/env PORT=3100 HOSTNAME=127.0.0.1 NODE_ENV=production CCR_CAL_LIMIT=300 CCR_CODE_TREE=dev-instance CCR_VLLM_VERSION=0.1.dev1 MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net ATTESTATION_BIN=/usr/local/bin/AttestationClient setsid nohup node server.js
+Dec  8 19:51:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 941011
+Dec  8 19:51:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  8 19:51:58 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  8 20:01:32 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/bash /tmp/ccr-model-manifest.sh
+Dec  8 20:44:59 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/setsid nohup bash /tmp/deploy-ccr.sh ccebe28
+Dec  8 20:45:40 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/setsid nohup bash /tmp/deploy-ccr.sh 3228021
+Dec  9 01:06:34 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ls /opt/cci/tls
+Dec  9 01:06:34 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/openssl x509 -in /opt/cci/tls/cert.pem -noout -fingerprint -sha256
+Dec  9 05:35:54 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/bash /tmp/deploy-ccr.sh c6cf84defe515d23706fd43d587b7bcd1b999c83
+Dec  9 05:47:39 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since 05:46:40 --until 05:47:30 --no-pager
+Dec  9 05:47:40 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --since 05:46:40 --until 05:47:30 --no-pager
+Dec  9 05:48:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/env TLS_DIR=/opt/cci/tls BACKEND_PORT=3999 HTTPS_PORT=8443 HTTP_PORT=8081 node /opt/cci/tls-proxy/server.js
+Dec  9 05:49:17 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/pkill -f BACKEND_PORT=3999
+Dec  9 05:49:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 973700
+Dec  9 05:49:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  9 05:49:22 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltn
+Dec  9 05:49:27 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/env TLS_DIR=/opt/cci/tls BACKEND_PORT=3998 HTTPS_PORT=8443 HTTP_PORT=8081 node /opt/cci/tls-proxy/server.js
+Dec  9 05:50:13 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 973930
+Dec  9 05:50:13 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 973941
+Dec  9 05:50:13 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  9 05:50:14 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/env TLS_DIR=/opt/cci/tls BACKEND_PORT=3000 HTTPS_PORT=8443 HTTP_PORT=8081 node /tmp/fixed-proxy.js
+Dec  9 05:51:04 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/cp /opt/cci/tls-proxy/server.js /opt/cci/tls-proxy/server.js.before-hopfix
+Dec  9 05:51:04 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/install -m 0644 /tmp/fixed-proxy.js /opt/cci/tls-proxy/server.js
+Dec  9 05:51:04 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 974116
+Dec  9 05:51:04 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+Dec  9 05:51:04 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/systemctl restart cci-tls-proxy
+Dec  9 12:14:45 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since -70min --no-pager
+Dec  9 12:14:45 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since -30min --no-pager
+Dec  9 12:35:33 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy -n 8 --no-pager
+Dec  9 12:35:33 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp -n 12 --no-pager
+Dec  9 12:35:33 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm -n 5 --no-pager
+Dec  9 13:33:24 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since -80min --no-pager
+Dec  9 15:53:34 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt-get install -y -q python3.10-venv
+Dec  9 17:51:20 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --disk-usage
+Dec  9 17:51:20 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --list-boots --no-pager
+Dec  9 17:51:20 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+Dec  9 17:51:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+Dec  9 17:51:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+Dec  9 17:51:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+Dec  9 17:51:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+Dec  9 17:51:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+Dec  9 17:51:21 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --no-pager --since 2026-11-28 -o short-iso
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/grep -h sudo: /var/log/auth.log /var/log/auth.log.1 /var/log/auth.log.2.gz /var/log/auth.log.3.gz /var/log/auth.log.4.gz
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --disk-usage
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --list-boots --no-pager
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+Dec  9 17:51:28 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --no-pager --since 2026-11-28 -o short-iso
+Dec  9 17:51:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/dmesg
+Dec  9 17:51:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/find /opt/cci -maxdepth 4 ( -name *.log -o -name *.out ) -type f -not -path */node_modules/* -printf '%10s  %p\\n'
+Dec  9 17:51:57 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ls -la /opt/cci/tls
+Dec  9 17:52:45 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+Dec  9 17:52:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/dmesg
+Dec  9 17:52:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -k --no-pager -o short-iso
+Dec  9 17:52:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+Dec  9 17:52:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+Dec  9 17:52:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --no-pager --since 2026-11-28 -o short-iso
+Dec  9 17:52:46 cci-gemma-vm sudo: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/sh -c 'zgrep -h "COMMAND=" /var/log/auth.log* 2>/dev/null'

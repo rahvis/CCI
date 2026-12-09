@@ -1,0 +1,251 @@
+2026-12-08T19:19:46+0000 cci-gemma-vm sudo[938898]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/true
+2026-12-08T19:19:46+0000 cci-gemma-vm sudo[938898]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:19:46+0000 cci-gemma-vm sudo[938898]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:19:57+0000 cci-gemma-vm sudo[938994]: azureuser : PWD=/home/azureuser ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt-get install -y tpm2-tools
+2026-12-08T19:19:57+0000 cci-gemma-vm sudo[938994]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:05+0000 cci-gemma-vm sudo[938994]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:05+0000 cci-gemma-vm sudo[939173]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/tpm2_nvreadpublic
+2026-12-08T19:20:05+0000 cci-gemma-vm sudo[939173]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:05+0000 cci-gemma-vm sudo[939173]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:25+0000 cci-gemma-vm sudo[939266]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvread 0x1400001 -C o -s 2900
+2026-12-08T19:20:25+0000 cci-gemma-vm sudo[939266]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:25+0000 cci-gemma-vm sudo[939266]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:31+0000 cci-gemma-vm sudo[939313]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvdefine 0x1400002 -C o -s 64 -a ownerread|ownerwrite|authread|authwrite|no_da
+2026-12-08T19:20:31+0000 cci-gemma-vm sudo[939313]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:31+0000 cci-gemma-vm sudo[939313]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:31+0000 cci-gemma-vm sudo[939316]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvreadpublic 0x1400002
+2026-12-08T19:20:31+0000 cci-gemma-vm sudo[939316]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:31+0000 cci-gemma-vm sudo[939316]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:35+0000 cci-gemma-vm sudo[939364]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvwrite 0x1400002 -C o -i ud.bin
+2026-12-08T19:20:35+0000 cci-gemma-vm sudo[939364]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:35+0000 cci-gemma-vm sudo[939364]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:37+0000 cci-gemma-vm sudo[939367]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvread 0x1400001 -C o -s 2900
+2026-12-08T19:20:37+0000 cci-gemma-vm sudo[939367]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:38+0000 cci-gemma-vm sudo[939367]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:51+0000 cci-gemma-vm sudo[939474]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ccr-spike-nonce -o token
+2026-12-08T19:20:51+0000 cci-gemma-vm sudo[939474]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:52+0000 cci-gemma-vm sudo[939474]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:20:57+0000 cci-gemma-vm sudo[939522]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ccr-spike-nonce -o token
+2026-12-08T19:20:57+0000 cci-gemma-vm sudo[939522]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:20:58+0000 cci-gemma-vm sudo[939522]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:21:06+0000 cci-gemma-vm sudo[939573]: azureuser : PWD=/home/azureuser/ccr ; USER=root ; COMMAND=/usr/bin/tpm2_nvread 0x1400001 -C o -s 2900
+2026-12-08T19:21:06+0000 cci-gemma-vm sudo[939573]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:21:06+0000 cci-gemma-vm sudo[939573]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940007]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/rm -rf /opt/cci/webapp-dev
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940007]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940007]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940009]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/mkdir -p /opt/cci/webapp-dev
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940009]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940009]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940011]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/tar xzf /tmp/ccr-dev.tgz -C /opt/cci/webapp-dev
+2026-12-08T19:35:10+0000 cci-gemma-vm sudo[940011]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:35:11+0000 cci-gemma-vm sudo[940011]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:35:21+0000 cci-gemma-vm sudo[940072]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/pkill -f webapp-dev/server.js
+2026-12-08T19:35:21+0000 cci-gemma-vm sudo[940072]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:35:21+0000 cci-gemma-vm sudo[940072]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:35:29+0000 cci-gemma-vm sudo[940168]: azureuser : PWD=/opt/cci/webapp-dev ; USER=root ; COMMAND=/usr/bin/env PORT=3100 HOSTNAME=127.0.0.1 NODE_ENV=production CCR_CAL_LIMIT=40 CCR_CODE_TREE=dev-instance CCR_VLLM_VERSION=0.1.dev1 MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net ATTESTATION_BIN=/usr/local/bin/AttestationClient setsid nohup node server.js
+2026-12-08T19:35:29+0000 cci-gemma-vm sudo[940168]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:38:26+0000 cci-gemma-vm sudo[940444]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/pkill -f [w]ebapp-dev/server.js
+2026-12-08T19:38:26+0000 cci-gemma-vm sudo[940444]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:38:26+0000 cci-gemma-vm sudo[940444]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:38:27+0000 cci-gemma-vm sudo[940449]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/rm -rf /opt/cci/webapp-dev /tmp/ccr-dev.tgz
+2026-12-08T19:38:27+0000 cci-gemma-vm sudo[940449]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:38:27+0000 cci-gemma-vm sudo[940449]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940932]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/rm -rf /opt/cci/webapp-dev
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940932]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940932]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940934]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/mkdir -p /opt/cci/webapp-dev
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940934]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940934]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940936]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/tar xzf /tmp/ccr-dev.tgz -C /opt/cci/webapp-dev
+2026-12-08T19:50:30+0000 cci-gemma-vm sudo[940936]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:31+0000 cci-gemma-vm sudo[940936]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:31+0000 cci-gemma-vm sudo[940940]: azureuser : PWD=/opt/cci/webapp-dev ; USER=root ; COMMAND=/usr/bin/env PORT=3100 HOSTNAME=127.0.0.1 NODE_ENV=production CCR_CAL_LIMIT=300 CCR_CODE_TREE=dev-instance CCR_VLLM_VERSION=0.1.dev1 MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net ATTESTATION_BIN=/usr/local/bin/AttestationClient setsid nohup node server.js
+2026-12-08T19:50:31+0000 cci-gemma-vm sudo[940940]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:31+0000 cci-gemma-vm sudo[940940]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[940996]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[940996]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[940996]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[941002]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 940170
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[941002]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[941002]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:43+0000 cci-gemma-vm sudo[940168]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:45+0000 cci-gemma-vm sudo[941005]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-08T19:50:45+0000 cci-gemma-vm sudo[941005]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:50:45+0000 cci-gemma-vm sudo[941005]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:50:45+0000 cci-gemma-vm sudo[941009]: azureuser : PWD=/opt/cci/webapp-dev ; USER=root ; COMMAND=/usr/bin/env PORT=3100 HOSTNAME=127.0.0.1 NODE_ENV=production CCR_CAL_LIMIT=300 CCR_CODE_TREE=dev-instance CCR_VLLM_VERSION=0.1.dev1 MAA_ENDPOINT=https://sharedeus2.eus2.attest.azure.net ATTESTATION_BIN=/usr/local/bin/AttestationClient setsid nohup node server.js
+2026-12-08T19:50:45+0000 cci-gemma-vm sudo[941009]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941124]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941124]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941124]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941130]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 941011
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941130]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941130]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:51:57+0000 cci-gemma-vm sudo[941009]: pam_unix(sudo:session): session closed for user root
+2026-12-08T19:51:58+0000 cci-gemma-vm sudo[941133]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-08T19:51:58+0000 cci-gemma-vm sudo[941133]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T19:51:58+0000 cci-gemma-vm sudo[941133]: pam_unix(sudo:session): session closed for user root
+2026-12-08T20:01:32+0000 cci-gemma-vm sudo[942196]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/bash /tmp/ccr-model-manifest.sh
+2026-12-08T20:01:32+0000 cci-gemma-vm sudo[942196]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T20:01:48+0000 cci-gemma-vm sudo[942196]: pam_unix(sudo:session): session closed for user root
+2026-12-08T20:44:59+0000 cci-gemma-vm sudo[958430]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/setsid nohup bash /tmp/deploy-ccr.sh ccebe28
+2026-12-08T20:44:59+0000 cci-gemma-vm sudo[958430]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T20:44:59+0000 cci-gemma-vm sudo[958430]: pam_unix(sudo:session): session closed for user root
+2026-12-08T20:45:40+0000 cci-gemma-vm sudo[958569]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/setsid nohup bash /tmp/deploy-ccr.sh 3228021
+2026-12-08T20:45:40+0000 cci-gemma-vm sudo[958569]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-08T20:54:56+0000 cci-gemma-vm sudo[958569]: pam_unix(sudo:session): session closed for user root
+2026-12-09T01:06:34+0000 cci-gemma-vm sudo[967707]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ls /opt/cci/tls
+2026-12-09T01:06:34+0000 cci-gemma-vm sudo[967707]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T01:06:34+0000 cci-gemma-vm sudo[967707]: pam_unix(sudo:session): session closed for user root
+2026-12-09T01:06:34+0000 cci-gemma-vm sudo[967709]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/openssl x509 -in /opt/cci/tls/cert.pem -noout -fingerprint -sha256
+2026-12-09T01:06:34+0000 cci-gemma-vm sudo[967709]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T01:06:34+0000 cci-gemma-vm sudo[967709]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:35:54+0000 cci-gemma-vm sudo[971521]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/bash /tmp/deploy-ccr.sh c6cf84defe515d23706fd43d587b7bcd1b999c83
+2026-12-09T05:35:54+0000 cci-gemma-vm sudo[971521]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:44:57+0000 cci-gemma-vm sudo[971521]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:47:39+0000 cci-gemma-vm sudo[973508]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since 05:46:40 --until 05:47:30 --no-pager
+2026-12-09T05:47:39+0000 cci-gemma-vm sudo[973508]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:47:40+0000 cci-gemma-vm sudo[973508]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:47:40+0000 cci-gemma-vm sudo[973512]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --since 05:46:40 --until 05:47:30 --no-pager
+2026-12-09T05:47:40+0000 cci-gemma-vm sudo[973512]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:47:40+0000 cci-gemma-vm sudo[973512]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:48:46+0000 cci-gemma-vm sudo[973709]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/env TLS_DIR=/opt/cci/tls BACKEND_PORT=3999 HTTPS_PORT=8443 HTTP_PORT=8081 node /opt/cci/tls-proxy/server.js
+2026-12-09T05:48:46+0000 cci-gemma-vm sudo[973709]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:49:17+0000 cci-gemma-vm sudo[973822]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/pkill -f BACKEND_PORT=3999
+2026-12-09T05:49:17+0000 cci-gemma-vm sudo[973822]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:49:17+0000 cci-gemma-vm sudo[973822]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:49:17+0000 cci-gemma-vm sudo[973709]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:49:21+0000 cci-gemma-vm sudo[973870]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-09T05:49:21+0000 cci-gemma-vm sudo[973870]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:49:21+0000 cci-gemma-vm sudo[973870]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:49:21+0000 cci-gemma-vm sudo[973876]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 973700
+2026-12-09T05:49:21+0000 cci-gemma-vm sudo[973876]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:49:21+0000 cci-gemma-vm sudo[973876]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:49:22+0000 cci-gemma-vm sudo[973879]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltn
+2026-12-09T05:49:22+0000 cci-gemma-vm sudo[973879]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:49:22+0000 cci-gemma-vm sudo[973879]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:49:27+0000 cci-gemma-vm sudo[973939]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/env TLS_DIR=/opt/cci/tls BACKEND_PORT=3998 HTTPS_PORT=8443 HTTP_PORT=8081 node /opt/cci/tls-proxy/server.js
+2026-12-09T05:49:27+0000 cci-gemma-vm sudo[973939]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974101]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974101]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974101]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974107]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 973930
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974107]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974107]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974109]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 973941
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974109]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[974109]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:50:13+0000 cci-gemma-vm sudo[973939]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:50:14+0000 cci-gemma-vm sudo[974114]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/env TLS_DIR=/opt/cci/tls BACKEND_PORT=3000 HTTPS_PORT=8443 HTTP_PORT=8081 node /tmp/fixed-proxy.js
+2026-12-09T05:50:14+0000 cci-gemma-vm sudo[974114]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974184]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ss -ltnp
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974184]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974184]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974190]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/kill 974116
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974190]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974190]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974114]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974193]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/cp /opt/cci/tls-proxy/server.js /opt/cci/tls-proxy/server.js.before-hopfix
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974193]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974193]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974195]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/install -m 0644 /tmp/fixed-proxy.js /opt/cci/tls-proxy/server.js
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974195]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974195]: pam_unix(sudo:session): session closed for user root
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974197]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/systemctl restart cci-tls-proxy
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974197]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T05:51:04+0000 cci-gemma-vm sudo[974197]: pam_unix(sudo:session): session closed for user root
+2026-12-09T12:14:45+0000 cci-gemma-vm sudo[978222]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since -70min --no-pager
+2026-12-09T12:14:45+0000 cci-gemma-vm sudo[978222]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T12:14:45+0000 cci-gemma-vm sudo[978222]: pam_unix(sudo:session): session closed for user root
+2026-12-09T12:14:45+0000 cci-gemma-vm sudo[978226]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since -30min --no-pager
+2026-12-09T12:14:45+0000 cci-gemma-vm sudo[978226]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T12:14:45+0000 cci-gemma-vm sudo[978226]: pam_unix(sudo:session): session closed for user root
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978910]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp -n 12 --no-pager
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978910]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978910]: pam_unix(sudo:session): session closed for user root
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978913]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy -n 8 --no-pager
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978913]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978913]: pam_unix(sudo:session): session closed for user root
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978916]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm -n 5 --no-pager
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978916]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T12:35:33+0000 cci-gemma-vm sudo[978916]: pam_unix(sudo:session): session closed for user root
+2026-12-09T13:33:24+0000 cci-gemma-vm sudo[980029]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since -80min --no-pager
+2026-12-09T13:33:24+0000 cci-gemma-vm sudo[980029]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T13:33:24+0000 cci-gemma-vm sudo[980029]: pam_unix(sudo:session): session closed for user root
+2026-12-09T15:53:34+0000 cci-gemma-vm sudo[980631]: azureuser : PWD=/home/azureuser ; USER=root ; ENV=DEBIAN_FRONTEND=noninteractive ; COMMAND=/usr/bin/apt-get install -y -q python3.10-venv
+2026-12-09T15:53:34+0000 cci-gemma-vm sudo[980631]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T15:53:38+0000 cci-gemma-vm sudo[980631]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984477]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --disk-usage
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984477]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984477]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984479]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --list-boots --no-pager
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984479]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984479]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984482]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+2026-12-09T17:51:20+0000 cci-gemma-vm sudo[984482]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984482]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984486]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984486]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984486]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984490]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984490]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984490]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984494]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984494]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984494]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984498]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984498]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984498]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984502]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984502]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984502]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984506]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --no-pager --since 2026-11-28 -o short-iso
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984506]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:21+0000 cci-gemma-vm sudo[984506]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984566]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --disk-usage
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984566]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984566]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984568]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl --list-boots --no-pager
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984568]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984568]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984571]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984571]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984571]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984574]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984574]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984574]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984577]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984577]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984577]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984580]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --no-pager --since 2026-11-28 -o short-iso
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984580]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984580]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984583]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/grep -h sudo: /var/log/auth.log /var/log/auth.log.1 /var/log/auth.log.2.gz /var/log/auth.log.3.gz /var/log/auth.log.4.gz
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984583]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:28+0000 cci-gemma-vm sudo[984583]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984643]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/find /opt/cci -maxdepth 4 ( -name *.log -o -name *.out ) -type f -not -path */node_modules/* -printf '%10s  %p\\n'
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984643]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984643]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984647]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/ls -la /opt/cci/tls
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984647]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984647]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984651]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/dmesg
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984651]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:51:57+0000 cci-gemma-vm sudo[984651]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:52:45+0000 cci-gemma-vm sudo[984982]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --no-pager -o short-iso
+2026-12-09T17:52:45+0000 cci-gemma-vm sudo[984982]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984982]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984984]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --no-pager -o short-iso
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984984]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984984]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984986]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --no-pager -o short-iso
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984986]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984986]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984988]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -k --no-pager -o short-iso
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984988]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984988]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984992]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/dmesg
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984992]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[984992]: pam_unix(sudo:session): session closed for user root
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[985000]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --no-pager --since 2026-11-28 -o short-iso
+2026-12-09T17:52:46+0000 cci-gemma-vm sudo[985000]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)

@@ -1,0 +1,174 @@
+[main] waiting for the pilot to finish: 2026-11-29T23:16:43Z
+[main] start: 2026-11-29T23:24:03Z
+[scorer] fmt=channel K=50 queries=1500 done=0 to_do=220 chunks/query=7 parallel=3
+[scorer] 10/220 queries  8540 tok   49.9 tok/s  elapsed    2.9 min  eta  0.00 h
+[scorer] 20/220 queries  16680 tok   51.5 tok/s  elapsed    5.4 min  eta  0.00 h
+[scorer] 30/220 queries  25970 tok   52.1 tok/s  elapsed    8.3 min  eta  0.00 h
+[scorer] 40/220 queries  34510 tok   51.9 tok/s  elapsed   11.1 min  eta  0.00 h
+[scorer] 50/220 queries  43250 tok   51.8 tok/s  elapsed   13.9 min  eta  0.00 h
+[scorer] 60/220 queries  50640 tok   51.4 tok/s  elapsed   16.4 min  eta  0.00 h
+[scorer] 70/220 queries  58980 tok   51.4 tok/s  elapsed   19.1 min  eta  0.00 h
+[scorer] 80/220 queries  67720 tok   51.5 tok/s  elapsed   21.9 min  eta  0.00 h
+[scorer] 90/220 queries  75810 tok   51.4 tok/s  elapsed   24.6 min  eta  0.00 h
+[scorer] 100/220 queries  83700 tok   51.3 tok/s  elapsed   27.2 min  eta  0.00 h
+[scorer] 110/220 queries  92690 tok   51.3 tok/s  elapsed   30.1 min  eta  0.00 h
+[scorer] 120/220 queries  101480 tok   51.4 tok/s  elapsed   32.9 min  eta  0.00 h
+[scorer] 130/220 queries  110320 tok   51.4 tok/s  elapsed   35.8 min  eta  0.00 h
+[scorer] 140/220 queries  118260 tok   51.2 tok/s  elapsed   38.5 min  eta  0.00 h
+[scorer] 150/220 queries  125300 tok   51.0 tok/s  elapsed   40.9 min  eta  0.00 h
+[scorer] 160/220 queries  134040 tok   51.1 tok/s  elapsed   43.7 min  eta  0.00 h
+[scorer] 170/220 queries  143230 tok   50.9 tok/s  elapsed   46.9 min  eta  0.00 h
+[scorer] 180/220 queries  150770 tok   50.9 tok/s  elapsed   49.4 min  eta  0.00 h
+[scorer] 190/220 queries  160210 tok   51.0 tok/s  elapsed   52.3 min  eta  0.00 h
+[scorer] 200/220 queries  168450 tok   51.0 tok/s  elapsed   55.1 min  eta  0.00 h
+[scorer] 210/220 queries  177190 tok   51.0 tok/s  elapsed   57.9 min  eta  0.00 h
+[scorer] 220/220 queries  185830 tok   50.9 tok/s  elapsed   60.8 min  eta  0.00 h
+[scorer] finished: wrote 220 queries, 185830 tokens, 50.9 tok/s in 60.8 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1200 done=0 to_do=175 chunks/query=7 parallel=3
+[scorer] 10/175 queries  10340 tok   52.5 tok/s  elapsed    3.3 min  eta  0.00 h
+[scorer] 20/175 queries  19880 tok   50.8 tok/s  elapsed    6.5 min  eta  0.00 h
+[scorer] 30/175 queries  29620 tok   51.1 tok/s  elapsed    9.7 min  eta  0.00 h
+[scorer] 40/175 queries  39160 tok   51.2 tok/s  elapsed   12.7 min  eta  0.00 h
+[scorer] 50/175 queries  49500 tok   51.4 tok/s  elapsed   16.0 min  eta  0.00 h
+[scorer] 60/175 queries  59990 tok   51.7 tok/s  elapsed   19.3 min  eta  0.00 h
+[scorer] 70/175 queries  70280 tok   51.7 tok/s  elapsed   22.7 min  eta  0.00 h
+[scorer] 80/175 queries  80270 tok   51.4 tok/s  elapsed   26.0 min  eta  0.00 h
+[scorer] 90/175 queries  89910 tok   51.5 tok/s  elapsed   29.1 min  eta  0.00 h
+[scorer] 100/175 queries  99200 tok   51.4 tok/s  elapsed   32.2 min  eta  0.00 h
+[scorer] 110/175 queries  109540 tok   51.4 tok/s  elapsed   35.5 min  eta  0.00 h
+[scorer] 120/175 queries  120680 tok   51.7 tok/s  elapsed   38.9 min  eta  0.00 h
+[scorer] 130/175 queries  129970 tok   51.6 tok/s  elapsed   42.0 min  eta  0.00 h
+[scorer] 140/175 queries  140060 tok   51.6 tok/s  elapsed   45.2 min  eta  0.00 h
+[scorer] 150/175 queries  150050 tok   51.7 tok/s  elapsed   48.4 min  eta  0.00 h
+[scorer] 160/175 queries  160290 tok   51.8 tok/s  elapsed   51.6 min  eta  0.00 h
+[scorer] 170/175 queries  170430 tok   51.8 tok/s  elapsed   54.8 min  eta  0.00 h
+[scorer] finished: wrote 175 queries, 176250 tokens, 51.9 tok/s in 56.6 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1500 done=220 to_do=220 chunks/query=7 parallel=3
+[scorer] 10/220 queries  8890 tok   50.9 tok/s  elapsed    2.9 min  eta  0.00 h
+[scorer] 20/220 queries  18430 tok   51.2 tok/s  elapsed    6.0 min  eta  0.00 h
+[scorer] 30/220 queries  26970 tok   50.6 tok/s  elapsed    8.9 min  eta  0.00 h
+[scorer] 40/220 queries  35410 tok   50.6 tok/s  elapsed   11.7 min  eta  0.00 h
+[scorer] 50/220 queries  43650 tok   50.3 tok/s  elapsed   14.5 min  eta  0.00 h
+[scorer] 60/220 queries  51090 tok   50.0 tok/s  elapsed   17.0 min  eta  0.00 h
+[scorer] 70/220 queries  58980 tok   49.7 tok/s  elapsed   19.8 min  eta  0.00 h
+[scorer] 80/220 queries  67170 tok   49.7 tok/s  elapsed   22.5 min  eta  0.00 h
+[scorer] 90/220 queries  76010 tok   49.8 tok/s  elapsed   25.4 min  eta  0.00 h
+[scorer] 100/220 queries  84400 tok   49.8 tok/s  elapsed   28.2 min  eta  0.00 h
+[scorer] 110/220 queries  92840 tok   49.7 tok/s  elapsed   31.1 min  eta  0.00 h
+[scorer] 120/220 queries  101430 tok   49.8 tok/s  elapsed   33.9 min  eta  0.00 h
+[scorer] 130/220 queries  109670 tok   49.7 tok/s  elapsed   36.8 min  eta  0.00 h
+[scorer] 140/220 queries  118860 tok   49.8 tok/s  elapsed   39.8 min  eta  0.00 h
+[scorer] 150/220 queries  127000 tok   49.8 tok/s  elapsed   42.5 min  eta  0.00 h
+[scorer] 160/220 queries  136040 tok   49.8 tok/s  elapsed   45.5 min  eta  0.00 h
+[scorer] 170/220 queries  144830 tok   49.8 tok/s  elapsed   48.4 min  eta  0.00 h
+[scorer] 180/220 queries  153020 tok   49.7 tok/s  elapsed   51.3 min  eta  0.00 h
+[scorer] 190/220 queries  160260 tok   49.4 tok/s  elapsed   54.0 min  eta  0.00 h
+[scorer] 200/220 queries  168950 tok   49.3 tok/s  elapsed   57.1 min  eta  0.00 h
+[scorer] 210/220 queries  177740 tok   49.5 tok/s  elapsed   59.9 min  eta  0.00 h
+[scorer] 220/220 queries  186630 tok   49.5 tok/s  elapsed   62.8 min  eta  0.00 h
+[scorer] finished: wrote 220 queries, 186630 tokens, 49.5 tok/s in 62.8 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1200 done=175 to_do=175 chunks/query=7 parallel=3
+[scorer] 10/175 queries  11190 tok   53.4 tok/s  elapsed    3.5 min  eta  0.00 h
+[scorer] 20/175 queries  20630 tok   52.7 tok/s  elapsed    6.5 min  eta  0.00 h
+[scorer] 30/175 queries  31170 tok   53.0 tok/s  elapsed    9.8 min  eta  0.00 h
+[scorer] 40/175 queries  40210 tok   52.8 tok/s  elapsed   12.7 min  eta  0.00 h
+[scorer] 50/175 queries  50200 tok   52.7 tok/s  elapsed   15.9 min  eta  0.00 h
+[scorer] 60/175 queries  60490 tok   53.0 tok/s  elapsed   19.0 min  eta  0.00 h
+[scorer] 70/175 queries  70430 tok   53.2 tok/s  elapsed   22.1 min  eta  0.00 h
+[scorer] 80/175 queries  80670 tok   53.3 tok/s  elapsed   25.2 min  eta  0.00 h
+[scorer] 90/175 queries  90810 tok   53.4 tok/s  elapsed   28.3 min  eta  0.00 h
+[scorer] 100/175 queries  101100 tok   53.3 tok/s  elapsed   31.6 min  eta  0.00 h
+[scorer] 110/175 queries  111390 tok   53.5 tok/s  elapsed   34.7 min  eta  0.00 h
+[scorer] 120/175 queries  121430 tok   53.5 tok/s  elapsed   37.9 min  eta  0.00 h
+[scorer] 130/175 queries  132120 tok   53.5 tok/s  elapsed   41.2 min  eta  0.00 h
+[scorer] 140/175 queries  141810 tok   53.3 tok/s  elapsed   44.3 min  eta  0.00 h
+[scorer] 150/175 queries  151600 tok   53.3 tok/s  elapsed   47.4 min  eta  0.00 h
+[scorer] 160/175 queries  162140 tok   53.3 tok/s  elapsed   50.7 min  eta  0.00 h
+[scorer] 170/175 queries  172180 tok   53.3 tok/s  elapsed   53.9 min  eta  0.00 h
+[scorer] finished: wrote 175 queries, 177650 tokens, 53.3 tok/s in 55.5 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1500 done=440 to_do=220 chunks/query=7 parallel=3
+[scorer] 10/220 queries  8290 tok   49.4 tok/s  elapsed    2.8 min  eta  0.00 h
+[scorer] 20/220 queries  17080 tok   50.2 tok/s  elapsed    5.7 min  eta  0.00 h
+[scorer] 30/220 queries  24920 tok   50.1 tok/s  elapsed    8.3 min  eta  0.00 h
+[scorer] 40/220 queries  33460 tok   50.7 tok/s  elapsed   11.0 min  eta  0.00 h
+[scorer] 50/220 queries  41500 tok   50.0 tok/s  elapsed   13.8 min  eta  0.00 h
+[scorer] 60/220 queries  49640 tok   50.1 tok/s  elapsed   16.5 min  eta  0.00 h
+[scorer] 70/220 queries  58480 tok   50.1 tok/s  elapsed   19.4 min  eta  0.00 h
+[scorer] 80/220 queries  65870 tok   49.8 tok/s  elapsed   22.0 min  eta  0.00 h
+[scorer] 90/220 queries  74160 tok   49.9 tok/s  elapsed   24.8 min  eta  0.00 h
+[scorer] 100/220 queries  82900 tok   50.1 tok/s  elapsed   27.6 min  eta  0.00 h
+[scorer] 110/220 queries  91390 tok   50.1 tok/s  elapsed   30.4 min  eta  0.00 h
+[scorer] 120/220 queries  100430 tok   50.5 tok/s  elapsed   33.2 min  eta  0.00 h
+[scorer] 130/220 queries  108970 tok   50.4 tok/s  elapsed   36.0 min  eta  0.00 h
+[scorer] 140/220 queries  117710 tok   50.4 tok/s  elapsed   38.9 min  eta  0.00 h
+[scorer] 150/220 queries  125800 tok   50.4 tok/s  elapsed   41.6 min  eta  0.00 h
+[scorer] 160/220 queries  134690 tok   50.5 tok/s  elapsed   44.5 min  eta  0.00 h
+[scorer] 170/220 queries  143280 tok   50.5 tok/s  elapsed   47.3 min  eta  0.00 h
+[scorer] 180/220 queries  152120 tok   50.6 tok/s  elapsed   50.1 min  eta  0.00 h
+[scorer] 190/220 queries  161060 tok   50.7 tok/s  elapsed   53.0 min  eta  0.00 h
+[scorer] 200/220 queries  169950 tok   50.7 tok/s  elapsed   55.9 min  eta  0.00 h
+[scorer] 210/220 queries  178690 tok   50.7 tok/s  elapsed   58.7 min  eta  0.00 h
+[scorer] 220/220 queries  186180 tok   50.7 tok/s  elapsed   61.2 min  eta  0.00 h
+[scorer] finished: wrote 220 queries, 186180 tokens, 50.7 tok/s in 61.2 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1200 done=350 to_do=175 chunks/query=7 parallel=3
+[scorer] 10/175 queries  10390 tok   52.4 tok/s  elapsed    3.3 min  eta  0.00 h
+[scorer] 20/175 queries  21280 tok   53.8 tok/s  elapsed    6.6 min  eta  0.00 h
+[scorer] 30/175 queries  30270 tok   53.6 tok/s  elapsed    9.4 min  eta  0.00 h
+[scorer] 40/175 queries  40410 tok   53.3 tok/s  elapsed   12.6 min  eta  0.00 h
+[scorer] 50/175 queries  50100 tok   53.4 tok/s  elapsed   15.6 min  eta  0.00 h
+[scorer] 60/175 queries  61490 tok   53.9 tok/s  elapsed   19.0 min  eta  0.00 h
+[scorer] 70/175 queries  71080 tok   53.5 tok/s  elapsed   22.1 min  eta  0.00 h
+[scorer] 80/175 queries  81070 tok   53.8 tok/s  elapsed   25.1 min  eta  0.00 h
+[scorer] 90/175 queries  92560 tok   54.1 tok/s  elapsed   28.5 min  eta  0.00 h
+[scorer] 100/175 queries  102850 tok   53.9 tok/s  elapsed   31.8 min  eta  0.00 h
+[scorer] 110/175 queries  114940 tok   54.3 tok/s  elapsed   35.3 min  eta  0.00 h
+[scorer] 120/175 queries  124530 tok   54.2 tok/s  elapsed   38.3 min  eta  0.00 h
+[scorer] 130/175 queries  134620 tok   54.1 tok/s  elapsed   41.5 min  eta  0.00 h
+[scorer] 140/175 queries  145760 tok   54.1 tok/s  elapsed   44.9 min  eta  0.00 h
+[scorer] 150/175 queries  156400 tok   54.3 tok/s  elapsed   48.0 min  eta  0.00 h
+[scorer] 160/175 queries  167440 tok   54.2 tok/s  elapsed   51.5 min  eta  0.00 h
+[scorer] 170/175 queries  178180 tok   54.3 tok/s  elapsed   54.7 min  eta  0.00 h
+[scorer] finished: wrote 175 queries, 183050 tokens, 54.3 tok/s in 56.2 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1500 done=660 to_do=215 chunks/query=7 parallel=3
+[scorer] 10/215 queries  8740 tok   50.8 tok/s  elapsed    2.9 min  eta  0.00 h
+[scorer] 20/215 queries  17480 tok   51.9 tok/s  elapsed    5.6 min  eta  0.00 h
+[scorer] 30/215 queries  26070 tok   52.2 tok/s  elapsed    8.3 min  eta  0.00 h
+[scorer] 40/215 queries  34360 tok   51.8 tok/s  elapsed   11.0 min  eta  0.00 h
+[scorer] 50/215 queries  42950 tok   51.7 tok/s  elapsed   13.9 min  eta  0.00 h
+[scorer] 60/215 queries  52040 tok   51.8 tok/s  elapsed   16.7 min  eta  0.00 h
+[scorer] 70/215 queries  59730 tok   51.7 tok/s  elapsed   19.3 min  eta  0.00 h
+[scorer] 80/215 queries  67620 tok   51.3 tok/s  elapsed   22.0 min  eta  0.00 h
+[scorer] 90/215 queries  75810 tok   51.3 tok/s  elapsed   24.6 min  eta  0.00 h
+[scorer] 100/215 queries  84000 tok   51.1 tok/s  elapsed   27.4 min  eta  0.00 h
+[scorer] 110/215 queries  92590 tok   51.1 tok/s  elapsed   30.2 min  eta  0.00 h
+[scorer] 120/215 queries  100780 tok   51.1 tok/s  elapsed   32.9 min  eta  0.00 h
+[scorer] 130/215 queries  109170 tok   51.2 tok/s  elapsed   35.6 min  eta  0.00 h
+[scorer] 140/215 queries  117360 tok   51.0 tok/s  elapsed   38.3 min  eta  0.00 h
+[scorer] 150/215 queries  126450 tok   51.1 tok/s  elapsed   41.2 min  eta  0.00 h
+[scorer] 160/215 queries  134490 tok   51.1 tok/s  elapsed   43.9 min  eta  0.00 h
+[scorer] 170/215 queries  142530 tok   50.9 tok/s  elapsed   46.6 min  eta  0.00 h
+[scorer] 180/215 queries  151170 tok   51.0 tok/s  elapsed   49.4 min  eta  0.00 h
+[scorer] 190/215 queries  160210 tok   51.0 tok/s  elapsed   52.3 min  eta  0.00 h
+[scorer] 200/215 queries  168750 tok   50.9 tok/s  elapsed   55.3 min  eta  0.00 h
+[scorer] 210/215 queries  176740 tok   50.9 tok/s  elapsed   57.9 min  eta  0.00 h
+[scorer] finished: wrote 215 queries, 181435 tokens, 50.9 tok/s in 59.4 min (complete or budget reached)
+[scorer] fmt=channel K=50 queries=1200 done=525 to_do=175 chunks/query=7 parallel=3
+[scorer] 10/175 queries  10240 tok   53.8 tok/s  elapsed    3.2 min  eta  0.00 h
+[scorer] 20/175 queries  19880 tok   52.4 tok/s  elapsed    6.3 min  eta  0.00 h
+[scorer] 30/175 queries  29470 tok   52.8 tok/s  elapsed    9.3 min  eta  0.00 h
+[scorer] 40/175 queries  39960 tok   53.1 tok/s  elapsed   12.6 min  eta  0.00 h
+[scorer] 50/175 queries  49700 tok   52.8 tok/s  elapsed   15.7 min  eta  0.00 h
+[scorer] 60/175 queries  59890 tok   53.1 tok/s  elapsed   18.8 min  eta  0.00 h
+[scorer] 70/175 queries  70030 tok   53.1 tok/s  elapsed   22.0 min  eta  0.00 h
+[scorer] 80/175 queries  80620 tok   53.1 tok/s  elapsed   25.3 min  eta  0.00 h
+[scorer] 90/175 queries  90560 tok   53.2 tok/s  elapsed   28.4 min  eta  0.00 h
+[scorer] 100/175 queries  99200 tok   53.0 tok/s  elapsed   31.2 min  eta  0.00 h
+[scorer] 110/175 queries  109490 tok   52.9 tok/s  elapsed   34.5 min  eta  0.00 h
+[scorer] 120/175 queries  120030 tok   53.0 tok/s  elapsed   37.8 min  eta  0.00 h
+[scorer] 130/175 queries  130970 tok   53.1 tok/s  elapsed   41.1 min  eta  0.00 h
+[scorer] 140/175 queries  141310 tok   53.1 tok/s  elapsed   44.4 min  eta  0.00 h
+[scorer] 150/175 queries  152450 tok   53.2 tok/s  elapsed   47.7 min  eta  0.00 h
+[scorer] 160/175 queries  163190 tok   53.2 tok/s  elapsed   51.1 min  eta  0.00 h
+[scorer] 170/175 queries  172180 tok   53.1 tok/s  elapsed   54.1 min  eta  0.00 h
+[scorer] finished: wrote 175 queries, 177750 tokens, 53.1 tok/s in 55.8 min (complete or budget reached)
+[main] MAIN_DONE: 2026-11-30T07:12:23Z

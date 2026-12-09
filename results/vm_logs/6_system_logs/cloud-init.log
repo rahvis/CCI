@@ -1,0 +1,966 @@
+2026-09-21 00:45:01,867 - log_util.py[DEBUG]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init-local' at Mon, 21 Sep 2026 00:45:01 +0000. Up 9.03 seconds.
+2026-09-21 00:45:01,867 - main.py[INFO]: PID [1] started cloud-init 'init-local'.
+2026-09-21 00:45:01,867 - main.py[DEBUG]: No kernel command line url found.
+2026-09-21 00:45:01,867 - main.py[DEBUG]: Closing stdin
+2026-09-21 00:45:01,872 - util.py[DEBUG]: Writing to /var/log/cloud-init.log - ab: [640] 0 bytes
+2026-09-21 00:45:01,873 - util.py[DEBUG]: Changing the ownership of /var/log/cloud-init.log to 104:4
+2026-09-21 00:45:01,873 - util.py[DEBUG]: Writing to /var/lib/cloud/data/python-version - wb: [644] 4 bytes
+2026-09-21 00:45:01,873 - util.py[DEBUG]: Attempting to remove /var/lib/cloud/instance/boot-finished
+2026-09-21 00:45:01,873 - handlers.py[DEBUG]: start: init-local/check-cache: attempting to read from cache [check]
+2026-09-21 00:45:01,873 - util.py[DEBUG]: Reading from /var/lib/cloud/instance/obj.pkl (quiet=False)
+2026-09-21 00:45:01,874 - stages.py[DEBUG]: no cache found
+2026-09-21 00:45:01,874 - handlers.py[DEBUG]: finish: init-local/check-cache: SUCCESS: no cache found (duration: 0.000s)
+2026-09-21 00:45:01,876 - stages.py[DEBUG]: Using distro class <class 'cloudinit.distros.ubuntu.Distro'>
+2026-09-21 00:45:01,876 - sources[DEBUG]: Looking for data source in: ['Azure'], via packages ['', 'cloudinit.sources'] that matches dependencies ['FILESYSTEM']
+2026-09-21 00:45:01,997 - sources[DEBUG]: Searching for local data source in: ['DataSourceAzure']
+2026-09-21 00:45:01,997 - handlers.py[DEBUG]: start: init-local/search-Azure: searching for local data from DataSourceAzure
+2026-09-21 00:45:01,997 - sources[DEBUG]: Seeing if we can get any data from <class 'cloudinit.sources.DataSourceAzure.DataSourceAzure'>
+2026-09-21 00:45:01,997 - sources[DEBUG]: Update datasource metadata and network config due to events: boot-new-instance
+2026-09-21 00:45:01,998 - sources[DEBUG]: Datasource list set to use a single datasource DataSourceAzure [seed=None].
+2026-09-21 00:45:01,998 - handlers.py[DEBUG]: start: azure-ds/_get_data: _get_data
+2026-09-21 00:45:01,998 - handlers.py[DEBUG]: start: azure-ds/get_boot_telemetry: get_boot_telemetry
+2026-09-21 00:45:01,998 - azure.py[DEBUG]: Collecting boot telemetry
+2026-09-21 00:45:01,998 - util.py[DEBUG]: Reading from /proc/uptime (quiet=False)
+2026-09-21 00:45:01,998 - util.py[DEBUG]: Reading 11 bytes from /proc/uptime
+2026-09-21 00:45:01,998 - subp.py[DEBUG]: Running command ['systemctl', 'show', '-p', 'UserspaceTimestampMonotonic'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,059 - performance.py[DEBUG]: Running ['systemctl', 'show', '-p', 'UserspaceTimestampMonotonic'] took 0.061 seconds
+2026-09-21 00:45:02,059 - subp.py[DEBUG]: Running command ['systemctl', 'show', 'cloud-init-local', '-p', 'InactiveExitTimestampMonotonic'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,066 - handlers.py[DEBUG]: boot-telemetry: boot-telemetry: kernel_start=2026-09-21T00:44:52.798403+00:00 user_start=2026-09-21T00:44:56.418615+00:00 cloudinit_activation=2026-09-21T00:44:59.077148+00:00
+2026-09-21 00:45:02,066 - handlers.py[DEBUG]: finish: azure-ds/get_boot_telemetry: SUCCESS: get_boot_telemetry (duration: 0.069s)
+2026-09-21 00:45:02,066 - handlers.py[DEBUG]: start: azure-ds/get_system_info: get_system_info
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: system-info: system information: cloudinit_version=26.1-0ubuntu1~22.04.1, kernel_version=6.8.0-1064-azure-fde, variant=ubuntu, distro_name=ubuntu, distro_version=22.04, flavor=jammy, python_version=3.10.12
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: finish: azure-ds/get_system_info: SUCCESS: get_system_info (duration: 0.000s)
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: start: azure-ds/crawl_metadata: crawl_metadata
+2026-09-21 00:45:02,067 - dmi.py[DEBUG]: querying dmi data /sys/class/dmi/id/product_uuid
+2026-09-21 00:45:02,067 - identity.py[DEBUG]: Read product uuid: <redacted-guid-0004>
+2026-09-21 00:45:02,067 - azure.py[INFO]: Azure VM ID: <redacted-guid-0004> System UUID: <redacted-guid-0004>
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: start: azure-ds/list_possible_azure_ds: list_possible_azure_ds
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: finish: azure-ds/list_possible_azure_ds: SUCCESS: list_possible_azure_ds (duration: 0.000s)
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: start: azure-ds/load_azure_ds_dir: load_azure_ds_dir
+2026-09-21 00:45:02,067 - handlers.py[DEBUG]: finish: azure-ds/load_azure_ds_dir: FAIL: load_azure_ds_dir (duration: 0.000s)
+2026-09-21 00:45:02,067 - azure.py[DEBUG]: Did not find Azure data source in /var/lib/cloud/seed/azure
+2026-09-21 00:45:02,067 - util.py[DEBUG]: Reading from /proc/mounts (quiet=False)
+2026-09-21 00:45:02,067 - util.py[DEBUG]: Reading 2234 bytes from /proc/mounts
+2026-09-21 00:45:02,068 - util.py[DEBUG]: Fetched {'proc': {'fstype': 'proc', 'mountpoint': '/proc', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'sysfs': {'fstype': 'sysfs', 'mountpoint': '/sys', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'devtmpfs': {'fstype': 'devtmpfs', 'mountpoint': '/dev', 'opts': 'rw,nosuid,size=4096k,nr_inodes=131072,mode=755,inode64'}, 'securityfs': {'fstype': 'securityfs', 'mountpoint': '/sys/kernel/security', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'tmpfs': {'fstype': 'tmpfs', 'mountpoint': '/run/lock', 'opts': 'rw,nosuid,nodev,noexec,relatime,size=5120k,inode64'}, 'devpts': {'fstype': 'devpts', 'mountpoint': '/dev/pts', 'opts': 'rw,nosuid,noexec,relatime,gid=5,mode=620,ptmxmode=000'}, 'cgroup2': {'fstype': 'cgroup2', 'mountpoint': '/sys/fs/cgroup', 'opts': 'rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot'}, 'pstore': {'fstype': 'pstore', 'mountpoint': '/sys/fs/pstore', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'efivarfs': {'fstype': 'efivarfs', 'mountpoint': '/sys/firmware/efi/efivars', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'bpf': {'fstype': 'bpf', 'mountpoint': '/sys/fs/bpf', 'opts': 'rw,nosuid,nodev,noexec,relatime,mode=700'}, 'hugetlbfs': {'fstype': 'hugetlbfs', 'mountpoint': '/dev/hugepages', 'opts': 'rw,relatime,pagesize=2M'}, 'mqueue': {'fstype': 'mqueue', 'mountpoint': '/dev/mqueue', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'debugfs': {'fstype': 'debugfs', 'mountpoint': '/sys/kernel/debug', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'tracefs': {'fstype': 'tracefs', 'mountpoint': '/sys/kernel/tracing', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'fusectl': {'fstype': 'fusectl', 'mountpoint': '/sys/fs/fuse/connections', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, 'configfs': {'fstype': 'configfs', 'mountpoint': '/sys/kernel/config', 'opts': 'rw,nosuid,nodev,noexec,relatime'}, '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>': {'fstype': 'ext4', 'mountpoint': '/', 'opts': 'rw,relatime,discard,errors=remount-ro'}, 'systemd-1': {'fstype': 'autofs', 'mountpoint': '/proc/sys/fs/binfmt_misc', 'opts': 'rw,relatime,fd=30,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=1884'}, 'ramfs': {'fstype': 'ramfs', 'mountpoint': '/run/credentials/systemd-sysusers.service', 'opts': 'ro,nosuid,nodev,noexec,relatime,mode=700'}, '/dev/loop0': {'fstype': 'squashfs', 'mountpoint': '/snap/lxd/40575', 'opts': 'ro,nodev,relatime,errors=continue,threads=single'}, '/dev/loop1': {'fstype': 'squashfs', 'mountpoint': '/snap/core22/2437', 'opts': 'ro,nodev,relatime,errors=continue,threads=single'}, '/dev/loop2': {'fstype': 'squashfs', 'mountpoint': '/snap/snapd/27710', 'opts': 'ro,nodev,relatime,errors=continue,threads=single'}, '/dev/sda15': {'fstype': 'vfat', 'mountpoint': '/boot/efi', 'opts': 'rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro'}, 'binfmt_misc': {'fstype': 'binfmt_misc', 'mountpoint': '/proc/sys/fs/binfmt_misc', 'opts': 'rw,nosuid,nodev,noexec,relatime'}} mounts from proc
+2026-09-21 00:45:02,068 - subp.py[DEBUG]: Running command ['mount', '-o', 'ro', '-t', 'auto', '/dev/sr0', '/run/cloud-init/tmp/tmpykvpa44q'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,141 - performance.py[DEBUG]: Running ['mount', '-o', 'ro', '-t', 'auto', '/dev/sr0', '/run/cloud-init/tmp/tmpykvpa44q'] took 0.072 seconds
+2026-09-21 00:45:02,141 - handlers.py[DEBUG]: start: azure-ds/load_azure_ds_dir: load_azure_ds_dir
+2026-09-21 00:45:02,141 - handlers.py[DEBUG]: start: azure-ds/read_azure_ovf: read_azure_ovf
+2026-09-21 00:45:02,142 - azure.py[DEBUG]: missing configuration for 'CustomData'
+2026-09-21 00:45:02,142 - azure.py[DEBUG]: missing configuration for 'UserPassword'
+2026-09-21 00:45:02,142 - azure.py[DEBUG]: missing configuration for 'Fingerprint'
+2026-09-21 00:45:02,142 - azure.py[DEBUG]: missing configuration for 'PreprovisionedVMType'
+2026-09-21 00:45:02,142 - azure.py[DEBUG]: missing configuration for 'ProvisionGuestProxyAgent'
+2026-09-21 00:45:02,142 - azure.py[INFO]: PreprovisionedVm: False
+2026-09-21 00:45:02,142 - azure.py[INFO]: PreprovisionedVMType: None
+2026-09-21 00:45:02,142 - azure.py[INFO]: ProvisionGuestProxyAgent: False
+2026-09-21 00:45:02,142 - handlers.py[DEBUG]: finish: azure-ds/read_azure_ovf: SUCCESS: read_azure_ovf (duration: 0.001s)
+2026-09-21 00:45:02,142 - handlers.py[DEBUG]: finish: azure-ds/load_azure_ds_dir: SUCCESS: load_azure_ds_dir (duration: 0.002s)
+2026-09-21 00:45:02,142 - subp.py[DEBUG]: Running command ['umount', '/run/cloud-init/tmp/tmpykvpa44q'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,146 - azure.py[DEBUG]: Found provisioning metadata in /dev/sr0
+2026-09-21 00:45:02,146 - handlers.py[DEBUG]: start: azure-ds/_setup_ephemeral_networking: _setup_ephemeral_networking
+2026-09-21 00:45:02,146 - subp.py[DEBUG]: Running command ['ip', '--json', 'addr'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,287 - performance.py[DEBUG]: Running ['ip', '--json', 'addr'] took 0.141 seconds
+2026-09-21 00:45:02,287 - handlers.py[DEBUG]: start: azure-ds/obtain-dhcp-lease: obtain dhcp lease
+2026-09-21 00:45:02,287 - util.py[DEBUG]: Reading from /sys/class/net/eth0/name_assign_type (quiet=False)
+2026-09-21 00:45:02,287 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/name_assign_type
+2026-09-21 00:45:02,287 - net[DEBUG]: Found unstable nic names: ['eth0']; calling udevadm settle
+2026-09-21 00:45:02,288 - subp.py[DEBUG]: Running command ['udevadm', 'settle'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,291 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,291 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,291 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,291 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,291 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/eth0/carrier (quiet=False)
+2026-09-21 00:45:02,292 - net[DEBUG]: Interface has no carrier: eth0
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/eth0/dormant (quiet=False)
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/eth0/operstate (quiet=False)
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading 5 bytes from /sys/class/net/eth0/operstate
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,292 - net[DEBUG]: ovs-vsctl not in PATH; not detecting Open vSwitch interfaces
+2026-09-21 00:45:02,292 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,293 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,294 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,294 - azure.py[DEBUG]: Bringing up ephemeral networking with iface=eth0 mac=<redacted-mac-0001> driver=hv_netvsc: [('lo', '00:00:00:00:00:00', None, None), ('eth0', '<redacted-mac-0001>', 'hv_netvsc', '0x3')]
+2026-09-21 00:45:02,294 - distros[DEBUG]: Using configured dhcp client priority list: ['dhclient', 'dhcpcd', 'udhcpc']
+2026-09-21 00:45:02,294 - distros[DEBUG]: DHCP client selected: dhclient
+2026-09-21 00:45:02,294 - dhcp.py[DEBUG]: Performing a dhcp discovery on eth0
+2026-09-21 00:45:02,294 - subp.py[DEBUG]: Running command ['ip', 'link', 'set', 'dev', 'eth0', 'up'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,297 - util.py[DEBUG]: Reading from /sys/class/net/eth0/type (quiet=False)
+2026-09-21 00:45:02,297 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/type
+2026-09-21 00:45:02,297 - subp.py[DEBUG]: Running command ['/usr/sbin/dhclient', '-1', '-v', '-lf', '/run/dhclient.lease', '-pf', '/run/dhclient.pid', '-sf', '/bin/true', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,442 - performance.py[DEBUG]: Running ['/usr/sbin/dhclient', '-1', '-v', '-lf', '/run/dhclient.lease', '-pf', '/run/dhclient.pid', '-sf', '/bin/true', 'eth0'] took 0.145 seconds
+2026-09-21 00:45:02,442 - util.py[DEBUG]: All files appeared after 0 seconds: ['/run/dhclient.pid', '/run/dhclient.lease']
+2026-09-21 00:45:02,442 - util.py[DEBUG]: Reading from /run/dhclient.pid (quiet=False)
+2026-09-21 00:45:02,442 - util.py[DEBUG]: Reading 4 bytes from /run/dhclient.pid
+2026-09-21 00:45:02,442 - util.py[DEBUG]: Reading from /proc/527/stat (quiet=True)
+2026-09-21 00:45:02,442 - util.py[DEBUG]: Reading 302 bytes from /proc/527/stat
+2026-09-21 00:45:02,443 - dhcp.py[DEBUG]: killing dhclient with pid=527
+2026-09-21 00:45:02,443 - azure.py[DEBUG]: dhcp client stdout for interface=eth0: 
+2026-09-21 00:45:02,443 - azure.py[DEBUG]: dhcp client stderr for interface=eth0: Internet Systems Consortium DHCP Client 4.4.1
+Copyright 2004-2018 Internet Systems Consortium.
+All rights reserved.
+For info, please visit https://www.isc.org/software/dhcp/
+
+execve (/bin/true, ...): Permission denied
+Listening on LPF/eth0/<redacted-mac-0001>
+Sending on   LPF/eth0/<redacted-mac-0001>
+Sending on   Socket/fallback
+DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 3 (xid=0x36bd6927)
+DHCPOFFER of 10.20.1.4 from 168.63.129.16
+DHCPREQUEST for 10.20.1.4 on eth0 to 255.255.255.255 port 67 (xid=0x2769bd36)
+DHCPACK of 10.20.1.4 from 168.63.129.16 (xid=0x36bd6927)
+execve (/bin/true, ...): Permission denied
+Timeout too large reducing to: 2147483646 (TIME_MAX - 1)
+bound to 10.20.1.4 -- renewal in 4294967295 seconds.
+
+2026-09-21 00:45:02,443 - util.py[DEBUG]: Reading from /run/dhclient.lease (quiet=False)
+2026-09-21 00:45:02,443 - util.py[DEBUG]: Reading 731 bytes from /run/dhclient.lease
+2026-09-21 00:45:02,443 - ephemeral.py[DEBUG]: Received dhcp lease on eth0 for 10.20.1.4/<redacted-ipv4-4629>
+2026-09-21 00:45:02,444 - ephemeral.py[DEBUG]: Attempting setup of ephemeral network on eth0 with 10.20.1.4/24 brd 10.20.1.255
+2026-09-21 00:45:02,444 - subp.py[DEBUG]: Running command ['ip', '--json', 'addr'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,446 - subp.py[DEBUG]: Running command ['ip', '-family', 'inet', 'addr', 'add', '10.20.1.4/24', 'broadcast', '10.20.1.255', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,448 - ephemeral.py[DEBUG]: Skip bringing up network link: interface eth0 is already up
+2026-09-21 00:45:02,448 - subp.py[DEBUG]: Running command ['ip', '-4', 'route', 'append', '0.0.0.0/0', 'via', '10.20.1.1', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,450 - subp.py[DEBUG]: Running command ['ip', '-4', 'route', 'append', '168.63.129.16/32', 'via', '10.20.1.1', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,452 - subp.py[DEBUG]: Running command ['ip', '-4', 'route', 'append', '169.254.169.254/32', 'via', '10.20.1.1', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,454 - handlers.py[DEBUG]: start: azure-ds/_check_if_primary: _check_if_primary
+2026-09-21 00:45:02,454 - handlers.py[DEBUG]: finish: azure-ds/_check_if_primary: SUCCESS: _check_if_primary (duration: 0.000s)
+2026-09-21 00:45:02,454 - azure.py[DEBUG]: Obtained DHCP lease on interface 'eth0' (primary=True driver='hv_netvsc' router='10.20.1.1' routes=[('0.0.0.0/0', '10.20.1.1'), ('168.63.129.16/32', '10.20.1.1'), ('169.254.169.254/32', '10.20.1.1')] lease={'interface': 'eth0', 'fixed-address': '10.20.1.4', 'server-name': 'IAD201051317045', 'subnet-mask': '<redacted-ipv4-4629>', 'dhcp-lease-time': '4294967295', 'routers': '10.20.1.1', 'dhcp-message-type': '5', 'dhcp-server-identifier': '168.63.129.16', 'domain-name-servers': '168.63.129.16', 'unknown-243': '1', 'dhcp-renewal-time': '4294967295', 'rfc3442-classless-static-routes': '0,10,20,1,1,32,168,63,129,16,10,20,1,1,32,169,254,169,254,10,20,1,1', 'unknown-245': '168.63.129.16', 'dhcp-rebinding-time': '4294967295', 'domain-name': 'ii0cp2tcb1curjriyh3lh1v01e.bx.internal.cloudapp.net', 'renew': '4 2162/10/28 07:13:17', 'rebind': '4 2162/10/28 07:13:17', 'expire': '4 2162/10/28 07:13:17'} imds_routed=True wireserver_routed=True)
+2026-09-21 00:45:02,454 - handlers.py[DEBUG]: finish: azure-ds/obtain-dhcp-lease: SUCCESS: obtain dhcp lease (duration: 0.167s)
+2026-09-21 00:45:02,454 - handlers.py[DEBUG]: finish: azure-ds/_setup_ephemeral_networking: SUCCESS: _setup_ephemeral_networking (duration: 0.308s)
+2026-09-21 00:45:02,454 - handlers.py[DEBUG]: start: azure-ds/get_metadata_from_imds: get_metadata_from_imds
+2026-09-21 00:45:02,455 - url_helper.py[DEBUG]: [0/infinite] open 'http://169.254.169.254/metadata/instance?api-version=2021-08-01&extended=true' with {'url': 'http://169.254.169.254/metadata/instance?api-version=2021-08-01&extended=true', 'stream': False, 'allow_redirects': True, 'method': 'GET', 'timeout': 30.0, 'headers': {'Metadata': 'true', 'x-ms-client-request-id': '<redacted-guid-0005>', 'User-Agent': 'Cloud-Init/26.1-0ubuntu1~22.04.1'}} configuration
+2026-09-21 00:45:02,579 - url_helper.py[DEBUG]: Read from http://169.254.169.254/metadata/instance?api-version=2021-08-01&extended=true (200, 2343b) after 1 attempts
+2026-09-21 00:45:02,580 - handlers.py[DEBUG]: finish: azure-ds/get_metadata_from_imds: SUCCESS: get_metadata_from_imds (duration: 0.126s)
+2026-09-21 00:45:02,580 - azure.py[INFO]: PPS type: None
+2026-09-21 00:45:02,580 - handlers.py[DEBUG]: start: azure-ds/validate_imds_network_metadata: validate_imds_network_metadata
+2026-09-21 00:45:02,580 - handlers.py[DEBUG]: start: azure-ds/get_hv_netvsc_macs_normalized: get_hv_netvsc_macs_normalized
+2026-09-21 00:45:02,580 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:02,580 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:02,580 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,580 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,581 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,581 - handlers.py[DEBUG]: finish: azure-ds/get_hv_netvsc_macs_normalized: SUCCESS: get_hv_netvsc_macs_normalized (duration: 0.001s)
+2026-09-21 00:45:02,581 - handlers.py[DEBUG]: finish: azure-ds/validate_imds_network_metadata: SUCCESS: validate_imds_network_metadata (duration: 0.001s)
+2026-09-21 00:45:02,582 - DataSourceAzure.py[DEBUG]: Username retrieved from IMDS: azureuser
+2026-09-21 00:45:02,582 - DataSourceAzure.py[DEBUG]: Hostname retrieved from IMDS: cci-gemma-vm
+2026-09-21 00:45:02,582 - DataSourceAzure.py[DEBUG]: Disable password retrieved from IMDS: True
+2026-09-21 00:45:02,582 - handlers.py[DEBUG]: start: azure-ds/_get_random_seed: _get_random_seed
+2026-09-21 00:45:02,582 - util.py[DEBUG]: Reading from /sys/firmware/acpi/tables/OEM0 (quiet=True)
+2026-09-21 00:45:02,582 - util.py[DEBUG]: Reading 100 bytes from /sys/firmware/acpi/tables/OEM0
+2026-09-21 00:45:02,582 - handlers.py[DEBUG]: finish: azure-ds/_get_random_seed: SUCCESS: _get_random_seed (duration: 0.000s)
+2026-09-21 00:45:02,582 - handlers.py[DEBUG]: start: azure-ds/_determine_wireserver_pubkey_info: _determine_wireserver_pubkey_info
+2026-09-21 00:45:02,582 - azure.py[DEBUG]: Retrieved 1 keys from IMDS
+2026-09-21 00:45:02,582 - handlers.py[DEBUG]: finish: azure-ds/_determine_wireserver_pubkey_info: SUCCESS: _determine_wireserver_pubkey_info (duration: 0.000s)
+2026-09-21 00:45:02,582 - handlers.py[DEBUG]: start: azure-ds/_report_ready: _report_ready
+2026-09-21 00:45:02,582 - handlers.py[DEBUG]: start: azure-ds/report_dmesg_to_kvp: report_dmesg_to_kvp
+2026-09-21 00:45:02,582 - azure.py[DEBUG]: Dumping dmesg log to KVP
+2026-09-21 00:45:02,582 - subp.py[DEBUG]: Running command ['dmesg'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,609 - performance.py[DEBUG]: Running ['dmesg'] took 0.027 seconds
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: finish: azure-ds/report_dmesg_to_kvp: SUCCESS: report_dmesg_to_kvp (duration: 0.028s)
+2026-09-21 00:45:02,611 - kvp.py[DEBUG]: KVP handler not enabled, skipping host report.
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: start: azure-ds/get_metadata_from_fabric: get_metadata_from_fabric
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: start: azure-ds/register_with_azure_and_fetch_data: register_with_azure_and_fetch_data
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: start: azure-ds/_fetch_goal_state_from_azure: _fetch_goal_state_from_azure
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: start: azure-ds/_get_raw_goal_state_xml_from_azure: _get_raw_goal_state_xml_from_azure
+2026-09-21 00:45:02,611 - azure.py[INFO]: Registering with Azure...
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: start: azure-ds/goalstate-retrieval: retrieve goalstate
+2026-09-21 00:45:02,611 - handlers.py[DEBUG]: start: azure-ds/http_with_retries: http_with_retries
+2026-09-21 00:45:02,611 - url_helper.py[DEBUG]: [0/1] open 'http://168.63.129.16/machine/?comp=goalstate' with {'url': 'http://168.63.129.16/machine/?comp=goalstate', 'stream': False, 'allow_redirects': True, 'method': 'GET', 'timeout': (5, 60), 'headers': {'x-ms-agent-name': 'WALinuxAgent', 'x-ms-version': '2012-11-30', 'User-Agent': 'Cloud-Init/26.1-0ubuntu1~22.04.1'}} configuration
+2026-09-21 00:45:02,617 - url_helper.py[DEBUG]: Read from http://168.63.129.16/machine/?comp=goalstate (200, 2133b) after 1 attempts
+2026-09-21 00:45:02,617 - azure.py[DEBUG]: Successful HTTP request with Azure endpoint http://168.63.129.16/machine/?comp=goalstate after 1 attempts
+2026-09-21 00:45:02,617 - handlers.py[DEBUG]: finish: azure-ds/http_with_retries: SUCCESS: http_with_retries (duration: 0.006s)
+2026-09-21 00:45:02,618 - handlers.py[DEBUG]: finish: azure-ds/goalstate-retrieval: SUCCESS: retrieve goalstate (duration: 0.006s)
+2026-09-21 00:45:02,618 - azure.py[DEBUG]: Successfully fetched GoalState XML.
+2026-09-21 00:45:02,618 - handlers.py[DEBUG]: finish: azure-ds/_get_raw_goal_state_xml_from_azure: SUCCESS: _get_raw_goal_state_xml_from_azure (duration: 0.007s)
+2026-09-21 00:45:02,618 - handlers.py[DEBUG]: start: azure-ds/_parse_raw_goal_state_xml: _parse_raw_goal_state_xml
+2026-09-21 00:45:02,618 - azure.py[DEBUG]: GoalState XML container id: <redacted-guid-0006>, GoalState XML instance id: <redacted-guid-0007>._cci-gemma-vm, GoalState XML incarnation: 1
+2026-09-21 00:45:02,618 - handlers.py[DEBUG]: finish: azure-ds/_parse_raw_goal_state_xml: SUCCESS: _parse_raw_goal_state_xml (duration: 0.000s)
+2026-09-21 00:45:02,618 - handlers.py[DEBUG]: finish: azure-ds/_fetch_goal_state_from_azure: SUCCESS: _fetch_goal_state_from_azure (duration: 0.007s)
+2026-09-21 00:45:02,618 - handlers.py[DEBUG]: start: azure-ds/eject_iso: eject_iso
+2026-09-21 00:45:02,618 - azure.py[DEBUG]: Ejecting the provisioning iso
+2026-09-21 00:45:02,618 - subp.py[DEBUG]: Running command ['eject', '/dev/sr0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,632 - performance.py[DEBUG]: Running ['eject', '/dev/sr0'] took 0.014 seconds
+2026-09-21 00:45:02,632 - handlers.py[DEBUG]: finish: azure-ds/eject_iso: SUCCESS: eject_iso (duration: 0.014s)
+2026-09-21 00:45:02,633 - handlers.py[DEBUG]: start: azure-ds/send_ready_signal: send_ready_signal
+2026-09-21 00:45:02,633 - azure.py[DEBUG]: Reporting ready to Azure fabric.
+2026-09-21 00:45:02,633 - handlers.py[DEBUG]: start: azure-ds/_post_health_report: _post_health_report
+2026-09-21 00:45:02,633 - azure.py[DEBUG]: Sending health report to Azure fabric.
+2026-09-21 00:45:02,633 - handlers.py[DEBUG]: start: azure-ds/http_with_retries: http_with_retries
+2026-09-21 00:45:02,633 - url_helper.py[DEBUG]: [0/1] open 'http://168.63.129.16/machine?comp=health' with {'url': 'http://168.63.129.16/machine?comp=health', 'stream': False, 'allow_redirects': True, 'method': 'POST', 'timeout': (5, 60), 'headers': {'x-ms-agent-name': 'WALinuxAgent', 'x-ms-version': '2012-11-30', 'Content-Type': 'text/xml; charset=utf-8', 'User-Agent': 'Cloud-Init/26.1-0ubuntu1~22.04.1'}} configuration
+2026-09-21 00:45:02,665 - url_helper.py[DEBUG]: Read from http://168.63.129.16/machine?comp=health (200, 0b) after 1 attempts
+2026-09-21 00:45:02,666 - azure.py[DEBUG]: Successful HTTP request with Azure endpoint http://168.63.129.16/machine?comp=health after 1 attempts
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/http_with_retries: SUCCESS: http_with_retries (duration: 0.033s)
+2026-09-21 00:45:02,666 - azure.py[DEBUG]: Successfully sent health report to Azure fabric
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/_post_health_report: SUCCESS: _post_health_report (duration: 0.033s)
+2026-09-21 00:45:02,666 - azure.py[INFO]: Reported ready to Azure fabric.
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/send_ready_signal: SUCCESS: send_ready_signal (duration: 0.034s)
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/register_with_azure_and_fetch_data: SUCCESS: register_with_azure_and_fetch_data (duration: 0.055s)
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/get_metadata_from_fabric: SUCCESS: get_metadata_from_fabric (duration: 0.055s)
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/_report_ready: SUCCESS: _report_ready (duration: 0.084s)
+2026-09-21 00:45:02,666 - DataSourceAzure.py[DEBUG]: negotiating returned None
+2026-09-21 00:45:02,666 - util.py[DEBUG]: Attempting to remove /var/lib/cloud/data/reported_ready
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: finish: azure-ds/crawl_metadata: SUCCESS: crawl_metadata (duration: 0.600s)
+2026-09-21 00:45:02,666 - handlers.py[DEBUG]: start: azure-ds/_teardown_ephemeral_networking: _teardown_ephemeral_networking
+2026-09-21 00:45:02,667 - subp.py[DEBUG]: Running command ['ip', '-4', 'route', 'del', '169.254.169.254/32', 'via', '10.20.1.1', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,669 - subp.py[DEBUG]: Running command ['ip', '-4', 'route', 'del', '168.63.129.16/32', 'via', '10.20.1.1', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,670 - subp.py[DEBUG]: Running command ['ip', '-4', 'route', 'del', '0.0.0.0/0', 'via', '10.20.1.1', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,672 - subp.py[DEBUG]: Running command ['ip', '-family', 'inet', 'link', 'set', 'dev', 'eth0', 'down'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,684 - performance.py[DEBUG]: Running ['ip', '-family', 'inet', 'link', 'set', 'dev', 'eth0', 'down'] took 0.012 seconds
+2026-09-21 00:45:02,684 - subp.py[DEBUG]: Running command ['ip', '-family', 'inet', 'addr', 'del', '10.20.1.4/24', 'dev', 'eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,686 - handlers.py[DEBUG]: finish: azure-ds/_teardown_ephemeral_networking: SUCCESS: _teardown_ephemeral_networking (duration: 0.019s)
+2026-09-21 00:45:02,686 - handlers.py[DEBUG]: start: azure-ds/maybe_remove_ubuntu_network_config_scripts: maybe_remove_ubuntu_network_config_scripts
+2026-09-21 00:45:02,686 - DataSourceAzure.py[INFO]: Removing Ubuntu extended network scripts because cloud-init updates Azure network configuration on the following events: ['boot', 'boot-legacy'].
+2026-09-21 00:45:02,686 - util.py[DEBUG]: Attempting to remove /etc/netplan/90-hotplug-azure.yaml
+2026-09-21 00:45:02,687 - handlers.py[DEBUG]: finish: azure-ds/maybe_remove_ubuntu_network_config_scripts: SUCCESS: maybe_remove_ubuntu_network_config_scripts (duration: 0.001s)
+2026-09-21 00:45:02,687 - azure.py[DEBUG]: Ephemeral resource disk '/dev/disk/cloud/azure_resource' does not exist. Not merging default Azure cloud ephemeral disk configs.
+2026-09-21 00:45:02,687 - handlers.py[DEBUG]: start: azure-ds/write_files: write_files
+2026-09-21 00:45:02,688 - util.py[DEBUG]: Writing to /var/lib/waagent/ovf-env.xml - wb: [600] 1482 bytes
+2026-09-21 00:45:02,689 - handlers.py[DEBUG]: finish: azure-ds/write_files: SUCCESS: write_files (duration: 0.002s)
+2026-09-21 00:45:02,689 - handlers.py[DEBUG]: finish: azure-ds/_get_data: SUCCESS: _get_data (duration: 0.691s)
+2026-09-21 00:45:02,689 - handlers.py[DEBUG]: start: azure-ds/get_public_ssh_keys: get_public_ssh_keys
+2026-09-21 00:45:02,689 - azure.py[DEBUG]: Retrieved 1 keys from IMDS
+2026-09-21 00:45:02,689 - handlers.py[DEBUG]: finish: azure-ds/get_public_ssh_keys: SUCCESS: get_public_ssh_keys (duration: 0.000s)
+2026-09-21 00:45:02,691 - util.py[DEBUG]: Writing to /run/cloud-init/cloud-id-azure - wb: [644] 6 bytes
+2026-09-21 00:45:02,691 - util.py[DEBUG]: Creating symbolic link from '/run/cloud-init/cloud-id' => '/run/cloud-init/cloud-id-azure'
+2026-09-21 00:45:02,691 - atomic_helper.py[DEBUG]: Atomically writing to file /run/cloud-init/instance-data-sensitive.json (via temporary file /run/cloud-init/tmpxhcgod58) - w: [600] 11699 bytes/chars
+2026-09-21 00:45:02,692 - atomic_helper.py[DEBUG]: Atomically writing to file /run/cloud-init/instance-data.json (via temporary file /run/cloud-init/tmptqt7_ecg) - w: [644] 5272 bytes/chars
+2026-09-21 00:45:02,692 - performance.py[DEBUG]: Getting metadata took 0.695 seconds
+2026-09-21 00:45:02,692 - handlers.py[DEBUG]: finish: init-local/search-Azure: SUCCESS: found local data from DataSourceAzure (duration: 0.695s)
+2026-09-21 00:45:02,692 - util.py[DEBUG]: Attempting to remove /var/lib/cloud/instance
+2026-09-21 00:45:02,692 - stages.py[INFO]: Loaded datasource DataSourceAzure - DataSourceAzure [seed=/dev/sr0]
+2026-09-21 00:45:02,692 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg (quiet=False)
+2026-09-21 00:45:02,692 - util.py[DEBUG]: Reading 3766 bytes from /etc/cloud/cloud.cfg
+2026-09-21 00:45:02,693 - util.py[DEBUG]: Attempting to load yaml from string of length 3766 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,700 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90_dpkg.cfg (quiet=False)
+2026-09-21 00:45:02,700 - util.py[DEBUG]: Reading 82 bytes from /etc/cloud/cloud.cfg.d/90_dpkg.cfg
+2026-09-21 00:45:02,700 - util.py[DEBUG]: Attempting to load yaml from string of length 82 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,700 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90-azure.cfg (quiet=False)
+2026-09-21 00:45:02,701 - util.py[DEBUG]: Reading 586 bytes from /etc/cloud/cloud.cfg.d/90-azure.cfg
+2026-09-21 00:45:02,701 - util.py[DEBUG]: Attempting to load yaml from string of length 586 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,702 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/05_logging.cfg (quiet=False)
+2026-09-21 00:45:02,702 - util.py[DEBUG]: Reading 2071 bytes from /etc/cloud/cloud.cfg.d/05_logging.cfg
+2026-09-21 00:45:02,702 - util.py[DEBUG]: Attempting to load yaml from string of length 2071 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,704 - util.py[DEBUG]: Reading from /run/cloud-init/cloud.cfg (quiet=False)
+2026-09-21 00:45:02,704 - util.py[DEBUG]: Reading 27 bytes from /run/cloud-init/cloud.cfg
+2026-09-21 00:45:02,704 - util.py[DEBUG]: Attempting to load yaml from string of length 27 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,705 - util.py[DEBUG]: Attempting to load yaml from string of length 0 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,705 - util.py[DEBUG]: loaded blob returned None, returning default.
+2026-09-21 00:45:02,705 - util.py[DEBUG]: Attempting to remove /var/lib/cloud/instance
+2026-09-21 00:45:02,706 - util.py[DEBUG]: Creating symbolic link from '/var/lib/cloud/instance' => '/var/lib/cloud/instances/<redacted-guid-0004>'
+2026-09-21 00:45:02,706 - util.py[DEBUG]: Reading from /var/lib/cloud/instances/<redacted-guid-0004>/datasource (quiet=False)
+2026-09-21 00:45:02,706 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/datasource - wb: [644] 49 bytes
+2026-09-21 00:45:02,707 - util.py[DEBUG]: Writing to /var/lib/cloud/data/previous-datasource - wb: [644] 49 bytes
+2026-09-21 00:45:02,707 - util.py[DEBUG]: Reading from /var/lib/cloud/data/instance-id (quiet=False)
+2026-09-21 00:45:02,707 - stages.py[DEBUG]: previous iid found to be NO_PREVIOUS_INSTANCE_ID
+2026-09-21 00:45:02,707 - util.py[DEBUG]: Writing to /var/lib/cloud/data/instance-id - wb: [644] 37 bytes
+2026-09-21 00:45:02,707 - util.py[DEBUG]: Writing to /run/cloud-init/.instance-id - wb: [644] 37 bytes
+2026-09-21 00:45:02,707 - util.py[DEBUG]: Writing to /var/lib/cloud/data/previous-instance-id - wb: [644] 24 bytes
+2026-09-21 00:45:02,708 - util.py[DEBUG]: Writing to /var/lib/cloud/instance/obj.pkl - wb: [400] 9557 bytes
+2026-09-21 00:45:02,708 - main.py[DEBUG]: [local] init will now be targeting instance id: <redacted-guid-0004>. new=True
+2026-09-21 00:45:02,708 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg (quiet=False)
+2026-09-21 00:45:02,708 - util.py[DEBUG]: Reading 3766 bytes from /etc/cloud/cloud.cfg
+2026-09-21 00:45:02,708 - util.py[DEBUG]: Attempting to load yaml from string of length 3766 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,716 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90_dpkg.cfg (quiet=False)
+2026-09-21 00:45:02,716 - util.py[DEBUG]: Reading 82 bytes from /etc/cloud/cloud.cfg.d/90_dpkg.cfg
+2026-09-21 00:45:02,716 - util.py[DEBUG]: Attempting to load yaml from string of length 82 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,716 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90-azure.cfg (quiet=False)
+2026-09-21 00:45:02,716 - util.py[DEBUG]: Reading 586 bytes from /etc/cloud/cloud.cfg.d/90-azure.cfg
+2026-09-21 00:45:02,716 - util.py[DEBUG]: Attempting to load yaml from string of length 586 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,717 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/05_logging.cfg (quiet=False)
+2026-09-21 00:45:02,718 - util.py[DEBUG]: Reading 2071 bytes from /etc/cloud/cloud.cfg.d/05_logging.cfg
+2026-09-21 00:45:02,718 - util.py[DEBUG]: Attempting to load yaml from string of length 2071 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,720 - util.py[DEBUG]: Reading from /run/cloud-init/cloud.cfg (quiet=False)
+2026-09-21 00:45:02,720 - util.py[DEBUG]: Reading 27 bytes from /run/cloud-init/cloud.cfg
+2026-09-21 00:45:02,720 - util.py[DEBUG]: Attempting to load yaml from string of length 27 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,720 - util.py[DEBUG]: Attempting to load yaml from string of length 0 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:02,720 - util.py[DEBUG]: loaded blob returned None, returning default.
+2026-09-21 00:45:02,721 - stages.py[DEBUG]: Using distro class <class 'cloudinit.distros.ubuntu.Distro'>
+2026-09-21 00:45:02,721 - cc_set_hostname.py[DEBUG]: Setting the hostname to cci-gemma-vm (cci-gemma-vm)
+2026-09-21 00:45:02,721 - util.py[DEBUG]: Reading from /etc/hostname (quiet=False)
+2026-09-21 00:45:02,721 - util.py[DEBUG]: Reading 7 bytes from /etc/hostname
+2026-09-21 00:45:02,722 - util.py[DEBUG]: Writing to /etc/hostname - wb: [644] 13 bytes
+2026-09-21 00:45:02,722 - distros[DEBUG]: Non-persistently setting the system hostname to cci-gemma-vm
+2026-09-21 00:45:02,722 - subp.py[DEBUG]: Running command ['hostname', 'cci-gemma-vm'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,724 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/data/set-hostname (via temporary file /var/lib/cloud/data/tmp4zibp7zt) - w: [644] 57 bytes/chars
+2026-09-21 00:45:02,725 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,725 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,725 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,725 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,725 - handlers.py[DEBUG]: start: azure-ds/_generate_network_config: _generate_network_config
+2026-09-21 00:45:02,725 - handlers.py[DEBUG]: start: azure-ds/generate_network_config_from_instance_network_metadata: generate_network_config_from_instance_network_metadata
+2026-09-21 00:45:02,725 - DataSourceAzure.py[DEBUG]: No ipv6 addresses found for: {'ipv4': {'ipAddress': [{'privateIpAddress': '10.20.1.4', 'publicIpAddress': ''}], 'subnet': [{'address': '10.20.1.0', 'prefix': '24'}]}, 'ipv6': {'ipAddress': []}, 'macAddress': '7CED8D1B9206'}
+2026-09-21 00:45:02,725 - handlers.py[DEBUG]: start: azure-ds/determine_device_driver_for_mac: determine_device_driver_for_mac
+2026-09-21 00:45:02,725 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,726 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,726 - handlers.py[DEBUG]: finish: azure-ds/determine_device_driver_for_mac: SUCCESS: determine_device_driver_for_mac (duration: 0.001s)
+2026-09-21 00:45:02,726 - handlers.py[DEBUG]: finish: azure-ds/generate_network_config_from_instance_network_metadata: SUCCESS: generate_network_config_from_instance_network_metadata (duration: 0.001s)
+2026-09-21 00:45:02,727 - handlers.py[DEBUG]: finish: azure-ds/_generate_network_config: SUCCESS: _generate_network_config (duration: 0.001s)
+2026-09-21 00:45:02,727 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,727 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,727 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,727 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,727 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/instance/network-config.json (via temporary file /var/lib/cloud/instance/tmp_0rg5i5p) - w: [600] 252 bytes/chars
+2026-09-21 00:45:02,727 - util.py[DEBUG]: Creating symbolic link from '/run/cloud-init/network-config.json' => '/var/lib/cloud/instance/network-config.json'
+2026-09-21 00:45:02,727 - util.py[DEBUG]: Reading from /usr/lib/python3/dist-packages/cloudinit/config/schemas/schema-network-config-v2.json (quiet=False)
+2026-09-21 00:45:02,736 - util.py[DEBUG]: Reading 17906 bytes from /usr/lib/python3/dist-packages/cloudinit/config/schemas/schema-network-config-v2.json
+2026-09-21 00:45:02,736 - schema.py[DEBUG]: Validating network-config with netplan API
+2026-09-21 00:45:02,737 - util.py[DEBUG]: Writing to /run/cloud-init/tmp/tmptu7fg3ap/etc/netplan/network-config.yaml - wb: [600] 299 bytes
+2026-09-21 00:45:02,738 - performance.py[DEBUG]: Validating schema took 0.011 seconds
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,738 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/lo/type (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/lo/type
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/eth0/type (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/type
+2026-09-21 00:45:02,739 - networking.py[DEBUG]: net: all expected physical devices present
+2026-09-21 00:45:02,739 - stages.py[DEBUG]: applying net config names for {'version': 2, 'ethernets': {'eth0': {'dhcp4': True, 'dhcp4-overrides': {'route-metric': 100}, 'dhcp6': False, 'match': {'macaddress': '<redacted-mac-0001>', 'driver': 'hv_netvsc'}, 'set-name': 'eth0'}}}
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,739 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/lo/operstate (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 8 bytes from /sys/class/net/lo/operstate
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading from /sys/class/net/eth0/operstate (quiet=False)
+2026-09-21 00:45:02,740 - util.py[DEBUG]: Reading 5 bytes from /sys/class/net/eth0/operstate
+2026-09-21 00:45:02,741 - subp.py[DEBUG]: Running command ['ip', '-6', 'addr', 'show', 'permanent', 'scope', 'global'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,743 - subp.py[DEBUG]: Running command ['ip', '-4', 'addr', 'show'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:02,745 - net[DEBUG]: Detected interfaces {'lo': {'downable': False, 'device_id': None, 'driver': None, 'mac': '00:00:00:00:00:00', 'name': 'lo', 'up': True}, 'eth0': {'downable': True, 'device_id': '0x3', 'driver': 'hv_netvsc', 'mac': '<redacted-mac-0001>', 'name': 'eth0', 'up': False}}
+2026-09-21 00:45:02,745 - net[DEBUG]: no work necessary for renaming of [['<redacted-mac-0001>', 'eth0', 'hv_netvsc', '0x3']]
+2026-09-21 00:45:02,745 - stages.py[INFO]: Applying network configuration from ds bringup=False: {'version': 2, 'ethernets': {'eth0': {'dhcp4': True, 'dhcp4-overrides': {'route-metric': 100}, 'dhcp6': False, 'match': {'macaddress': '<redacted-mac-0001>', 'driver': 'hv_netvsc'}, 'set-name': 'eth0'}}}
+2026-09-21 00:45:02,745 - util.py[DEBUG]: Writing to /run/cloud-init/sem/apply_network_config.once - wb: [644] 24 bytes
+2026-09-21 00:45:02,763 - distros[DEBUG]: Selected renderer 'netplan' from priority list: ['netplan', 'eni', 'sysconfig']
+2026-09-21 00:45:02,763 - network_state.py[DEBUG]: Passthrough netplan v2 config
+2026-09-21 00:45:02,763 - netplan.py[DEBUG]: V2 to V2 passthrough
+2026-09-21 00:45:02,765 - netplan.py[DEBUG]: Rendered netplan config using netplan python API
+2026-09-21 00:45:02,765 - subp.py[DEBUG]: Running command ['netplan', 'generate'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:03,070 - performance.py[DEBUG]: Running ['netplan', 'generate'] took 0.305 seconds
+2026-09-21 00:45:03,070 - subp.py[DEBUG]: Running command ['udevadm', 'test-builtin', 'net_setup_link', '/sys/class/net/lo'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:03,074 - subp.py[DEBUG]: Running command ['udevadm', 'test-builtin', 'net_setup_link', '/sys/class/net/eth0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:03,078 - distros[DEBUG]: Not bringing up newly configured network interfaces
+2026-09-21 00:45:03,078 - main.py[DEBUG]: [local] Exiting. datasource DataSourceAzure [seed=/dev/sr0] not in local mode.
+2026-09-21 00:45:03,079 - util.py[DEBUG]: Reading from /proc/uptime (quiet=False)
+2026-09-21 00:45:03,079 - util.py[DEBUG]: Reading 12 bytes from /proc/uptime
+2026-09-21 00:45:03,079 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/data/status.json (via temporary file /var/lib/cloud/data/tmph8empy19) - w: [644] 513 bytes/chars
+2026-09-21 00:45:03,079 - performance.py[DEBUG]: cloud-init stage: 'init-local' took 1.272 seconds
+2026-09-21 00:45:03,079 - handlers.py[DEBUG]: finish: init-local: SUCCESS: searching for local datasources (duration: 1.272s)
+2026-09-21 00:45:04,679 - log_util.py[DEBUG]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init' at Mon, 21 Sep 2026 00:45:04 +0000. Up 11.86 seconds.
+2026-09-21 00:45:04,679 - main.py[INFO]: PID [1] started cloud-init 'init'.
+2026-09-21 00:45:04,679 - main.py[DEBUG]: No kernel command line url found.
+2026-09-21 00:45:04,679 - main.py[DEBUG]: Closing stdin
+2026-09-21 00:45:04,680 - util.py[DEBUG]: Writing to /var/log/cloud-init.log - ab: [640] 0 bytes
+2026-09-21 00:45:04,681 - util.py[DEBUG]: Changing the ownership of /var/log/cloud-init.log to 104:4
+2026-09-21 00:45:04,681 - util.py[DEBUG]: Reading from /var/lib/cloud/data/python-version (quiet=False)
+2026-09-21 00:45:04,681 - util.py[DEBUG]: Reading 4 bytes from /var/lib/cloud/data/python-version
+2026-09-21 00:45:04,681 - subp.py[DEBUG]: Running command ['ip', '--json', 'addr'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,684 - subp.py[DEBUG]: Running command ['ip', '-o', 'route', 'list'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,686 - subp.py[DEBUG]: Running command ['ip', '--oneline', '-6', 'route', 'list', 'table', 'all'] with allowed return codes [0, 1] (shell=False, capture=True)
+2026-09-21 00:45:04,689 - handlers.py[DEBUG]: start: init-network/check-cache: attempting to read from cache [trust]
+2026-09-21 00:45:04,689 - util.py[DEBUG]: Reading from /var/lib/cloud/instance/obj.pkl (quiet=False)
+2026-09-21 00:45:04,689 - util.py[DEBUG]: Reading 9557 bytes from /var/lib/cloud/instance/obj.pkl
+2026-09-21 00:45:04,704 - util.py[DEBUG]: Reading from /run/cloud-init/.instance-id (quiet=False)
+2026-09-21 00:45:04,704 - util.py[DEBUG]: Reading 37 bytes from /run/cloud-init/.instance-id
+2026-09-21 00:45:04,704 - stages.py[DEBUG]: restored from cache with run check: DataSourceAzure [seed=/dev/sr0]
+2026-09-21 00:45:04,704 - handlers.py[DEBUG]: finish: init-network/check-cache: SUCCESS: restored from cache with run check: DataSourceAzure [seed=/dev/sr0] (duration: 0.015s)
+2026-09-21 00:45:04,704 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg (quiet=False)
+2026-09-21 00:45:04,704 - util.py[DEBUG]: Reading 3766 bytes from /etc/cloud/cloud.cfg
+2026-09-21 00:45:04,704 - util.py[DEBUG]: Attempting to load yaml from string of length 3766 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,712 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90_dpkg.cfg (quiet=False)
+2026-09-21 00:45:04,712 - util.py[DEBUG]: Reading 82 bytes from /etc/cloud/cloud.cfg.d/90_dpkg.cfg
+2026-09-21 00:45:04,712 - util.py[DEBUG]: Attempting to load yaml from string of length 82 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,712 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90-azure.cfg (quiet=False)
+2026-09-21 00:45:04,712 - util.py[DEBUG]: Reading 586 bytes from /etc/cloud/cloud.cfg.d/90-azure.cfg
+2026-09-21 00:45:04,712 - util.py[DEBUG]: Attempting to load yaml from string of length 586 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,714 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/05_logging.cfg (quiet=False)
+2026-09-21 00:45:04,714 - util.py[DEBUG]: Reading 2071 bytes from /etc/cloud/cloud.cfg.d/05_logging.cfg
+2026-09-21 00:45:04,714 - util.py[DEBUG]: Attempting to load yaml from string of length 2071 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,716 - util.py[DEBUG]: Reading from /run/cloud-init/cloud.cfg (quiet=False)
+2026-09-21 00:45:04,716 - util.py[DEBUG]: Reading 27 bytes from /run/cloud-init/cloud.cfg
+2026-09-21 00:45:04,716 - util.py[DEBUG]: Attempting to load yaml from string of length 27 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,716 - util.py[DEBUG]: Attempting to load yaml from string of length 0 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,716 - util.py[DEBUG]: loaded blob returned None, returning default.
+2026-09-21 00:45:04,717 - stages.py[INFO]: Instance link already exists, not recreating it.
+2026-09-21 00:45:04,717 - util.py[DEBUG]: Reading from /var/lib/cloud/instances/<redacted-guid-0004>/datasource (quiet=False)
+2026-09-21 00:45:04,718 - util.py[DEBUG]: Reading 49 bytes from /var/lib/cloud/instances/<redacted-guid-0004>/datasource
+2026-09-21 00:45:04,718 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/datasource - wb: [644] 49 bytes
+2026-09-21 00:45:04,718 - util.py[DEBUG]: Writing to /var/lib/cloud/data/previous-datasource - wb: [644] 49 bytes
+2026-09-21 00:45:04,718 - util.py[DEBUG]: Reading from /var/lib/cloud/data/instance-id (quiet=False)
+2026-09-21 00:45:04,718 - util.py[DEBUG]: Reading 37 bytes from /var/lib/cloud/data/instance-id
+2026-09-21 00:45:04,718 - stages.py[DEBUG]: previous iid found to be <redacted-guid-0004>
+2026-09-21 00:45:04,718 - util.py[DEBUG]: Writing to /var/lib/cloud/data/instance-id - wb: [644] 37 bytes
+2026-09-21 00:45:04,719 - util.py[DEBUG]: Writing to /run/cloud-init/.instance-id - wb: [644] 37 bytes
+2026-09-21 00:45:04,719 - util.py[DEBUG]: Writing to /var/lib/cloud/data/previous-instance-id - wb: [644] 37 bytes
+2026-09-21 00:45:04,720 - util.py[DEBUG]: Writing to /var/lib/cloud/instance/obj.pkl - wb: [400] 9570 bytes
+2026-09-21 00:45:04,720 - stages.py[INFO]: Not re-loading configuration, instance id and datasource have not changed.
+2026-09-21 00:45:04,720 - main.py[DEBUG]: [net] init will now be targeting instance id: <redacted-guid-0004>. new=False
+2026-09-21 00:45:04,720 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:04,720 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:04,720 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:04,721 - handlers.py[DEBUG]: start: azure-ds/_generate_network_config: _generate_network_config
+2026-09-21 00:45:04,721 - handlers.py[DEBUG]: start: azure-ds/generate_network_config_from_instance_network_metadata: generate_network_config_from_instance_network_metadata
+2026-09-21 00:45:04,721 - DataSourceAzure.py[DEBUG]: No ipv6 addresses found for: {'ipv4': {'ipAddress': [{'privateIpAddress': '10.20.1.4', 'publicIpAddress': ''}], 'subnet': [{'address': '10.20.1.0', 'prefix': '24'}]}, 'ipv6': {'ipAddress': []}, 'macAddress': '7CED8D1B9206'}
+2026-09-21 00:45:04,721 - handlers.py[DEBUG]: start: azure-ds/determine_device_driver_for_mac: determine_device_driver_for_mac
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:04,721 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:04,721 - net[DEBUG]: ovs-vsctl not in PATH; not detecting Open vSwitch interfaces
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:04,722 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:04,722 - handlers.py[DEBUG]: finish: azure-ds/determine_device_driver_for_mac: SUCCESS: determine_device_driver_for_mac (duration: 0.001s)
+2026-09-21 00:45:04,722 - handlers.py[DEBUG]: finish: azure-ds/generate_network_config_from_instance_network_metadata: SUCCESS: generate_network_config_from_instance_network_metadata (duration: 0.001s)
+2026-09-21 00:45:04,722 - handlers.py[DEBUG]: finish: azure-ds/_generate_network_config: SUCCESS: _generate_network_config (duration: 0.001s)
+2026-09-21 00:45:04,723 - util.py[DEBUG]: Reading from /var/lib/cloud/hotplug.enabled (quiet=False)
+2026-09-21 00:45:04,723 - util.py[DEBUG]: File not found: /var/lib/cloud/hotplug.enabled
+2026-09-21 00:45:04,723 - stages.py[DEBUG]: Allowed events: {<EventScope.NETWORK: 'network'>: {<EventType.BOOT_NEW_INSTANCE: 'boot-new-instance'>, <EventType.BOOT: 'boot'>}}
+2026-09-21 00:45:04,723 - stages.py[DEBUG]: Event Denied: scopes=['network'] EventType=boot-legacy
+2026-09-21 00:45:04,723 - stages.py[DEBUG]: No network config applied. Neither a new instance nor datasource network update allowed
+2026-09-21 00:45:04,723 - stages.py[DEBUG]: applying net config names for {'version': 2, 'ethernets': {'eth0': {'dhcp4': True, 'dhcp4-overrides': {'route-metric': 100}, 'dhcp6': False, 'match': {'macaddress': '<redacted-mac-0001>', 'driver': 'hv_netvsc'}, 'set-name': 'eth0'}}}
+2026-09-21 00:45:04,723 - stages.py[DEBUG]: Using distro class <class 'cloudinit.distros.ubuntu.Distro'>
+2026-09-21 00:45:04,723 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:04,723 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/lo/uevent (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 23 bytes from /sys/class/net/lo/uevent
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/lo/addr_assign_type (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/lo/addr_assign_type
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/lo/address (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/lo/address
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/lo/device/device (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/eth0/uevent (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 25 bytes from /sys/class/net/eth0/uevent
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/eth0/addr_assign_type (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 2 bytes from /sys/class/net/eth0/addr_assign_type
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/eth0/address (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 18 bytes from /sys/class/net/eth0/address
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/eth0/device/device (quiet=False)
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading 4 bytes from /sys/class/net/eth0/device/device
+2026-09-21 00:45:04,724 - util.py[DEBUG]: Reading from /sys/class/net/lo/operstate (quiet=False)
+2026-09-21 00:45:04,725 - util.py[DEBUG]: Reading 8 bytes from /sys/class/net/lo/operstate
+2026-09-21 00:45:04,725 - util.py[DEBUG]: Reading from /sys/class/net/eth0/operstate (quiet=False)
+2026-09-21 00:45:04,725 - util.py[DEBUG]: Reading 3 bytes from /sys/class/net/eth0/operstate
+2026-09-21 00:45:04,725 - subp.py[DEBUG]: Running command ['ip', '-6', 'addr', 'show', 'permanent', 'scope', 'global'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,727 - subp.py[DEBUG]: Running command ['ip', '-4', 'addr', 'show'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,729 - net[DEBUG]: Detected interfaces {'lo': {'downable': False, 'device_id': None, 'driver': None, 'mac': '00:00:00:00:00:00', 'name': 'lo', 'up': True}, 'eth0': {'downable': False, 'device_id': '0x3', 'driver': 'hv_netvsc', 'mac': '<redacted-mac-0001>', 'name': 'eth0', 'up': True}}
+2026-09-21 00:45:04,729 - net[DEBUG]: no work necessary for renaming of [['<redacted-mac-0001>', 'eth0', 'hv_netvsc', '0x3']]
+2026-09-21 00:45:04,729 - handlers.py[DEBUG]: start: init-network/setup-datasource: setting up datasource
+2026-09-21 00:45:04,729 - handlers.py[DEBUG]: finish: init-network/setup-datasource: SUCCESS: setting up datasource (duration: 0.000s)
+2026-09-21 00:45:04,729 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/user-data.txt - wb: [600] 0 bytes
+2026-09-21 00:45:04,740 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/user-data.txt.i - wb: [600] 308 bytes
+2026-09-21 00:45:04,740 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/vendor-data.txt - wb: [600] 0 bytes
+2026-09-21 00:45:04,741 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/vendor-data.txt.i - wb: [600] 308 bytes
+2026-09-21 00:45:04,741 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/vendor-data2.txt - wb: [600] 0 bytes
+2026-09-21 00:45:04,742 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/vendor-data2.txt.i - wb: [600] 308 bytes
+2026-09-21 00:45:04,742 - util.py[DEBUG]: Reading from /var/lib/cloud/data/set-hostname (quiet=False)
+2026-09-21 00:45:04,742 - util.py[DEBUG]: Reading 57 bytes from /var/lib/cloud/data/set-hostname
+2026-09-21 00:45:04,742 - cc_set_hostname.py[DEBUG]: No hostname changes. Skipping set_hostname
+2026-09-21 00:45:04,743 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/consume_data - wb: [644] 24 bytes
+2026-09-21 00:45:04,743 - helpers.py[DEBUG]: Running consume_data using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/consume_data'>)
+2026-09-21 00:45:04,743 - handlers.py[DEBUG]: start: init-network/consume-user-data: reading and applying user-data
+2026-09-21 00:45:04,743 - stages.py[DEBUG]: Added default handler for {'text/cloud-config', 'text/cloud-config-jsonp'} from CloudConfigPartHandler: [['text/cloud-config', 'text/cloud-config-jsonp']]
+2026-09-21 00:45:04,743 - stages.py[DEBUG]: Added default handler for {'text/x-shellscript'} from ShellScriptPartHandler: [['text/x-shellscript']]
+2026-09-21 00:45:04,743 - stages.py[DEBUG]: Added default handler for {'text/x-shellscript-per-boot'} from ShellScriptByFreqPartHandler: [['text/x-shellscript-per-boot']]
+2026-09-21 00:45:04,743 - stages.py[DEBUG]: Added default handler for {'text/x-shellscript-per-instance'} from ShellScriptByFreqPartHandler: [['text/x-shellscript-per-instance']]
+2026-09-21 00:45:04,744 - stages.py[DEBUG]: Added default handler for {'text/x-shellscript-per-once'} from ShellScriptByFreqPartHandler: [['text/x-shellscript-per-once']]
+2026-09-21 00:45:04,744 - stages.py[DEBUG]: Added default handler for {'text/cloud-boothook'} from BootHookPartHandler: [['text/cloud-boothook']]
+2026-09-21 00:45:04,744 - stages.py[DEBUG]: Added default handler for {'text/jinja2'} from JinjaTemplatePartHandler: [['text/jinja2']]
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler CloudConfigPartHandler: [['text/cloud-config', 'text/cloud-config-jsonp']] (__begin__, None, 3) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler ShellScriptPartHandler: [['text/x-shellscript']] (__begin__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler ShellScriptByFreqPartHandler: [['text/x-shellscript-per-boot']] (__begin__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler ShellScriptByFreqPartHandler: [['text/x-shellscript-per-instance']] (__begin__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler ShellScriptByFreqPartHandler: [['text/x-shellscript-per-once']] (__begin__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler BootHookPartHandler: [['text/cloud-boothook']] (__begin__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler JinjaTemplatePartHandler: [['text/jinja2']] (__begin__, None, 3) with frequency once-per-instance
+2026-09-21 00:45:04,744 - handlers[DEBUG]: {'MIME-Version': '1.0', 'Content-Type': 'text/x-not-multipart', 'Content-Disposition': 'attachment; filename="part-001"'}
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Empty payload of type text/x-not-multipart
+2026-09-21 00:45:04,744 - handlers[DEBUG]: Calling handler CloudConfigPartHandler: [['text/cloud-config', 'text/cloud-config-jsonp']] (__end__, None, 3) with frequency once-per-instance
+2026-09-21 00:45:04,744 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/cloud-config.txt - wb: [600] 0 bytes
+2026-09-21 00:45:04,745 - handlers[DEBUG]: Calling handler ShellScriptPartHandler: [['text/x-shellscript']] (__end__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,745 - handlers[DEBUG]: Calling handler ShellScriptByFreqPartHandler: [['text/x-shellscript-per-boot']] (__end__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,745 - handlers[DEBUG]: Calling handler ShellScriptByFreqPartHandler: [['text/x-shellscript-per-instance']] (__end__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,745 - handlers[DEBUG]: Calling handler ShellScriptByFreqPartHandler: [['text/x-shellscript-per-once']] (__end__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,745 - handlers[DEBUG]: Calling handler BootHookPartHandler: [['text/cloud-boothook']] (__end__, None, 2) with frequency once-per-instance
+2026-09-21 00:45:04,745 - handlers[DEBUG]: Calling handler JinjaTemplatePartHandler: [['text/jinja2']] (__end__, None, 3) with frequency once-per-instance
+2026-09-21 00:45:04,745 - handlers.py[DEBUG]: finish: init-network/consume-user-data: SUCCESS: reading and applying user-data (duration: 0.002s)
+2026-09-21 00:45:04,745 - handlers.py[DEBUG]: start: init-network/consume-vendor-data: reading and applying vendor-data
+2026-09-21 00:45:04,745 - stages.py[DEBUG]: no vendordata from datasource
+2026-09-21 00:45:04,745 - handlers.py[DEBUG]: finish: init-network/consume-vendor-data: SUCCESS: reading and applying vendor-data (duration: 0.000s)
+2026-09-21 00:45:04,745 - handlers.py[DEBUG]: start: init-network/consume-vendor-data2: reading and applying vendor-data2
+2026-09-21 00:45:04,745 - stages.py[DEBUG]: no vendordata2 from datasource
+2026-09-21 00:45:04,745 - handlers.py[DEBUG]: finish: init-network/consume-vendor-data2: SUCCESS: reading and applying vendor-data2 (duration: 0.000s)
+2026-09-21 00:45:04,745 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg (quiet=False)
+2026-09-21 00:45:04,745 - util.py[DEBUG]: Reading 3766 bytes from /etc/cloud/cloud.cfg
+2026-09-21 00:45:04,745 - util.py[DEBUG]: Attempting to load yaml from string of length 3766 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,753 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90_dpkg.cfg (quiet=False)
+2026-09-21 00:45:04,753 - util.py[DEBUG]: Reading 82 bytes from /etc/cloud/cloud.cfg.d/90_dpkg.cfg
+2026-09-21 00:45:04,753 - util.py[DEBUG]: Attempting to load yaml from string of length 82 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,753 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/90-azure.cfg (quiet=False)
+2026-09-21 00:45:04,753 - util.py[DEBUG]: Reading 586 bytes from /etc/cloud/cloud.cfg.d/90-azure.cfg
+2026-09-21 00:45:04,753 - util.py[DEBUG]: Attempting to load yaml from string of length 586 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,755 - util.py[DEBUG]: Reading from /etc/cloud/cloud.cfg.d/05_logging.cfg (quiet=False)
+2026-09-21 00:45:04,755 - util.py[DEBUG]: Reading 2071 bytes from /etc/cloud/cloud.cfg.d/05_logging.cfg
+2026-09-21 00:45:04,755 - util.py[DEBUG]: Attempting to load yaml from string of length 2071 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,758 - util.py[DEBUG]: Reading from /run/cloud-init/cloud.cfg (quiet=False)
+2026-09-21 00:45:04,758 - util.py[DEBUG]: Reading 27 bytes from /run/cloud-init/cloud.cfg
+2026-09-21 00:45:04,758 - util.py[DEBUG]: Attempting to load yaml from string of length 27 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,758 - util.py[DEBUG]: Attempting to load yaml from string of length 0 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,758 - util.py[DEBUG]: loaded blob returned None, returning default.
+2026-09-21 00:45:04,759 - util.py[DEBUG]: Reading from /var/lib/cloud/instance/cloud-config.txt (quiet=False)
+2026-09-21 00:45:04,759 - util.py[DEBUG]: Reading 0 bytes from /var/lib/cloud/instance/cloud-config.txt
+2026-09-21 00:45:04,759 - util.py[DEBUG]: Attempting to load yaml from string of length 0 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,759 - util.py[DEBUG]: loaded blob returned None, returning default.
+2026-09-21 00:45:04,760 - atomic_helper.py[DEBUG]: Atomically writing to file /run/cloud-init/combined-cloud-config.json (via temporary file /run/cloud-init/tmps03nk4kd) - w: [600] 5464 bytes/chars
+2026-09-21 00:45:04,760 - util.py[DEBUG]: Reading from /run/cloud-init/instance-data-sensitive.json (quiet=False)
+2026-09-21 00:45:04,760 - util.py[DEBUG]: Reading 11699 bytes from /run/cloud-init/instance-data-sensitive.json
+2026-09-21 00:45:04,761 - atomic_helper.py[DEBUG]: Atomically writing to file /run/cloud-init/instance-data-sensitive.json (via temporary file /run/cloud-init/tmplz94n0nk) - w: [600] 13498 bytes/chars
+2026-09-21 00:45:04,761 - main.py[DEBUG]: Skipping user-data validation. No user-data found.
+2026-09-21 00:45:04,762 - util.py[DEBUG]: Reading from /var/lib/cloud/instance/cloud-config.txt (quiet=False)
+2026-09-21 00:45:04,762 - util.py[DEBUG]: Reading 0 bytes from /var/lib/cloud/instance/cloud-config.txt
+2026-09-21 00:45:04,762 - util.py[DEBUG]: Attempting to load yaml from string of length 0 with allowed root types (<class 'dict'>,)
+2026-09-21 00:45:04,762 - util.py[DEBUG]: loaded blob returned None, returning default.
+2026-09-21 00:45:04,764 - handlers.py[DEBUG]: start: init-network/activate-datasource: activating datasource
+2026-09-21 00:45:04,764 - handlers.py[DEBUG]: start: azure-ds/activate: activate
+2026-09-21 00:45:04,764 - handlers.py[DEBUG]: start: azure-ds/address_ephemeral_resize: address_ephemeral_resize
+2026-09-21 00:45:04,764 - azure.py[DEBUG]: Ephemeral resource disk '/dev/disk/cloud/azure_resource' does not exist.
+2026-09-21 00:45:04,764 - handlers.py[DEBUG]: finish: azure-ds/address_ephemeral_resize: SUCCESS: address_ephemeral_resize (duration: 0.000s)
+2026-09-21 00:45:04,764 - handlers.py[DEBUG]: start: azure-ds/report_dmesg_to_kvp: report_dmesg_to_kvp
+2026-09-21 00:45:04,764 - azure.py[DEBUG]: Dumping dmesg log to KVP
+2026-09-21 00:45:04,765 - subp.py[DEBUG]: Running command ['dmesg'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,771 - handlers.py[DEBUG]: finish: azure-ds/report_dmesg_to_kvp: SUCCESS: report_dmesg_to_kvp (duration: 0.007s)
+2026-09-21 00:45:04,771 - handlers.py[DEBUG]: finish: azure-ds/activate: SUCCESS: activate (duration: 0.007s)
+2026-09-21 00:45:04,772 - util.py[DEBUG]: Writing to /var/lib/cloud/instance/obj.pkl - wb: [400] 11999 bytes
+2026-09-21 00:45:04,772 - handlers.py[DEBUG]: finish: init-network/activate-datasource: SUCCESS: activating datasource (duration: 0.008s)
+2026-09-21 00:45:04,772 - main.py[DEBUG]: no di_report found in config.
+2026-09-21 00:45:04,833 - stages.py[DEBUG]: Using distro class <class 'cloudinit.distros.ubuntu.Distro'>
+2026-09-21 00:45:04,834 - modules.py[INFO]: Skipping modules 'bootcmd,write_files,disk_setup,update_etc_hosts,ca_certs,rsyslog' because no applicable config is provided.
+2026-09-21 00:45:04,834 - modules.py[DEBUG]: Running module seed_random (<module 'cloudinit.config.cc_seed_random' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_seed_random.py'>) with frequency once-per-instance
+2026-09-21 00:45:04,834 - handlers.py[DEBUG]: start: init-network/config-seed_random: running config-seed_random with frequency once-per-instance
+2026-09-21 00:45:04,834 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_seed_random - wb: [644] 24 bytes
+2026-09-21 00:45:04,835 - helpers.py[DEBUG]: Running config-seed_random using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_seed_random'>)
+2026-09-21 00:45:04,835 - cc_seed_random.py[DEBUG]: seed_random: adding 136 bytes of random seed entropy to /dev/urandom
+2026-09-21 00:45:04,835 - util.py[DEBUG]: Writing to /dev/urandom - ab: [None] 136 bytes
+2026-09-21 00:45:04,835 - cc_seed_random.py[DEBUG]: no command provided
+2026-09-21 00:45:04,835 - handlers.py[DEBUG]: finish: init-network/config-seed_random: SUCCESS: config-seed_random ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:04,835 - modules.py[DEBUG]: Running module growpart (<module 'cloudinit.config.cc_growpart' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_growpart.py'>) with frequency always
+2026-09-21 00:45:04,835 - handlers.py[DEBUG]: start: init-network/config-growpart: running config-growpart with frequency always
+2026-09-21 00:45:04,835 - helpers.py[DEBUG]: Running config-growpart using lock (<cloudinit.helpers.DummyLock object at 0x76db519c4c40>)
+2026-09-21 00:45:04,835 - cc_growpart.py[DEBUG]: No 'growpart' entry in cfg.  Using default: {'mode': 'auto', 'devices': ['/'], 'ignore_growroot_disabled': False}
+2026-09-21 00:45:04,835 - subp.py[DEBUG]: Running command ['growpart', '--help'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,848 - performance.py[DEBUG]: Running ['growpart', '--help'] took 0.013 seconds
+2026-09-21 00:45:04,849 - util.py[DEBUG]: Reading from /proc/571/mountinfo (quiet=False)
+2026-09-21 00:45:04,849 - util.py[DEBUG]: Reading 2871 bytes from /proc/571/mountinfo
+2026-09-21 00:45:04,849 - cc_growpart.py[DEBUG]: growpart found fs=ext4
+2026-09-21 00:45:04,849 - distros[DEBUG]: /dev/mapper/cloudimg-rootfs-<redacted-guid-0001> is a mapped device pointing to /dev/dm-0
+2026-09-21 00:45:04,849 - subp.py[DEBUG]: Running command ['dmsetup', 'deps', '--options=devname', '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,852 - subp.py[DEBUG]: Running command ['cryptsetup', 'status', '/dev/dm-0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,952 - performance.py[DEBUG]: Running ['cryptsetup', 'status', '/dev/dm-0'] took 0.100 seconds
+2026-09-21 00:45:04,952 - subp.py[DEBUG]: Running command ['cryptsetup', 'isLuks', '/dev/sda1'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:04,961 - cc_growpart.py[DEBUG]: Determined that /dev/dm-0 is encrypted
+2026-09-21 00:45:04,961 - cc_growpart.py[DEBUG]: growpart found fs=None
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading from /sys/class/block/sda1/partition (quiet=False)
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading 2 bytes from /sys/class/block/sda1/partition
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading from /sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/<redacted-guid-0002>/host0/target0:0:0/0:0:0:0/block/sda/dev (quiet=False)
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading 4 bytes from /sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/<redacted-guid-0002>/host0/target0:0:0/0:0:0:0/block/sda/dev
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading from /proc/571/mountinfo (quiet=False)
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading 2871 bytes from /proc/571/mountinfo
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading from /proc/571/mountinfo (quiet=False)
+2026-09-21 00:45:04,962 - util.py[DEBUG]: Reading 2871 bytes from /proc/571/mountinfo
+2026-09-21 00:45:04,963 - subp.py[DEBUG]: Running command ['growpart', '--dry-run', '/dev/sda', '1'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:05,103 - performance.py[DEBUG]: Running ['growpart', '--dry-run', '/dev/sda', '1'] took 0.140 seconds
+2026-09-21 00:45:05,103 - subp.py[DEBUG]: Running command ['growpart', '/dev/sda', '1'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:05,589 - performance.py[DEBUG]: Running ['growpart', '/dev/sda', '1'] took 0.486 seconds
+2026-09-21 00:45:05,589 - util.py[DEBUG]: Reading from /proc/571/mountinfo (quiet=False)
+2026-09-21 00:45:05,590 - util.py[DEBUG]: Reading 2871 bytes from /proc/571/mountinfo
+2026-09-21 00:45:05,590 - cc_growpart.py[DEBUG]: growpart found fs=ext4
+2026-09-21 00:45:05,590 - distros[DEBUG]: /dev/mapper/cloudimg-rootfs-<redacted-guid-0001> is a mapped device pointing to /dev/dm-0
+2026-09-21 00:45:05,590 - subp.py[DEBUG]: Running command ['dmsetup', 'deps', '--options=devname', '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:05,592 - subp.py[DEBUG]: Running command ['cryptsetup', 'status', '/dev/dm-0'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:05,604 - performance.py[DEBUG]: Running ['cryptsetup', 'status', '/dev/dm-0'] took 0.012 seconds
+2026-09-21 00:45:05,604 - subp.py[DEBUG]: Running command ['cryptsetup', 'isLuks', '/dev/sda1'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:05,613 - cc_growpart.py[DEBUG]: Determined that /dev/dm-0 is encrypted
+2026-09-21 00:45:05,621 - subp.py[DEBUG]: Running command ['cryptsetup', '--key-file', '-', 'resize', '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:05,977 - performance.py[DEBUG]: Running ['cryptsetup', '--key-file', '-', 'resize', '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>'] took 0.356 seconds
+2026-09-21 00:45:05,977 - subp.py[DEBUG]: Running command ['cryptsetup', 'luksKillSlot', '--batch-mode', '/dev/sda1', '10'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:06,024 - performance.py[DEBUG]: Running ['cryptsetup', 'luksKillSlot', '--batch-mode', '/dev/sda1', '10'] took 0.047 seconds
+2026-09-21 00:45:06,024 - performance.py[DEBUG]: Resizing devices took 1.176 seconds
+2026-09-21 00:45:06,025 - cc_growpart.py[INFO]: '/dev/sda1' resized: changed (/dev/sda1) from 3215965696 to 67640475136
+2026-09-21 00:45:06,025 - cc_growpart.py[INFO]: '/' resized: Successfully resized encrypted volume '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>'
+2026-09-21 00:45:06,025 - handlers.py[DEBUG]: finish: init-network/config-growpart: SUCCESS: config-growpart ran successfully and took 1.189 seconds (duration: 1.190s)
+2026-09-21 00:45:06,025 - modules.py[DEBUG]: Running module resizefs (<module 'cloudinit.config.cc_resizefs' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_resizefs.py'>) with frequency always
+2026-09-21 00:45:06,025 - handlers.py[DEBUG]: start: init-network/config-resizefs: running config-resizefs with frequency always
+2026-09-21 00:45:06,025 - helpers.py[DEBUG]: Running config-resizefs using lock (<cloudinit.helpers.DummyLock object at 0x76db519c4b20>)
+2026-09-21 00:45:06,025 - util.py[DEBUG]: Reading from /proc/571/mountinfo (quiet=False)
+2026-09-21 00:45:06,025 - util.py[DEBUG]: Reading 2871 bytes from /proc/571/mountinfo
+2026-09-21 00:45:06,025 - cc_resizefs.py[DEBUG]: resize_info: dev=/dev/mapper/cloudimg-rootfs-<redacted-guid-0001> mnt_point=/ path=/
+2026-09-21 00:45:06,025 - cc_resizefs.py[DEBUG]: Resizing / (ext4) using resize2fs /dev/mapper/cloudimg-rootfs-<redacted-guid-0001>
+2026-09-21 00:45:06,025 - subp.py[DEBUG]: Running command ('resize2fs', '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>') with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:06,666 - performance.py[DEBUG]: Running ('resize2fs', '/dev/mapper/cloudimg-rootfs-<redacted-guid-0001>') took 0.640 seconds
+2026-09-21 00:45:06,666 - cc_resizefs.py[DEBUG]: Resized root filesystem (type=ext4, val=True)
+2026-09-21 00:45:06,666 - handlers.py[DEBUG]: finish: init-network/config-resizefs: SUCCESS: config-resizefs ran successfully and took 0.641 seconds (duration: 0.641s)
+2026-09-21 00:45:06,666 - modules.py[DEBUG]: Running module mounts (<module 'cloudinit.config.cc_mounts' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_mounts.py'>) with frequency once-per-instance
+2026-09-21 00:45:06,666 - handlers.py[DEBUG]: start: init-network/config-mounts: running config-mounts with frequency once-per-instance
+2026-09-21 00:45:06,666 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_mounts - wb: [644] 24 bytes
+2026-09-21 00:45:06,667 - helpers.py[DEBUG]: Running config-mounts using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_mounts'>)
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: mounts configuration is []
+2026-09-21 00:45:06,667 - util.py[DEBUG]: Reading from /etc/fstab (quiet=False)
+2026-09-21 00:45:06,667 - util.py[DEBUG]: Reading 202 bytes from /etc/fstab
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: Attempting to determine the real name of ephemeral0
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: Mapped metadata name ephemeral0 to /dev/disk/cloud/azure_resource
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: changed ephemeral0 => None
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: Ignoring nonexistent default named mount ephemeral0
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: Attempting to determine the real name of swap
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: changed swap => None
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: Ignoring nonexistent default named mount swap
+2026-09-21 00:45:06,667 - cc_mounts.py[DEBUG]: no need to setup swap
+2026-09-21 00:45:06,668 - cc_mounts.py[DEBUG]: No modifications to fstab needed
+2026-09-21 00:45:06,668 - handlers.py[DEBUG]: finish: init-network/config-mounts: SUCCESS: config-mounts ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:06,668 - modules.py[DEBUG]: Running module set_hostname (<module 'cloudinit.config.cc_set_hostname' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_set_hostname.py'>) with frequency once-per-instance
+2026-09-21 00:45:06,668 - handlers.py[DEBUG]: start: init-network/config-set_hostname: running config-set_hostname with frequency once-per-instance
+2026-09-21 00:45:06,668 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_set_hostname - wb: [644] 24 bytes
+2026-09-21 00:45:06,668 - helpers.py[DEBUG]: Running config-set_hostname using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_set_hostname'>)
+2026-09-21 00:45:06,668 - util.py[DEBUG]: Reading from /var/lib/cloud/data/set-hostname (quiet=False)
+2026-09-21 00:45:06,668 - util.py[DEBUG]: Reading 57 bytes from /var/lib/cloud/data/set-hostname
+2026-09-21 00:45:06,668 - cc_set_hostname.py[DEBUG]: No hostname changes. Skipping set_hostname
+2026-09-21 00:45:06,668 - handlers.py[DEBUG]: finish: init-network/config-set_hostname: SUCCESS: config-set_hostname ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:06,668 - modules.py[DEBUG]: Running module update_hostname (<module 'cloudinit.config.cc_update_hostname' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_update_hostname.py'>) with frequency always
+2026-09-21 00:45:06,669 - handlers.py[DEBUG]: start: init-network/config-update_hostname: running config-update_hostname with frequency always
+2026-09-21 00:45:06,669 - helpers.py[DEBUG]: Running config-update_hostname using lock (<cloudinit.helpers.DummyLock object at 0x76db519c49a0>)
+2026-09-21 00:45:06,669 - cc_update_hostname.py[DEBUG]: Updating hostname to cci-gemma-vm (cci-gemma-vm)
+2026-09-21 00:45:06,669 - util.py[DEBUG]: Reading from /etc/hostname (quiet=False)
+2026-09-21 00:45:06,669 - util.py[DEBUG]: Reading 13 bytes from /etc/hostname
+2026-09-21 00:45:06,669 - distros[DEBUG]: Attempting to update hostname to cci-gemma-vm in 1 files
+2026-09-21 00:45:06,669 - util.py[DEBUG]: Reading from /var/lib/cloud/data/previous-hostname (quiet=False)
+2026-09-21 00:45:06,669 - util.py[DEBUG]: Writing to /var/lib/cloud/data/previous-hostname - wb: [644] 13 bytes
+2026-09-21 00:45:06,669 - handlers.py[DEBUG]: finish: init-network/config-update_hostname: SUCCESS: config-update_hostname ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:06,669 - modules.py[DEBUG]: Running module users_groups (<module 'cloudinit.config.cc_users_groups' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_users_groups.py'>) with frequency once-per-instance
+2026-09-21 00:45:06,669 - handlers.py[DEBUG]: start: init-network/config-users_groups: running config-users_groups with frequency once-per-instance
+2026-09-21 00:45:06,670 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_users_groups - wb: [644] 24 bytes
+2026-09-21 00:45:06,670 - helpers.py[DEBUG]: Running config-users_groups using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_users_groups'>)
+2026-09-21 00:45:06,670 - handlers.py[DEBUG]: start: azure-ds/get_public_ssh_keys: get_public_ssh_keys
+2026-09-21 00:45:06,671 - azure.py[DEBUG]: Retrieved 1 keys from IMDS
+2026-09-21 00:45:06,671 - handlers.py[DEBUG]: finish: azure-ds/get_public_ssh_keys: SUCCESS: get_public_ssh_keys (duration: 0.000s)
+2026-09-21 00:45:06,671 - util.py[DEBUG]: Reading from /etc/os-release (quiet=True)
+2026-09-21 00:45:06,671 - util.py[DEBUG]: Reading 386 bytes from /etc/os-release
+2026-09-21 00:45:06,672 - util.py[DEBUG]: Reading from /etc/system-image/channel.ini (quiet=True)
+2026-09-21 00:45:06,672 - util.py[DEBUG]: Reading 0 bytes from /etc/system-image/channel.ini
+2026-09-21 00:45:06,672 - distros[DEBUG]: Adding user azureuser
+2026-09-21 00:45:06,672 - subp.py[DEBUG]: Running command ['useradd', 'azureuser', '--comment', 'Ubuntu', '--groups', 'adm,audio,cdrom,dialout,dip,floppy,lxd,netdev,plugdev,sudo,video', '--shell', '/bin/bash', '-m'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:06,818 - performance.py[DEBUG]: Running ['useradd', 'azureuser', '--comment', 'Ubuntu', '--groups', 'adm,audio,cdrom,dialout,dip,floppy,lxd,netdev,plugdev,sudo,video', '--shell', '/bin/bash', '-m'] took 0.146 seconds
+2026-09-21 00:45:06,819 - subp.py[DEBUG]: Running command ['passwd', '-l', 'azureuser'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:06,850 - performance.py[DEBUG]: Running ['passwd', '-l', 'azureuser'] took 0.032 seconds
+2026-09-21 00:45:06,851 - util.py[DEBUG]: Reading from /etc/sudoers (quiet=False)
+2026-09-21 00:45:06,851 - util.py[DEBUG]: Reading 1671 bytes from /etc/sudoers
+2026-09-21 00:45:06,852 - util.py[DEBUG]: Writing to /etc/sudoers.d/90-cloud-init-users - wb: [440] 145 bytes
+2026-09-21 00:45:06,852 - handlers.py[DEBUG]: finish: init-network/config-users_groups: SUCCESS: config-users_groups ran successfully and took 0.182 seconds (duration: 0.183s)
+2026-09-21 00:45:06,852 - modules.py[DEBUG]: Running module ssh (<module 'cloudinit.config.cc_ssh' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_ssh.py'>) with frequency once-per-instance
+2026-09-21 00:45:06,852 - handlers.py[DEBUG]: start: init-network/config-ssh: running config-ssh with frequency once-per-instance
+2026-09-21 00:45:06,853 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_ssh - wb: [644] 24 bytes
+2026-09-21 00:45:06,853 - helpers.py[DEBUG]: Running config-ssh using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_ssh'>)
+2026-09-21 00:45:06,853 - util.py[DEBUG]: Reading from /proc/sys/crypto/fips_enabled (quiet=False)
+2026-09-21 00:45:06,854 - subp.py[DEBUG]: Running command ['ssh-keygen', '-t', 'rsa', '-N', '', '-f', '/etc/ssh/ssh_host_rsa_key'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:07,717 - performance.py[DEBUG]: Running ['ssh-keygen', '-t', 'rsa', '-N', '', '-f', '/etc/ssh/ssh_host_rsa_key'] took 0.863 seconds
+2026-09-21 00:45:07,718 - subp.py[DEBUG]: Running command ['ssh-keygen', '-t', 'ecdsa', '-N', '', '-f', '/etc/ssh/ssh_host_ecdsa_key'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:07,722 - subp.py[DEBUG]: Running command ['ssh-keygen', '-t', 'ed25519', '-N', '', '-f', '/etc/ssh/ssh_host_ed25519_key'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:07,728 - util.py[DEBUG]: Reading from /etc/ssh/ssh_host_ecdsa_key.pub (quiet=False)
+2026-09-21 00:45:07,728 - util.py[DEBUG]: Reading 179 bytes from /etc/ssh/ssh_host_ecdsa_key.pub
+2026-09-21 00:45:07,728 - util.py[DEBUG]: Reading from /etc/ssh/ssh_host_rsa_key.pub (quiet=False)
+2026-09-21 00:45:07,728 - util.py[DEBUG]: Reading 571 bytes from /etc/ssh/ssh_host_rsa_key.pub
+2026-09-21 00:45:07,728 - util.py[DEBUG]: Reading from /etc/ssh/ssh_host_ed25519_key.pub (quiet=False)
+2026-09-21 00:45:07,728 - util.py[DEBUG]: Reading 99 bytes from /etc/ssh/ssh_host_ed25519_key.pub
+2026-09-21 00:45:07,728 - handlers.py[DEBUG]: start: azure-ds/get_public_ssh_keys: get_public_ssh_keys
+2026-09-21 00:45:07,728 - azure.py[DEBUG]: Retrieved 1 keys from IMDS
+2026-09-21 00:45:07,728 - handlers.py[DEBUG]: finish: azure-ds/get_public_ssh_keys: SUCCESS: get_public_ssh_keys (duration: 0.000s)
+2026-09-21 00:45:07,729 - util.py[DEBUG]: Reading from /etc/ssh/sshd_config (quiet=False)
+2026-09-21 00:45:07,729 - util.py[DEBUG]: Reading 3254 bytes from /etc/ssh/sshd_config
+2026-09-21 00:45:07,729 - util.py[DEBUG]: Changing the ownership of /home/azureuser/.ssh to 1000:1000
+2026-09-21 00:45:07,730 - util.py[DEBUG]: Writing to /home/azureuser/.ssh/authorized_keys - wb: [600] 0 bytes
+2026-09-21 00:45:07,730 - util.py[DEBUG]: Changing the ownership of /home/azureuser/.ssh/authorized_keys to 1000:1000
+2026-09-21 00:45:07,730 - util.py[DEBUG]: Reading from /home/azureuser/.ssh/authorized_keys (quiet=False)
+2026-09-21 00:45:07,730 - util.py[DEBUG]: Reading 0 bytes from /home/azureuser/.ssh/authorized_keys
+2026-09-21 00:45:07,730 - util.py[DEBUG]: Writing to /home/azureuser/.ssh/authorized_keys - wb: [600] 101 bytes
+2026-09-21 00:45:07,731 - util.py[DEBUG]: Reading from /etc/ssh/sshd_config (quiet=False)
+2026-09-21 00:45:07,731 - util.py[DEBUG]: Reading 3254 bytes from /etc/ssh/sshd_config
+2026-09-21 00:45:07,731 - util.py[DEBUG]: Changing the ownership of /root/.ssh to 0:0
+2026-09-21 00:45:07,731 - util.py[DEBUG]: Writing to /root/.ssh/authorized_keys - wb: [600] 0 bytes
+2026-09-21 00:45:07,731 - util.py[DEBUG]: Changing the ownership of /root/.ssh/authorized_keys to 0:0
+2026-09-21 00:45:07,731 - util.py[DEBUG]: Reading from /root/.ssh/authorized_keys (quiet=False)
+2026-09-21 00:45:07,732 - util.py[DEBUG]: Reading 0 bytes from /root/.ssh/authorized_keys
+2026-09-21 00:45:07,732 - util.py[DEBUG]: Writing to /root/.ssh/authorized_keys - wb: [600] 268 bytes
+2026-09-21 00:45:07,732 - handlers.py[DEBUG]: finish: init-network/config-ssh: SUCCESS: config-ssh ran successfully and took 0.880 seconds (duration: 0.880s)
+2026-09-21 00:45:07,732 - modules.py[DEBUG]: Running module set_passwords (<module 'cloudinit.config.cc_set_passwords' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_set_passwords.py'>) with frequency once-per-instance
+2026-09-21 00:45:07,732 - handlers.py[DEBUG]: start: init-network/config-set_passwords: running config-set_passwords with frequency once-per-instance
+2026-09-21 00:45:07,732 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_set_passwords - wb: [644] 24 bytes
+2026-09-21 00:45:07,733 - helpers.py[DEBUG]: Running config-set_passwords using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_set_passwords'>)
+2026-09-21 00:45:07,733 - util.py[DEBUG]: Reading from /etc/ssh/sshd_config (quiet=False)
+2026-09-21 00:45:07,733 - util.py[DEBUG]: Reading 3254 bytes from /etc/ssh/sshd_config
+2026-09-21 00:45:07,733 - util.py[DEBUG]: Writing to /etc/ssh/sshd_config.d/50-cloud-init.conf - ab: [600] 0 bytes
+2026-09-21 00:45:07,734 - util.py[DEBUG]: Reading from /etc/ssh/sshd_config.d/50-cloud-init.conf (quiet=False)
+2026-09-21 00:45:07,734 - util.py[DEBUG]: Reading 0 bytes from /etc/ssh/sshd_config.d/50-cloud-init.conf
+2026-09-21 00:45:07,734 - ssh_util.py[DEBUG]: line 1: option PasswordAuthentication added with no
+2026-09-21 00:45:07,734 - util.py[DEBUG]: Writing to /etc/ssh/sshd_config.d/50-cloud-init.conf - wb: [600] 26 bytes
+2026-09-21 00:45:07,734 - subp.py[DEBUG]: Running command ['systemctl', 'show', '--property', 'ActiveState', '--value', 'ssh'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:07,740 - handlers.py[DEBUG]: finish: init-network/config-set_passwords: SUCCESS: config-set_passwords ran successfully and took 0.008 seconds (duration: 0.008s)
+2026-09-21 00:45:07,740 - main.py[DEBUG]: Ran 9 modules with 0 failures
+2026-09-21 00:45:07,740 - util.py[DEBUG]: Reading from /proc/uptime (quiet=False)
+2026-09-21 00:45:07,740 - util.py[DEBUG]: Reading 12 bytes from /proc/uptime
+2026-09-21 00:45:07,740 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/data/status.json (via temporary file /var/lib/cloud/data/tmpxlk99857) - w: [644] 515 bytes/chars
+2026-09-21 00:45:07,741 - performance.py[DEBUG]: cloud-init stage: 'init-network' took 3.102 seconds
+2026-09-21 00:45:07,741 - handlers.py[DEBUG]: finish: init-network: SUCCESS: searching for network datasources (duration: 3.102s)
+2026-09-21 00:45:14,871 - log_util.py[DEBUG]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:config' at Mon, 21 Sep 2026 00:45:14 +0000. Up 22.02 seconds.
+2026-09-21 00:45:14,871 - main.py[INFO]: PID [1] started cloud-init 'modules:config'.
+2026-09-21 00:45:14,892 - stages.py[DEBUG]: Using distro class <class 'cloudinit.distros.ubuntu.Distro'>
+2026-09-21 00:45:14,893 - modules.py[INFO]: Skipping modules 'wireguard,snap,ubuntu_autoinstall,keyboard,apt_pipelining,ubuntu_pro,ntp,timezone,disable_ec2_metadata,runcmd' because no applicable config is provided.
+2026-09-21 00:45:14,894 - modules.py[DEBUG]: Running module ssh_import_id (<module 'cloudinit.config.cc_ssh_import_id' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_ssh_import_id.py'>) with frequency once-per-instance
+2026-09-21 00:45:14,894 - handlers.py[DEBUG]: start: modules-config/config-ssh_import_id: running config-ssh_import_id with frequency once-per-instance
+2026-09-21 00:45:14,894 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_ssh_import_id - wb: [644] 25 bytes
+2026-09-21 00:45:14,894 - helpers.py[DEBUG]: Running config-ssh_import_id using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_ssh_import_id'>)
+2026-09-21 00:45:14,894 - cc_ssh_import_id.py[DEBUG]: Skipping module named ssh_import_id, no 'ssh_import_id' directives found.
+2026-09-21 00:45:14,894 - handlers.py[DEBUG]: finish: modules-config/config-ssh_import_id: SUCCESS: config-ssh_import_id ran successfully and took 0.000 seconds (duration: 0.001s)
+2026-09-21 00:45:14,894 - modules.py[DEBUG]: Running module locale (<module 'cloudinit.config.cc_locale' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_locale.py'>) with frequency once-per-instance
+2026-09-21 00:45:14,895 - handlers.py[DEBUG]: start: modules-config/config-locale: running config-locale with frequency once-per-instance
+2026-09-21 00:45:14,895 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_locale - wb: [644] 25 bytes
+2026-09-21 00:45:14,895 - helpers.py[DEBUG]: Running config-locale using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_locale'>)
+2026-09-21 00:45:14,895 - util.py[DEBUG]: Reading from /etc/default/locale (quiet=False)
+2026-09-21 00:45:14,895 - util.py[DEBUG]: Reading 13 bytes from /etc/default/locale
+2026-09-21 00:45:14,895 - cc_locale.py[DEBUG]: Setting locale to C.UTF-8
+2026-09-21 00:45:14,895 - debian.py[DEBUG]: System locale set to C.UTF-8 via /etc/default/locale
+2026-09-21 00:45:14,895 - debian.py[DEBUG]: System has 'LANG=C.UTF-8' requested 'C.UTF-8', skipping regeneration.
+2026-09-21 00:45:14,895 - handlers.py[DEBUG]: finish: modules-config/config-locale: SUCCESS: config-locale ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:14,895 - modules.py[DEBUG]: Running module grub_dpkg (<module 'cloudinit.config.cc_grub_dpkg' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_grub_dpkg.py'>) with frequency once-per-instance
+2026-09-21 00:45:14,895 - handlers.py[DEBUG]: start: modules-config/config-grub_dpkg: running config-grub_dpkg with frequency once-per-instance
+2026-09-21 00:45:14,896 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_grub_dpkg - wb: [644] 25 bytes
+2026-09-21 00:45:14,896 - helpers.py[DEBUG]: Running config-grub_dpkg using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_grub_dpkg'>)
+2026-09-21 00:45:14,896 - subp.py[DEBUG]: Running command ['grub-probe', '-t', 'device', '/boot/efi'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:14,897 - cc_grub_dpkg.py[DEBUG]: 'grub-probe' not found in $PATH
+2026-09-21 00:45:14,897 - cc_grub_dpkg.py[DEBUG]: Setting grub debconf-set-selections with 'grub-pc grub-efi/install_devices string 
+'
+2026-09-21 00:45:14,897 - subp.py[DEBUG]: Running command ['debconf-set-selections'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:15,742 - performance.py[DEBUG]: Running ['debconf-set-selections'] took 0.845 seconds
+2026-09-21 00:45:15,742 - handlers.py[DEBUG]: finish: modules-config/config-grub_dpkg: SUCCESS: config-grub_dpkg ran successfully and took 0.847 seconds (duration: 0.847s)
+2026-09-21 00:45:15,742 - modules.py[DEBUG]: Running module apt_configure (<module 'cloudinit.config.cc_apt_configure' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_apt_configure.py'>) with frequency once-per-instance
+2026-09-21 00:45:15,742 - handlers.py[DEBUG]: start: modules-config/config-apt_configure: running config-apt_configure with frequency once-per-instance
+2026-09-21 00:45:15,743 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_apt_configure - wb: [644] 25 bytes
+2026-09-21 00:45:15,743 - helpers.py[DEBUG]: Running config-apt_configure using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_apt_configure'>)
+2026-09-21 00:45:15,743 - cc_apt_configure.py[DEBUG]: debconf_selections was not set in config
+2026-09-21 00:45:15,743 - util.py[DEBUG]: Reading from /etc/os-release (quiet=True)
+2026-09-21 00:45:15,743 - util.py[DEBUG]: Reading 386 bytes from /etc/os-release
+2026-09-21 00:45:15,744 - util.py[DEBUG]: Reading from /etc/system-image/channel.ini (quiet=True)
+2026-09-21 00:45:15,744 - util.py[DEBUG]: Reading 0 bytes from /etc/system-image/channel.ini
+2026-09-21 00:45:15,744 - cc_apt_configure.py[DEBUG]: handling apt config: {}
+2026-09-21 00:45:15,744 - subp.py[DEBUG]: Running command ['lsb_release', '--all'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:15,780 - performance.py[DEBUG]: Running ['lsb_release', '--all'] took 0.036 seconds
+2026-09-21 00:45:15,780 - subp.py[DEBUG]: Running command ['dpkg', '--print-architecture'] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:15,782 - cc_apt_configure.py[DEBUG]: got primary mirror: None
+2026-09-21 00:45:15,782 - cc_apt_configure.py[DEBUG]: got security mirror: None
+2026-09-21 00:45:15,783 - util.py[DEBUG]: search for mirror in candidates: '['http://azure.archive.ubuntu.com/ubuntu/']'
+2026-09-21 00:45:15,886 - performance.py[DEBUG]: Resolving URL took 0.103 seconds
+2026-09-21 00:45:15,886 - util.py[DEBUG]: found working mirror: 'http://azure.archive.ubuntu.com/ubuntu/'
+2026-09-21 00:45:15,886 - util.py[DEBUG]: search for mirror in candidates: '['http://azure.archive.ubuntu.com/ubuntu/']'
+2026-09-21 00:45:15,888 - util.py[DEBUG]: found working mirror: 'http://azure.archive.ubuntu.com/ubuntu/'
+2026-09-21 00:45:15,888 - distros[DEBUG]: filtered distro mirror info: {'primary': 'http://azure.archive.ubuntu.com/ubuntu/', 'security': 'http://azure.archive.ubuntu.com/ubuntu/'}
+2026-09-21 00:45:15,888 - cc_apt_configure.py[DEBUG]: Apt Mirror info: {'primary': 'http://azure.archive.ubuntu.com/ubuntu/', 'security': 'http://azure.archive.ubuntu.com/ubuntu/', 'PRIMARY': 'http://azure.archive.ubuntu.com/ubuntu/', 'SECURITY': 'http://azure.archive.ubuntu.com/ubuntu/', 'MIRROR': 'http://azure.archive.ubuntu.com/ubuntu/'}
+2026-09-21 00:45:15,893 - cc_apt_configure.py[INFO]: No custom template provided, fall back to builtin
+2026-09-21 00:45:15,895 - util.py[DEBUG]: Reading from /etc/cloud/templates/sources.list.ubuntu.tmpl (quiet=False)
+2026-09-21 00:45:15,903 - util.py[DEBUG]: Reading 2504 bytes from /etc/cloud/templates/sources.list.ubuntu.tmpl
+2026-09-21 00:45:15,917 - performance.py[DEBUG]: Rendering jinja2 template took 0.014 seconds
+2026-09-21 00:45:15,917 - cc_apt_configure.py[DEBUG]: Provided 'sources_list' user-data is not deb822 format, fallback to /etc/apt/sources.list
+2026-09-21 00:45:15,917 - util.py[DEBUG]: Writing to /etc/apt/sources.list - wb: [644] 2914 bytes
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_main_binary-amd64_Packages to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_main_binary-amd64_Packages
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_main_i18n_Translation-en to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_main_i18n_Translation-en
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_main_i18n_Translation-en to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_main_i18n_Translation-en
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_restricted_cnf_Commands-amd64 to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_restricted_cnf_Commands-amd64
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_main_binary-amd64_Packages to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_main_binary-amd64_Packages
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_restricted_i18n_Translation-en to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_restricted_i18n_Translation-en
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_restricted_i18n_Translation-en to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_restricted_i18n_Translation-en
+2026-09-21 00:45:15,918 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_restricted_binary-amd64_Packages to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_restricted_binary-amd64_Packages
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_main_cnf_Commands-amd64 to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_main_cnf_Commands-amd64
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_restricted_binary-amd64_Packages to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_restricted_binary-amd64_Packages
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_restricted_cnf_Commands-amd64 to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_restricted_cnf_Commands-amd64
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_InRelease to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_InRelease
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy_InRelease to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy_InRelease
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/archive.ubuntu.com_ubuntu_dists_jammy-updates_main_cnf_Commands-amd64 to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-updates_main_cnf_Commands-amd64
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_restricted_i18n_Translation-en to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_restricted_i18n_Translation-en
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_restricted_cnf_Commands-amd64 to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_restricted_cnf_Commands-amd64
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_main_binary-amd64_Packages to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_main_binary-amd64_Packages
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_InRelease to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_InRelease
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_main_cnf_Commands-amd64 to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_main_cnf_Commands-amd64
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_restricted_binary-amd64_Packages to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_restricted_binary-amd64_Packages
+2026-09-21 00:45:15,919 - cc_apt_configure.py[DEBUG]: Renaming apt list /var/lib/apt/lists/security.ubuntu.com_ubuntu_dists_jammy-security_main_i18n_Translation-en to /var/lib/apt/lists/azure.archive.ubuntu.com_ubuntu_dists_jammy-security_main_i18n_Translation-en
+2026-09-21 00:45:15,920 - handlers.py[DEBUG]: finish: modules-config/config-apt_configure: SUCCESS: config-apt_configure ran successfully and took 0.177 seconds (duration: 0.177s)
+2026-09-21 00:45:15,920 - modules.py[DEBUG]: Running module byobu (<module 'cloudinit.config.cc_byobu' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_byobu.py'>) with frequency once-per-instance
+2026-09-21 00:45:15,920 - handlers.py[DEBUG]: start: modules-config/config-byobu: running config-byobu with frequency once-per-instance
+2026-09-21 00:45:15,920 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_byobu - wb: [644] 24 bytes
+2026-09-21 00:45:15,920 - helpers.py[DEBUG]: Running config-byobu using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_byobu'>)
+2026-09-21 00:45:15,920 - cc_byobu.py[DEBUG]: Skipping module named byobu, no 'byobu' values found
+2026-09-21 00:45:15,920 - handlers.py[DEBUG]: finish: modules-config/config-byobu: SUCCESS: config-byobu ran successfully and took 0.000 seconds (duration: 0.001s)
+2026-09-21 00:45:15,920 - main.py[DEBUG]: Ran 5 modules with 0 failures
+2026-09-21 00:45:15,921 - util.py[DEBUG]: Reading from /proc/uptime (quiet=False)
+2026-09-21 00:45:15,921 - util.py[DEBUG]: Reading 12 bytes from /proc/uptime
+2026-09-21 00:45:15,921 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/data/status.json (via temporary file /var/lib/cloud/data/tmppk1muo8h) - w: [644] 517 bytes/chars
+2026-09-21 00:45:15,921 - performance.py[DEBUG]: cloud-init stage: 'modules-config' took 1.120 seconds
+2026-09-21 00:45:15,921 - handlers.py[DEBUG]: finish: modules-config: SUCCESS: running modules for config (duration: 1.120s)
+2026-09-21 00:45:16,239 - log_util.py[DEBUG]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:final' at Mon, 21 Sep 2026 00:45:16 +0000. Up 23.39 seconds.
+2026-09-21 00:45:16,239 - main.py[INFO]: PID [1] started cloud-init 'modules:final'.
+2026-09-21 00:45:16,280 - stages.py[DEBUG]: Using distro class <class 'cloudinit.distros.ubuntu.Distro'>
+2026-09-21 00:45:16,282 - modules.py[INFO]: Skipping modules 'package_update_upgrade_install,fan,landscape,lxd,ubuntu_drivers,write_files_deferred,puppet,chef,ansible,mcollective,salt_minion,phone_home,power_state_change' because no applicable config is provided.
+2026-09-21 00:45:16,282 - modules.py[DEBUG]: Running module reset_rmc (<module 'cloudinit.config.cc_reset_rmc' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_reset_rmc.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,282 - handlers.py[DEBUG]: start: modules-final/config-reset_rmc: running config-reset_rmc with frequency once-per-instance
+2026-09-21 00:45:16,283 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_reset_rmc - wb: [644] 25 bytes
+2026-09-21 00:45:16,283 - helpers.py[DEBUG]: Running config-reset_rmc using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_reset_rmc'>)
+2026-09-21 00:45:16,283 - cc_reset_rmc.py[DEBUG]: module disabled, RSCT_PATH not present
+2026-09-21 00:45:16,283 - handlers.py[DEBUG]: finish: modules-final/config-reset_rmc: SUCCESS: config-reset_rmc ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:16,283 - modules.py[DEBUG]: Running module scripts_vendor (<module 'cloudinit.config.cc_scripts_vendor' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_scripts_vendor.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,284 - handlers.py[DEBUG]: start: modules-final/config-scripts_vendor: running config-scripts_vendor with frequency once-per-instance
+2026-09-21 00:45:16,284 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_scripts_vendor - wb: [644] 25 bytes
+2026-09-21 00:45:16,284 - helpers.py[DEBUG]: Running config-scripts_vendor using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_scripts_vendor'>)
+2026-09-21 00:45:16,284 - handlers.py[DEBUG]: finish: modules-final/config-scripts_vendor: SUCCESS: config-scripts_vendor ran successfully and took 0.000 seconds (duration: 0.000s)
+2026-09-21 00:45:16,284 - modules.py[DEBUG]: Running module scripts_per_once (<module 'cloudinit.config.cc_scripts_per_once' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_scripts_per_once.py'>) with frequency once
+2026-09-21 00:45:16,284 - handlers.py[DEBUG]: start: modules-final/config-scripts_per_once: running config-scripts_per_once with frequency once
+2026-09-21 00:45:16,284 - util.py[DEBUG]: Writing to /var/lib/cloud/sem/config_scripts_per_once.once - wb: [644] 25 bytes
+2026-09-21 00:45:16,284 - helpers.py[DEBUG]: Running config-scripts_per_once using lock (<FileLock using file '/var/lib/cloud/sem/config_scripts_per_once.once'>)
+2026-09-21 00:45:16,285 - handlers.py[DEBUG]: finish: modules-final/config-scripts_per_once: SUCCESS: config-scripts_per_once ran successfully and took 0.000 seconds (duration: 0.001s)
+2026-09-21 00:45:16,285 - modules.py[DEBUG]: Running module scripts_per_boot (<module 'cloudinit.config.cc_scripts_per_boot' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_scripts_per_boot.py'>) with frequency always
+2026-09-21 00:45:16,285 - handlers.py[DEBUG]: start: modules-final/config-scripts_per_boot: running config-scripts_per_boot with frequency always
+2026-09-21 00:45:16,285 - helpers.py[DEBUG]: Running config-scripts_per_boot using lock (<cloudinit.helpers.DummyLock object at 0x792b8b1f5fc0>)
+2026-09-21 00:45:16,285 - handlers.py[DEBUG]: finish: modules-final/config-scripts_per_boot: SUCCESS: config-scripts_per_boot ran successfully and took 0.000 seconds (duration: 0.000s)
+2026-09-21 00:45:16,285 - modules.py[DEBUG]: Running module scripts_per_instance (<module 'cloudinit.config.cc_scripts_per_instance' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_scripts_per_instance.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,285 - handlers.py[DEBUG]: start: modules-final/config-scripts_per_instance: running config-scripts_per_instance with frequency once-per-instance
+2026-09-21 00:45:16,285 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_scripts_per_instance - wb: [644] 24 bytes
+2026-09-21 00:45:16,285 - helpers.py[DEBUG]: Running config-scripts_per_instance using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_scripts_per_instance'>)
+2026-09-21 00:45:16,286 - handlers.py[DEBUG]: finish: modules-final/config-scripts_per_instance: SUCCESS: config-scripts_per_instance ran successfully and took 0.000 seconds (duration: 0.000s)
+2026-09-21 00:45:16,286 - modules.py[DEBUG]: Running module scripts_user (<module 'cloudinit.config.cc_scripts_user' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_scripts_user.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,286 - handlers.py[DEBUG]: start: modules-final/config-scripts_user: running config-scripts_user with frequency once-per-instance
+2026-09-21 00:45:16,286 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_scripts_user - wb: [644] 25 bytes
+2026-09-21 00:45:16,286 - helpers.py[DEBUG]: Running config-scripts_user using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_scripts_user'>)
+2026-09-21 00:45:16,286 - handlers.py[DEBUG]: finish: modules-final/config-scripts_user: SUCCESS: config-scripts_user ran successfully and took 0.000 seconds (duration: 0.000s)
+2026-09-21 00:45:16,286 - modules.py[DEBUG]: Running module ssh_authkey_fingerprints (<module 'cloudinit.config.cc_ssh_authkey_fingerprints' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_ssh_authkey_fingerprints.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,286 - handlers.py[DEBUG]: start: modules-final/config-ssh_authkey_fingerprints: running config-ssh_authkey_fingerprints with frequency once-per-instance
+2026-09-21 00:45:16,286 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_ssh_authkey_fingerprints - wb: [644] 25 bytes
+2026-09-21 00:45:16,287 - helpers.py[DEBUG]: Running config-ssh_authkey_fingerprints using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_ssh_authkey_fingerprints'>)
+2026-09-21 00:45:16,287 - util.py[DEBUG]: Reading from /etc/ssh/sshd_config (quiet=False)
+2026-09-21 00:45:16,287 - util.py[DEBUG]: Reading 3254 bytes from /etc/ssh/sshd_config
+2026-09-21 00:45:16,287 - util.py[DEBUG]: Reading from /home/azureuser/.ssh/authorized_keys (quiet=False)
+2026-09-21 00:45:16,288 - util.py[DEBUG]: Reading 101 bytes from /home/azureuser/.ssh/authorized_keys
+2026-09-21 00:45:16,291 - handlers.py[DEBUG]: finish: modules-final/config-ssh_authkey_fingerprints: SUCCESS: config-ssh_authkey_fingerprints ran successfully and took 0.005 seconds (duration: 0.005s)
+2026-09-21 00:45:16,292 - modules.py[DEBUG]: Running module keys_to_console (<module 'cloudinit.config.cc_keys_to_console' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_keys_to_console.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,292 - handlers.py[DEBUG]: start: modules-final/config-keys_to_console: running config-keys_to_console with frequency once-per-instance
+2026-09-21 00:45:16,293 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_keys_to_console - wb: [644] 25 bytes
+2026-09-21 00:45:16,295 - helpers.py[DEBUG]: Running config-keys_to_console using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_keys_to_console'>)
+2026-09-21 00:45:16,295 - subp.py[DEBUG]: Running command ['/usr/lib/cloud-init/write-ssh-key-fingerprints', '', ''] with allowed return codes [0] (shell=False, capture=True)
+2026-09-21 00:45:16,340 - performance.py[DEBUG]: Running ['/usr/lib/cloud-init/write-ssh-key-fingerprints', '', ''] took 0.045 seconds
+2026-09-21 00:45:16,341 - handlers.py[DEBUG]: finish: modules-final/config-keys_to_console: SUCCESS: config-keys_to_console ran successfully and took 0.048 seconds (duration: 0.048s)
+2026-09-21 00:45:16,341 - modules.py[DEBUG]: Running module install_hotplug (<module 'cloudinit.config.cc_install_hotplug' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_install_hotplug.py'>) with frequency once-per-instance
+2026-09-21 00:45:16,341 - handlers.py[DEBUG]: start: modules-final/config-install_hotplug: running config-install_hotplug with frequency once-per-instance
+2026-09-21 00:45:16,341 - util.py[DEBUG]: Writing to /var/lib/cloud/instances/<redacted-guid-0004>/sem/config_install_hotplug - wb: [644] 25 bytes
+2026-09-21 00:45:16,341 - helpers.py[DEBUG]: Running config-install_hotplug using lock (<FileLock using file '/var/lib/cloud/instances/<redacted-guid-0004>/sem/config_install_hotplug'>)
+2026-09-21 00:45:16,342 - util.py[DEBUG]: Reading from /var/lib/cloud/hotplug.enabled (quiet=False)
+2026-09-21 00:45:16,342 - util.py[DEBUG]: File not found: /var/lib/cloud/hotplug.enabled
+2026-09-21 00:45:16,342 - stages.py[DEBUG]: Allowed events: {<EventScope.NETWORK: 'network'>: {<EventType.BOOT_NEW_INSTANCE: 'boot-new-instance'>, <EventType.BOOT: 'boot'>}}
+2026-09-21 00:45:16,342 - stages.py[DEBUG]: Event Denied: scopes=['network'] EventType=hotplug
+2026-09-21 00:45:16,342 - cc_install_hotplug.py[DEBUG]: Skipping hotplug install, not enabled
+2026-09-21 00:45:16,342 - handlers.py[DEBUG]: finish: modules-final/config-install_hotplug: SUCCESS: config-install_hotplug ran successfully and took 0.001 seconds (duration: 0.001s)
+2026-09-21 00:45:16,342 - modules.py[DEBUG]: Running module final_message (<module 'cloudinit.config.cc_final_message' from '/usr/lib/python3/dist-packages/cloudinit/config/cc_final_message.py'>) with frequency always
+2026-09-21 00:45:16,342 - handlers.py[DEBUG]: start: modules-final/config-final_message: running config-final_message with frequency always
+2026-09-21 00:45:16,342 - helpers.py[DEBUG]: Running config-final_message using lock (<cloudinit.helpers.DummyLock object at 0x792b8b1f5c60>)
+2026-09-21 00:45:16,342 - util.py[DEBUG]: Reading from /proc/uptime (quiet=False)
+2026-09-21 00:45:16,342 - util.py[DEBUG]: Reading 12 bytes from /proc/uptime
+2026-09-21 00:45:16,346 - log_util.py[DEBUG]: Cloud-init v. 26.1-0ubuntu1~22.04.1 finished at Mon, 21 Sep 2026 00:45:16 +0000. Datasource DataSourceAzure [seed=/dev/sr0].  Up 23.54 seconds
+2026-09-21 00:45:16,346 - util.py[DEBUG]: Writing to /var/lib/cloud/instance/boot-finished - wb: [644] 67 bytes
+2026-09-21 00:45:16,346 - handlers.py[DEBUG]: finish: modules-final/config-final_message: SUCCESS: config-final_message ran successfully and took 0.004 seconds (duration: 0.004s)
+2026-09-21 00:45:16,346 - main.py[DEBUG]: Ran 10 modules with 0 failures
+2026-09-21 00:45:16,346 - util.py[DEBUG]: Reading from /proc/uptime (quiet=False)
+2026-09-21 00:45:16,347 - util.py[DEBUG]: Reading 12 bytes from /proc/uptime
+2026-09-21 00:45:16,347 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/data/status.json (via temporary file /var/lib/cloud/data/tmpz2c_g4g2) - w: [644] 519 bytes/chars
+2026-09-21 00:45:16,347 - atomic_helper.py[DEBUG]: Atomically writing to file /var/lib/cloud/data/result.json (via temporary file /var/lib/cloud/data/tmp9jx7yrfj) - w: [644] 82 bytes/chars
+2026-09-21 00:45:16,347 - util.py[DEBUG]: Creating symbolic link from '/run/cloud-init/result.json' => '../../var/lib/cloud/data/result.json'
+2026-09-21 00:45:16,347 - performance.py[DEBUG]: cloud-init stage: 'modules-final' took 0.176 seconds
+2026-09-21 00:45:16,347 - handlers.py[DEBUG]: finish: modules-final: SUCCESS: running modules for final (duration: 0.177s)
