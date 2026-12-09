@@ -4,10 +4,12 @@ with the offline pipeline. Run after infra/deploy-ccr.sh has finished the calibr
 
     ccr_live_eval.py --base https://HOST --cert pinned.pem --scores SCORES_DIR --data DATA_DIR --out OUT_DIR
                      --verifier tools/verify/dist/ccr-verify.mjs --registry tools/verify/registry.json [--n-in 100 --n-nat 50 --n-unk 50]
+The run takes about 25 minutes; responses are appended to OUT_DIR/raw.jsonl, and re-running the same command resumes an interrupted run.
 """
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import math
 import secrets
@@ -16,6 +18,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -26,6 +29,7 @@ from ccr import analysis, scores, spec  # noqa: E402
 from ccr.io import read_jsonl, write_json  # noqa: E402
 
 SPEC = spec.load()
+CHAT_TIMEOUT_S = 60   # per socket operation; the slowest legitimate request (scoring + a 48-token reply) takes about 12 s
 SCALE = SPEC["fixed_point_scale"]
 
 
@@ -45,10 +49,10 @@ def chat(op, base, q):
     nonce = secrets.token_hex(16)
     req = urllib.request.Request(base + "/api/chat", data=json.dumps({"message": q, "nonce": nonce}).encode(),
                                  headers={"Content-Type": "application/json"})
-    t0 = time.time()
+    t0 = time.monotonic()
     t_routed = None
     text, proof, err = "", None, None
-    with op.open(req, timeout=900) as r:
+    with op.open(req, timeout=CHAT_TIMEOUT_S) as r:
         buf = ""
         for chunk in iter(lambda: r.read(512), b""):
             buf += chunk.decode()
@@ -57,14 +61,35 @@ def chat(op, base, q):
                 ev = [l[7:] for l in fr.split("\n") if l.startswith("event: ")][0]
                 data = json.loads([l[6:] for l in fr.split("\n") if l.startswith("data: ")][0])
                 if ev == "status" and data.get("phase") == "routed":
-                    t_routed = time.time() - t0
+                    t_routed = time.monotonic() - t0
                 elif ev == "token":
                     text += data["t"]
                 elif ev == "proof":
                     proof = data
                 elif ev == "error":
                     err = data["error"]
-    return {"query": q, "nonce": nonce, "reply": text, "proof": proof, "error": err, "t_routed": t_routed, "t_total": time.time() - t0}
+    return {"query": q, "nonce": nonce, "reply": text, "proof": proof, "error": err, "t_routed": t_routed, "t_total": time.monotonic() - t0}
+
+
+def chat_retry(op, base, q, tries=3):
+    """One request with up to `tries` attempts (fresh nonce each time). Transient transport errors and service-side error events are
+    retried and counted; the harness never aborts a long run because of a single failed request."""
+    last = None
+    for k in range(tries):
+        try:
+            r = chat(op, base, q)
+            if r["proof"] is not None:
+                r["retries"] = k
+                return r
+            last = f"service error event: {r['error']}"
+        except (urllib.error.URLError, http.client.HTTPException, OSError) as e:
+            body = ""
+            if isinstance(e, urllib.error.HTTPError):
+                body = " body=" + repr(e.read()[:200])
+            last = f"{type(e).__name__}: {e}{body}"
+        print(f"[live] attempt {k + 1}/{tries} failed: {last}", flush=True)
+        time.sleep(2 * (k + 1))
+    return {"query": q, "nonce": None, "reply": "", "proof": None, "error": last, "t_routed": None, "t_total": None, "retries": tries}
 
 
 def main() -> int:
@@ -93,13 +118,29 @@ def main() -> int:
         for i in range(min(n, len(f.y))):
             picks.append((k, i, tasks[k][str(f.ids[i])]["text"]))
 
+    # every response is appended to raw.jsonl as soon as it arrives, so an interrupted run resumes where it stopped
+    raw = out / "raw.jsonl"
+    done = {}
+    if raw.exists():
+        for line in raw.read_text().splitlines():
+            if line.strip():
+                rr = json.loads(line)
+                if rr.get("proof"):
+                    done[(rr["set"], rr["idx"])] = rr
+        print(f"[live] resuming: {len(done)} of {len(picks)} responses already recorded", flush=True)
     results = []
     for j, (k, i, text) in enumerate(picks):
-        r = chat(op, a.base, text)
+        if (k, i) in done:
+            results.append(done[(k, i)])
+            continue
+        r = chat_retry(op, a.base, text)
         r["set"], r["idx"] = k, i
+        with raw.open("a") as fh:
+            fh.write(json.dumps(r) + "\n")
         results.append(r)
         if j % 10 == 0:
-            print(f"[live] {j+1}/{len(picks)} routed in {r['t_routed']}s total {r['t_total']:.1f}s decision={r['proof']['certificate']['decision'] if r['proof'] else r['error']}", flush=True)
+            tot = f"{r['t_total']:.1f}s" if r["t_total"] is not None else "n/a"
+            print(f"[live] {j+1}/{len(picks)} routed in {r['t_routed']}s total {tot} decision={r['proof']['certificate']['decision'] if r['proof'] else r['error']}", flush=True)
 
     # --- compare with the offline pipeline (same table, same scores?) -----------------------------------
     diffs, agree, n_cmp = [], 0, 0
@@ -144,21 +185,21 @@ def main() -> int:
         p = out / "proofs" / f"{j:04d}.json"
         p.parent.mkdir(exist_ok=True)
         p.write_text(json.dumps(pf))
-        t0 = time.time()
+        t0 = time.monotonic()
         res = subprocess.run(["node", a.verifier, str(p), "--jwks", str(jwks_file), "--registry", a.registry], capture_output=True, text=True)
-        vms.append(1000 * (time.time() - t0))
+        vms.append(1000 * (time.monotonic() - t0))
         verdicts.append("GREEN" if "result: GREEN" in res.stdout else res.stdout.strip().splitlines()[-1] if res.stdout else "ERR")
     base_ms = []
     for _ in range(5):
-        t0 = time.time()
+        t0 = time.monotonic()
         subprocess.run(["node", "-e", "0"], capture_output=True)
-        base_ms.append(1000 * (time.time() - t0))
+        base_ms.append(1000 * (time.monotonic() - t0))
 
     ans = [r for r in results if r["proof"] and r["proof"]["certificate"]["decision"] == "answer"]
     nonans = [r for r in results if r["proof"] and r["proof"]["certificate"]["decision"] != "answer"]
     pct = lambda v, p: float(np.percentile(v, p)) if len(v) else float("nan")
     live = {
-        "n_requests": len(results), "n_errors": sum(1 for r in results if r["error"]), "n_consistency": n_cmp,
+        "n_requests": len(results), "n_errors": sum(1 for r in results if r["proof"] is None), "n_retries": sum(r.get("retries", 0) for r in results), "n_consistency": n_cmp,
         "decision_agreement": agree / max(n_cmp, 1),
         "table_entries": int(tcount), "table_max_abs_diff": int(tdiff.max()), "table_median_abs_diff": float(np.median(tdiff)),
         "table_entries_diff_gt_1e4": int((tdiff > 100).sum()), "score_fixed_point_max_abs_diff": int(max(diffs)) if diffs else None,

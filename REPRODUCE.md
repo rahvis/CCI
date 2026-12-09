@@ -13,15 +13,16 @@ All steps are CPU-only. Numbers from different hardware differ in the last digit
 * `results/scores/banks/<domain>/*.jsonl` - raw teacher-forced log-probabilities from the confidential VM (one line per query; `cands`,
   `s` = summed token log-probs of the query span, `n` = span length). Label index 15 is the generic prompt.
 
-## 1. Re-analysis (minutes, any laptop)
+## 1. Re-analysis (seconds, any laptop; verified from a fresh clone with a fresh virtual environment)
 ```bash
 cd analysis && python -m venv .venv && . .venv/bin/activate && pip install -e ".[dev]"
-pytest -q                                              # 30+ tests: p-values, floor, selection attack, data builder, pipeline
-python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --gate ../results/ccr/gate_banks.json \
-       --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live.json --out /tmp/ccr_out --paper /tmp/ccr_paper
-diff <(python -c "import json;print(json.load(open('/tmp/ccr_out/results.json'))['table']['ours'])") \
-     <(python -c "import json;print(json.load(open('../results/ccr/results.json'))['table']['ours'])")
+pytest -q                                              # p-values, floor, selection attack, data builder, pipeline
+python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../data/clinc150/banks/meta.json \
+       --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json \
+       --out /tmp/ccr_out --paper /tmp/ccr_paper --boot 1000
+cmp /tmp/ccr_out/results.json ../results/ccr/results.json && echo "identical to the released results.json"
 ```
+The analysis is deterministic (fixed seeds); `/tmp/ccr_paper` receives the LaTeX macros, table and figure that a manuscript would include.
 
 ## 2. Re-scoring with Gemma (hours; any vLLM server, e.g. the CVM)
 ```bash

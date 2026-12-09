@@ -29,11 +29,19 @@ const tlsOptions = {
   cert: fs.readFileSync(`${TLS_DIR}/cert.pem`),
 };
 
+// Hop-by-hop headers describe one TCP connection, not the message, so a proxy must not forward them (RFC 9110, 7.6.1).
+// Forwarding the client's `Connection: close` while re-using the socket to the app made the app's HTTP parser reject the next
+// request on that socket (the SSE route answers `Connection: keep-alive`), which showed up as an empty 400 on every second
+// request of clients that send `Connection: close` (curl, Python urllib). A fresh connection per request avoids the whole class.
+const HOP_BY_HOP = new Set(["connection", "keep-alive", "proxy-connection", "proxy-authenticate", "proxy-authorization", "te", "trailer", "transfer-encoding", "upgrade"]);
+const withoutHopByHop = (headers) => Object.fromEntries(Object.entries(headers).filter(([k]) => !HOP_BY_HOP.has(k.toLowerCase())));
+const backendAgent = new http.Agent({ keepAlive: false });
+
 function proxy(req, res) {
   const proxyReq = http.request(
-    { host: BACKEND_HOST, port: BACKEND_PORT, path: req.url, method: req.method, headers: req.headers },
+    { host: BACKEND_HOST, port: BACKEND_PORT, path: req.url, method: req.method, headers: withoutHopByHop(req.headers), agent: backendAgent },
     (proxyRes) => {
-      res.writeHead(proxyRes.statusCode || 502, proxyRes.headers);
+      res.writeHead(proxyRes.statusCode || 502, withoutHopByHop(proxyRes.headers));
       proxyRes.pipe(res, { end: true });
     },
   );

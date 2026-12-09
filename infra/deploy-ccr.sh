@@ -51,6 +51,8 @@ systemctl start vllm
 for i in $(seq 1 90); do curl -sf http://127.0.0.1:8000/v1/models >/dev/null && break; sleep 5; done
 START=$(date +%s)
 systemctl restart cci-webapp
+# the TLS-terminating reverse proxy is part of the repository as well
+mkdir -p "$ROOT/tls-proxy" && install -m 0644 "$REPO/src/tls-proxy/server.js" "$ROOT/tls-proxy/server.js"
 systemctl restart cci-tls-proxy || true
 
 echo "[deploy] waiting for the in-enclave calibration ceremony (about 13 minutes on this CPU)..."

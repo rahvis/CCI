@@ -1,5 +1,63 @@
 {
   "v": "ccr-registry/1",
-  "issuers": ["https://sharedeus2.eus2.attest.azure.net"],
-  "entries": []
+  "issuers": [
+    "https://sharedeus2.eus2.attest.azure.net"
+  ],
+  "entries": [
+    {
+      "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
+      "commit": "c6cf84defe515d23706fd43d587b7bcd1b999c83",
+      "released": "2026-12-09",
+      "binding_path": "hardware-user-data",
+      "note": "CCR service on the Azure confidential VM (DC4as_v5, SEV-SNP)",
+      "config": {
+        "v": "ccr-config/1",
+        "spec": {
+          "version": "ccr/1",
+          "alpha_num": 1,
+          "alpha_den": 10,
+          "score": "llr_mean",
+          "prompt_head": "Intent: {label}\nQuery:",
+          "prompt_joiner": " ",
+          "generic_label": "general request",
+          "scale": 1000000,
+          "menu_max": 5
+        },
+        "model": {
+          "id": "unsloth/gemma-3-1b-it",
+          "revision": "5b11413a10db4e486ef16a20101fd028f8f2499c",
+          "weights_sha256": "094af102c798b6f76b4e0b5e46e23498d441dcae34e79165be0ae36edcbfd13f",
+          "served_name": "gemma-1b",
+          "dtype": "float32"
+        },
+        "vllm": "0.1.dev1+g3918f3c5a.d20260921.cpu",
+        "intents_sha256": "978d584cc0e70927f1e6d37d2e16d792afaa9d5a0afdbc981385aaf74d1fbfc5",
+        "pool": {
+          "name": "clinc150/official-val/travel-bank15",
+          "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+          "tasks_sha256": "12c6abec65c2b1d97ff02af362f0e192eab9aa7e441b8d0b4c1c7e92766ca714",
+          "n_per_intent": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "code": {
+          "git_tree": "e153dc47bba5d76bd0a400f52b5236828f7c3464"
+        }
+      }
+    }
+  ]
 }
