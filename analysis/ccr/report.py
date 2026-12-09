@@ -16,7 +16,7 @@ def dec(x: float, nd: int = 2) -> str:
 
 
 ROWS = [
-    ("norm_marginal_T1", r"CICC-style: normalised $P$, marginal"),
+    ("norm_marginal_T1", r"CICC-style: normalized $P$, marginal"),
     ("norm_marginal_Tstar", r"\quad with fitted temperature"),
     ("plain_mondrian", r"Plain score, per-intent"),
     ("ours_global", r"CCR score, one global threshold"),
@@ -145,7 +145,7 @@ def figure(res: dict, out: Path) -> None:
     ax.plot([100 * x["false_escalation"] for x in sw], [100 * x["recall_native"] for x in sw], "-o", ms=3, lw=1.1, color=c["ours"], label="CCR, native OOS")
     ax.plot([100 * x["false_escalation"] for x in sw], [100 * x["recall_unknown"] for x in sw], "--s", ms=2.6, lw=0.9, color=c["ours"], label="CCR, unknown intent")
     nw = oc["norm_sweep"]
-    ax.plot([100 * x["false_escalation"] for x in nw], [100 * x["recall_native"] for x in nw], "-^", ms=3, lw=1.1, color=c["norm"], label="CICC-style (normalised)")
+    ax.plot([100 * x["false_escalation"] for x in nw], [100 * x["recall_native"] for x in nw], "-^", ms=3, lw=1.1, color=c["norm"], label="CICC-style (normalized)")
     cur = oc["_curves"]["msp_Tstar"]
     from ccr import metrics as mt
     fpr, tpr = mt.roc_points(cur["in"], cur["nat"])
@@ -183,7 +183,7 @@ def figure(res: dict, out: Path) -> None:
     bx.set_xticks(xs)
     bx.set_xticklabels(labels, fontsize=6)
     bx.set_ylim(0, 105)
-    bx.set_ylabel("realised coverage (%)")
+    bx.set_ylabel("realized coverage (%)")
     bx.set_title("(b) what selecting calibration points buys a provider", fontsize=7.5)
     bx.grid(axis="y", alpha=0.25, lw=0.4)
     fig.tight_layout(pad=0.4)
