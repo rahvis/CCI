@@ -4,6 +4,8 @@ All steps are CPU-only. Numbers from different hardware differ in the last digit
 (per-intent coverage, the floor, selection attack) do not depend on them.
 
 ## 0. Layout of the released data
+Check the data first: `cd data/clinc150 && sha256sum -c SHA256SUMS` (all 90 files, macOS: `shasum -a 256 -c SHA256SUMS`).
+
 * `data/clinc150/raw/{data_full.json,domains.json,LICENSE}` - official CLINC150 (sha256 in `data/clinc150/SHA256SUMS`).
 * `data/clinc150/banks/<domain>/` - one bank per CLINC150 domain (15 intents): `tasks/*.jsonl` (calibration = the whole official val split,
   test, OOS, and for the dev/pool banks the dev and pool tasks), `intents.json`, `labels.json`, `scoring_labels.json`; `banks/meta.json` has counts and hashes.
