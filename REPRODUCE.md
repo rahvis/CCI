@@ -13,16 +13,18 @@ All steps are CPU-only. Numbers from different hardware differ in the last digit
 * `results/scores/banks/<domain>/*.jsonl` - raw teacher-forced log-probabilities from the confidential VM (one line per query; `cands`,
   `s` = summed token log-probs of the query span, `n` = span length). Label index 15 is the generic prompt.
 
-## 1. Re-analysis (seconds, any laptop; verified from a fresh clone with a fresh virtual environment)
+## 1. Re-analysis (seconds, any laptop; verified from fresh clones on a MacBook (arm64, Python 3.14) and on the confidential VM (x86_64, Python 3.10))
 ```bash
 cd analysis && python -m venv .venv && . .venv/bin/activate && pip install -e ".[dev]"
 pytest -q                                              # p-values, floor, selection attack, data builder, pipeline
 python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../data/clinc150/banks/meta.json \
        --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json \
        --out /tmp/ccr_out --paper /tmp/ccr_paper --boot 1000
-cmp /tmp/ccr_out/results.json ../results/ccr/results.json && echo "identical to the released results.json"
+python scripts/ccr_compare_results.py /tmp/ccr_out/results.json ../results/ccr/results.json     # exit 0 = reproduced
 ```
-The analysis is deterministic (fixed seeds); `/tmp/ccr_paper` receives the LaTeX macros, table and figure that a manuscript would include.
+The analysis is deterministic (fixed seeds). On the same platform the output is byte-identical; across platforms every count, rate and decision is identical
+and only iteratively fitted quantities move in the last digits (the fitted temperature of one bank differs by about 1e-11 between the MacBook and the VM),
+which is why the comparison script uses a relative tolerance of 1e-9. `/tmp/ccr_paper` receives the LaTeX macros, table and figure that a manuscript would include.
 
 ## 2. Re-scoring with Gemma (hours; any vLLM server, e.g. the CVM)
 ```bash
@@ -38,9 +40,17 @@ The task order and batching are fixed in `ccr_scorer.py`; `analysis/scripts/ccr_
 cd src/webapp && npm ci && npm test && npm run test:verifier && npm run build
 ```
 On the confidential VM: `sudo infra/deploy-ccr.sh <git-ref>` clones this repository, builds on the VM, runs the calibration
-ceremony (about 4 minutes for the travel bank) and prints the attested configuration digest. `infra/ccr-spike-user-data.sh` reproduces the
+ceremony (332 s = 5.5 minutes for the travel bank on the 4-vCPU CVM) and prints the attested configuration digest. `infra/ccr-spike-user-data.sh` reproduces the
 hardware-binding spike. `analysis/scripts/ccr_live_eval.py` drives the live HTTPS endpoint, verifies every response with
-`tools/verify` and compares with the offline pipeline (E6).
+`tools/verify` and compares with the offline pipeline (E6). The reported run (`results/ccr/live/`) used a client on the VM itself and takes about 25 minutes
+(200 requests, resumable: responses are appended to `raw.jsonl`):
+```bash
+python analysis/scripts/ccr_live_eval.py --base https://127.0.0.1 --cert /opt/cci/tls/cert.pem \
+       --scores results/scores/banks/travel --data data/clinc150/banks/travel --out ~/live \
+       --verifier tools/verify/dist/ccr-verify.mjs --registry tools/verify/registry.json --deploy-json /opt/cci/release/last-deploy.json
+```
+`tools/verify/registry.json` pins the configuration digest of the deployment the paper reports; a new deployment of the same commit gives the same digest
+(the table root was identical in two independent ceremonies), a different commit of `src/webapp` gives a new one (`release/pin_release.py` adds it).
 
 ## 4. Python <-> TypeScript parity
 `analysis/scripts/ccr_parity_vectors.py` writes `src/webapp/lib/ccr/parity.json`; `npm test` checks that the TypeScript

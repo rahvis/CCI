@@ -69,3 +69,11 @@ development data only; it does not enter any pooled statistic. The banking dev s
 4. POST HOC, after the travel-bank test scores had been inspected: an exploratory global input gate (one conformal p-value on the best intent's score,
    calibrated on the all-intent calibration subset; `ccr.banks.input_gates`) is reported next to the pre-registered routers, for the likelihood-ratio
    statistic and for the normalised posterior. It is labelled exploratory everywhere and does not replace any pre-registered result.
+5. POST HOC, after the live evaluation: two further descriptive statistics were added to the analysis output. (a) The share of out-of-scope requests that
+   each router *answers* (a single-intent set; necessarily a wrong answer) and the mean set size on out-of-scope requests; this describes the
+   pre-registered routers and changes none of their numbers. (b) The combination of the exploratory global gate (deviation 4) with the set rule
+   (escalate if either fires; answer only if the gate stays quiet and the set is a singleton). (b) is exploratory like deviation 4.
+6. The live evaluation (E6) was driven by a client process on the confidential VM itself (HTTPS on the loopback address, standalone verifier from a
+   fresh clone of the repository), not from a remote laptop: the laptop was suspended during the run. Reported latencies therefore exclude the WAN
+   round-trip time. Before that, a first attempt from the laptop exposed a defect of the TLS reverse proxy (see the repository history), which was fixed
+   (the proxy is now installed from the repository by `infra/deploy-ccr.sh`; `src/webapp`, and with it the attested code digest, is unchanged).

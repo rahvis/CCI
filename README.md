@@ -36,7 +36,11 @@ the one of the first release (same layout, components and styling); its copy and
 
 *Reading the table.* "Worst intent" is over only 15 test queries per intent, so it is noisy. The normalised per-intent row is vacuous: 6 calibration points per intent are fewer than the 9 needed at alpha = 0.1, every p-value exceeds alpha and every set is the whole bank. The set rule escalates only when all 15 per-intent tests reject, so its out-of-scope power is modest with a 1B scorer.
 
+**What the set rule does with out-of-scope requests:** it escalates 8% / 9% of native / unknown-intent ones, but it also *answers* them (a single intent, necessarily wrong) in 14% / 12% of the cases (the CICC-style router: 0.5% / 1.0%, because its sets stay large). The guarantees G1-G3 cover supported requests only.
+
 **Exploratory, post hoc (not pre-registered):** one global gate on the best intent's likelihood ratio escalates 58% / 50% of native / unknown-intent out-of-scope requests at 8.9% false escalation (a marginal guarantee); the same gate on the normalised posterior escalates 20% / 19% at 9.2%.
+
+**Exploratory, post hoc:** the gate together with the set rule (escalate if either fires) answers only 0.8% / 1.8% of the out-of-scope requests (1.2% of supported ones) at 8.9% false escalation, escalating 58% / 51% of them. New data should confirm this before it is relied on.
 
 **Floor:** the normalised posterior's tail mass is 0.33 on average (range 0.21 to 0.48), above alpha in 10 of 10 banks, where it provably cannot escalate any request.
 
@@ -64,7 +68,7 @@ cd analysis && python -m venv .venv && . .venv/bin/activate && pip install -e ".
 python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../data/clinc150/banks/meta.json \
        --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json \
        --out /tmp/ccr --paper /tmp/ccr_paper --boot 1000
-cmp /tmp/ccr/results.json ../results/ccr/results.json && echo "identical to the released results.json"
+python scripts/ccr_compare_results.py /tmp/ccr/results.json ../results/ccr/results.json   # exit 0 = reproduced (equal up to floating-point noise)
 cd ../src/webapp && npm ci && npm test            # service tests incl. Python<->TypeScript parity vectors
 ```
 
@@ -76,6 +80,12 @@ In the demo open the badge on a message, **Copy full proof JSON**, then:
 node tools/verify/dist/ccr-verify.mjs proof.json                       # fetches Microsoft's attestation keys, pins tools/verify/registry.json
 node tools/verify/dist/ccr-verify.mjs proof.json --dataset data/clinc150/raw/data_full.json   # also audits the pool: whole official split of the bank?
 sha256sum -c tools/verify/dist/SHA256SUMS                              # the verifier is hash-pinned
+```
+
+Three real responses of the final deployment (one `clarify`, one `answer`, one `escalate`) are in `results/ccr/live/examples/`:
+
+```bash
+node tools/verify/dist/ccr-verify.mjs results/ccr/live/examples/answer.json --registry tools/verify/registry.json   # ... result: GREEN
 ```
 
 ## What is and is not proven

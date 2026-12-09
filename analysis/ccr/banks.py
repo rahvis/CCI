@@ -82,6 +82,7 @@ def pooled_metrics(items: List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndar
     """items: per bank (in-scope sets, true labels, native-OOS sets, unknown-OOS sets)."""
     hit, size, esc, ans, wrong, per_class, under = [], [], [], [], [], [], []
     nat_esc, unk_esc, nat_size, unk_size = [], [], [], []
+    nat_ans, unk_ans = [], []                       # OOS requests that receive a single intent (answered, necessarily wrongly)
     for inset, y, nat, unk in items:
         N = len(y)
         h = inset[np.arange(N), y]
@@ -92,6 +93,7 @@ def pooled_metrics(items: List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndar
             m, k = int((y == c).sum()), int(h[y == c].sum())
             under.append(float(binom.cdf(k, m, 1 - alpha)) <= 0.05)       # significantly below the guaranteed 1 - alpha?
         nat_esc.append(decisions(nat) == ESCALATE); unk_esc.append(decisions(unk) == ESCALATE)
+        nat_ans.append(decisions(nat) == ANSWER); unk_ans.append(decisions(unk) == ANSWER)
         nat_size.append(nat.sum(1)); unk_size.append(unk.sum(1))
     cat = np.concatenate
     h, sz, e, a, w = cat(hit), cat(size), cat(esc), cat(ans), cat(wrong)
@@ -103,6 +105,7 @@ def pooled_metrics(items: List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndar
             "wrong_answer_rate": float(w.mean()), "accuracy_when_answered": float(((h & a).sum()) / max(a.sum(), 1)),
             "oos_native_recall": float(cat(nat_esc).mean()), "oos_unknown_recall": float(cat(unk_esc).mean()),
             "oos_native_mean_set": float(cat(nat_size).mean()), "oos_unknown_mean_set": float(cat(unk_size).mean()),
+            "oos_native_answered": float(cat(nat_ans).mean()), "oos_unknown_answered": float(cat(unk_ans).mean()),
             "n_in": int(len(h)), "n_native": int(len(cat(nat_esc))), "n_unknown": int(len(cat(unk_esc)))}
 
 
@@ -249,22 +252,39 @@ def attack_pooled(banks: List[Bank], variant: str, alpha: float, n_deploy: int =
 def input_gates(banks: List[Bank], variant: str, alphas=(0.05, 0.1, 0.2)) -> dict:
     """EXPLORATORY (not pre-registered): one global conformal p-value on the best intent's score, calibrated on the in-scope
     calibration queries scored against all intents (6 per intent). Escalate iff p <= alpha. Valid marginally over in-scope queries
-    (it tests input novelty only, no labels). Compared for the likelihood-ratio statistic and the normalised-posterior statistic."""
+    (it tests input novelty only, no labels). Compared for the likelihood-ratio statistic and the normalised-posterior statistic.
+    `combined`: the likelihood-ratio gate together with the per-intent set rule at the same alpha (escalate if either fires; answer
+    only if the gate stays quiet AND the set is a singleton), with the share of requests escalated / answered per request type."""
     out: dict = {}
     for a in alphas:
         acc = {m: {"in": [], "nat": [], "unk": []} for m in ("llr", "msp")}
+        comb_esc = {"in": [], "nat": [], "unk": []}
+        comb_ans = {"in": [], "nat": [], "unk": []}
+        comb_wrong = []                                                  # in-scope requests answered with a wrong intent
         for b in banks:
             K = b.K
             stats = {
                 "llr": lambda f: analysis.nc_matrix(f, variant, K).min(1),
                 "msp": lambda f: 1.0 - normalized.posterior(f.S[:, :K], 1.0).max(1),
             }
+            nc_cal = scores.nonconf_true(variant, b.cal_true)
             for m, fn in stats.items():
                 cal = np.sort(fn(b.cal_full))
                 n = len(cal)
                 for k, f in (("in", b.test_in), ("nat", b.nat), ("unk", b.unk)):
                     x = fn(f)
                     p = (1.0 + (n - np.searchsorted(cal, x, side="left"))) / (n + 1.0)
-                    acc[m][k].append(p <= a)
+                    fired = p <= a
+                    acc[m][k].append(fired)
+                    if m == "llr":
+                        sets = mondrian_sets(nc_cal, b.cal_true["y"], analysis.nc_matrix(f, variant, K), K, a)[1]
+                        d = decisions(sets)
+                        comb_esc[k].append(fired | (d == ESCALATE))
+                        comb_ans[k].append(~fired & (d == ANSWER))
+                        if k == "in":
+                            comb_wrong.append(~fired & (d == ANSWER) & ~sets[np.arange(len(b.test_in.y)), b.test_in.y])
         out[str(a)] = {m: {k: float(np.concatenate(v).mean()) for k, v in d.items()} for m, d in acc.items()}
+        out[str(a)]["combined"] = {"escalated": {k: float(np.concatenate(v).mean()) for k, v in comb_esc.items()},
+                                   "answered": {k: float(np.concatenate(v).mean()) for k, v in comb_ans.items()},
+                                   "wrong_answer_in": float(np.concatenate(comb_wrong).mean())}
     return out
