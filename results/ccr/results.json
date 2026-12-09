@@ -2184,6 +2184,29 @@
    "theory_mean_coverage": 0.9019607843137255
   }
  },
+ "runtime": {
+  "banks": {
+   "jobs": 49,
+   "minutes": 542.0,
+   "prompts": 86720,
+   "queries": 11720,
+   "tokens": 1494417
+  },
+  "ceremony_minutes": 5.53,
+  "k50_gate": {
+   "jobs": 4,
+   "minutes": 59.1,
+   "prompts": 9140,
+   "queries": 1140,
+   "tokens": 150800
+  },
+  "live_minutes": 21.6,
+  "scoring_minutes": 601.1,
+  "scoring_prompts": 95860,
+  "scoring_queries": 12860,
+  "total_hours": 10.47,
+  "total_minutes": 628.2
+ },
  "table": {
   "_meta": {
    "temperature_star": {

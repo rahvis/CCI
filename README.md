@@ -66,7 +66,7 @@ See `REPRODUCE.md`. Short version, no VM needed (re-analysis of the released sco
 ```bash
 cd analysis && python -m venv .venv && . .venv/bin/activate && pip install -e ".[dev]" && pytest -q
 python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../data/clinc150/banks/meta.json \
-       --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json \
+       --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json --logs ../results/logs \
        --out /tmp/ccr --paper /tmp/ccr_paper --boot 1000
 python scripts/ccr_compare_results.py /tmp/ccr/results.json ../results/ccr/results.json   # exit 0 = reproduced (equal up to floating-point noise)
 cd ../src/webapp && npm ci && npm test            # service tests incl. Python<->TypeScript parity vectors

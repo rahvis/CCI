@@ -20,7 +20,7 @@ Check the data first: `cd data/clinc150 && sha256sum -c SHA256SUMS` (all 90 file
 cd analysis && python -m venv .venv && . .venv/bin/activate && pip install -e ".[dev]"
 pytest -q                                              # p-values, floor, selection attack, data builder, pipeline
 python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../data/clinc150/banks/meta.json \
-       --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json \
+       --gate ../results/ccr/gate_banks.json --gate-k50 ../results/ccr/gate_k50.json --live ../results/ccr/live/live.json --logs ../results/logs \
        --out /tmp/ccr_out --paper /tmp/ccr_paper --boot 1000
 python scripts/ccr_compare_results.py /tmp/ccr_out/results.json ../results/ccr/results.json     # exit 0 = reproduced
 ```
@@ -29,6 +29,9 @@ and only iteratively fitted quantities move in the last digits (the fitted tempe
 which is why the comparison script uses a relative tolerance of 1e-9. `/tmp/ccr_paper` receives the LaTeX macros, table and figure that a manuscript would include.
 
 ## 2. Re-scoring with Gemma (hours; any vLLM server, e.g. the CVM)
+The reported scoring took 10.0 h on the 4-vCPU CVM (95,860 prompts for 12,860 queries: the K = 50 gate 1.0 h, the ten banks with development slices and
+selection-attack pools 9.0 h); with the live evaluation (22 min) and the calibration ceremony (5.5 min) the experiments took 10.5 h of VM time.
+These numbers are computed from `results/logs/` by the analysis (`results/ccr/results.json`, key `runtime`).
 ```bash
 # server: vllm serve <gemma-3-1b-it dir> --served-model-name gemma-1b --dtype float32 --max-model-len 4096 --enforce-eager
 python analysis/scripts/ccr_scorer.py --queries data/clinc150/banks/travel/tasks/test_in.jsonl \

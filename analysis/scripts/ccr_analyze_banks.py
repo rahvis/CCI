@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Plan B main analysis (ten domain banks): score files -> results.json, paper macros, Table I, Fig. 2.
 
-    ccr_analyze_banks.py --scores DIR_OF_BANK_DIRS --out RESULTS_DIR --paper PAPER_DIR [--gate gate.json] [--gate-k50 g50.json] [--live live.json]
+    ccr_analyze_banks.py --scores DIR_OF_BANK_DIRS --out RESULTS_DIR --paper PAPER_DIR [--gate gate.json] [--gate-k50 g50.json] [--live live.json] [--logs LOGS_DIR]
     ccr_analyze_banks.py --synthetic ...
 """
 from __future__ import annotations
@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ccr import analysis, banks, report, scores, sim, spec  # noqa: E402
+from ccr import analysis, banks, report, runtime, scores, sim, spec  # noqa: E402
 from ccr.io import write_json  # noqa: E402
 
 
@@ -23,6 +23,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--scores"); ap.add_argument("--out", required=True); ap.add_argument("--paper", required=True)
     ap.add_argument("--gate"); ap.add_argument("--gate-k50"); ap.add_argument("--live"); ap.add_argument("--variant")
+    ap.add_argument("--logs", help="directory with the VM scorer logs (vm_k50_dev.log, vm_banks_main.log): compute time of the experiments")
     ap.add_argument("--synthetic", action="store_true"); ap.add_argument("--boot", type=int, default=500)
     ap.add_argument("--meta", help="data/ccr_banks/meta.json: expected task sizes; banks with incomplete score files are rejected")
     ap.add_argument("--allow-partial", action="store_true", help="analyse only the complete banks instead of failing")
@@ -86,6 +87,8 @@ def main() -> int:
                            for m in ("coverage", "min_class_coverage", "mean_set_size", "false_escalation", "oos_native_recall", "oos_unknown_recall", "wrong_answer_rate")}
     if a.live and Path(a.live).exists():
         res["live"] = json.loads(Path(a.live).read_text())
+    if a.logs and (Path(a.logs) / "vm_banks_main.log").exists():
+        res["runtime"] = runtime.runtime_summary(Path(a.logs), res.get("live"), Path(a.live).parent if a.live else None)
     gen = paper / "generated"
     gen.mkdir(parents=True, exist_ok=True)
     (gen / "ccr_macros.tex").write_text(report.macros(res))
