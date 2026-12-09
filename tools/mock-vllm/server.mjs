@@ -1,16 +1,25 @@
 // Mock of the two vLLM endpoints the CCR service uses, for end-to-end tests on any machine (no GPU, no model).
-//   node server.mjs [port]            default port 18000
+//   node server.mjs [port] [vocab.jsonl]   default port 18000; vocab.jsonl = the bank's calibration file (field "text")
+//                                          whose words define the domain vocabulary (default: a small banking list)
 // /v1/completions  (echo + logprobs): deterministic pseudo log-probs; a query token that shares a 4-letter stem with a word of
 //                  the intent label gets a likelihood bonus, so in-scope requests look typical for their intent and
 //                  unrelated requests do not. The token strings reproduce the prompt exactly (like the real tokenizer's alignment).
 // /v1/chat/completions (stream): a canned two-sentence reply.
 import { createServer } from "node:http";
 import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 
 const port = Number(process.argv[2] || 18000);
-// stems of banking words: every non-generic intent finds a request about banking more typical than a generic request does
-const DOMAIN = new Set("acco bank card mone pay bill tran bala spen rout numb pin orde chec depo free paym cred debi inte rate loan char send tran cash stat ove".split(" "));
 const COMMON = new Set("what is the a an of to in on for and or how do i my me you can please are it that this with about tell want need would like could does did be have has will your there from at by as if so not no yes".split(" "));
+// stems of the domain's words: every non-generic intent finds a request about the domain more typical than a generic request does
+let DOMAIN = new Set("acco bank card mone pay bill tran bala spen rout numb pin orde chec depo free paym cred debi inte rate loan char send tran cash stat ove".split(" "));
+if (process.argv[3]) {
+  DOMAIN = new Set();
+  for (const line of readFileSync(process.argv[3], "utf8").split("\n")) {
+    if (!line.trim()) continue;
+    for (const w of (JSON.parse(line).text ?? "").toLowerCase().split(/[^a-z]+/)) if (w.length >= 3 && !COMMON.has(w)) DOMAIN.add(w.slice(0, 4));
+  }
+}
 const STOP = new Set(["my", "the", "to", "a", "of", "and", "is", "for", "me", "i", "it", "on", "in", "you"]);
 
 function hashFrac(s) {

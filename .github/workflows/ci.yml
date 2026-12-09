@@ -32,5 +32,6 @@ jobs:
           npm run build:verifier
           npm run test:verifier
           (cd ../../tools/verify/dist && sha256sum -c SHA256SUMS)
+          git diff --exit-code -- ../../tools/verify/dist   # the committed, hash-pinned verifier is exactly what the source builds
       - name: end to end with the mock model server
         run: cd src/webapp && npm run test:e2e

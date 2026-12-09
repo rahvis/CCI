@@ -1,7 +1,7 @@
 // End-to-end test on any machine: mock vLLM -> built service (calibration ceremony, router, certificate) -> standalone verifier.
 //   npm run build && npm run build:verifier && npm run test:e2e
 import { spawn, spawnSync } from "node:child_process";
-import { cpSync, existsSync, mkdtempSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import assert from "node:assert/strict";
@@ -34,7 +34,7 @@ async function chat(q) {
 }
 
 try {
-  run(process.execPath, [mockServer, String(MOCK)]);
+  run(process.execPath, [mockServer, String(MOCK), path.join(root, "calibration", "ccr", "cal_val.jsonl")]);   // the mock's domain vocabulary = the served bank's
   run(process.execPath, ["server.js"], {
     cwd: standalone,
     env: { ...process.env, PORT: String(PORT), HOSTNAME: "127.0.0.1", NODE_ENV: "production", ATTESTATION_BIN: "/nonexistent",
@@ -54,7 +54,10 @@ try {
   const dir = mkdtempSync(path.join(tmpdir(), "ccr-e2e-"));
   const reg = path.join(dir, "reg.json");
   writeFileSync(reg, JSON.stringify({ v: "ccr-registry/1", issuers: ["https://sharedeus2.eus2.attest.azure.net"], entries: [{ cfg: att.evidence.cfg }] }));
-  const queries = ["please freeze my account now", "what is the capital of mongolia", "how do i transfer money to my savings account"];
+  // bank-agnostic: two in-scope requests (calibration texts of two different intents of the served bank) and one clearly unrelated one
+  const cal = readFileSync(path.join(root, "calibration", "ccr", "cal_val.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l));
+  const pick = (y) => cal.find((r) => r.y === y).text;
+  const queries = [pick(0), "what is the capital of mongolia", pick(5)];
   const decisions = [];
   for (const [i, q] of queries.entries()) {
     const r = await chat(q);

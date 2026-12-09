@@ -1,6 +1,6 @@
 // Headless-browser smoke test of the demo UI.
 //   npm i && npx playwright install chromium
-//   node ui-smoke.mjs https://20.127.95.200 out_dir "freeze my account|what is the capital of mongolia"
+//   node ui-smoke.mjs https://20.127.95.200 out_dir "book a flight to boston|what is the capital of mongolia"
 // Waits for the in-enclave calibration ceremony, sends the queries, checks the verification badge and opens the proof modal.
 // The demo uses a self-signed certificate for a bare IP, hence ignoreHTTPSErrors.
 import { chromium } from "playwright";
@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const base = process.argv[2] || "http://localhost:3000";
 const outDir = process.argv[3] || "ui-smoke-out";
-const queries = (process.argv[4] || "freeze my account|what is the capital of mongolia").split("|");
+const queries = (process.argv[4] || "book a flight to boston|what is the capital of mongolia").split("|");
 mkdirSync(outDir, { recursive: true });
 const errors = [];
 const browser = await chromium.launch();

@@ -64,6 +64,7 @@ def main() -> int:
             res["table"], res["per_bank"] = rows, per_bank
     res["floor"] = banks.floor_pooled(bl, alpha)
     res["ood"] = banks.ood_pooled(bl, variant)
+    res["exploratory_gate"] = banks.input_gates(bl, variant)
     n_deploy = int(np.median([len(np.where(bl[0].cal_true["y"] == c)[0]) for c in range(K)]))
     res["n_deploy"] = n_deploy
     res["attack"], res["resplit"] = banks.attack_pooled(bl, variant, alpha, n_deploy, resplit_ny=tuple(sorted({n_deploy, 50, 120})))

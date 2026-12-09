@@ -1243,7 +1243,8 @@ var spec_default = {
   menu_max: 5,
   k_known: 15,
   text_norm: "ccr-text/1",
-  bank: "travel"
+  bank: "travel",
+  example: "book a flight to boston"
 };
 
 // lib/ccr/spec.ts

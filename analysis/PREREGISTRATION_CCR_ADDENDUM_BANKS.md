@@ -64,3 +64,8 @@ development data only; it does not enter any pooled statistic. The banking dev s
    (100 queries) was not scored: the gate result was unambiguous (mean set size about 16 against a limit of 8, no singleton set), and VM time was
    given to the domain banks. CICC-OOS tuning therefore uses the dev slices of the two dev banks (Sec. 4).
 2. The test-set sizes of the domain banks (15 per intent; 60 + 60 OOS per bank) are smaller than those of the first design to fit the same compute budget (about 9 VM-hours).
+3. After the freeze, `spec.json` gained a cosmetic field `example` (the UI input placeholder). No value used by the analysis or the scorer changed
+   (alpha, score, prompt, generic label, fixed-point scale, menu size, K, bank); the frozen bundle hash therefore refers to the earlier file.
+4. POST HOC, after the travel-bank test scores had been inspected: an exploratory global input gate (one conformal p-value on the best intent's score,
+   calibrated on the all-intent calibration subset; `ccr.banks.input_gates`) is reported next to the pre-registered routers, for the likelihood-ratio
+   statistic and for the normalised posterior. It is labelled exploratory everywhere and does not replace any pre-registered result.

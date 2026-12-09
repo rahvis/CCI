@@ -5,6 +5,7 @@ import { ArrowUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { FooterStatusPill } from "@/components/confidential/footer-status-pill";
 import { INTENTS } from "@/lib/ccr/intents";
+import { SPEC } from "@/lib/ccr/spec";
 
 export function Composer({
   onSend,
@@ -36,7 +37,7 @@ export function Composer({
           value={value}
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={onKeyDown}
-          placeholder="Ask the support assistant… e.g. “freeze my account”"
+          placeholder={`Ask the support assistant… e.g. “${SPEC.example}”`}
           rows={1}
           className="max-h-32 flex-1 resize-none bg-transparent px-2 py-1.5 text-[15px] text-ink placeholder:text-muted focus:outline-none"
         />

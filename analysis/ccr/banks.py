@@ -12,6 +12,8 @@ from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 
+from scipy.stats import binom
+
 from ccr import analysis, metrics, normalized, scores
 from ccr.analysis import Full, mondrian_sets
 from ccr.io import read_jsonl
@@ -76,9 +78,9 @@ def router_sets(b: Bank, variant: str, alpha: float) -> Tuple[Dict[str, Tuple[np
     return out, Tstar
 
 
-def pooled_metrics(items: List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]]) -> dict:
+def pooled_metrics(items: List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]], alpha: float = 0.1) -> dict:
     """items: per bank (in-scope sets, true labels, native-OOS sets, unknown-OOS sets)."""
-    hit, size, esc, ans, wrong, per_class = [], [], [], [], [], []
+    hit, size, esc, ans, wrong, per_class, under = [], [], [], [], [], [], []
     nat_esc, unk_esc, nat_size, unk_size = [], [], [], []
     for inset, y, nat, unk in items:
         N = len(y)
@@ -86,12 +88,16 @@ def pooled_metrics(items: List[Tuple[np.ndarray, np.ndarray, np.ndarray, np.ndar
         d = decisions(inset)
         hit.append(h); size.append(inset.sum(1)); esc.append(d == ESCALATE); ans.append(d == ANSWER); wrong.append((d == ANSWER) & ~h)
         per_class += [float(h[y == c].mean()) for c in range(inset.shape[1])]
+        for c in range(inset.shape[1]):
+            m, k = int((y == c).sum()), int(h[y == c].sum())
+            under.append(float(binom.cdf(k, m, 1 - alpha)) <= 0.05)       # significantly below the guaranteed 1 - alpha?
         nat_esc.append(decisions(nat) == ESCALATE); unk_esc.append(decisions(unk) == ESCALATE)
         nat_size.append(nat.sum(1)); unk_size.append(unk.sum(1))
     cat = np.concatenate
     h, sz, e, a, w = cat(hit), cat(size), cat(esc), cat(ans), cat(wrong)
     pc = np.array(per_class)
-    return {"coverage": float(h.mean()), "min_class_coverage": float(pc.min()), "p10_class_coverage": float(np.percentile(pc, 10)),
+    return {"coverage": float(h.mean()), "frac_intents_undercovered": float(np.mean(under)), "n_intents": int(len(under)),
+            "min_class_coverage": float(pc.min()), "p10_class_coverage": float(np.percentile(pc, 10)),
             "mean_set_size": float(sz.mean()), "median_set_size": float(np.median(sz)), "singleton_rate": float((sz == 1).mean()),
             "answer_rate": float(a.mean()), "clarify_rate": float((~e & ~a).mean()), "false_escalation": float(e.mean()),
             "wrong_answer_rate": float(w.mean()), "accuracy_when_answered": float(((h & a).sum()) / max(a.sum(), 1)),
@@ -108,8 +114,8 @@ def table_pooled(banks: List[Bank], variant: str, alpha: float) -> Tuple[dict, d
         per.append(s)
         temps[b.name] = T
     names = list(per[0].keys())
-    rows = {n: pooled_metrics([(per[i][n][0], banks[i].test_in.y, per[i][n][1], per[i][n][2]) for i in range(len(banks))]) for n in names}
-    per_bank = {b.name: {n: pooled_metrics([(per[i][n][0], b.test_in.y, per[i][n][1], per[i][n][2])]) for n in names} for i, b in enumerate(banks)}
+    rows = {n: pooled_metrics([(per[i][n][0], banks[i].test_in.y, per[i][n][1], per[i][n][2]) for i in range(len(banks))], alpha) for n in names}
+    per_bank = {b.name: {n: pooled_metrics([(per[i][n][0], b.test_in.y, per[i][n][1], per[i][n][2])], alpha) for n in names} for i, b in enumerate(banks)}
     rows["_meta"] = {"temperature_star": temps}
     return rows, per_bank
 
@@ -238,3 +244,27 @@ def attack_pooled(banks: List[Bank], variant: str, alpha: float, n_deploy: int =
         for k in ("draws", "n_y"):
             res[n][k] = int(res[n][k])
     return att, res
+
+
+def input_gates(banks: List[Bank], variant: str, alphas=(0.05, 0.1, 0.2)) -> dict:
+    """EXPLORATORY (not pre-registered): one global conformal p-value on the best intent's score, calibrated on the in-scope
+    calibration queries scored against all intents (6 per intent). Escalate iff p <= alpha. Valid marginally over in-scope queries
+    (it tests input novelty only, no labels). Compared for the likelihood-ratio statistic and the normalised-posterior statistic."""
+    out: dict = {}
+    for a in alphas:
+        acc = {m: {"in": [], "nat": [], "unk": []} for m in ("llr", "msp")}
+        for b in banks:
+            K = b.K
+            stats = {
+                "llr": lambda f: analysis.nc_matrix(f, variant, K).min(1),
+                "msp": lambda f: 1.0 - normalized.posterior(f.S[:, :K], 1.0).max(1),
+            }
+            for m, fn in stats.items():
+                cal = np.sort(fn(b.cal_full))
+                n = len(cal)
+                for k, f in (("in", b.test_in), ("nat", b.nat), ("unk", b.unk)):
+                    x = fn(f)
+                    p = (1.0 + (n - np.searchsorted(cal, x, side="left"))) / (n + 1.0)
+                    acc[m][k].append(p <= a)
+        out[str(a)] = {m: {k: float(np.concatenate(v).mean()) for k, v in d.items()} for m, d in acc.items()}
+    return out

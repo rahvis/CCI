@@ -18,7 +18,6 @@ def dec(x: float, nd: int = 2) -> str:
 ROWS = [
     ("norm_marginal_T1", r"CICC-style: normalised $P$, marginal"),
     ("norm_marginal_Tstar", r"\quad with fitted temperature"),
-    ("norm_mondrian", r"Normalised $P$, per-intent"),
     ("plain_mondrian", r"Plain score, per-intent"),
     ("ours_global", r"CCR score, one global threshold"),
     ("ours", r"\textbf{CCR} (LR score, per-intent)"),
@@ -27,11 +26,11 @@ ROWS = [
 
 def table1(rows: Dict[str, dict]) -> str:
     out = [r"\small", r"\begin{tabular}{@{}lcccccccc@{}}", r"\toprule",
-           r"Router & Cov. & Min & $|C|$ & Single & Wrong & Esc. & OOS nat. & OOS unk. \\",
+           r"Router & Cov. & Under & $|C|$ & Single & Wrong & Esc. & OOS nat. & OOS unk. \\",
            r" & (\%) & (\%) & & (\%) & (\%) & (\%) & (\%) & (\%) \\", r"\midrule"]
     for k, name in ROWS:
         m = rows[k]
-        cells = [pct(m["coverage"]), pct(m["min_class_coverage"], 0), dec(m["mean_set_size"], 1), pct(m["singleton_rate"], 0),
+        cells = [pct(m["coverage"]), pct(m["frac_intents_undercovered"], 0), dec(m["mean_set_size"], 1), pct(m["singleton_rate"], 0),
                  pct(m["wrong_answer_rate"]), pct(m["false_escalation"]), pct(m["oos_native_recall"], 0), pct(m["oos_unknown_recall"], 0)]
         if k == "ours":
             cells = [r"\textbf{" + c + "}" for c in cells]
@@ -59,11 +58,21 @@ def macros(res: dict) -> str:
     t = res["table"]
     o, og = t["ours"], t["ours_global"]
     M.update(
-        ResCovOurs=pct(o["coverage"]), ResMinCovOurs=dec(o["min_class_coverage"], 2), ResMinCovGlobal=dec(og["min_class_coverage"], 2),
+        ResCovOurs=pct(o["coverage"]), ResUnderOurs=pct(o["frac_intents_undercovered"], 0), ResUnderGlobal=pct(og["frac_intents_undercovered"], 0),
+        ResUnderNormT=pct(t["norm_marginal_T1"]["frac_intents_undercovered"], 0), ResCovNormT=pct(t["norm_marginal_T1"]["coverage"], 0),
+        ResSetNormT=dec(t["norm_marginal_T1"]["mean_set_size"], 1), ResSetGlobal=dec(og["mean_set_size"], 1),
         ResSetOurs=dec(o["mean_set_size"], 1), ResSingleOurs=pct(o["singleton_rate"], 0), ResFalseEscOurs=pct(o["false_escalation"]),
         ResWrongAnsOurs=pct(o["wrong_answer_rate"]), ResRecNatOurs=pct(o["oos_native_recall"], 0),
         ResRecUnkOurs=pct(o["oos_unknown_recall"], 0), ResRecNatNormT=pct(t["norm_marginal_T1"]["oos_native_recall"], 0),
     )
+    ab = res.get("across_banks")
+    if ab:
+        M.update(ResBankCovMin=pct(ab["coverage"]["min"], 0), ResBankCovMax=pct(ab["coverage"]["max"], 0),
+                 ResBankSetMin=dec(ab["mean_set_size"]["min"], 1), ResBankSetMax=dec(ab["mean_set_size"]["max"], 1),
+                 ResBankRecMax=pct(ab["oos_native_recall"]["max"], 0))
+    ci = res.get("ci95", {}).get("coverage")
+    if ci:
+        M.update(ResCiCovLo=pct(ci[0], 1), ResCiCovHi=pct(ci[1], 1))
     ba = res.get("table_by_alpha", {})
     if "0.2" in ba:
         o2 = ba["0.2"]["ours"]
@@ -77,6 +86,10 @@ def macros(res: dict) -> str:
              ResBanksFloor=str(f["T1"].get("banks_floor_gt_alpha", 1)), ResBanksTotal=str(f["T1"].get("n_banks", 1)),
              ResGammaT=dec(f["T1"]["gamma"], 2), ResGammaTstar=dec(f["Tstar"]["gamma"], 2), ResFloorT=dec(f["T1"]["global_floor"], 2),
              ResMinTopP=dec(min(f["T1"]["min_top_p_in"], f["T1"]["min_top_p_native"], f["T1"]["min_top_p_unknown"]), 2))
+    eg = res.get("exploratory_gate", {}).get("0.1")
+    if eg:
+        M.update(ResGateFalseEsc=pct(eg["llr"]["in"], 1), ResGateRecNat=pct(eg["llr"]["nat"], 0), ResGateRecUnk=pct(eg["llr"]["unk"], 0),
+                 ResGateMspRecNat=pct(eg["msp"]["nat"], 0), ResGateMspRecUnk=pct(eg["msp"]["unk"], 0), ResGateMspFalseEsc=pct(eg["msp"]["in"], 1))
     oc = res["ood"]
     s = oc["summary"]
     fpr = 0.10
@@ -108,7 +121,7 @@ def figure(res: dict, out: Path) -> None:
     plt.rcParams.update({"font.size": 7, "axes.labelsize": 7.5, "legend.fontsize": 6.2, "axes.linewidth": 0.6,
                          "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "pdf.fonttype": 42})
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(7.1, 2.35), gridspec_kw={"width_ratios": [1.0, 1.15]})
-    c = {"ours": "#1b6ca8", "norm": "#c0392b", "msp": "#7f7f7f", "cicc": "#e08e0b"}
+    c = {"ours": "#1b6ca8", "norm": "#c0392b", "msp": "#7f7f7f", "cicc": "#e08e0b", "gate": "#7b3fa0"}
     oc = res["ood"]
     sw = oc["ours_sweep"]
     ax.plot([100 * x["false_escalation"] for x in sw], [100 * x["recall_native"] for x in sw], "-o", ms=3, lw=1.1, color=c["ours"], label="CCR, native OOS")
@@ -122,7 +135,11 @@ def figure(res: dict, out: Path) -> None:
     for x in sw:
         if abs(x["alpha"] - 0.1) < 1e-9:
             ax.plot(100 * x["false_escalation"], 100 * x["recall_native"], "o", ms=7, mfc="none", mec="k", lw=0.8)
-    if "cicc_oos" in oc:
+    eg = res.get("exploratory_gate")
+    if eg:  # post hoc global gate on the best intent's likelihood ratio, one point per alpha
+        pts = sorted((100 * v["llr"]["in"], 100 * v["llr"]["nat"]) for v in eg.values())
+        ax.plot([q[0] for q in pts], [q[1] for q in pts], "-D", ms=2.8, lw=1.1, color=c["gate"], label="global LR gate (post hoc)")
+    if "cicc_oos" in oc and 100 * oc["cicc_oos"]["flag_in"] <= 32:  # otherwise outside the plotted range: stated in the caption
         ax.plot(100 * oc["cicc_oos"]["flag_in"], 100 * oc["cicc_oos"]["flag_nat"], "*", ms=7, color=c["cicc"], label="CICC-OOS (tuned on OOS labels)")
     ax.set_xlim(0, 32)
     ax.set_ylim(0, 100)
