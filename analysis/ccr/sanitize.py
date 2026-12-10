@@ -141,3 +141,14 @@ AUDIT_UNTOUCHED: Tuple[str, ...] = ("ipv4", "ipv6", "mac", "fingerprint", "email
 def audit_categories(rel_path: str) -> Tuple[str, ...]:
     """The categories a published file must be free of (used by the sanitizer's own audit and by the release safety scan)."""
     return file_categories(rel_path) or AUDIT_UNTOUCHED
+
+
+def audit_bundle_categories(rel_path: str) -> Tuple[str, ...]:
+    """Categories a published file of an audited run (results/audit/<run>/) must be free of.
+
+    Tokens (anchors/*.jwt) and the live-service evidence are public by design; everything else, including the whole hash chain, must contain no
+    address, MAC, fingerprint, GUID or e-mail: those files are redacted AT SOURCE (their hashes are in the chain), never afterwards."""
+    p = rel_path.replace("\\", "/")
+    if p.startswith(("anchors/", "live/")):
+        return AUDIT_UNTOUCHED
+    return CATEGORIES

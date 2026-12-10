@@ -35,3 +35,17 @@ jobs:
           git diff --exit-code -- ../../tools/verify/dist   # the committed, hash-pinned verifier is exactly what the source builds
       - name: end to end with the mock model server
         run: cd src/webapp && npm run test:e2e
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography
+      - name: the committed audit bundle verifies (hash chain, attestation anchors and signatures, every request, score files, the router recomputed from the scores)
+        run: |
+          shopt -s nullglob
+          n=0
+          for d in results/audit/*/; do python tools/audit/verify_run.py "$d"; n=$((n+1)); done
+          echo "verified $n audited run(s)"

@@ -77,3 +77,12 @@ development data only; it does not enter any pooled statistic. The banking dev s
    fresh clone of the repository), not from a remote laptop: the laptop was suspended during the run. Reported latencies therefore exclude the WAN
    round-trip time. Before that, a first attempt from the laptop exposed a defect of the TLS reverse proxy (see the repository history), which was fixed
    (the proxy is now installed from the repository by `infra/deploy-ccr.sh`; `src/webapp`, and with it the attested code digest, is unchanged).
+7. (2026-12-10) AUDITED RE-EXECUTION. The complete pipeline (K = 50 development gate, development gate of the banks, freeze, ten banks, live evaluation E6,
+   analysis) was executed a second time on the same confidential VM under an execution log that an independent party can verify (`docs/AUDIT.md`): a
+   hash-chained record of every request sent to the model and of every query record, of resource use and of the analysis steps, anchored to Microsoft-signed
+   attestation tokens. Code changes are limited to this logging (`ccr_scorer.py` gained optional hooks that only observe; new: `ccr/audit.py`, `ccr/anchor.py`,
+   `ccr/sysinfo.py`, `ccr_audited_run.py`, `ccr_decision_trace.py`, `tools/audit/`); the scored text, batching, retries and output of the scorer, the analysis,
+   the pre-registered routers, `spec.json` and the data are unchanged. Because all test queries had already been scored in the first execution, the second one is
+   a replication of a frozen design under audit, not a new pre-registered test; the freeze record of the second execution precedes its test queries and is anchored.
+   The manuscript reports the second execution; the results of the first are kept in `results/run1/` and compared with the second in `results/audit/<run>/COMPARISON.md`.
+   `dev_eval` of the K = 50 design is again limited to its first 140 queries (Deviation 1).
