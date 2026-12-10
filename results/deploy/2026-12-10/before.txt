@@ -1,0 +1,12 @@
+# State of the VM just before the deployment of 2026-12-10 (taken at 20:15 UTC = 3:15 PM EST)
+services (cci-webapp, vllm, cci-tls-proxy): active active active
+checkout in /opt/cci/repo: c6cf84defe515d23706fd43d587b7bcd1b999c83 (the previous deployment, 2026-12-09)
+proxy installed and running (sha256): 10289f039d192308438716c46cf028ee1f7d3c4eafc9c9ce1464b6678d1c13c7
+   (the same file that this deployment installed from the repository: before it, the gate and the proxy had been put on the VM by hand and were not in the repository)
+systemd drop-in /etc/systemd/system/cci-webapp.service.d/ccr.conf:
+   [Service]
+   Environment=CCR_CODE_TREE=e153dc47bba5d76bd0a400f52b5236828f7c3464
+   Environment=CCR_VLLM_VERSION=0.1.dev1+g3918f3c5a.d20260921.cpu
+   Environment=CCR_MODEL_MANIFEST=/opt/cci/model/ccr-model.json
+   Environment=CCR_DTYPE=float32
+   Environment=NODE_ENV=production

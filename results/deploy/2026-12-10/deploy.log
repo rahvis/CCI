@@ -1,0 +1,214 @@
+Previous HEAD position was c6cf84d Final results for ten domain banks, bank-agnostic mock/e2e test, CI hardening
+Switched to branch 'main'
+Your branch is behind 'origin/main' by 12 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+HEAD is now at b36a9b6 Publish the access gate and TLS proxy, the VM's system logs of the audited run, and the rehearsal run
+[deploy] commit b36a9b6df94851d5eaa51554cc2ffdb3a7d21e98  src/webapp tree e153dc47bba5d76bd0a400f52b5236828f7c3464
+
+added 143 packages in 13s
+
+> cci-webapp@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.25
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 2.9s
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/4) ...
+   Generating static pages (1/4) 
+   Generating static pages (2/4) 
+   Generating static pages (3/4) 
+ ✓ Generating static pages (4/4)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                    39.8 kB         142 kB
+├ ƒ /_not-found                            994 B         104 kB
+├ ƒ /api/attestation                       131 B         103 kB
+├ ƒ /api/calibration                       131 B         103 kB
+└ ƒ /api/chat                              131 B         103 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-37e0f0325134c4d7.js       46.4 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)           1.9 kB
+
+
+ƒ  (Dynamic)  server-rendered on demand
+
+
+> cci-webapp@1.0.0 test
+> node --import tsx --test lib/ccr/core.test.ts lib/ccr/verify.test.ts lib/ccr/server/scorer.test.ts
+
+TAP version 13
+# Subtest: canonical JSON and hashes match Python byte for byte
+ok 1 - canonical JSON and hashes match Python byte for byte
+  ---
+  duration_ms: 12.793318
+  ...
+# Subtest: canon rejects non-integers and undefined fields are skipped
+ok 2 - canon rejects non-integers and undefined fields are skipped
+  ---
+  duration_ms: 0.737312
+  ...
+# Subtest: text normalisation matches Python
+ok 3 - text normalisation matches Python
+  ---
+  duration_ms: 1.312622
+  ...
+# Subtest: fixed-point conversion matches Python (round half up)
+ok 4 - fixed-point conversion matches Python (round half up)
+  ---
+  duration_ms: 0.568709
+  ...
+# Subtest: p-values, sets and decisions match the Python reference exactly
+ok 5 - p-values, sets and decisions match the Python reference exactly
+  ---
+  duration_ms: 21.424166
+  ...
+# Subtest: table root matches Python
+ok 6 - table root matches Python
+  ---
+  duration_ms: 9.554064
+  ...
+# Subtest: conformal validity: per-intent miscoverage <= alpha on exchangeable data
+ok 7 - conformal validity: per-intent miscoverage <= alpha on exchangeable data
+  ---
+  duration_ms: 157.667997
+  ...
+# Subtest: menu shows the most plausible intents first and counts the rest
+ok 8 - menu shows the most plausible intents first and counts the rest
+  ---
+  duration_ms: 6.924118
+  ...
+# Subtest: span covers exactly the query tokens
+ok 9 - span covers exactly the query tokens
+  ---
+  duration_ms: 3.854266
+  ...
+# Subtest: misaligned tokens are rejected, never silently shifted
+ok 10 - misaligned tokens are rejected, never silently shifted
+  ---
+  duration_ms: 0.669111
+  ...
+# Subtest: generic and intent prompts score the same query tokens
+ok 11 - generic and intent prompts score the same query tokens
+  ---
+  duration_ms: 0.277305
+  ...
+# Subtest: an honest response verifies green and the view is recomputed
+ok 12 - an honest response verifies green and the view is recomputed
+  ---
+  duration_ms: 115.991884
+  ...
+# Subtest: pinned registry: matching release passes, unknown release fails
+ok 13 - pinned registry: matching release passes, unknown release fails
+  ---
+  duration_ms: 360.479967
+  ...
+# Subtest: tampering with scores, decision, reply or query is detected
+ok 14 - tampering with scores, decision, reply or query is detected
+  ---
+  duration_ms: 178.437853
+  ...
+# Subtest: a swapped or edited calibration table fails V4 (and V5 may differ)
+ok 15 - a swapped or edited calibration table fails V4 (and V5 may differ)
+  ---
+  duration_ms: 63.492386
+  ...
+# Subtest: a key not bound in the attestation is rejected (the response never supplies its own key)
+ok 16 - a key not bound in the attestation is rejected (the response never supplies its own key)
+  ---
+  duration_ms: 197.609281
+  ...
+# Subtest: attestation token checks: wrong binding, debug VM, expired, bad signature, no keys, no token
+ok 17 - attestation token checks: wrong binding, debug VM, expired, bad signature, no keys, no token
+  ---
+  duration_ms: 885.164745
+  ...
+# Subtest: binding only in the MAA client payload is reported as weaker, not as hardware-bound
+ok 18 - binding only in the MAA client payload is reported as weaker, not as hardware-bound
+  ---
+  duration_ms: 129.17481
+  ...
+# Subtest: old tokens remain verifiable at the time the response was made
+ok 19 - old tokens remain verifiable at the time the response was made
+  ---
+  duration_ms: 257.267702
+  ...
+# Subtest: fuzz: no single-field mutation of a valid proof ever verifies green, and the verifier never throws
+ok 20 - fuzz: no single-field mutation of a valid proof ever verifies green, and the verifier never throws
+  ---
+  duration_ms: 435.643453
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3160.556074
+[deploy] waiting for the in-enclave calibration ceremony (about 13 minutes on this CPU)...
+{
+ "commit": "b36a9b6df94851d5eaa51554cc2ffdb3a7d21e98",
+ "binding_path": "hardware-user-data",
+ "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
+ "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
+ "binding": "e63085924d2924df4006a8716d4a25cb6b3caa5affbef671bb827194524c4821",
+ "config": {
+  "v": "ccr-config/1",
+  "spec": {
+   "version": "ccr/1",
+   "alpha_num": 1,
+   "alpha_den": 10,
+   "score": "llr_mean",
+   "prompt_head": "Intent: {label}\nQuery:",
+   "prompt_joiner": " ",
+   "generic_label": "general request",
+   "scale": 1000000,
+   "menu_max": 5
+  },
+  "model": {
+   "id": "unsloth/gemma-3-1b-it",
+   "revision": "5b11413a10db4e486ef16a20101fd028f8f2499c",
+   "weights_sha256": "094af102c798b6f76b4e0b5e46e23498d441dcae34e79165be0ae36edcbfd13f",
+   "served_name": "gemma-1b",
+   "dtype": "float32"
+  },
+  "vllm": "0.1.dev1+g3918f3c5a.d20260921.cpu",
+  "intents_sha256": "978d584cc0e70927f1e6d37d2e16d792afaa9d5a0afdbc981385aaf74d1fbfc5",
+  "pool": {
+   "name": "clinc150/official-val/travel-bank15",
+   "raw_sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+   "tasks_sha256": "12c6abec65c2b1d97ff02af362f0e192eab9aa7e441b8d0b4c1c7e92766ca714",
+   "n_per_intent": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ]
+  },
+  "code": {
+   "git_tree": "e153dc47bba5d76bd0a400f52b5236828f7c3464"
+  }
+ },
+ "verified": true,
+ "calibration_seconds": 322
+}
+[deploy] done: commit b36a9b6df94851d5eaa51554cc2ffdb3a7d21e98

@@ -1,0 +1,30 @@
+{
+ "binding_path": "hardware-user-data",
+ "calibration_minutes": 5.366666666666666,
+ "certificate_bytes": 608,
+ "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
+ "decision_agreement": 1.0,
+ "latency_answer_p50_s": 10.288758970797062,
+ "latency_answer_p95_s": 13.625740890949965,
+ "latency_nonanswer_p50_s": 5.51534057687968,
+ "latency_score_p50_s": 6.337935713119805,
+ "latency_score_p95_s": 9.013086958881468,
+ "n_consistency": 12,
+ "n_errors": 0,
+ "n_requests": 12,
+ "n_retries": 0,
+ "node_startup_ms": 29.463711194694042,
+ "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
+ "score_fixed_point_max_abs_diff": 1,
+ "score_fixed_point_median_abs_diff": 0.0,
+ "table_bytes": 2752,
+ "table_entries": 300,
+ "table_entries_diff_gt_1e4": 0,
+ "table_max_abs_diff": 1,
+ "table_median_abs_diff": 0.0,
+ "verdicts": {
+  "GREEN": 12
+ },
+ "verify_ms_p50": 26.785315945744514,
+ "verify_ms_wall_p50": 56.24902714043856
+}

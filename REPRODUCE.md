@@ -61,6 +61,7 @@ The demo sits behind an optional access password that the TLS front end checks (
 `sudo infra/ccr-gate-domain.sh gate` (the same script sets up a public domain with a Let's Encrypt certificate), stays in `/etc/cci/tls-proxy.env` across redeploys, and is not in this repository.
 `bash src/tls-proxy/test-proxy.sh` tests the gate, the certificates (SNI), the ACME challenges, the redirects and streaming locally with throw-away certificates (needs node, curl and openssl).
 None of this touches the attested service (`src/webapp`) or its configuration digest.
+Deployments are done by hand (no CI/CD) and recorded in `results/deploy/<date>/`: the commit, the tree and proxy hashes compared with GitHub, the gate checked from outside and a short live evaluation verified with the standalone verifier.
 
 ## 4. Python <-> TypeScript parity
 `analysis/scripts/ccr_parity_vectors.py` writes `src/webapp/lib/ccr/parity.json`; `npm test` checks that the TypeScript

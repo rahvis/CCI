@@ -1,0 +1,16 @@
+== access gate, from outside the VM (2026-12-10T20:24:46Z)
+  ok   page request without cookie -> 303
+  ok   ... redirected to the login page
+  ok   API call without cookie -> 401
+  ok   attestation endpoint without cookie -> 401
+  ok   login page is served
+  ok   one wrong password -> 401
+  ok   the right password -> 303
+  ok   ... sets an HttpOnly, Secure, SameSite cookie
+  ok   with the cookie the app answers (/ -> 200)
+  ok   the service has finished its ceremony (phase, verified)
+  ok   a tampered cookie -> 401
+  ok   robots.txt disallows crawling
+  ok   public name: CA-issued certificate verifies (curl without -k)
+  ok   public name: gate applies too
+passed 14, failed 0

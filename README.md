@@ -60,6 +60,7 @@ Full numbers with bootstrap CIs: `results/ccr/results.json`. Pre-registration: `
 | `results/audit/<run>/` | **audit bundle of the reported execution** (2026-12-10): hash-chained log of every request to Gemma, anchored to Microsoft-signed attestation tokens, environment, code and data hashes, resource samples, gates, analysis, live evaluation; verify it with `tools/audit/verify_run.py` (see `docs/AUDIT.md`) |
 | `results/run1/` | the first execution (2026-12-08, not audited) kept for comparison (`results/audit/<run>.COMPARISON.md`) |
 | `results/audit_smoke/` | the rehearsal of the audit framework on the VM that preceded the audited run (verdict `CONSISTENT`: a test of the logging, not an experiment) |
+| `results/deploy/<date>/` | record of a deployment of the service to the VM: deploy output, the commit, tree and proxy hashes compared with GitHub, a black-box check of the access gate from outside, a short live evaluation verified with the standalone verifier |
 | `tools/audit/` | independent verifier of an audited run (`verify_run.py`) and spot-check on your own Gemma server (`spotcheck.py`) |
 | `docs/AUDIT.md` | what is logged, what it proves and does not prove, how to check it |
 | `docs/CERTIFICATE.md` | exact certificate/proof format, so anyone can write an independent verifier |
@@ -77,6 +78,14 @@ python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../d
 python scripts/ccr_compare_results.py /tmp/ccr/results.json ../results/ccr/results.json   # exit 0 = reproduced (equal up to floating-point noise)
 cd ../src/webapp && npm ci && npm test            # service tests incl. Python<->TypeScript parity vectors
 ```
+
+## Deploy the service (by hand, no CI/CD)
+
+On the VM: `sudo infra/deploy-ccr.sh main`. The VM clones this repository, builds the service, restarts vLLM, the service and the proxy, runs the in-enclave calibration ceremony
+(about 5.5 minutes) and prints the attested configuration digest. **No pipeline deploys anything**: GitHub Actions only runs the tests and verifies the committed audit bundle, and what runs on
+the VM is whatever `main` held when someone ran the script. `results/deploy/<date>/` records each deployment and shows that the VM and `main` are the same: commit, `src/webapp` tree
+(it is part of the attested configuration, which `tools/verify/registry.json` pins), the proxy's SHA-256, the gate checked from outside, and a short live evaluation whose responses were verified
+with the standalone verifier. The access password is set once on the VM (`sudo infra/ccr-gate-domain.sh gate`; only its SHA-256 is stored, in `/etc/cci/tls-proxy.env`, which a redeploy keeps).
 
 ## Check that the experiments really ran
 

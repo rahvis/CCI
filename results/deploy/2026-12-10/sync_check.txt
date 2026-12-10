@@ -1,0 +1,15 @@
+== deployed vs GitHub (2026-12-10T20:24:45Z)
+github main (asked from this VM):      b36a9b6df94851d5eaa51554cc2ffdb3a7d21e98
+checkout in /opt/cci/repo:                 b36a9b6df94851d5eaa51554cc2ffdb3a7d21e98
+modified files in that checkout:       0
+src/webapp tree at that commit:        e153dc47bba5d76bd0a400f52b5236828f7c3464
+tree attested by the running service:  e153dc47bba5d76bd0a400f52b5236828f7c3464
+tree in the service's systemd unit:    e153dc47bba5d76bd0a400f52b5236828f7c3464
+proxy in the repository (sha256):      10289f039d192308438716c46cf028ee1f7d3c4eafc9c9ce1464b6678d1c13c7
+proxy installed and running (sha256):  10289f039d192308438716c46cf028ee1f7d3c4eafc9c9ce1464b6678d1c13c7
+gate script in the checkout:           /opt/cci/repo/infra/ccr-gate-domain.sh
+gate password hash equals SHA-256 of the demo password (CCR): yes
+settings that survived the deploy (names only): GATE_PASSWORD_SHA256 GATE_SECRET DOMAINS CANONICAL_HOST DOMAIN_CERT_DIR ACME_WEBROOT PUBLIC_IP 
+services: cci-webapp=active vllm=active cci-tls-proxy=active ccr-domain-cert.timer=active 
+== release record written by deploy-ccr.sh
+{'commit': 'b36a9b6df94851d5eaa51554cc2ffdb3a7d21e98', 'binding_path': 'hardware-user-data', 'cfg': 'ae5fbf1cdfa08664', 'root': '2801b196698fb688', 'verified': True, 'calibration_seconds': 322}
