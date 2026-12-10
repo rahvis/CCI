@@ -1,0 +1,56 @@
+$ ~/ccr/venv-an/bin/python ~/ccr/audit_repo/analysis/scripts/ccr_live_eval.py --base https://127.0.0.1 --cert /opt/cci/tls/cert.pem --scores ~/ccr/audit_runs/run2/scores/banks/travel --data ~/ccr/audit_repo/data/clinc150/banks/travel --out ~/ccr/audit_runs/run2/live/outputs --n-in 100 --n-nat 50 --n-unk 50 --verifier ~/ccr/audit_repo/tools/verify/dist/ccr-verify.mjs --registry ~/ccr/audit_repo/tools/verify/registry.json --deploy-json ~/ccr/audit_runs/run2/live/deploy.json
+--- stdout
+[live] 1/200 routed in 5.341702938079834s total 5.3s decision=clarify
+[live] 11/200 routed in 6.970021281391382s total 7.0s decision=clarify
+[live] 21/200 routed in 6.649365659803152s total 6.6s decision=clarify
+[live] 31/200 routed in 5.1740492498502135s total 5.2s decision=clarify
+[live] 41/200 routed in 6.744192527607083s total 6.7s decision=clarify
+[live] 51/200 routed in 5.4020742401480675s total 5.4s decision=clarify
+[live] 61/200 routed in 5.854684961028397s total 5.9s decision=clarify
+[live] 71/200 routed in 6.503746120259166s total 6.5s decision=clarify
+[live] 81/200 routed in 5.421141874045134s total 5.4s decision=clarify
+[live] 91/200 routed in 4.773386737331748s total 4.8s decision=clarify
+[live] 101/200 routed in 7.2888521598652005s total 7.3s decision=clarify
+[live] 111/200 routed in 5.906555368565023s total 5.9s decision=clarify
+[live] 121/200 routed in 7.003466065041721s total 10.0s decision=answer
+[live] 131/200 routed in 6.800107005983591s total 6.8s decision=clarify
+[live] 141/200 routed in 6.295248972252011s total 6.3s decision=clarify
+[live] 151/200 routed in 8.377074004150927s total 11.0s decision=answer
+[live] 161/200 routed in 6.586050760000944s total 6.6s decision=clarify
+[live] 171/200 routed in 6.279163888655603s total 6.3s decision=clarify
+[live] 181/200 routed in 6.74125487729907s total 6.7s decision=clarify
+[live] 191/200 routed in 7.107281343080103s total 10.6s decision=answer
+{
+ "n_requests": 200,
+ "n_errors": 0,
+ "n_retries": 0,
+ "n_consistency": 200,
+ "decision_agreement": 1.0,
+ "table_entries": 300,
+ "table_max_abs_diff": 1,
+ "table_median_abs_diff": 0.0,
+ "table_entries_diff_gt_1e4": 0,
+ "score_fixed_point_max_abs_diff": 1,
+ "score_fixed_point_median_abs_diff": 0.0,
+ "latency_score_p50_s": 5.943322012666613,
+ "latency_score_p95_s": 8.887768092285842,
+ "latency_answer_p50_s": 11.056376494001597,
+ "latency_answer_p95_s": 15.009238457120956,
+ "latency_nonanswer_p50_s": 5.797853698953986,
+ "certificate_bytes": 609,
+ "table_bytes": 2752,
+ "verify_ms_p50": 27.85638812929392,
+ "verify_ms_wall_p50": 53.87444328516722,
+ "node_startup_ms": 26.0180551558733,
+ "verdicts": {
+  "GREEN": 200
+ },
+ "binding_path": "hardware-user-data",
+ "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
+ "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
+ "calibration_minutes": 5.51161195426248
+}
+
+--- stderr
+
+--- exit 0

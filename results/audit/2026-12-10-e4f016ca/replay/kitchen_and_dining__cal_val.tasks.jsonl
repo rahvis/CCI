@@ -1,0 +1,3 @@
+{"id": "clinc150:val:1850", "text": "how long is the wait at applebee's tonight", "kind": "in", "y": 6, "gold": "how_busy", "src": "val:1850", "cands": [6, 15], "norm": false}
+{"id": "clinc150:val:1345", "text": "how many days before milk expire", "kind": "in", "y": 5, "gold": "food_last", "src": "val:1345", "cands": [5, 15], "norm": false}
+{"id": "clinc150:val:1433", "text": "are butter and oil interchangable", "kind": "in", "y": 7, "gold": "ingredient_substitution", "src": "val:1433", "cands": [7, 15], "norm": false}

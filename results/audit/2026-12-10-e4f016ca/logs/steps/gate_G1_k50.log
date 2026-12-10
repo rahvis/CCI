@@ -1,0 +1,13 @@
+$ ~/ccr/venv-an/bin/python ~/ccr/audit_repo/analysis/scripts/ccr_gate.py ~/ccr/audit_runs/run2/scores/k50 ~/ccr/audit_runs/run2/analysis/gate_k50.json
+--- stdout
+top-1 accuracy (dev, K=50): 0.557   n_eval=140  n_cal=1000
+variant       cover    |C| med|C| single falseEsc OOSrecall
+llr_mean      0.929  16.09   16.0  0.000    0.000       nan
+llr_sum       0.929  16.77   16.5  0.000    0.000       nan
+plain_mean    0.943  32.59   35.5  0.007    0.000       nan
+plain_sum     0.921  33.94   39.0  0.014    0.000       nan
+G1: FAIL chosen: None
+
+--- stderr
+
+--- exit 1

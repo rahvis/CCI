@@ -1,0 +1,3 @@
+{"id": "clinc150:val:2178", "text": "how cold is it in wisconsin today", "kind": "in", "y": 14, "gold": "weather", "src": "val:2178", "cands": [14, 15], "norm": false}
+{"id": "clinc150:val:1467", "text": "set my alarm for six tomorrow morning", "kind": "in", "y": 0, "gold": "alarm", "src": "val:1467", "cands": [0, 15], "norm": false}
+{"id": "clinc150:val:2176", "text": "what's the weather today", "kind": "in", "y": 14, "gold": "weather", "src": "val:2176", "cands": [14, 15], "norm": false}

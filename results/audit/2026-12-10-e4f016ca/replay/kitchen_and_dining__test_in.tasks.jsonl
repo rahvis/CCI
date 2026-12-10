@@ -1,0 +1,4 @@
+{"id": "clinc150:test:4136", "text": "cancel my reservation for dinner tonight", "kind": "in", "y": 2, "gold": "cancel_reservation", "src": "test:4136"}
+{"id": "clinc150:test:2818", "text": "do you have any idea if central needs reservations", "kind": "in", "y": 0, "gold": "accept_reservations", "src": "test:2818"}
+{"id": "clinc150:test:4292", "text": "i'm feeling like a greek meal and need some suggestions", "kind": "in", "y": 9, "gold": "meal_suggestion", "src": "test:4292"}
+{"id": "clinc150:test:3066", "text": "what ingredients are in tacos", "kind": "in", "y": 8, "gold": "ingredients_list", "src": "test:3066"}

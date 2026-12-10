@@ -1,0 +1,3 @@
+{"id": "clinc150:val:2100", "text": "could you tell me the temperature of the ac", "kind": "in", "y": 10, "gold": "smart_home", "src": "val:2100", "norm": true}
+{"id": "clinc150:val:1120", "text": "what is tuesday's calendar like", "kind": "in", "y": 0, "gold": "calendar", "src": "val:1120", "cands": [0, 15], "norm": false}
+{"id": "clinc150:val:2625", "text": "can you play the song that sounds like thun thun thun", "kind": "in", "y": 5, "gold": "play_music", "src": "val:2625", "cands": [5, 15], "norm": false}

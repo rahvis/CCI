@@ -1,0 +1,165 @@
+{
+ "design": "domain-banks",
+ "dev_banks": [
+  "banking",
+  "travel"
+ ],
+ "gate": {
+  "min_top1_accuracy": 0.45,
+  "max_mean_set_size_at_alpha_0.1": 8.0
+ },
+ "variants": {
+  "llr_mean": {
+   "top1_accuracy": 0.45555555555555555,
+   "coverage": 0.8888888888888888,
+   "mean_set_size": 6.877777777777778,
+   "singleton_rate": 0.011111111111111112,
+   "false_escalation": 0.0,
+   "oos_recall": 0.05,
+   "n_eval": 90,
+   "n_oos": 80
+  },
+  "llr_sum": {
+   "top1_accuracy": 0.45555555555555555,
+   "coverage": 0.8888888888888888,
+   "mean_set_size": 6.855555555555555,
+   "singleton_rate": 0.011111111111111112,
+   "false_escalation": 0.0,
+   "oos_recall": 0.0125,
+   "n_eval": 90,
+   "n_oos": 80
+  },
+  "plain_mean": {
+   "top1_accuracy": 0.45555555555555555,
+   "coverage": 0.9444444444444444,
+   "mean_set_size": 11.755555555555556,
+   "singleton_rate": 0.011111111111111112,
+   "false_escalation": 0.011111111111111112,
+   "oos_recall": 0.0875,
+   "n_eval": 90,
+   "n_oos": 80
+  },
+  "plain_sum": {
+   "top1_accuracy": 0.45555555555555555,
+   "coverage": 0.9222222222222223,
+   "mean_set_size": 12.21111111111111,
+   "singleton_rate": 0.0,
+   "false_escalation": 0.011111111111111112,
+   "oos_recall": 0.0,
+   "n_eval": 90,
+   "n_oos": 80
+  }
+ },
+ "per_bank": {
+  "banking": {
+   "llr_mean": {
+    "top1_accuracy": 0.4222222222222222,
+    "coverage": 0.8666666666666667,
+    "mean_set_size": 8.11111111111111,
+    "median_set_size": 8.0,
+    "singleton_rate": 0.0,
+    "false_escalation": 0.0,
+    "oos_recall": 0.1,
+    "oos_mean_set": 4.45,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   },
+   "llr_sum": {
+    "top1_accuracy": 0.4222222222222222,
+    "coverage": 0.8888888888888888,
+    "mean_set_size": 8.133333333333333,
+    "median_set_size": 9.0,
+    "singleton_rate": 0.0,
+    "false_escalation": 0.0,
+    "oos_recall": 0.025,
+    "oos_mean_set": 5.15,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   },
+   "plain_mean": {
+    "top1_accuracy": 0.4222222222222222,
+    "coverage": 0.9555555555555556,
+    "mean_set_size": 12.71111111111111,
+    "median_set_size": 14.0,
+    "singleton_rate": 0.0,
+    "false_escalation": 0.022222222222222223,
+    "oos_recall": 0.1,
+    "oos_mean_set": 9.75,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   },
+   "plain_sum": {
+    "top1_accuracy": 0.4222222222222222,
+    "coverage": 0.9777777777777777,
+    "mean_set_size": 13.511111111111111,
+    "median_set_size": 15.0,
+    "singleton_rate": 0.0,
+    "false_escalation": 0.0,
+    "oos_recall": 0.0,
+    "oos_mean_set": 14.275,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   }
+  },
+  "travel": {
+   "llr_mean": {
+    "top1_accuracy": 0.4888888888888889,
+    "coverage": 0.9111111111111111,
+    "mean_set_size": 5.644444444444445,
+    "median_set_size": 6.0,
+    "singleton_rate": 0.022222222222222223,
+    "false_escalation": 0.0,
+    "oos_recall": 0.0,
+    "oos_mean_set": 2.5,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   },
+   "llr_sum": {
+    "top1_accuracy": 0.4888888888888889,
+    "coverage": 0.8888888888888888,
+    "mean_set_size": 5.5777777777777775,
+    "median_set_size": 6.0,
+    "singleton_rate": 0.022222222222222223,
+    "false_escalation": 0.0,
+    "oos_recall": 0.0,
+    "oos_mean_set": 2.55,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   },
+   "plain_mean": {
+    "top1_accuracy": 0.4888888888888889,
+    "coverage": 0.9333333333333333,
+    "mean_set_size": 10.8,
+    "median_set_size": 13.0,
+    "singleton_rate": 0.022222222222222223,
+    "false_escalation": 0.0,
+    "oos_recall": 0.075,
+    "oos_mean_set": 6.6,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   },
+   "plain_sum": {
+    "top1_accuracy": 0.4888888888888889,
+    "coverage": 0.8666666666666667,
+    "mean_set_size": 10.911111111111111,
+    "median_set_size": 12.0,
+    "singleton_rate": 0.0,
+    "false_escalation": 0.022222222222222223,
+    "oos_recall": 0.0,
+    "oos_mean_set": 13.6,
+    "n_eval": 45,
+    "n_oos": 40,
+    "n_cal": 300
+   }
+  }
+ },
+ "chosen_variant": "llr_mean",
+ "passed": true
+}

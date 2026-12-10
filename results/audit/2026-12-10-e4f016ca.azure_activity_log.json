@@ -1,0 +1,21 @@
+{
+ "note": "Azure's own control-plane record (Azure Monitor Activity Log), exported with the Azure CLI by the account owner after the run and reduced to time, operation and status (no caller, subscription or correlation ids). It lists management operations on the VM (start, stop, restart, redeploy, resize, extension changes); an empty list means none happened in the window. The second list is a baseline showing that the query returns data: all events of the whole resource group in the 30 days before the run. Not hash-chained and not inside the sealed bundle.",
+ "vm": "cci-gemma-vm",
+ "window_utc": [
+  "2026-12-10T07:00:00Z",
+  "2026-12-10T19:00:00Z"
+ ],
+ "run_window_utc": [
+  "2026-12-10T07:33:22Z",
+  "2026-12-10T18:04:37Z"
+ ],
+ "vm_operations_in_window": [],
+ "resource_group_events_last_30_days": [
+  {
+   "operation": "Microsoft.Advisor/recommendations/available/action",
+   "resource_type": "MICROSOFT.COMPUTE/virtualmachines",
+   "status": "Active",
+   "time": "2026-12-05T21:34:49.5500405Z"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{"id": "clinc150:test:27", "text": "how do you say dog in spanish", "kind": "in", "y": 10, "gold": "translate", "src": "test:27"}
+{"id": "clinc150:test:3197", "text": "can you find me a reputable hotel in honolulu", "kind": "in", "y": 1, "gold": "book_hotel", "src": "test:3197"}
+{"id": "clinc150:test:2616", "text": "what's the exhange rate between mxn and gbp", "kind": "in", "y": 4, "gold": "exchange_rate", "src": "test:2616"}
+{"id": "clinc150:test:3407", "text": "should i get a travel visa if i want to go to guyana", "kind": "in", "y": 6, "gold": "international_visa", "src": "test:3407"}

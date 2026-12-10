@@ -1,0 +1,4 @@
+{"id": "clinc150:test:1461", "text": "which health plan am i currently enrolled in", "kind": "in", "y": 2, "gold": "insurance", "src": "test:1461"}
+{"id": "clinc150:test:2496", "text": "please help me figure out how to set up a meeting", "kind": "in", "y": 12, "gold": "schedule_meeting", "src": "test:2496"}
+{"id": "clinc150:test:3044", "text": "do i have a meeting with paul today", "kind": "in", "y": 4, "gold": "meeting_schedule", "src": "test:3044"}
+{"id": "clinc150:test:3470", "text": "how much vacation time have i earned", "kind": "in", "y": 7, "gold": "pto_balance", "src": "test:3470"}

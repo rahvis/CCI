@@ -1,0 +1,4 @@
+{"id": "clinc150:test:148", "text": "what's the answer to it all", "kind": "in", "y": 6, "gold": "meaning_of_life", "src": "test:148"}
+{"id": "clinc150:test:1973", "text": "thanks for your help!", "kind": "in", "y": 8, "gold": "thank_you", "src": "test:1973"}
+{"id": "clinc150:test:4010", "text": "how do you describe yourself: as a computer or a human", "kind": "in", "y": 0, "gold": "are_you_a_bot", "src": "test:4010"}
+{"id": "clinc150:test:587", "text": "where is your home planet", "kind": "in", "y": 12, "gold": "where_are_you_from", "src": "test:587"}

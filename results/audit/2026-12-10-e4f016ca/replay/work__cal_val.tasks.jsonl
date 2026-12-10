@@ -1,0 +1,3 @@
+{"id": "clinc150:val:1775", "text": "i need to know when is the next holiday here", "kind": "in", "y": 5, "gold": "next_holiday", "src": "val:1775", "norm": true}
+{"id": "clinc150:val:2911", "text": "how much do i make in a year", "kind": "in", "y": 1, "gold": "income", "src": "val:2911", "norm": true}
+{"id": "clinc150:val:792", "text": "look up the status of my time off request", "kind": "in", "y": 9, "gold": "pto_request_status", "src": "val:792", "cands": [9, 15], "norm": false}

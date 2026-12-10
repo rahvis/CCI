@@ -1,0 +1,7 @@
+$ ~/ccr/venv-an/bin/python ~/ccr/audit_repo/analysis/scripts/ccr_decision_trace.py --scores ~/ccr/audit_runs/run2/scores/banks --meta ~/ccr/audit_repo/data/clinc150/banks/meta.json --out ~/ccr/audit_runs/run2/analysis/trace
+--- stdout
+decision trace: 3450 queries in 10 banks; coverage 0.8942 mean |C| 6.608 false escalation 0.0027 OOS escalated 0.083/0.092
+
+--- stderr
+
+--- exit 0

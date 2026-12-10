@@ -1,0 +1,4 @@
+{"id": "clinc150:test:3351", "text": "change audio settings to the whisper option", "kind": "in", "y": 13, "gold": "whisper_mode", "src": "test:3351"}
+{"id": "clinc150:test:1533", "text": "change voice speed", "kind": "in", "y": 4, "gold": "change_speed", "src": "test:1533"}
+{"id": "clinc150:test:3388", "text": "abort mission", "kind": "in", "y": 0, "gold": "cancel", "src": "test:3388"}
+{"id": "clinc150:test:1942", "text": "sync with my phone please", "kind": "in", "y": 11, "gold": "sync_device", "src": "test:1942"}

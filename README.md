@@ -56,6 +56,10 @@ Full numbers with bootstrap CIs: `results/ccr/results.json`. Pre-registration: `
 | `analysis/` | Python package `ccr`: data builder, scorer client, p-values, baselines, floor, selection attack, experiments, tests |
 | `data/clinc150/` | official CLINC150 files (CC BY 3.0), the derived task files of the ten domain banks (`banks/`) and of the first K = 50 design's development gate (`k50_gate/`), with SHA-256 sums |
 | `results/` | raw log-probabilities from the confidential VM, analysis outputs, logs; `results/vm_logs/` = sanitised logs and evidence of everything that ran on the VM (its `README.md` and `REDACTIONS.md`) |
+| `results/audit/<run>/` | **audit bundle of the reported execution** (2026-12-10): hash-chained log of every request to Gemma, anchored to Microsoft-signed attestation tokens, environment, code and data hashes, resource samples, gates, analysis, live evaluation; verify it with `tools/audit/verify_run.py` (see `docs/AUDIT.md`) |
+| `results/run1/` | the first execution (2026-12-08, not audited) kept for comparison (`results/audit/<run>.COMPARISON.md`) |
+| `tools/audit/` | independent verifier of an audited run (`verify_run.py`) and spot-check on your own Gemma server (`spotcheck.py`) |
+| `docs/AUDIT.md` | what is logged, what it proves and does not prove, how to check it |
 | `docs/CERTIFICATE.md` | exact certificate/proof format, so anyone can write an independent verifier |
 | `infra/` | VM bootstrap, **deploy from this repository**, model manifest, Azure hardware-binding spike |
 
@@ -70,6 +74,15 @@ python scripts/ccr_analyze_banks.py --scores ../results/scores/banks --meta ../d
        --out /tmp/ccr --paper /tmp/ccr_paper --boot 1000
 python scripts/ccr_compare_results.py /tmp/ccr/results.json ../results/ccr/results.json   # exit 0 = reproduced (equal up to floating-point noise)
 cd ../src/webapp && npm ci && npm test            # service tests incl. Python<->TypeScript parity vectors
+```
+
+## Check that the experiments really ran
+
+The reported numbers come from one execution that logged everything it did (`docs/AUDIT.md`):
+
+```bash
+python tools/audit/verify_run.py results/audit/<run>             # hash chain, attestation anchors, every request, score files, router recomputed from the scores (verdict: VERIFIED)
+python tools/audit/verify_run.py results/audit/<run> --rederive  # also runs the released analysis again and compares results.json and the paper's numbers
 ```
 
 ## Verify a response yourself

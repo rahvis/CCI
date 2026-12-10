@@ -1,0 +1,8 @@
+$ ~/ccr/venv-an/bin/python -m pytest -q -p no:cacheprovider ~/ccr/audit_repo/analysis/tests
+--- stdout
+....................................................                     [100%]
+52 passed, 1 skipped in 7.52s
+
+--- stderr
+
+--- exit 0

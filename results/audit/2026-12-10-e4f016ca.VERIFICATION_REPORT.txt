@@ -1,0 +1,60 @@
+Verification run on 2026-12-10 01:07 PM EST (New York time) with: python tools/audit/verify_run.py results/audit/2026-12-10-e4f016ca --online --rederive (repository at commit 19b0b4cab5b0)
+
+PASS  chain              32444 records in 21 segments: every hash and link is valid (head 5cb1af5a2ddf632b...)
+PASS  clock              wall clock and monotonic clock never run backwards
+PASS  boot               one boot of the VM throughout
+PASS  files              SHA256SUMS: 255/255 files match
+PASS  files              FINAL.json names the head of the chain (32444 records)
+PASS  artifacts          127/127 artifacts hashed in the chain match their files
+PASS  bundle             the file listing sealed in the chain at close (253 files) matches the bundle; nothing unlisted
+PASS  records            every required record and phase of a full run is present
+PASS  records            the log is closed: run_end, the final attestation, then phase_end(close) as the last record
+PASS  gate               G1_k50: passed=False (pre-registered expectation: False)
+PASS  gate               G1_banks: passed=True (pre-registered expectation: True)
+PASS  freeze             gates, then the freeze (seq 4996), then its attestation token (requested at seq 4997), then the first test query (seq 5004)
+PASS  identity           code at the end = code at the start (commit 19b0b4cab5b0, clean) and the data files still match SHA256SUMS
+PASS  code               all 60 files that executed are byte-identical to those in this repository
+PASS  data               90 data files match SHA256SUMS at the start
+PASS  data               the data listing (SHA256SUMS) of this repository is the one the run verified
+PASS  model              weights sha256 094af102c798b6f7... = declared (unsloth/gemma-3-1b-it @ 5b11413a10); gemma3_text ['Gemma3ForCausalLM'], checkpoint dtype bfloat16
+PASS  cpu-only           no GPU compute interface (/dev/nvidia*, /dev/kfd, /dev/dri/renderD*), no nvidia-smi, no GPU PCI device
+INFO  machine            AMD EPYC 7763 64-Core Processor, 4 vCPUs, 15009 MB RAM, Ubuntu 22.04.5 LTS, kernel 6.8.0-1064-azure-fde
+PASS  identity           spec.json of this repository defines the prompt that this verifier rebuilds (Intent: <label> / Query: <text>)
+PASS  identity           every scoring job used the prompt format 'channel' (['channel'])
+PASS  anchors            55 tokens: nonce = hash of its request record, SEV-SNP / compliant / not debuggable, one VM and one launch measurement, issuer pinned, times increasing and within 30 s of the VM's bracket; Microsoft time spans 10.52 h
+PASS  anchor-signatures  {'pinned': 55}: every RS256 signature verifies against the issuer's certificate (pinned before the run in tools/audit/trust_anchors.json; --online key set also consulted)
+PASS  anchor-coverage    a token at the start (genesis), at every phase end and bank, and at the end (final, requested after run_end); longest gap 20.0 min (limit 40); failed requests: 0
+PASS  requests           18376 requests / 96964 prompts: tokens, log-probabilities, span sums, prompts (rebuilt from the released data: yes) and 12950 query records are consistent
+INFO  requests           0 failed attempts (retried) in the log; usage.prompt_tokens differs from the logged token count in 0 requests
+PASS  score-files        51 score files equal the logged query records line by line, no query twice
+PASS  completeness       51 jobs: every released query id is scored exactly once (K=50 dev_eval: the first 140, Deviation 1)
+INFO  decisions          recomputed from the score files: 10 banks, 3450 test queries; coverage 0.8942, mean |C| 6.608, false escalation 0.0027, OOS escalated 0.083/0.092
+PASS  decisions          the CCR router recomputed here (pooled and for each of 10 banks, 15 metrics each) equals results.json to 1e-12
+PASS  runtime            results.json: 95860 prompts, 12860 queries, 596.1 scorer minutes = the chain's 95860, 12860, 596.0 (tolerance 2.7 min)
+PASS  runtime            ceremony minutes in results.json (5.51) = the chain's (5.51)
+PASS  trace              all 3450 lines of the decision trace (scores, counts, sets, decisions) equal the recomputation
+PASS  trace              calibration tables of the trace equal the tables recomputed from the cal_val score files
+PASS  samples            631 resource samples, median spacing 60 s
+INFO  cpu                system-wide CPU time over the run: busy 26.84 core-hours, idle 14.73 core-hours (65% busy); steal 0 s
+INFO  vllm-cpu           vLLM processes used 26.93 CPU-hours between the first and the last sample
+PASS  vllm-tokens        the model server's OWN counter processed 1734786 prompt tokens between the first and the last sample; the log accounts for 1645217 (the rest: calibration ceremony, live evaluation, canaries)
+PASS  plausibility       1645217 logged prompt tokens in 9.93 h of scorer time = 46 tokens/s, inside the 10.52 h Microsoft-timed span; request durations add up to 27.29 h for 3 parallel requests
+PASS  canary             the 6 canary evaluations (the same 6 prompts at 6 points of the run) are bit-identical
+PASS  replay             the replay sample follows from the chain (seed = hash of the phase start, rule sha256(seed|bank|task|id)); all 90 re-scored queries recomputed from the chain: 90 bit-identical, max |difference| 0.00e+00
+PASS  replay             the re-scored values agree with the original ones within 1e-3
+PASS  journal            the model server's own journal shows 19112 successful completions requests; the audit log accounts for 18412 of them
+INFO  totals             18376 requests, 12950 query records, 54 anchors, 631 samples; scorer jobs took 10.04 h; driver wall time 10.52 h
+PASS  sudo-trail         all 53 tokens before the evidence phase appear in this machine's own sudo log (nonce = chain hash)
+PASS  live               200 live requests, 0 errors, verdicts {'GREEN': 200}, decisions equal the offline pipeline: 1.0, max table difference 1 units of 1e-6
+INFO  live               ceremony 331 s, binding path hardware-user-data, cfg ae5fbf1cdfa08664..., table root 2801b196698fb688...
+PASS  live               the service's binding is in the hardware-signed user-data (hardware-user-data)
+PASS  live               the attested configuration digest is exactly one of those pinned in tools/verify/registry.json
+PASS  live               the service's attested model weights hash equals the weights hash measured by this run
+PASS  live               the service's attested code tree (src/webapp) is the tree of the commit this run started from
+INFO  live               proofs.tar.gz holds 200 proof files
+PASS  live               3/3 sampled live proofs verify GREEN with the standalone verifier of the repository (tools/verify)
+PASS  rederive           the released analysis, run again here on the score files, reproduces every value of results.json (relative tolerance 1e-9)
+PASS  rederive           the LaTeX macros (every number of the paper) are identical
+
+47 passed, 0 failed, 0 warnings, 0 skipped
+VERIFIED

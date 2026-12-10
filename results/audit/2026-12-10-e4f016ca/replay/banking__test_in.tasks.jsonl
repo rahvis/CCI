@@ -1,0 +1,4 @@
+{"id": "clinc150:test:2912", "text": "can you unlock my bank account", "kind": "in", "y": 0, "gold": "account_blocked", "src": "test:2912"}
+{"id": "clinc150:test:2930", "text": "reasons that us bank would place a hold on my account", "kind": "in", "y": 0, "gold": "account_blocked", "src": "test:2930"}
+{"id": "clinc150:test:1039", "text": "how much have i spent on my bank card sine i last paid my bill", "kind": "in", "y": 13, "gold": "transactions", "src": "test:1039"}
+{"id": "clinc150:test:3667", "text": "how do i find the interest rate for my checking account", "kind": "in", "y": 5, "gold": "interest_rate", "src": "test:3667"}

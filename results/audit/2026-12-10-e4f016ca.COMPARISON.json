@@ -1,0 +1,31 @@
+{
+ "banks": {
+  "differing": 0,
+  "files": 49,
+  "identical": 86720,
+  "ids_only_a": 0,
+  "ids_only_b": 0,
+  "max": 0.0,
+  "median_abs_diff": 0.0,
+  "n_differs": 0,
+  "p95_abs_diff": 0.0,
+  "prompts": 86720,
+  "queries": 11720,
+  "tok_differs": 0
+ },
+ "k50": {
+  "differing": 0,
+  "files": 2,
+  "identical": 9140,
+  "ids_only_a": 0,
+  "ids_only_b": 0,
+  "max": 0.0,
+  "median_abs_diff": 0.0,
+  "n_differs": 0,
+  "p95_abs_diff": 0.0,
+  "prompts": 9140,
+  "queries": 1140,
+  "tok_differs": 0
+ },
+ "results_differing_leaves": 22
+}

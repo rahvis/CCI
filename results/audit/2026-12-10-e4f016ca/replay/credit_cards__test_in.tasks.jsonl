@@ -1,0 +1,4 @@
+{"id": "clinc150:test:1620", "text": "you need to tell me my credit card's apr", "kind": "in", "y": 1, "gold": "apr", "src": "test:1620"}
+{"id": "clinc150:test:1084", "text": "how many points do i have on my six flags rewards card", "kind": "in", "y": 14, "gold": "rewards_balance", "src": "test:1084"}
+{"id": "clinc150:test:2999", "text": "will it cost me anything to use my card in turin", "kind": "in", "y": 9, "gold": "international_fees", "src": "test:2999"}
+{"id": "clinc150:test:2992", "text": "so i get charged if i use my card in france", "kind": "in", "y": 9, "gold": "international_fees", "src": "test:2992"}

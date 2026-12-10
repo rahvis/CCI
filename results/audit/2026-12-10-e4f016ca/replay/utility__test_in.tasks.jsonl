@@ -1,0 +1,4 @@
+{"id": "clinc150:test:64", "text": "set a 1 minute timer", "kind": "in", "y": 13, "gold": "timer", "src": "test:64"}
+{"id": "clinc150:test:187", "text": "can you assist me with finding my phone", "kind": "in", "y": 4, "gold": "find_phone", "src": "test:187"}
+{"id": "clinc150:test:83", "text": "i need a timer for 45 minutes", "kind": "in", "y": 13, "gold": "timer", "src": "test:83"}
+{"id": "clinc150:test:2174", "text": "can you call alexa", "kind": "in", "y": 6, "gold": "make_call", "src": "test:2174"}

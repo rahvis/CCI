@@ -101,16 +101,16 @@
  ],
  "ci95": {
   "coverage": [
-   0.8817666666666667,
-   0.9066666666666666
+   0.8804444444444445,
+   0.9062222222222223
   ],
   "false_escalation": [
    0.0008888888888888889,
    0.004888888888888889
   ],
   "mean_set_size": [
-   6.4888111111111115,
-   6.728055555555556
+   6.486188888888889,
+   6.728455555555556
   ],
   "oos_native_recall": [
    0.06,
@@ -118,7 +118,7 @@
   ],
   "oos_unknown_recall": [
    0.07,
-   0.11666666666666667
+   0.115
   ]
  },
  "counts": {
@@ -497,20 +497,20 @@
  },
  "live": {
   "binding_path": "hardware-user-data",
-  "calibration_minutes": 5.533333333333333,
+  "calibration_minutes": 5.51161195426248,
   "certificate_bytes": 609,
   "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
   "decision_agreement": 1.0,
-  "latency_answer_p50_s": 11.29359698947519,
-  "latency_answer_p95_s": 13.537617768812925,
-  "latency_nonanswer_p50_s": 5.67936617648229,
-  "latency_score_p50_s": 5.8159828977659345,
-  "latency_score_p95_s": 8.590444577997548,
+  "latency_answer_p50_s": 11.056376494001597,
+  "latency_answer_p95_s": 15.009238457120956,
+  "latency_nonanswer_p50_s": 5.797853698953986,
+  "latency_score_p50_s": 5.943322012666613,
+  "latency_score_p95_s": 8.887768092285842,
   "n_consistency": 200,
   "n_errors": 0,
   "n_requests": 200,
   "n_retries": 0,
-  "node_startup_ms": 25.15843603760004,
+  "node_startup_ms": 26.0180551558733,
   "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
   "score_fixed_point_max_abs_diff": 1,
   "score_fixed_point_median_abs_diff": 0.0,
@@ -522,8 +522,8 @@
   "verdicts": {
    "GREEN": 200
   },
-  "verify_ms_p50": 28.81614863872528,
-  "verify_ms_wall_p50": 53.97458467632532
+  "verify_ms_p50": 27.85638812929392,
+  "verify_ms_wall_p50": 53.87444328516722
  },
  "n_deploy": 20,
  "ood": {
@@ -2187,38 +2187,38 @@
  "runtime": {
   "banks": {
    "jobs": 49,
-   "minutes": 542.0,
+   "minutes": 537.2,
    "prompts": 86720,
    "queries": 11720,
    "tokens": 1494417
   },
-  "ceremony_minutes": 5.53,
+  "ceremony_minutes": 5.51,
   "k50_gate": {
-   "jobs": 4,
-   "minutes": 59.1,
+   "jobs": 2,
+   "minutes": 58.9,
    "prompts": 9140,
    "queries": 1140,
    "tokens": 150800
   },
-  "live_minutes": 21.6,
-  "scoring_minutes": 601.1,
+  "live_minutes": 22.2,
+  "scoring_minutes": 596.1,
   "scoring_prompts": 95860,
   "scoring_queries": 12860,
-  "total_hours": 10.47,
-  "total_minutes": 628.2
+  "total_hours": 10.4,
+  "total_minutes": 623.8
  },
  "table": {
   "_meta": {
    "temperature_star": {
-    "auto_and_commute": 3.0117066648929405,
-    "banking": 3.8144833713114985,
-    "credit_cards": 4.5361223354288684,
-    "home": 2.3677307835199857,
-    "kitchen_and_dining": 3.23865821037495,
-    "meta": 2.5696691180554354,
-    "small_talk": 2.156188965475744,
-    "travel": 3.021239127183335,
-    "utility": 2.11601062728233,
+    "auto_and_commute": 3.0117066648929214,
+    "banking": 3.814483371311546,
+    "credit_cards": 4.5361223354416795,
+    "home": 2.367730783519332,
+    "kitchen_and_dining": 3.2386582103778654,
+    "meta": 2.5696691180479796,
+    "small_talk": 2.1561889654752373,
+    "travel": 3.021239127183117,
+    "utility": 2.116010627283055,
     "work": 2.677838975362463
    }
   },
@@ -2371,15 +2371,15 @@
   "0.05": {
    "_meta": {
     "temperature_star": {
-     "auto_and_commute": 3.0117066648929405,
-     "banking": 3.8144833713114985,
-     "credit_cards": 4.5361223354288684,
-     "home": 2.3677307835199857,
-     "kitchen_and_dining": 3.23865821037495,
-     "meta": 2.5696691180554354,
-     "small_talk": 2.156188965475744,
-     "travel": 3.021239127183335,
-     "utility": 2.11601062728233,
+     "auto_and_commute": 3.0117066648929214,
+     "banking": 3.814483371311546,
+     "credit_cards": 4.5361223354416795,
+     "home": 2.367730783519332,
+     "kitchen_and_dining": 3.2386582103778654,
+     "meta": 2.5696691180479796,
+     "small_talk": 2.1561889654752373,
+     "travel": 3.021239127183117,
+     "utility": 2.116010627283055,
      "work": 2.677838975362463
     }
    },
@@ -2531,15 +2531,15 @@
   "0.1": {
    "_meta": {
     "temperature_star": {
-     "auto_and_commute": 3.0117066648929405,
-     "banking": 3.8144833713114985,
-     "credit_cards": 4.5361223354288684,
-     "home": 2.3677307835199857,
-     "kitchen_and_dining": 3.23865821037495,
-     "meta": 2.5696691180554354,
-     "small_talk": 2.156188965475744,
-     "travel": 3.021239127183335,
-     "utility": 2.11601062728233,
+     "auto_and_commute": 3.0117066648929214,
+     "banking": 3.814483371311546,
+     "credit_cards": 4.5361223354416795,
+     "home": 2.367730783519332,
+     "kitchen_and_dining": 3.2386582103778654,
+     "meta": 2.5696691180479796,
+     "small_talk": 2.1561889654752373,
+     "travel": 3.021239127183117,
+     "utility": 2.116010627283055,
      "work": 2.677838975362463
     }
    },
@@ -2691,15 +2691,15 @@
   "0.2": {
    "_meta": {
     "temperature_star": {
-     "auto_and_commute": 3.0117066648929405,
-     "banking": 3.8144833713114985,
-     "credit_cards": 4.5361223354288684,
-     "home": 2.3677307835199857,
-     "kitchen_and_dining": 3.23865821037495,
-     "meta": 2.5696691180554354,
-     "small_talk": 2.156188965475744,
-     "travel": 3.021239127183335,
-     "utility": 2.11601062728233,
+     "auto_and_commute": 3.0117066648929214,
+     "banking": 3.814483371311546,
+     "credit_cards": 4.5361223354416795,
+     "home": 2.367730783519332,
+     "kitchen_and_dining": 3.2386582103778654,
+     "meta": 2.5696691180479796,
+     "small_talk": 2.1561889654752373,
+     "travel": 3.021239127183117,
+     "utility": 2.116010627283055,
      "work": 2.677838975362463
     }
    },

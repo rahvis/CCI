@@ -29,8 +29,8 @@ and only iteratively fitted quantities move in the last digits (the fitted tempe
 which is why the comparison script uses a relative tolerance of 1e-9. `/tmp/ccr_paper` receives the LaTeX macros, table and figure that a manuscript would include.
 
 ## 2. Re-scoring with Gemma (hours; any vLLM server, e.g. the CVM)
-The reported scoring took 10.0 h on the 4-vCPU CVM (95,860 prompts for 12,860 queries: the K = 50 gate 1.0 h, the ten banks with development slices and
-selection-attack pools 9.0 h); with the live evaluation (22 min) and the calibration ceremony (5.5 min) the experiments took 10.5 h of VM time.
+The reported scoring took 9.9 h on the 4-vCPU CVM (95,860 prompts for 12,860 queries: the K = 50 gate 1.0 h, the ten banks with development slices and
+selection-attack pools 9.0 h); with the live evaluation (22 min) and the calibration ceremony (5.5 min) the experiments took 10.4 h of VM time.
 These numbers are computed from `results/logs/` by the analysis (`results/ccr/results.json`, key `runtime`).
 ```bash
 # server: vllm serve <gemma-3-1b-it dir> --served-model-name gemma-1b --dtype float32 --max-model-len 4096 --enforce-eager
@@ -45,7 +45,7 @@ The task order and batching are fixed in `ccr_scorer.py`; `analysis/scripts/ccr_
 cd src/webapp && npm ci && npm test && npm run test:verifier && npm run build
 ```
 On the confidential VM: `sudo infra/deploy-ccr.sh <git-ref>` clones this repository, builds on the VM, runs the calibration
-ceremony (332 s = 5.5 minutes for the travel bank on the 4-vCPU CVM) and prints the attested configuration digest. `infra/ccr-spike-user-data.sh` reproduces the
+ceremony (331 s = 5.5 minutes for the travel bank on the 4-vCPU CVM) and prints the attested configuration digest. `infra/ccr-spike-user-data.sh` reproduces the
 hardware-binding spike. `analysis/scripts/ccr_live_eval.py` drives the live HTTPS endpoint, verifies every response with
 `tools/verify` and compares with the offline pipeline (E6). The reported run (`results/ccr/live/`) used a client on the VM itself and takes about 25 minutes
 (200 requests, resumable: responses are appended to `raw.jsonl`):
@@ -69,3 +69,11 @@ cd results/scores && sha256sum -c ../vm_logs/1_scoring_runs/score_files.sha256  
 mkdir /tmp/proofs && tar xzf results/vm_logs/3_live_evaluation_E6/live_outputs/proofs.tar.gz -C /tmp/proofs
 node tools/verify/dist/ccr-verify.mjs /tmp/proofs/proofs/0101.json --registry tools/verify/registry.json   # one of the 200 live responses: result: GREEN
 ```
+
+## 6. The audited execution
+`results/audit/<run>/` is the bundle of the execution reported in the paper; `docs/AUDIT.md` explains what it contains and what it proves. To check it:
+`python tools/audit/verify_run.py results/audit/<run> [--rederive]` (standard library; `pip install cryptography` also verifies the signatures of the attestation tokens).
+To produce your own audited execution on a confidential VM with a local vLLM server: `python analysis/scripts/ccr_audited_run.py --repo . --out ~/audit_runs/mine
+--analysis-python /path/to/venv/bin/python` (about 10.5 hours; `--smoke 1` first; `--resume` continues an interrupted run). To spot-check the logged log-probabilities on your own
+Gemma-3-1B-it server: `python tools/audit/spotcheck.py results/audit/<run> --url http://127.0.0.1:8000/v1/completions`.
+`results/run1/` holds the first execution (not audited); `results/audit/<run>.COMPARISON.md` compares the two.

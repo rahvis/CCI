@@ -1,19 +1,19 @@
 {
  "binding_path": "hardware-user-data",
- "calibration_minutes": 5.533333333333333,
+ "calibration_minutes": 5.51161195426248,
  "certificate_bytes": 609,
  "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
  "decision_agreement": 1.0,
- "latency_answer_p50_s": 11.29359698947519,
- "latency_answer_p95_s": 13.537617768812925,
- "latency_nonanswer_p50_s": 5.67936617648229,
- "latency_score_p50_s": 5.8159828977659345,
- "latency_score_p95_s": 8.590444577997548,
+ "latency_answer_p50_s": 11.056376494001597,
+ "latency_answer_p95_s": 15.009238457120956,
+ "latency_nonanswer_p50_s": 5.797853698953986,
+ "latency_score_p50_s": 5.943322012666613,
+ "latency_score_p95_s": 8.887768092285842,
  "n_consistency": 200,
  "n_errors": 0,
  "n_requests": 200,
  "n_retries": 0,
- "node_startup_ms": 25.15843603760004,
+ "node_startup_ms": 26.0180551558733,
  "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
  "score_fixed_point_max_abs_diff": 1,
  "score_fixed_point_median_abs_diff": 0.0,
@@ -25,6 +25,6 @@
  "verdicts": {
   "GREEN": 200
  },
- "verify_ms_p50": 28.81614863872528,
- "verify_ms_wall_p50": 53.97458467632532
+ "verify_ms_p50": 27.85638812929392,
+ "verify_ms_wall_p50": 53.87444328516722
 }

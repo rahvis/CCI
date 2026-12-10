@@ -1,0 +1,3 @@
+{"id": "clinc150:val:1305", "text": "thanks for your help", "kind": "in", "y": 8, "gold": "thank_you", "src": "val:1305", "cands": [8, 15], "norm": false}
+{"id": "clinc150:val:2808", "text": "what you age on your last birthday", "kind": "in", "y": 5, "gold": "how_old_are_you", "src": "val:2808", "cands": [5, 15], "norm": false}
+{"id": "clinc150:val:596", "text": "who programmed you", "kind": "in", "y": 14, "gold": "who_made_you", "src": "val:596", "cands": [14, 15], "norm": false}

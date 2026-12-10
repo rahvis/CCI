@@ -1,0 +1,3 @@
+{"id": "clinc150:val:2269", "text": "i want to go to china but am not sure if i need an international visa", "kind": "in", "y": 6, "gold": "international_visa", "src": "val:2269", "cands": [6, 15], "norm": false}
+{"id": "clinc150:val:845", "text": "what to do if i lost my luggage", "kind": "in", "y": 7, "gold": "lost_luggage", "src": "val:845", "cands": [7, 15], "norm": false}
+{"id": "clinc150:val:2297", "text": "do i have to get shots to enter cuba", "kind": "in", "y": 14, "gold": "vaccines", "src": "val:2297", "cands": [14, 15], "norm": false}

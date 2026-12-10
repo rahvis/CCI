@@ -1,0 +1,120 @@
+[audit] job replay/auto_and_commute/test_in 2026-12-10T17:30:15.340924Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1072 tok, 48.5 tok/s in 0.4 min
+[audit] job replay/auto_and_commute/test_oos_native 2026-12-10T17:30:37.446027Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 204 tok, 44.4 tok/s in 0.1 min
+[audit] job replay/auto_and_commute/test_oos_unknown 2026-12-10T17:30:42.057118Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 316 tok, 49.6 tok/s in 0.1 min
+[audit] job replay/auto_and_commute/cal_val 2026-12-10T17:30:48.447240Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 20 passes, 387 tok, 45.9 tok/s in 0.1 min
+[audit] job replay/banking/test_in 2026-12-10T17:30:56.896163Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1184 tok, 52.6 tok/s in 0.4 min
+[audit] job replay/banking/test_oos_native 2026-12-10T17:31:19.424443Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 268 tok, 49.2 tok/s in 0.1 min
+[audit] job replay/banking/test_oos_unknown 2026-12-10T17:31:24.884655Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 300 tok, 46.5 tok/s in 0.1 min
+[audit] job replay/banking/cal_val 2026-12-10T17:31:31.357808Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 6 passes, 116 tok, 33.2 tok/s in 0.1 min
+[audit] job replay/credit_cards/test_in 2026-12-10T17:31:34.867701Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1260 tok, 53.3 tok/s in 0.4 min
+[audit] job replay/credit_cards/test_oos_native 2026-12-10T17:31:58.544742Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 355 tok, 53.9 tok/s in 0.1 min
+[audit] job replay/credit_cards/test_oos_unknown 2026-12-10T17:32:05.147909Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 227 tok, 42.7 tok/s in 0.1 min
+[audit] job replay/credit_cards/cal_val 2026-12-10T17:32:10.481398Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 6 passes, 107 tok, 28.5 tok/s in 0.1 min
+[audit] job replay/home/test_in 2026-12-10T17:32:14.245190Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1148 tok, 50.5 tok/s in 0.4 min
+[audit] job replay/home/test_oos_native 2026-12-10T17:32:36.987971Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 207 tok, 44.8 tok/s in 0.1 min
+[audit] job replay/home/test_oos_unknown 2026-12-10T17:32:41.627228Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 207 tok, 42.0 tok/s in 0.1 min
+[audit] job replay/home/cal_val 2026-12-10T17:32:46.569871Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 20 passes, 344 tok, 42.1 tok/s in 0.1 min
+[audit] job replay/kitchen_and_dining/test_in 2026-12-10T17:32:54.755863Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1016 tok, 46.8 tok/s in 0.4 min
+[audit] job replay/kitchen_and_dining/test_oos_native 2026-12-10T17:33:16.479910Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 222 tok, 44.9 tok/s in 0.1 min
+[audit] job replay/kitchen_and_dining/test_oos_unknown 2026-12-10T17:33:21.436239Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 190 tok, 44.3 tok/s in 0.1 min
+[audit] job replay/kitchen_and_dining/cal_val 2026-12-10T17:33:25.740619Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 6 passes, 96 tok, 28.6 tok/s in 0.1 min
+[audit] job replay/meta/test_in 2026-12-10T17:33:29.114934Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 772 tok, 42.8 tok/s in 0.3 min
+[audit] job replay/meta/test_oos_native 2026-12-10T17:33:47.169859Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 301 tok, 47.8 tok/s in 0.1 min
+[audit] job replay/meta/test_oos_unknown 2026-12-10T17:33:53.484675Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 237 tok, 48.6 tok/s in 0.1 min
+[audit] job replay/meta/cal_val 2026-12-10T17:33:58.381138Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 34 passes, 477 tok, 44.3 tok/s in 0.2 min
+[audit] job replay/small_talk/test_in 2026-12-10T17:34:09.174395Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1064 tok, 50.1 tok/s in 0.4 min
+[audit] job replay/small_talk/test_oos_native 2026-12-10T17:34:30.413877Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 274 tok, 44.7 tok/s in 0.1 min
+[audit] job replay/small_talk/test_oos_unknown 2026-12-10T17:34:36.559465Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 210 tok, 45.1 tok/s in 0.1 min
+[audit] job replay/small_talk/cal_val 2026-12-10T17:34:41.235784Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 6 passes, 79 tok, 34.2 tok/s in 0.0 min
+[audit] job replay/travel/test_in 2026-12-10T17:34:43.560292Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1204 tok, 49.4 tok/s in 0.4 min
+[audit] job replay/travel/test_oos_native 2026-12-10T17:35:07.929782Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 285 tok, 51.3 tok/s in 0.1 min
+[audit] job replay/travel/test_oos_unknown 2026-12-10T17:35:13.495638Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 237 tok, 43.7 tok/s in 0.1 min
+[audit] job replay/travel/cal_val 2026-12-10T17:35:18.928609Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 6 passes, 113 tok, 39.1 tok/s in 0.0 min
+[audit] job replay/utility/test_in 2026-12-10T17:35:21.836908Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 924 tok, 51.1 tok/s in 0.3 min
+[audit] job replay/utility/test_oos_native 2026-12-10T17:35:39.937254Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 247 tok, 44.0 tok/s in 0.1 min
+[audit] job replay/utility/test_oos_unknown 2026-12-10T17:35:45.567855Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 215 tok, 40.2 tok/s in 0.1 min
+[audit] job replay/utility/cal_val 2026-12-10T17:35:50.926258Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 6 passes, 87 tok, 25.3 tok/s in 0.1 min
+[audit] job replay/work/test_in 2026-12-10T17:35:54.379246Z
+[scorer] queries=4 done=0 to_do=4 labels=16
+[scorer] finished: wrote 4 q, 64 passes, 1076 tok, 51.4 tok/s in 0.3 min
+[audit] job replay/work/test_oos_native 2026-12-10T17:36:15.313756Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 261 tok, 49.3 tok/s in 0.1 min
+[audit] job replay/work/test_oos_unknown 2026-12-10T17:36:20.626822Z
+[scorer] queries=1 done=0 to_do=1 labels=16
+[scorer] finished: wrote 1 q, 16 passes, 293 tok, 45.3 tok/s in 0.1 min
+[audit] job replay/work/cal_val 2026-12-10T17:36:27.106568Z
+[scorer] queries=3 done=0 to_do=3 labels=16
+[scorer] finished: wrote 3 q, 34 passes, 590 tok, 49.0 tok/s in 0.2 min

@@ -1,0 +1,3 @@
+{"id": "clinc150:val:1908", "text": "i've forgotten my pin number for my citibank gold account", "kind": "in", "y": 9, "gold": "pin_change", "src": "val:1908", "cands": [9, 15], "norm": false}
+{"id": "clinc150:val:2454", "text": "where can i locate the pnc account's interest rate", "kind": "in", "y": 5, "gold": "interest_rate", "src": "val:2454", "cands": [5, 15], "norm": false}
+{"id": "clinc150:val:772", "text": "how much did i spend on grocery shopping recently", "kind": "in", "y": 12, "gold": "spending_history", "src": "val:772", "cands": [12, 15], "norm": false}

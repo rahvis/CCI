@@ -1,0 +1,3 @@
+{"id": "clinc150:val:2228", "text": "let's try whisper mode", "kind": "in", "y": 13, "gold": "whisper_mode", "src": "val:2228", "norm": true}
+{"id": "clinc150:val:2384", "text": "i want to restore your factory settings", "kind": "in", "y": 10, "gold": "reset_settings", "src": "val:2384", "norm": true}
+{"id": "clinc150:val:2250", "text": "command cancel", "kind": "in", "y": 0, "gold": "cancel", "src": "val:2250", "cands": [0, 15], "norm": false}

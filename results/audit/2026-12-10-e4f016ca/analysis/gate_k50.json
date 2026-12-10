@@ -1,0 +1,62 @@
+{
+ "gate": {
+  "min_top1_accuracy": 0.45,
+  "max_mean_set_size_at_alpha_0.1": 8.0
+ },
+ "variants": {
+  "llr_mean": {
+   "top1_accuracy": 0.5571428571428572,
+   "coverage": 0.9285714285714286,
+   "mean_set_size": 16.085714285714285,
+   "median_set_size": 16.0,
+   "singleton_rate": 0.0,
+   "false_escalation": 0.0,
+   "oos_recall": null,
+   "oos_mean_set": null,
+   "n_eval": 140,
+   "n_oos": 0,
+   "n_cal": 1000
+  },
+  "llr_sum": {
+   "top1_accuracy": 0.5571428571428572,
+   "coverage": 0.9285714285714286,
+   "mean_set_size": 16.771428571428572,
+   "median_set_size": 16.5,
+   "singleton_rate": 0.0,
+   "false_escalation": 0.0,
+   "oos_recall": null,
+   "oos_mean_set": null,
+   "n_eval": 140,
+   "n_oos": 0,
+   "n_cal": 1000
+  },
+  "plain_mean": {
+   "top1_accuracy": 0.5571428571428572,
+   "coverage": 0.9428571428571428,
+   "mean_set_size": 32.58571428571429,
+   "median_set_size": 35.5,
+   "singleton_rate": 0.007142857142857143,
+   "false_escalation": 0.0,
+   "oos_recall": null,
+   "oos_mean_set": null,
+   "n_eval": 140,
+   "n_oos": 0,
+   "n_cal": 1000
+  },
+  "plain_sum": {
+   "top1_accuracy": 0.5571428571428572,
+   "coverage": 0.9214285714285714,
+   "mean_set_size": 33.93571428571428,
+   "median_set_size": 39.0,
+   "singleton_rate": 0.014285714285714285,
+   "false_escalation": 0.0,
+   "oos_recall": null,
+   "oos_mean_set": null,
+   "n_eval": 140,
+   "n_oos": 0,
+   "n_cal": 1000
+  }
+ },
+ "chosen_variant": null,
+ "passed": false
+}

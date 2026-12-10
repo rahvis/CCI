@@ -1,0 +1,4 @@
+{"id": "clinc150:test:4265", "text": "how do i jump start my car", "kind": "in", "y": 5, "gold": "jump_start", "src": "test:4265"}
+{"id": "clinc150:test:1887", "text": "may i schedule a car maintenance", "kind": "in", "y": 10, "gold": "schedule_maintenance", "src": "test:1887"}
+{"id": "clinc150:test:3237", "text": "what could help me locate myself", "kind": "in", "y": 0, "gold": "current_location", "src": "test:3237"}
+{"id": "clinc150:test:1725", "text": "get a uber for two to go to a romantic dinner at mcdonalds", "kind": "in", "y": 14, "gold": "uber", "src": "test:1725"}

@@ -1,0 +1,1313 @@
+[audit] job banks/banking/dev_cal 2026-12-10T08:32:44.056233Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  20 passes   30.8 tok/s  elapsed    0.2 min  eta  0.10 h
+[scorer] 20/300 q  40 passes   33.6 tok/s  elapsed    0.4 min  eta  0.08 h
+[scorer] 30/300 q  60 passes   35.9 tok/s  elapsed    0.5 min  eta  0.08 h
+[scorer] 40/300 q  80 passes   35.8 tok/s  elapsed    0.7 min  eta  0.07 h
+[scorer] 50/300 q  100 passes   35.5 tok/s  elapsed    0.9 min  eta  0.07 h
+[scorer] 60/300 q  120 passes   35.5 tok/s  elapsed    1.0 min  eta  0.07 h
+[scorer] 70/300 q  140 passes   33.6 tok/s  elapsed    1.3 min  eta  0.07 h
+[scorer] 80/300 q  160 passes   32.4 tok/s  elapsed    1.5 min  eta  0.07 h
+[scorer] 90/300 q  180 passes   33.1 tok/s  elapsed    1.6 min  eta  0.06 h
+[scorer] 100/300 q  200 passes   33.9 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 110/300 q  220 passes   34.2 tok/s  elapsed    2.0 min  eta  0.06 h
+[scorer] 120/300 q  240 passes   33.3 tok/s  elapsed    2.2 min  eta  0.05 h
+[scorer] 130/300 q  260 passes   32.6 tok/s  elapsed    2.4 min  eta  0.05 h
+[scorer] 140/300 q  280 passes   33.0 tok/s  elapsed    2.6 min  eta  0.05 h
+[scorer] 150/300 q  300 passes   33.4 tok/s  elapsed    2.7 min  eta  0.05 h
+[scorer] 160/300 q  320 passes   33.4 tok/s  elapsed    2.9 min  eta  0.04 h
+[scorer] 170/300 q  340 passes   33.1 tok/s  elapsed    3.1 min  eta  0.04 h
+[scorer] 180/300 q  360 passes   32.5 tok/s  elapsed    3.3 min  eta  0.04 h
+[scorer] 190/300 q  380 passes   32.0 tok/s  elapsed    3.6 min  eta  0.03 h
+[scorer] 200/300 q  400 passes   32.0 tok/s  elapsed    3.8 min  eta  0.03 h
+[scorer] 210/300 q  420 passes   31.8 tok/s  elapsed    4.0 min  eta  0.03 h
+[scorer] 220/300 q  440 passes   31.6 tok/s  elapsed    4.2 min  eta  0.03 h
+[scorer] 230/300 q  460 passes   31.6 tok/s  elapsed    4.4 min  eta  0.02 h
+[scorer] 240/300 q  480 passes   31.8 tok/s  elapsed    4.5 min  eta  0.02 h
+[scorer] 250/300 q  500 passes   31.4 tok/s  elapsed    4.8 min  eta  0.02 h
+[scorer] 260/300 q  520 passes   31.1 tok/s  elapsed    5.0 min  eta  0.01 h
+[scorer] 270/300 q  540 passes   30.8 tok/s  elapsed    5.3 min  eta  0.01 h
+[scorer] 280/300 q  560 passes   30.8 tok/s  elapsed    5.5 min  eta  0.01 h
+[scorer] 290/300 q  580 passes   31.0 tok/s  elapsed    5.6 min  eta  0.00 h
+[scorer] 300/300 q  600 passes   31.0 tok/s  elapsed    5.8 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 600 passes, 10798 tok, 31.0 tok/s in 5.8 min
+[audit] job banks/banking/dev_eval 2026-12-10T08:38:31.946217Z
+[scorer] queries=45 done=0 to_do=45 labels=16
+[scorer] 10/45 q  160 passes   49.4 tok/s  elapsed    1.0 min  eta  0.06 h
+[scorer] 20/45 q  320 passes   48.9 tok/s  elapsed    1.9 min  eta  0.04 h
+[scorer] 30/45 q  480 passes   51.9 tok/s  elapsed    2.7 min  eta  0.02 h
+[scorer] 40/45 q  640 passes   51.4 tok/s  elapsed    3.7 min  eta  0.01 h
+[scorer] finished: wrote 45 q, 720 passes, 12828 tok, 52.1 tok/s in 4.1 min
+[audit] job banks/banking/dev_oos 2026-12-10T08:42:38.116438Z
+[scorer] queries=40 done=0 to_do=40 labels=16
+[scorer] 10/40 q  160 passes   48.1 tok/s  elapsed    0.8 min  eta  0.04 h
+[scorer] 20/40 q  320 passes   48.4 tok/s  elapsed    1.8 min  eta  0.03 h
+[scorer] 30/40 q  480 passes   50.9 tok/s  elapsed    2.6 min  eta  0.01 h
+[scorer] 40/40 q  640 passes   50.6 tok/s  elapsed    3.4 min  eta  0.00 h
+[scorer] finished: wrote 40 q, 640 passes, 10256 tok, 50.6 tok/s in 3.4 min
+[audit] job banks/travel/dev_cal 2026-12-10T08:46:00.756407Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  20 passes   31.1 tok/s  elapsed    0.2 min  eta  0.10 h
+[scorer] 20/300 q  40 passes   36.6 tok/s  elapsed    0.4 min  eta  0.08 h
+[scorer] 30/300 q  60 passes   37.4 tok/s  elapsed    0.5 min  eta  0.08 h
+[scorer] 40/300 q  80 passes   37.5 tok/s  elapsed    0.7 min  eta  0.07 h
+[scorer] 50/300 q  100 passes   37.8 tok/s  elapsed    0.9 min  eta  0.07 h
+[scorer] 60/300 q  120 passes   37.9 tok/s  elapsed    1.1 min  eta  0.07 h
+[scorer] 70/300 q  140 passes   36.4 tok/s  elapsed    1.3 min  eta  0.07 h
+[scorer] 80/300 q  160 passes   35.2 tok/s  elapsed    1.5 min  eta  0.07 h
+[scorer] 90/300 q  180 passes   35.6 tok/s  elapsed    1.7 min  eta  0.07 h
+[scorer] 100/300 q  200 passes   36.1 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 110/300 q  220 passes   36.6 tok/s  elapsed    2.0 min  eta  0.06 h
+[scorer] 120/300 q  240 passes   36.9 tok/s  elapsed    2.2 min  eta  0.05 h
+[scorer] 130/300 q  260 passes   37.3 tok/s  elapsed    2.3 min  eta  0.05 h
+[scorer] 140/300 q  280 passes   36.5 tok/s  elapsed    2.6 min  eta  0.05 h
+[scorer] 150/300 q  300 passes   35.9 tok/s  elapsed    2.8 min  eta  0.05 h
+[scorer] 160/300 q  320 passes   36.1 tok/s  elapsed    3.0 min  eta  0.04 h
+[scorer] 170/300 q  340 passes   36.4 tok/s  elapsed    3.1 min  eta  0.04 h
+[scorer] 180/300 q  360 passes   36.6 tok/s  elapsed    3.3 min  eta  0.04 h
+[scorer] 190/300 q  380 passes   36.8 tok/s  elapsed    3.5 min  eta  0.03 h
+[scorer] 200/300 q  400 passes   36.9 tok/s  elapsed    3.6 min  eta  0.03 h
+[scorer] 210/300 q  420 passes   37.0 tok/s  elapsed    3.8 min  eta  0.03 h
+[scorer] 220/300 q  440 passes   37.2 tok/s  elapsed    4.0 min  eta  0.02 h
+[scorer] 230/300 q  460 passes   37.3 tok/s  elapsed    4.2 min  eta  0.02 h
+[scorer] 240/300 q  480 passes   36.6 tok/s  elapsed    4.4 min  eta  0.02 h
+[scorer] 250/300 q  500 passes   36.0 tok/s  elapsed    4.7 min  eta  0.02 h
+[scorer] 260/300 q  520 passes   36.1 tok/s  elapsed    4.8 min  eta  0.01 h
+[scorer] 270/300 q  540 passes   36.3 tok/s  elapsed    5.0 min  eta  0.01 h
+[scorer] 280/300 q  560 passes   36.4 tok/s  elapsed    5.1 min  eta  0.01 h
+[scorer] 290/300 q  580 passes   36.4 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] 300/300 q  600 passes   36.2 tok/s  elapsed    5.6 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 600 passes, 12066 tok, 36.2 tok/s in 5.6 min
+[audit] job banks/travel/dev_eval 2026-12-10T08:51:34.125819Z
+[scorer] queries=45 done=0 to_do=45 labels=16
+[scorer] 10/45 q  160 passes   51.9 tok/s  elapsed    1.1 min  eta  0.06 h
+[scorer] 20/45 q  320 passes   51.6 tok/s  elapsed    2.0 min  eta  0.04 h
+[scorer] 30/45 q  480 passes   54.6 tok/s  elapsed    3.0 min  eta  0.03 h
+[scorer] 40/45 q  640 passes   53.6 tok/s  elapsed    4.1 min  eta  0.01 h
+[scorer] finished: wrote 45 q, 720 passes, 14665 tok, 54.2 tok/s in 4.5 min
+[audit] job banks/travel/dev_oos 2026-12-10T08:56:04.942804Z
+[scorer] queries=40 done=0 to_do=40 labels=16
+[scorer] 10/40 q  160 passes   46.0 tok/s  elapsed    0.8 min  eta  0.04 h
+[scorer] 20/40 q  320 passes   46.5 tok/s  elapsed    1.6 min  eta  0.03 h
+[scorer] 30/40 q  480 passes   49.6 tok/s  elapsed    2.4 min  eta  0.01 h
+[scorer] 40/40 q  640 passes   49.8 tok/s  elapsed    3.2 min  eta  0.00 h
+[scorer] finished: wrote 40 q, 640 passes, 9608 tok, 49.8 tok/s in 3.2 min
+[audit] job banks/travel/cal_val 2026-12-10T08:59:23.794950Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   53.9 tok/s  elapsed    1.2 min  eta  0.56 h
+[scorer] 20/300 q  320 passes   53.7 tok/s  elapsed    2.2 min  eta  0.51 h
+[scorer] 30/300 q  480 passes   55.5 tok/s  elapsed    3.1 min  eta  0.46 h
+[scorer] 40/300 q  640 passes   54.7 tok/s  elapsed    4.1 min  eta  0.45 h
+[scorer] 50/300 q  800 passes   53.8 tok/s  elapsed    5.3 min  eta  0.44 h
+[scorer] 60/300 q  960 passes   54.6 tok/s  elapsed    6.0 min  eta  0.40 h
+[scorer] 70/300 q  1120 passes   54.2 tok/s  elapsed    7.0 min  eta  0.39 h
+[scorer] 80/300 q  1280 passes   54.1 tok/s  elapsed    8.0 min  eta  0.37 h
+[scorer] 90/300 q  1440 passes   54.3 tok/s  elapsed    8.9 min  eta  0.35 h
+[scorer] 100/300 q  1460 passes   54.0 tok/s  elapsed    9.1 min  eta  0.30 h
+[scorer] 110/300 q  1480 passes   53.6 tok/s  elapsed    9.2 min  eta  0.27 h
+[scorer] 120/300 q  1500 passes   53.1 tok/s  elapsed    9.5 min  eta  0.24 h
+[scorer] 130/300 q  1520 passes   52.6 tok/s  elapsed    9.7 min  eta  0.21 h
+[scorer] 140/300 q  1540 passes   52.3 tok/s  elapsed    9.9 min  eta  0.19 h
+[scorer] 150/300 q  1560 passes   52.0 tok/s  elapsed   10.0 min  eta  0.17 h
+[scorer] 160/300 q  1580 passes   51.7 tok/s  elapsed   10.2 min  eta  0.15 h
+[scorer] 170/300 q  1600 passes   51.6 tok/s  elapsed   10.4 min  eta  0.13 h
+[scorer] 180/300 q  1620 passes   51.3 tok/s  elapsed   10.6 min  eta  0.12 h
+[scorer] 190/300 q  1640 passes   51.2 tok/s  elapsed   10.7 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   51.0 tok/s  elapsed   10.9 min  eta  0.09 h
+[scorer] 210/300 q  1680 passes   50.5 tok/s  elapsed   11.1 min  eta  0.08 h
+[scorer] 220/300 q  1700 passes   50.0 tok/s  elapsed   11.3 min  eta  0.07 h
+[scorer] 230/300 q  1720 passes   49.5 tok/s  elapsed   11.6 min  eta  0.06 h
+[scorer] 240/300 q  1740 passes   49.3 tok/s  elapsed   11.7 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   49.1 tok/s  elapsed   11.9 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   49.0 tok/s  elapsed   12.1 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   48.8 tok/s  elapsed   12.3 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   48.6 tok/s  elapsed   12.5 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   48.3 tok/s  elapsed   12.7 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   48.2 tok/s  elapsed   12.9 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 37204 tok, 48.2 tok/s in 12.9 min
+[audit] job banks/travel/test_in 2026-12-10T09:12:15.959023Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   47.7 tok/s  elapsed    1.1 min  eta  0.38 h
+[scorer] 20/225 q  320 passes   49.8 tok/s  elapsed    2.1 min  eta  0.36 h
+[scorer] 30/225 q  480 passes   52.2 tok/s  elapsed    3.0 min  eta  0.32 h
+[scorer] 40/225 q  640 passes   51.4 tok/s  elapsed    4.0 min  eta  0.31 h
+[scorer] 50/225 q  800 passes   51.6 tok/s  elapsed    5.0 min  eta  0.29 h
+[scorer] 60/225 q  960 passes   52.8 tok/s  elapsed    6.0 min  eta  0.27 h
+[scorer] 70/225 q  1120 passes   52.5 tok/s  elapsed    7.0 min  eta  0.26 h
+[scorer] 80/225 q  1280 passes   52.6 tok/s  elapsed    8.0 min  eta  0.24 h
+[scorer] 90/225 q  1440 passes   52.9 tok/s  elapsed    8.8 min  eta  0.22 h
+[scorer] 100/225 q  1600 passes   52.5 tok/s  elapsed    9.7 min  eta  0.20 h
+[scorer] 110/225 q  1760 passes   52.5 tok/s  elapsed   10.7 min  eta  0.19 h
+[scorer] 120/225 q  1920 passes   53.0 tok/s  elapsed   11.7 min  eta  0.17 h
+[scorer] 130/225 q  2080 passes   52.7 tok/s  elapsed   12.7 min  eta  0.15 h
+[scorer] 140/225 q  2240 passes   52.8 tok/s  elapsed   13.7 min  eta  0.14 h
+[scorer] 150/225 q  2400 passes   53.0 tok/s  elapsed   14.5 min  eta  0.12 h
+[scorer] 160/225 q  2560 passes   53.1 tok/s  elapsed   15.6 min  eta  0.11 h
+[scorer] 170/225 q  2720 passes   53.0 tok/s  elapsed   16.7 min  eta  0.09 h
+[scorer] 180/225 q  2880 passes   53.3 tok/s  elapsed   17.4 min  eta  0.07 h
+[scorer] 190/225 q  3040 passes   53.3 tok/s  elapsed   18.4 min  eta  0.06 h
+[scorer] 200/225 q  3200 passes   53.2 tok/s  elapsed   19.5 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   53.5 tok/s  elapsed   20.2 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   53.5 tok/s  elapsed   21.2 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 69469 tok, 53.5 tok/s in 21.6 min
+[audit] job banks/travel/test_oos_native 2026-12-10T09:33:53.401712Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   47.1 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   50.2 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   50.7 tok/s  elapsed    2.6 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   50.2 tok/s  elapsed    3.6 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   51.1 tok/s  elapsed    4.4 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.2 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16364 tok, 51.2 tok/s in 5.3 min
+[audit] job banks/travel/test_oos_unknown 2026-12-10T09:39:13.017461Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   49.0 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.1 tok/s  elapsed    1.7 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.5 tok/s  elapsed    2.6 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   51.4 tok/s  elapsed    3.5 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   52.0 tok/s  elapsed    4.3 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.6 tok/s  elapsed    5.0 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 15596 tok, 51.6 tok/s in 5.0 min
+[audit] job banks/travel/pool_train 2026-12-10T09:44:15.315170Z
+[scorer] queries=1500 done=0 to_do=1500 labels=16
+[scorer] 10/1500 q  20 passes   39.1 tok/s  elapsed    0.2 min  eta  0.45 h
+[scorer] 20/1500 q  40 passes   32.8 tok/s  elapsed    0.4 min  eta  0.52 h
+[scorer] 30/1500 q  60 passes   34.1 tok/s  elapsed    0.6 min  eta  0.47 h
+[scorer] 40/1500 q  80 passes   34.6 tok/s  elapsed    0.8 min  eta  0.47 h
+[scorer] 50/1500 q  100 passes   33.2 tok/s  elapsed    1.0 min  eta  0.48 h
+[scorer] 60/1500 q  120 passes   33.3 tok/s  elapsed    1.2 min  eta  0.47 h
+[scorer] 70/1500 q  140 passes   33.2 tok/s  elapsed    1.4 min  eta  0.46 h
+[scorer] 80/1500 q  160 passes   33.2 tok/s  elapsed    1.6 min  eta  0.46 h
+[scorer] 90/1500 q  180 passes   32.9 tok/s  elapsed    1.8 min  eta  0.47 h
+[scorer] 100/1500 q  200 passes   32.5 tok/s  elapsed    2.0 min  eta  0.47 h
+[scorer] 110/1500 q  220 passes   32.9 tok/s  elapsed    2.2 min  eta  0.46 h
+[scorer] 120/1500 q  240 passes   32.2 tok/s  elapsed    2.4 min  eta  0.46 h
+[scorer] 130/1500 q  260 passes   32.1 tok/s  elapsed    2.6 min  eta  0.46 h
+[scorer] 140/1500 q  280 passes   32.0 tok/s  elapsed    2.9 min  eta  0.47 h
+[scorer] 150/1500 q  300 passes   32.1 tok/s  elapsed    3.1 min  eta  0.46 h
+[scorer] 160/1500 q  320 passes   31.6 tok/s  elapsed    3.3 min  eta  0.46 h
+[scorer] 170/1500 q  340 passes   31.5 tok/s  elapsed    3.6 min  eta  0.46 h
+[scorer] 180/1500 q  360 passes   31.3 tok/s  elapsed    3.8 min  eta  0.46 h
+[scorer] 190/1500 q  380 passes   31.2 tok/s  elapsed    4.0 min  eta  0.46 h
+[scorer] 200/1500 q  400 passes   31.6 tok/s  elapsed    4.2 min  eta  0.45 h
+[scorer] 210/1500 q  420 passes   31.5 tok/s  elapsed    4.4 min  eta  0.45 h
+[scorer] 220/1500 q  440 passes   31.0 tok/s  elapsed    4.6 min  eta  0.45 h
+[scorer] 230/1500 q  460 passes   31.1 tok/s  elapsed    4.8 min  eta  0.45 h
+[scorer] 240/1500 q  480 passes   31.3 tok/s  elapsed    5.1 min  eta  0.44 h
+[scorer] 250/1500 q  500 passes   31.4 tok/s  elapsed    5.3 min  eta  0.44 h
+[scorer] 260/1500 q  520 passes   31.2 tok/s  elapsed    5.5 min  eta  0.44 h
+[scorer] 270/1500 q  540 passes   31.3 tok/s  elapsed    5.7 min  eta  0.43 h
+[scorer] 280/1500 q  560 passes   31.1 tok/s  elapsed    6.0 min  eta  0.43 h
+[scorer] 290/1500 q  580 passes   31.2 tok/s  elapsed    6.1 min  eta  0.43 h
+[scorer] 300/1500 q  600 passes   31.0 tok/s  elapsed    6.4 min  eta  0.43 h
+[scorer] 310/1500 q  620 passes   31.0 tok/s  elapsed    6.6 min  eta  0.42 h
+[scorer] 320/1500 q  640 passes   31.2 tok/s  elapsed    6.8 min  eta  0.42 h
+[scorer] 330/1500 q  660 passes   31.5 tok/s  elapsed    6.9 min  eta  0.41 h
+[scorer] 340/1500 q  680 passes   31.6 tok/s  elapsed    7.1 min  eta  0.40 h
+[scorer] 350/1500 q  700 passes   31.5 tok/s  elapsed    7.3 min  eta  0.40 h
+[scorer] 360/1500 q  720 passes   31.6 tok/s  elapsed    7.5 min  eta  0.40 h
+[scorer] 370/1500 q  740 passes   31.7 tok/s  elapsed    7.7 min  eta  0.39 h
+[scorer] 380/1500 q  760 passes   31.7 tok/s  elapsed    7.9 min  eta  0.39 h
+[scorer] 390/1500 q  780 passes   31.8 tok/s  elapsed    8.1 min  eta  0.38 h
+[scorer] 400/1500 q  800 passes   32.0 tok/s  elapsed    8.3 min  eta  0.38 h
+[scorer] 410/1500 q  820 passes   32.1 tok/s  elapsed    8.4 min  eta  0.37 h
+[scorer] 420/1500 q  840 passes   32.3 tok/s  elapsed    8.6 min  eta  0.37 h
+[scorer] 430/1500 q  860 passes   32.2 tok/s  elapsed    8.8 min  eta  0.36 h
+[scorer] 440/1500 q  880 passes   32.2 tok/s  elapsed    9.0 min  eta  0.36 h
+[scorer] 450/1500 q  900 passes   32.1 tok/s  elapsed    9.3 min  eta  0.36 h
+[scorer] 460/1500 q  920 passes   32.0 tok/s  elapsed    9.4 min  eta  0.36 h
+[scorer] 470/1500 q  940 passes   32.1 tok/s  elapsed    9.6 min  eta  0.35 h
+[scorer] 480/1500 q  960 passes   32.2 tok/s  elapsed    9.8 min  eta  0.35 h
+[scorer] 490/1500 q  980 passes   32.4 tok/s  elapsed   10.0 min  eta  0.34 h
+[scorer] 500/1500 q  1000 passes   32.4 tok/s  elapsed   10.2 min  eta  0.34 h
+[scorer] 510/1500 q  1020 passes   32.3 tok/s  elapsed   10.4 min  eta  0.34 h
+[scorer] 520/1500 q  1040 passes   32.3 tok/s  elapsed   10.6 min  eta  0.33 h
+[scorer] 530/1500 q  1060 passes   32.4 tok/s  elapsed   10.8 min  eta  0.33 h
+[scorer] 540/1500 q  1080 passes   32.5 tok/s  elapsed   11.0 min  eta  0.33 h
+[scorer] 550/1500 q  1100 passes   32.4 tok/s  elapsed   11.3 min  eta  0.32 h
+[scorer] 560/1500 q  1120 passes   32.3 tok/s  elapsed   11.5 min  eta  0.32 h
+[scorer] 570/1500 q  1140 passes   32.4 tok/s  elapsed   11.6 min  eta  0.32 h
+[scorer] 580/1500 q  1160 passes   32.5 tok/s  elapsed   11.8 min  eta  0.31 h
+[scorer] 590/1500 q  1180 passes   32.6 tok/s  elapsed   12.0 min  eta  0.31 h
+[scorer] 600/1500 q  1200 passes   32.7 tok/s  elapsed   12.2 min  eta  0.30 h
+[scorer] 610/1500 q  1220 passes   32.8 tok/s  elapsed   12.3 min  eta  0.30 h
+[scorer] 620/1500 q  1240 passes   32.8 tok/s  elapsed   12.5 min  eta  0.30 h
+[scorer] 630/1500 q  1260 passes   32.8 tok/s  elapsed   12.7 min  eta  0.29 h
+[scorer] 640/1500 q  1280 passes   32.9 tok/s  elapsed   12.9 min  eta  0.29 h
+[scorer] 650/1500 q  1300 passes   33.0 tok/s  elapsed   13.0 min  eta  0.28 h
+[scorer] 660/1500 q  1320 passes   33.1 tok/s  elapsed   13.2 min  eta  0.28 h
+[scorer] 670/1500 q  1340 passes   33.2 tok/s  elapsed   13.4 min  eta  0.28 h
+[scorer] 680/1500 q  1360 passes   33.2 tok/s  elapsed   13.6 min  eta  0.27 h
+[scorer] 690/1500 q  1380 passes   33.1 tok/s  elapsed   13.8 min  eta  0.27 h
+[scorer] 700/1500 q  1400 passes   32.9 tok/s  elapsed   14.0 min  eta  0.27 h
+[scorer] 710/1500 q  1420 passes   32.9 tok/s  elapsed   14.2 min  eta  0.26 h
+[scorer] 720/1500 q  1440 passes   33.0 tok/s  elapsed   14.4 min  eta  0.26 h
+[scorer] 730/1500 q  1460 passes   33.0 tok/s  elapsed   14.6 min  eta  0.26 h
+[scorer] 740/1500 q  1480 passes   33.1 tok/s  elapsed   14.7 min  eta  0.25 h
+[scorer] 750/1500 q  1500 passes   33.2 tok/s  elapsed   14.9 min  eta  0.25 h
+[scorer] 760/1500 q  1520 passes   33.3 tok/s  elapsed   15.1 min  eta  0.24 h
+[scorer] 770/1500 q  1540 passes   33.3 tok/s  elapsed   15.3 min  eta  0.24 h
+[scorer] 780/1500 q  1560 passes   33.3 tok/s  elapsed   15.4 min  eta  0.24 h
+[scorer] 790/1500 q  1580 passes   33.4 tok/s  elapsed   15.6 min  eta  0.23 h
+[scorer] 800/1500 q  1600 passes   33.4 tok/s  elapsed   15.8 min  eta  0.23 h
+[scorer] 810/1500 q  1620 passes   33.3 tok/s  elapsed   16.1 min  eta  0.23 h
+[scorer] 820/1500 q  1640 passes   33.1 tok/s  elapsed   16.3 min  eta  0.23 h
+[scorer] 830/1500 q  1660 passes   33.1 tok/s  elapsed   16.5 min  eta  0.22 h
+[scorer] 840/1500 q  1680 passes   33.2 tok/s  elapsed   16.7 min  eta  0.22 h
+[scorer] 850/1500 q  1700 passes   33.1 tok/s  elapsed   16.9 min  eta  0.22 h
+[scorer] 860/1500 q  1720 passes   33.1 tok/s  elapsed   17.1 min  eta  0.21 h
+[scorer] 870/1500 q  1740 passes   33.1 tok/s  elapsed   17.3 min  eta  0.21 h
+[scorer] 880/1500 q  1760 passes   33.1 tok/s  elapsed   17.4 min  eta  0.20 h
+[scorer] 890/1500 q  1780 passes   33.1 tok/s  elapsed   17.6 min  eta  0.20 h
+[scorer] 900/1500 q  1800 passes   33.1 tok/s  elapsed   17.9 min  eta  0.20 h
+[scorer] 910/1500 q  1820 passes   33.2 tok/s  elapsed   18.0 min  eta  0.19 h
+[scorer] 920/1500 q  1840 passes   33.2 tok/s  elapsed   18.3 min  eta  0.19 h
+[scorer] 930/1500 q  1860 passes   33.1 tok/s  elapsed   18.5 min  eta  0.19 h
+[scorer] 940/1500 q  1880 passes   33.0 tok/s  elapsed   18.7 min  eta  0.19 h
+[scorer] 950/1500 q  1900 passes   33.0 tok/s  elapsed   19.0 min  eta  0.18 h
+[scorer] 960/1500 q  1920 passes   33.0 tok/s  elapsed   19.1 min  eta  0.18 h
+[scorer] 970/1500 q  1940 passes   33.0 tok/s  elapsed   19.3 min  eta  0.18 h
+[scorer] 980/1500 q  1960 passes   33.0 tok/s  elapsed   19.5 min  eta  0.17 h
+[scorer] 990/1500 q  1980 passes   33.1 tok/s  elapsed   19.7 min  eta  0.17 h
+[scorer] 1000/1500 q  2000 passes   33.1 tok/s  elapsed   19.8 min  eta  0.17 h
+[scorer] 1010/1500 q  2020 passes   33.0 tok/s  elapsed   20.1 min  eta  0.16 h
+[scorer] 1020/1500 q  2040 passes   33.0 tok/s  elapsed   20.3 min  eta  0.16 h
+[scorer] 1030/1500 q  2060 passes   33.1 tok/s  elapsed   20.5 min  eta  0.16 h
+[scorer] 1040/1500 q  2080 passes   33.1 tok/s  elapsed   20.7 min  eta  0.15 h
+[scorer] 1050/1500 q  2100 passes   33.0 tok/s  elapsed   20.9 min  eta  0.15 h
+[scorer] 1060/1500 q  2120 passes   33.0 tok/s  elapsed   21.1 min  eta  0.15 h
+[scorer] 1070/1500 q  2140 passes   33.0 tok/s  elapsed   21.3 min  eta  0.14 h
+[scorer] 1080/1500 q  2160 passes   33.0 tok/s  elapsed   21.5 min  eta  0.14 h
+[scorer] 1090/1500 q  2180 passes   33.1 tok/s  elapsed   21.7 min  eta  0.14 h
+[scorer] 1100/1500 q  2200 passes   33.1 tok/s  elapsed   21.8 min  eta  0.13 h
+[scorer] 1110/1500 q  2220 passes   33.1 tok/s  elapsed   22.0 min  eta  0.13 h
+[scorer] 1120/1500 q  2240 passes   33.1 tok/s  elapsed   22.3 min  eta  0.13 h
+[scorer] 1130/1500 q  2260 passes   33.0 tok/s  elapsed   22.5 min  eta  0.12 h
+[scorer] 1140/1500 q  2280 passes   33.0 tok/s  elapsed   22.7 min  eta  0.12 h
+[scorer] 1150/1500 q  2300 passes   32.9 tok/s  elapsed   23.0 min  eta  0.12 h
+[scorer] 1160/1500 q  2320 passes   32.9 tok/s  elapsed   23.2 min  eta  0.11 h
+[scorer] 1170/1500 q  2340 passes   32.9 tok/s  elapsed   23.4 min  eta  0.11 h
+[scorer] 1180/1500 q  2360 passes   32.8 tok/s  elapsed   23.6 min  eta  0.11 h
+[scorer] 1190/1500 q  2380 passes   32.8 tok/s  elapsed   23.9 min  eta  0.10 h
+[scorer] 1200/1500 q  2400 passes   32.8 tok/s  elapsed   24.1 min  eta  0.10 h
+[scorer] 1210/1500 q  2420 passes   32.8 tok/s  elapsed   24.3 min  eta  0.10 h
+[scorer] 1220/1500 q  2440 passes   32.8 tok/s  elapsed   24.5 min  eta  0.09 h
+[scorer] 1230/1500 q  2460 passes   32.7 tok/s  elapsed   24.8 min  eta  0.09 h
+[scorer] 1240/1500 q  2480 passes   32.7 tok/s  elapsed   25.0 min  eta  0.09 h
+[scorer] 1250/1500 q  2500 passes   32.8 tok/s  elapsed   25.1 min  eta  0.08 h
+[scorer] 1260/1500 q  2520 passes   32.8 tok/s  elapsed   25.3 min  eta  0.08 h
+[scorer] 1270/1500 q  2540 passes   32.8 tok/s  elapsed   25.5 min  eta  0.08 h
+[scorer] 1280/1500 q  2560 passes   32.8 tok/s  elapsed   25.7 min  eta  0.07 h
+[scorer] 1290/1500 q  2580 passes   32.8 tok/s  elapsed   25.9 min  eta  0.07 h
+[scorer] 1300/1500 q  2600 passes   32.9 tok/s  elapsed   26.0 min  eta  0.07 h
+[scorer] 1310/1500 q  2620 passes   32.9 tok/s  elapsed   26.2 min  eta  0.06 h
+[scorer] 1320/1500 q  2640 passes   32.8 tok/s  elapsed   26.5 min  eta  0.06 h
+[scorer] 1330/1500 q  2660 passes   32.8 tok/s  elapsed   26.7 min  eta  0.06 h
+[scorer] 1340/1500 q  2680 passes   32.7 tok/s  elapsed   27.0 min  eta  0.05 h
+[scorer] 1350/1500 q  2700 passes   32.7 tok/s  elapsed   27.2 min  eta  0.05 h
+[scorer] 1360/1500 q  2720 passes   32.7 tok/s  elapsed   27.4 min  eta  0.05 h
+[scorer] 1370/1500 q  2740 passes   32.8 tok/s  elapsed   27.6 min  eta  0.04 h
+[scorer] 1380/1500 q  2760 passes   32.8 tok/s  elapsed   27.8 min  eta  0.04 h
+[scorer] 1390/1500 q  2780 passes   32.9 tok/s  elapsed   27.9 min  eta  0.04 h
+[scorer] 1400/1500 q  2800 passes   32.9 tok/s  elapsed   28.1 min  eta  0.03 h
+[scorer] 1410/1500 q  2820 passes   32.9 tok/s  elapsed   28.3 min  eta  0.03 h
+[scorer] 1420/1500 q  2840 passes   33.0 tok/s  elapsed   28.4 min  eta  0.03 h
+[scorer] 1430/1500 q  2860 passes   33.0 tok/s  elapsed   28.6 min  eta  0.02 h
+[scorer] 1440/1500 q  2880 passes   33.0 tok/s  elapsed   28.8 min  eta  0.02 h
+[scorer] 1450/1500 q  2900 passes   33.0 tok/s  elapsed   29.0 min  eta  0.02 h
+[scorer] 1460/1500 q  2920 passes   33.1 tok/s  elapsed   29.1 min  eta  0.01 h
+[scorer] 1470/1500 q  2940 passes   33.0 tok/s  elapsed   29.4 min  eta  0.01 h
+[scorer] 1480/1500 q  2960 passes   33.0 tok/s  elapsed   29.6 min  eta  0.01 h
+[scorer] 1490/1500 q  2980 passes   33.0 tok/s  elapsed   29.8 min  eta  0.00 h
+[scorer] 1500/1500 q  3000 passes   33.0 tok/s  elapsed   30.0 min  eta  0.00 h
+[scorer] finished: wrote 1500 q, 3000 passes, 59442 tok, 33.0 tok/s in 30.0 min
+[audit] job banks/banking/cal_val 2026-12-10T10:14:16.388538Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   51.4 tok/s  elapsed    1.0 min  eta  0.47 h
+[scorer] 20/300 q  320 passes   50.8 tok/s  elapsed    2.1 min  eta  0.49 h
+[scorer] 30/300 q  480 passes   53.2 tok/s  elapsed    2.9 min  eta  0.43 h
+[scorer] 40/300 q  640 passes   52.8 tok/s  elapsed    3.9 min  eta  0.42 h
+[scorer] 50/300 q  800 passes   52.2 tok/s  elapsed    4.9 min  eta  0.40 h
+[scorer] 60/300 q  960 passes   53.4 tok/s  elapsed    5.6 min  eta  0.38 h
+[scorer] 70/300 q  1120 passes   53.0 tok/s  elapsed    6.6 min  eta  0.36 h
+[scorer] 80/300 q  1280 passes   53.1 tok/s  elapsed    7.5 min  eta  0.34 h
+[scorer] 90/300 q  1440 passes   52.9 tok/s  elapsed    8.4 min  eta  0.33 h
+[scorer] 100/300 q  1460 passes   52.2 tok/s  elapsed    8.6 min  eta  0.29 h
+[scorer] 110/300 q  1480 passes   51.9 tok/s  elapsed    8.8 min  eta  0.25 h
+[scorer] 120/300 q  1500 passes   51.6 tok/s  elapsed    9.0 min  eta  0.22 h
+[scorer] 130/300 q  1520 passes   51.1 tok/s  elapsed    9.2 min  eta  0.20 h
+[scorer] 140/300 q  1540 passes   50.9 tok/s  elapsed    9.3 min  eta  0.18 h
+[scorer] 150/300 q  1560 passes   50.7 tok/s  elapsed    9.5 min  eta  0.16 h
+[scorer] 160/300 q  1580 passes   50.4 tok/s  elapsed    9.7 min  eta  0.14 h
+[scorer] 170/300 q  1600 passes   49.7 tok/s  elapsed    9.9 min  eta  0.13 h
+[scorer] 180/300 q  1620 passes   49.1 tok/s  elapsed   10.2 min  eta  0.11 h
+[scorer] 190/300 q  1640 passes   48.7 tok/s  elapsed   10.4 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   48.2 tok/s  elapsed   10.6 min  eta  0.09 h
+[scorer] 210/300 q  1680 passes   47.7 tok/s  elapsed   10.9 min  eta  0.08 h
+[scorer] 220/300 q  1700 passes   47.6 tok/s  elapsed   11.0 min  eta  0.07 h
+[scorer] 230/300 q  1720 passes   47.3 tok/s  elapsed   11.2 min  eta  0.06 h
+[scorer] 240/300 q  1740 passes   46.9 tok/s  elapsed   11.4 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   46.5 tok/s  elapsed   11.7 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   46.4 tok/s  elapsed   11.8 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   46.3 tok/s  elapsed   12.0 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   46.1 tok/s  elapsed   12.2 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   45.9 tok/s  elapsed   12.4 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   45.8 tok/s  elapsed   12.5 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 34402 tok, 45.8 tok/s in 12.5 min
+[audit] job banks/banking/test_in 2026-12-10T10:26:47.333036Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   49.1 tok/s  elapsed    0.9 min  eta  0.33 h
+[scorer] 20/225 q  320 passes   49.3 tok/s  elapsed    1.8 min  eta  0.32 h
+[scorer] 30/225 q  480 passes   52.6 tok/s  elapsed    2.6 min  eta  0.28 h
+[scorer] 40/225 q  640 passes   51.9 tok/s  elapsed    3.6 min  eta  0.28 h
+[scorer] 50/225 q  800 passes   52.1 tok/s  elapsed    4.6 min  eta  0.27 h
+[scorer] 60/225 q  960 passes   52.6 tok/s  elapsed    5.3 min  eta  0.24 h
+[scorer] 70/225 q  1120 passes   52.1 tok/s  elapsed    6.3 min  eta  0.23 h
+[scorer] 80/225 q  1280 passes   51.6 tok/s  elapsed    7.1 min  eta  0.22 h
+[scorer] 90/225 q  1440 passes   52.4 tok/s  elapsed    8.0 min  eta  0.20 h
+[scorer] 100/225 q  1600 passes   52.4 tok/s  elapsed    8.8 min  eta  0.18 h
+[scorer] 110/225 q  1760 passes   52.2 tok/s  elapsed    9.7 min  eta  0.17 h
+[scorer] 120/225 q  1920 passes   52.8 tok/s  elapsed   10.5 min  eta  0.15 h
+[scorer] 130/225 q  2080 passes   52.6 tok/s  elapsed   11.5 min  eta  0.14 h
+[scorer] 140/225 q  2240 passes   52.8 tok/s  elapsed   12.4 min  eta  0.13 h
+[scorer] 150/225 q  2400 passes   52.9 tok/s  elapsed   13.3 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   52.8 tok/s  elapsed   14.2 min  eta  0.10 h
+[scorer] 170/225 q  2720 passes   53.0 tok/s  elapsed   15.0 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   53.1 tok/s  elapsed   15.9 min  eta  0.07 h
+[scorer] 190/225 q  3040 passes   52.9 tok/s  elapsed   16.9 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   52.9 tok/s  elapsed   17.8 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   52.9 tok/s  elapsed   18.7 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   52.9 tok/s  elapsed   19.7 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 63932 tok, 53.0 tok/s in 20.1 min
+[audit] job banks/banking/test_oos_native 2026-12-10T10:46:53.351405Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   50.2 tok/s  elapsed    1.0 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   50.0 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.0 tok/s  elapsed    2.7 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   51.1 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.8 tok/s  elapsed    4.7 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   51.8 tok/s  elapsed    5.5 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 17040 tok, 51.8 tok/s in 5.5 min
+[audit] job banks/banking/test_oos_unknown 2026-12-10T10:52:22.237028Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   49.6 tok/s  elapsed    0.9 min  eta  0.07 h
+[scorer] 20/60 q  320 passes   51.4 tok/s  elapsed    1.7 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   51.4 tok/s  elapsed    2.5 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   50.9 tok/s  elapsed    3.4 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   51.7 tok/s  elapsed    4.2 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.9 tok/s  elapsed    5.1 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 15936 tok, 51.9 tok/s in 5.1 min
+[audit] job banks/banking/pool_train 2026-12-10T10:57:29.033865Z
+[scorer] queries=1500 done=0 to_do=1500 labels=16
+[scorer] 10/1500 q  20 passes   26.8 tok/s  elapsed    0.2 min  eta  0.54 h
+[scorer] 20/1500 q  40 passes   26.0 tok/s  elapsed    0.4 min  eta  0.55 h
+[scorer] 30/1500 q  60 passes   25.4 tok/s  elapsed    0.7 min  eta  0.56 h
+[scorer] 40/1500 q  80 passes   24.9 tok/s  elapsed    0.9 min  eta  0.56 h
+[scorer] 50/1500 q  100 passes   25.9 tok/s  elapsed    1.1 min  eta  0.54 h
+[scorer] 60/1500 q  120 passes   27.0 tok/s  elapsed    1.3 min  eta  0.52 h
+[scorer] 70/1500 q  140 passes   28.2 tok/s  elapsed    1.5 min  eta  0.50 h
+[scorer] 80/1500 q  160 passes   28.5 tok/s  elapsed    1.6 min  eta  0.49 h
+[scorer] 90/1500 q  180 passes   29.3 tok/s  elapsed    1.8 min  eta  0.47 h
+[scorer] 100/1500 q  200 passes   30.2 tok/s  elapsed    1.9 min  eta  0.45 h
+[scorer] 110/1500 q  220 passes   29.5 tok/s  elapsed    2.2 min  eta  0.46 h
+[scorer] 120/1500 q  240 passes   29.8 tok/s  elapsed    2.3 min  eta  0.45 h
+[scorer] 130/1500 q  260 passes   29.9 tok/s  elapsed    2.5 min  eta  0.44 h
+[scorer] 140/1500 q  280 passes   29.4 tok/s  elapsed    2.8 min  eta  0.45 h
+[scorer] 150/1500 q  300 passes   29.0 tok/s  elapsed    3.0 min  eta  0.45 h
+[scorer] 160/1500 q  320 passes   28.6 tok/s  elapsed    3.2 min  eta  0.45 h
+[scorer] 170/1500 q  340 passes   28.9 tok/s  elapsed    3.4 min  eta  0.44 h
+[scorer] 180/1500 q  360 passes   29.2 tok/s  elapsed    3.6 min  eta  0.44 h
+[scorer] 190/1500 q  380 passes   29.7 tok/s  elapsed    3.7 min  eta  0.43 h
+[scorer] 200/1500 q  400 passes   30.0 tok/s  elapsed    3.9 min  eta  0.42 h
+[scorer] 210/1500 q  420 passes   30.2 tok/s  elapsed    4.0 min  eta  0.41 h
+[scorer] 220/1500 q  440 passes   30.5 tok/s  elapsed    4.2 min  eta  0.40 h
+[scorer] 230/1500 q  460 passes   30.8 tok/s  elapsed    4.3 min  eta  0.40 h
+[scorer] 240/1500 q  480 passes   31.1 tok/s  elapsed    4.5 min  eta  0.39 h
+[scorer] 250/1500 q  500 passes   31.3 tok/s  elapsed    4.6 min  eta  0.39 h
+[scorer] 260/1500 q  520 passes   31.3 tok/s  elapsed    4.8 min  eta  0.38 h
+[scorer] 270/1500 q  540 passes   31.5 tok/s  elapsed    5.0 min  eta  0.38 h
+[scorer] 280/1500 q  560 passes   31.2 tok/s  elapsed    5.2 min  eta  0.38 h
+[scorer] 290/1500 q  580 passes   31.3 tok/s  elapsed    5.4 min  eta  0.38 h
+[scorer] 300/1500 q  600 passes   31.0 tok/s  elapsed    5.7 min  eta  0.38 h
+[scorer] 310/1500 q  620 passes   31.1 tok/s  elapsed    5.8 min  eta  0.37 h
+[scorer] 320/1500 q  640 passes   30.9 tok/s  elapsed    6.1 min  eta  0.37 h
+[scorer] 330/1500 q  660 passes   30.8 tok/s  elapsed    6.3 min  eta  0.37 h
+[scorer] 340/1500 q  680 passes   31.1 tok/s  elapsed    6.4 min  eta  0.37 h
+[scorer] 350/1500 q  700 passes   31.1 tok/s  elapsed    6.6 min  eta  0.36 h
+[scorer] 360/1500 q  720 passes   31.2 tok/s  elapsed    6.8 min  eta  0.36 h
+[scorer] 370/1500 q  740 passes   31.4 tok/s  elapsed    6.9 min  eta  0.35 h
+[scorer] 380/1500 q  760 passes   31.6 tok/s  elapsed    7.1 min  eta  0.35 h
+[scorer] 390/1500 q  780 passes   31.8 tok/s  elapsed    7.3 min  eta  0.34 h
+[scorer] 400/1500 q  800 passes   31.9 tok/s  elapsed    7.4 min  eta  0.34 h
+[scorer] 410/1500 q  820 passes   32.0 tok/s  elapsed    7.6 min  eta  0.34 h
+[scorer] 420/1500 q  840 passes   32.1 tok/s  elapsed    7.7 min  eta  0.33 h
+[scorer] 430/1500 q  860 passes   32.2 tok/s  elapsed    7.9 min  eta  0.33 h
+[scorer] 440/1500 q  880 passes   32.1 tok/s  elapsed    8.1 min  eta  0.32 h
+[scorer] 450/1500 q  900 passes   32.2 tok/s  elapsed    8.3 min  eta  0.32 h
+[scorer] 460/1500 q  920 passes   32.1 tok/s  elapsed    8.5 min  eta  0.32 h
+[scorer] 470/1500 q  940 passes   32.1 tok/s  elapsed    8.7 min  eta  0.32 h
+[scorer] 480/1500 q  960 passes   32.0 tok/s  elapsed    8.9 min  eta  0.31 h
+[scorer] 490/1500 q  980 passes   31.8 tok/s  elapsed    9.1 min  eta  0.31 h
+[scorer] 500/1500 q  1000 passes   31.8 tok/s  elapsed    9.3 min  eta  0.31 h
+[scorer] 510/1500 q  1020 passes   31.6 tok/s  elapsed    9.5 min  eta  0.31 h
+[scorer] 520/1500 q  1040 passes   31.5 tok/s  elapsed    9.8 min  eta  0.31 h
+[scorer] 530/1500 q  1060 passes   31.3 tok/s  elapsed   10.0 min  eta  0.30 h
+[scorer] 540/1500 q  1080 passes   31.4 tok/s  elapsed   10.1 min  eta  0.30 h
+[scorer] 550/1500 q  1100 passes   31.5 tok/s  elapsed   10.3 min  eta  0.30 h
+[scorer] 560/1500 q  1120 passes   31.4 tok/s  elapsed   10.5 min  eta  0.29 h
+[scorer] 570/1500 q  1140 passes   31.3 tok/s  elapsed   10.8 min  eta  0.29 h
+[scorer] 580/1500 q  1160 passes   31.1 tok/s  elapsed   11.0 min  eta  0.29 h
+[scorer] 590/1500 q  1180 passes   31.1 tok/s  elapsed   11.2 min  eta  0.29 h
+[scorer] 600/1500 q  1200 passes   31.1 tok/s  elapsed   11.4 min  eta  0.29 h
+[scorer] 610/1500 q  1220 passes   31.1 tok/s  elapsed   11.6 min  eta  0.28 h
+[scorer] 620/1500 q  1240 passes   31.2 tok/s  elapsed   11.8 min  eta  0.28 h
+[scorer] 630/1500 q  1260 passes   31.2 tok/s  elapsed   12.0 min  eta  0.28 h
+[scorer] 640/1500 q  1280 passes   31.2 tok/s  elapsed   12.2 min  eta  0.27 h
+[scorer] 650/1500 q  1300 passes   31.3 tok/s  elapsed   12.3 min  eta  0.27 h
+[scorer] 660/1500 q  1320 passes   31.4 tok/s  elapsed   12.5 min  eta  0.26 h
+[scorer] 670/1500 q  1340 passes   31.4 tok/s  elapsed   12.7 min  eta  0.26 h
+[scorer] 680/1500 q  1360 passes   31.4 tok/s  elapsed   12.9 min  eta  0.26 h
+[scorer] 690/1500 q  1380 passes   31.3 tok/s  elapsed   13.1 min  eta  0.26 h
+[scorer] 700/1500 q  1400 passes   31.3 tok/s  elapsed   13.3 min  eta  0.25 h
+[scorer] 710/1500 q  1420 passes   31.4 tok/s  elapsed   13.4 min  eta  0.25 h
+[scorer] 720/1500 q  1440 passes   31.4 tok/s  elapsed   13.6 min  eta  0.25 h
+[scorer] 730/1500 q  1460 passes   31.3 tok/s  elapsed   13.9 min  eta  0.24 h
+[scorer] 740/1500 q  1480 passes   31.3 tok/s  elapsed   14.1 min  eta  0.24 h
+[scorer] 750/1500 q  1500 passes   31.2 tok/s  elapsed   14.3 min  eta  0.24 h
+[scorer] 760/1500 q  1520 passes   31.1 tok/s  elapsed   14.5 min  eta  0.24 h
+[scorer] 770/1500 q  1540 passes   31.1 tok/s  elapsed   14.7 min  eta  0.23 h
+[scorer] 780/1500 q  1560 passes   31.0 tok/s  elapsed   14.9 min  eta  0.23 h
+[scorer] 790/1500 q  1580 passes   31.0 tok/s  elapsed   15.1 min  eta  0.23 h
+[scorer] 800/1500 q  1600 passes   31.0 tok/s  elapsed   15.3 min  eta  0.22 h
+[scorer] 810/1500 q  1620 passes   31.1 tok/s  elapsed   15.5 min  eta  0.22 h
+[scorer] 820/1500 q  1640 passes   31.2 tok/s  elapsed   15.6 min  eta  0.22 h
+[scorer] 830/1500 q  1660 passes   31.2 tok/s  elapsed   15.8 min  eta  0.21 h
+[scorer] 840/1500 q  1680 passes   31.2 tok/s  elapsed   15.9 min  eta  0.21 h
+[scorer] 850/1500 q  1700 passes   31.3 tok/s  elapsed   16.1 min  eta  0.21 h
+[scorer] 860/1500 q  1720 passes   31.4 tok/s  elapsed   16.3 min  eta  0.20 h
+[scorer] 870/1500 q  1740 passes   31.4 tok/s  elapsed   16.4 min  eta  0.20 h
+[scorer] 880/1500 q  1760 passes   31.5 tok/s  elapsed   16.6 min  eta  0.19 h
+[scorer] 890/1500 q  1780 passes   31.4 tok/s  elapsed   16.8 min  eta  0.19 h
+[scorer] 900/1500 q  1800 passes   31.4 tok/s  elapsed   17.0 min  eta  0.19 h
+[scorer] 910/1500 q  1820 passes   31.3 tok/s  elapsed   17.3 min  eta  0.19 h
+[scorer] 920/1500 q  1840 passes   31.3 tok/s  elapsed   17.4 min  eta  0.18 h
+[scorer] 930/1500 q  1860 passes   31.4 tok/s  elapsed   17.6 min  eta  0.18 h
+[scorer] 940/1500 q  1880 passes   31.4 tok/s  elapsed   17.8 min  eta  0.18 h
+[scorer] 950/1500 q  1900 passes   31.4 tok/s  elapsed   18.0 min  eta  0.17 h
+[scorer] 960/1500 q  1920 passes   31.5 tok/s  elapsed   18.1 min  eta  0.17 h
+[scorer] 970/1500 q  1940 passes   31.5 tok/s  elapsed   18.3 min  eta  0.17 h
+[scorer] 980/1500 q  1960 passes   31.5 tok/s  elapsed   18.5 min  eta  0.16 h
+[scorer] 990/1500 q  1980 passes   31.6 tok/s  elapsed   18.6 min  eta  0.16 h
+[scorer] 1000/1500 q  2000 passes   31.6 tok/s  elapsed   18.8 min  eta  0.16 h
+[scorer] 1010/1500 q  2020 passes   31.5 tok/s  elapsed   19.1 min  eta  0.15 h
+[scorer] 1020/1500 q  2040 passes   31.5 tok/s  elapsed   19.3 min  eta  0.15 h
+[scorer] 1030/1500 q  2060 passes   31.4 tok/s  elapsed   19.5 min  eta  0.15 h
+[scorer] 1040/1500 q  2080 passes   31.3 tok/s  elapsed   19.7 min  eta  0.15 h
+[scorer] 1050/1500 q  2100 passes   31.3 tok/s  elapsed   19.9 min  eta  0.14 h
+[scorer] 1060/1500 q  2120 passes   31.2 tok/s  elapsed   20.2 min  eta  0.14 h
+[scorer] 1070/1500 q  2140 passes   31.1 tok/s  elapsed   20.4 min  eta  0.14 h
+[scorer] 1080/1500 q  2160 passes   31.1 tok/s  elapsed   20.6 min  eta  0.13 h
+[scorer] 1090/1500 q  2180 passes   31.1 tok/s  elapsed   20.8 min  eta  0.13 h
+[scorer] 1100/1500 q  2200 passes   31.2 tok/s  elapsed   20.9 min  eta  0.13 h
+[scorer] 1110/1500 q  2220 passes   31.3 tok/s  elapsed   21.1 min  eta  0.12 h
+[scorer] 1120/1500 q  2240 passes   31.2 tok/s  elapsed   21.3 min  eta  0.12 h
+[scorer] 1130/1500 q  2260 passes   31.2 tok/s  elapsed   21.5 min  eta  0.12 h
+[scorer] 1140/1500 q  2280 passes   31.1 tok/s  elapsed   21.8 min  eta  0.11 h
+[scorer] 1150/1500 q  2300 passes   31.1 tok/s  elapsed   21.9 min  eta  0.11 h
+[scorer] 1160/1500 q  2320 passes   31.1 tok/s  elapsed   22.1 min  eta  0.11 h
+[scorer] 1170/1500 q  2340 passes   31.1 tok/s  elapsed   22.3 min  eta  0.11 h
+[scorer] 1180/1500 q  2360 passes   31.1 tok/s  elapsed   22.5 min  eta  0.10 h
+[scorer] 1190/1500 q  2380 passes   31.2 tok/s  elapsed   22.7 min  eta  0.10 h
+[scorer] 1200/1500 q  2400 passes   31.1 tok/s  elapsed   22.9 min  eta  0.10 h
+[scorer] 1210/1500 q  2420 passes   31.0 tok/s  elapsed   23.1 min  eta  0.09 h
+[scorer] 1220/1500 q  2440 passes   31.0 tok/s  elapsed   23.4 min  eta  0.09 h
+[scorer] 1230/1500 q  2460 passes   31.0 tok/s  elapsed   23.6 min  eta  0.09 h
+[scorer] 1240/1500 q  2480 passes   31.0 tok/s  elapsed   23.7 min  eta  0.08 h
+[scorer] 1250/1500 q  2500 passes   31.1 tok/s  elapsed   23.9 min  eta  0.08 h
+[scorer] 1260/1500 q  2520 passes   31.1 tok/s  elapsed   24.0 min  eta  0.08 h
+[scorer] 1270/1500 q  2540 passes   31.1 tok/s  elapsed   24.2 min  eta  0.07 h
+[scorer] 1280/1500 q  2560 passes   31.1 tok/s  elapsed   24.4 min  eta  0.07 h
+[scorer] 1290/1500 q  2580 passes   31.1 tok/s  elapsed   24.6 min  eta  0.07 h
+[scorer] 1300/1500 q  2600 passes   31.1 tok/s  elapsed   24.8 min  eta  0.06 h
+[scorer] 1310/1500 q  2620 passes   31.1 tok/s  elapsed   24.9 min  eta  0.06 h
+[scorer] 1320/1500 q  2640 passes   31.2 tok/s  elapsed   25.1 min  eta  0.06 h
+[scorer] 1330/1500 q  2660 passes   31.1 tok/s  elapsed   25.3 min  eta  0.05 h
+[scorer] 1340/1500 q  2680 passes   31.1 tok/s  elapsed   25.5 min  eta  0.05 h
+[scorer] 1350/1500 q  2700 passes   31.0 tok/s  elapsed   25.8 min  eta  0.05 h
+[scorer] 1360/1500 q  2720 passes   31.0 tok/s  elapsed   26.0 min  eta  0.04 h
+[scorer] 1370/1500 q  2740 passes   30.9 tok/s  elapsed   26.2 min  eta  0.04 h
+[scorer] 1380/1500 q  2760 passes   30.9 tok/s  elapsed   26.5 min  eta  0.04 h
+[scorer] 1390/1500 q  2780 passes   30.9 tok/s  elapsed   26.6 min  eta  0.04 h
+[scorer] 1400/1500 q  2800 passes   31.0 tok/s  elapsed   26.8 min  eta  0.03 h
+[scorer] 1410/1500 q  2820 passes   31.0 tok/s  elapsed   27.0 min  eta  0.03 h
+[scorer] 1420/1500 q  2840 passes   31.0 tok/s  elapsed   27.2 min  eta  0.03 h
+[scorer] 1430/1500 q  2860 passes   30.9 tok/s  elapsed   27.4 min  eta  0.02 h
+[scorer] 1440/1500 q  2880 passes   30.9 tok/s  elapsed   27.6 min  eta  0.02 h
+[scorer] 1450/1500 q  2900 passes   31.0 tok/s  elapsed   27.8 min  eta  0.02 h
+[scorer] 1460/1500 q  2920 passes   30.9 tok/s  elapsed   28.0 min  eta  0.01 h
+[scorer] 1470/1500 q  2940 passes   30.9 tok/s  elapsed   28.2 min  eta  0.01 h
+[scorer] 1480/1500 q  2960 passes   30.9 tok/s  elapsed   28.4 min  eta  0.01 h
+[scorer] 1490/1500 q  2980 passes   30.8 tok/s  elapsed   28.6 min  eta  0.00 h
+[scorer] 1500/1500 q  3000 passes   30.8 tok/s  elapsed   28.9 min  eta  0.00 h
+[scorer] finished: wrote 1500 q, 3000 passes, 53358 tok, 30.8 tok/s in 28.9 min
+[audit] job banks/credit_cards/cal_val 2026-12-10T11:26:23.145531Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   51.6 tok/s  elapsed    0.9 min  eta  0.45 h
+[scorer] 20/300 q  320 passes   52.5 tok/s  elapsed    2.0 min  eta  0.46 h
+[scorer] 30/300 q  480 passes   53.8 tok/s  elapsed    2.9 min  eta  0.43 h
+[scorer] 40/300 q  640 passes   53.0 tok/s  elapsed    3.8 min  eta  0.41 h
+[scorer] 50/300 q  800 passes   53.2 tok/s  elapsed    4.8 min  eta  0.40 h
+[scorer] 60/300 q  960 passes   54.1 tok/s  elapsed    5.6 min  eta  0.37 h
+[scorer] 70/300 q  1120 passes   53.3 tok/s  elapsed    6.5 min  eta  0.36 h
+[scorer] 80/300 q  1280 passes   53.2 tok/s  elapsed    7.5 min  eta  0.34 h
+[scorer] 90/300 q  1440 passes   52.9 tok/s  elapsed    8.4 min  eta  0.33 h
+[scorer] 100/300 q  1460 passes   52.5 tok/s  elapsed    8.5 min  eta  0.28 h
+[scorer] 110/300 q  1480 passes   52.3 tok/s  elapsed    8.7 min  eta  0.25 h
+[scorer] 120/300 q  1500 passes   51.7 tok/s  elapsed    8.9 min  eta  0.22 h
+[scorer] 130/300 q  1520 passes   51.1 tok/s  elapsed    9.1 min  eta  0.20 h
+[scorer] 140/300 q  1540 passes   50.9 tok/s  elapsed    9.3 min  eta  0.18 h
+[scorer] 150/300 q  1560 passes   50.5 tok/s  elapsed    9.5 min  eta  0.16 h
+[scorer] 160/300 q  1580 passes   49.9 tok/s  elapsed    9.7 min  eta  0.14 h
+[scorer] 170/300 q  1600 passes   49.4 tok/s  elapsed    9.9 min  eta  0.13 h
+[scorer] 180/300 q  1620 passes   49.0 tok/s  elapsed   10.1 min  eta  0.11 h
+[scorer] 190/300 q  1640 passes   48.6 tok/s  elapsed   10.3 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   48.2 tok/s  elapsed   10.5 min  eta  0.09 h
+[scorer] 210/300 q  1680 passes   47.9 tok/s  elapsed   10.7 min  eta  0.08 h
+[scorer] 220/300 q  1700 passes   47.4 tok/s  elapsed   11.0 min  eta  0.07 h
+[scorer] 230/300 q  1720 passes   47.3 tok/s  elapsed   11.1 min  eta  0.06 h
+[scorer] 240/300 q  1740 passes   47.2 tok/s  elapsed   11.3 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   47.1 tok/s  elapsed   11.4 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   47.0 tok/s  elapsed   11.6 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   47.0 tok/s  elapsed   11.7 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   46.9 tok/s  elapsed   11.9 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   46.5 tok/s  elapsed   12.1 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   46.1 tok/s  elapsed   12.3 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 34124 tok, 46.1 tok/s in 12.3 min
+[audit] job banks/credit_cards/test_in 2026-12-10T11:38:43.730457Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   49.3 tok/s  elapsed    1.0 min  eta  0.35 h
+[scorer] 20/225 q  320 passes   49.9 tok/s  elapsed    1.9 min  eta  0.33 h
+[scorer] 30/225 q  480 passes   52.3 tok/s  elapsed    2.7 min  eta  0.30 h
+[scorer] 40/225 q  640 passes   51.9 tok/s  elapsed    3.7 min  eta  0.28 h
+[scorer] 50/225 q  800 passes   51.6 tok/s  elapsed    4.6 min  eta  0.27 h
+[scorer] 60/225 q  960 passes   52.4 tok/s  elapsed    5.4 min  eta  0.25 h
+[scorer] 70/225 q  1120 passes   52.2 tok/s  elapsed    6.5 min  eta  0.24 h
+[scorer] 80/225 q  1280 passes   51.9 tok/s  elapsed    7.4 min  eta  0.22 h
+[scorer] 90/225 q  1440 passes   52.8 tok/s  elapsed    8.2 min  eta  0.21 h
+[scorer] 100/225 q  1600 passes   52.6 tok/s  elapsed    9.2 min  eta  0.19 h
+[scorer] 110/225 q  1760 passes   52.5 tok/s  elapsed   10.2 min  eta  0.18 h
+[scorer] 120/225 q  1920 passes   53.0 tok/s  elapsed   11.0 min  eta  0.16 h
+[scorer] 130/225 q  2080 passes   52.9 tok/s  elapsed   12.0 min  eta  0.15 h
+[scorer] 140/225 q  2240 passes   52.8 tok/s  elapsed   13.0 min  eta  0.13 h
+[scorer] 150/225 q  2400 passes   53.2 tok/s  elapsed   13.8 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   52.9 tok/s  elapsed   14.8 min  eta  0.10 h
+[scorer] 170/225 q  2720 passes   52.8 tok/s  elapsed   15.7 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   53.1 tok/s  elapsed   16.5 min  eta  0.07 h
+[scorer] 190/225 q  3040 passes   52.8 tok/s  elapsed   17.6 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   52.6 tok/s  elapsed   18.6 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   53.0 tok/s  elapsed   19.4 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   52.9 tok/s  elapsed   20.4 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 66435 tok, 53.0 tok/s in 20.9 min
+[audit] job banks/credit_cards/test_oos_native 2026-12-10T11:59:36.953538Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   51.2 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   50.5 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.3 tok/s  elapsed    2.8 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   51.4 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.8 tok/s  elapsed    4.6 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   52.1 tok/s  elapsed    5.4 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16980 tok, 52.1 tok/s in 5.4 min
+[audit] job banks/credit_cards/test_oos_unknown 2026-12-10T12:05:02.966999Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   50.1 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.2 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.0 tok/s  elapsed    2.6 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   51.2 tok/s  elapsed    3.5 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.6 tok/s  elapsed    4.5 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   50.3 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16020 tok, 50.3 tok/s in 5.3 min
+[audit] job banks/credit_cards/pool_train 2026-12-10T12:10:21.210519Z
+[scorer] queries=1500 done=0 to_do=1500 labels=16
+[scorer] 10/1500 q  20 passes   38.4 tok/s  elapsed    0.2 min  eta  0.37 h
+[scorer] 20/1500 q  40 passes   35.2 tok/s  elapsed    0.3 min  eta  0.41 h
+[scorer] 30/1500 q  60 passes   33.8 tok/s  elapsed    0.5 min  eta  0.43 h
+[scorer] 40/1500 q  80 passes   31.9 tok/s  elapsed    0.7 min  eta  0.45 h
+[scorer] 50/1500 q  100 passes   31.4 tok/s  elapsed    1.0 min  eta  0.46 h
+[scorer] 60/1500 q  120 passes   29.7 tok/s  elapsed    1.2 min  eta  0.48 h
+[scorer] 70/1500 q  140 passes   28.8 tok/s  elapsed    1.4 min  eta  0.48 h
+[scorer] 80/1500 q  160 passes   28.9 tok/s  elapsed    1.6 min  eta  0.48 h
+[scorer] 90/1500 q  180 passes   30.0 tok/s  elapsed    1.8 min  eta  0.47 h
+[scorer] 100/1500 q  200 passes   30.4 tok/s  elapsed    2.0 min  eta  0.46 h
+[scorer] 110/1500 q  220 passes   30.4 tok/s  elapsed    2.2 min  eta  0.46 h
+[scorer] 120/1500 q  240 passes   29.8 tok/s  elapsed    2.4 min  eta  0.46 h
+[scorer] 130/1500 q  260 passes   29.6 tok/s  elapsed    2.6 min  eta  0.46 h
+[scorer] 140/1500 q  280 passes   30.2 tok/s  elapsed    2.8 min  eta  0.45 h
+[scorer] 150/1500 q  300 passes   30.4 tok/s  elapsed    2.9 min  eta  0.44 h
+[scorer] 160/1500 q  320 passes   30.0 tok/s  elapsed    3.2 min  eta  0.44 h
+[scorer] 170/1500 q  340 passes   29.6 tok/s  elapsed    3.4 min  eta  0.45 h
+[scorer] 180/1500 q  360 passes   29.7 tok/s  elapsed    3.6 min  eta  0.44 h
+[scorer] 190/1500 q  380 passes   30.1 tok/s  elapsed    3.8 min  eta  0.43 h
+[scorer] 200/1500 q  400 passes   30.2 tok/s  elapsed    4.0 min  eta  0.43 h
+[scorer] 210/1500 q  420 passes   29.9 tok/s  elapsed    4.2 min  eta  0.43 h
+[scorer] 220/1500 q  440 passes   29.9 tok/s  elapsed    4.4 min  eta  0.43 h
+[scorer] 230/1500 q  460 passes   29.5 tok/s  elapsed    4.7 min  eta  0.43 h
+[scorer] 240/1500 q  480 passes   29.3 tok/s  elapsed    4.9 min  eta  0.43 h
+[scorer] 250/1500 q  500 passes   29.1 tok/s  elapsed    5.2 min  eta  0.43 h
+[scorer] 260/1500 q  520 passes   28.9 tok/s  elapsed    5.4 min  eta  0.43 h
+[scorer] 270/1500 q  540 passes   29.3 tok/s  elapsed    5.6 min  eta  0.42 h
+[scorer] 280/1500 q  560 passes   29.2 tok/s  elapsed    5.8 min  eta  0.42 h
+[scorer] 290/1500 q  580 passes   29.2 tok/s  elapsed    6.0 min  eta  0.42 h
+[scorer] 300/1500 q  600 passes   29.3 tok/s  elapsed    6.2 min  eta  0.41 h
+[scorer] 310/1500 q  620 passes   29.2 tok/s  elapsed    6.4 min  eta  0.41 h
+[scorer] 320/1500 q  640 passes   29.4 tok/s  elapsed    6.6 min  eta  0.41 h
+[scorer] 330/1500 q  660 passes   29.7 tok/s  elapsed    6.8 min  eta  0.40 h
+[scorer] 340/1500 q  680 passes   29.9 tok/s  elapsed    6.9 min  eta  0.39 h
+[scorer] 350/1500 q  700 passes   30.1 tok/s  elapsed    7.1 min  eta  0.39 h
+[scorer] 360/1500 q  720 passes   30.3 tok/s  elapsed    7.2 min  eta  0.38 h
+[scorer] 370/1500 q  740 passes   30.5 tok/s  elapsed    7.4 min  eta  0.38 h
+[scorer] 380/1500 q  760 passes   30.7 tok/s  elapsed    7.5 min  eta  0.37 h
+[scorer] 390/1500 q  780 passes   30.5 tok/s  elapsed    7.8 min  eta  0.37 h
+[scorer] 400/1500 q  800 passes   30.4 tok/s  elapsed    8.0 min  eta  0.37 h
+[scorer] 410/1500 q  820 passes   30.5 tok/s  elapsed    8.1 min  eta  0.36 h
+[scorer] 420/1500 q  840 passes   30.4 tok/s  elapsed    8.4 min  eta  0.36 h
+[scorer] 430/1500 q  860 passes   30.2 tok/s  elapsed    8.6 min  eta  0.36 h
+[scorer] 440/1500 q  880 passes   30.2 tok/s  elapsed    8.8 min  eta  0.35 h
+[scorer] 450/1500 q  900 passes   30.2 tok/s  elapsed    9.0 min  eta  0.35 h
+[scorer] 460/1500 q  920 passes   30.2 tok/s  elapsed    9.2 min  eta  0.35 h
+[scorer] 470/1500 q  940 passes   30.3 tok/s  elapsed    9.4 min  eta  0.34 h
+[scorer] 480/1500 q  960 passes   30.5 tok/s  elapsed    9.5 min  eta  0.34 h
+[scorer] 490/1500 q  980 passes   30.6 tok/s  elapsed    9.7 min  eta  0.33 h
+[scorer] 500/1500 q  1000 passes   30.7 tok/s  elapsed    9.9 min  eta  0.33 h
+[scorer] 510/1500 q  1020 passes   30.6 tok/s  elapsed   10.1 min  eta  0.33 h
+[scorer] 520/1500 q  1040 passes   30.7 tok/s  elapsed   10.3 min  eta  0.32 h
+[scorer] 530/1500 q  1060 passes   30.6 tok/s  elapsed   10.5 min  eta  0.32 h
+[scorer] 540/1500 q  1080 passes   30.6 tok/s  elapsed   10.7 min  eta  0.32 h
+[scorer] 550/1500 q  1100 passes   30.6 tok/s  elapsed   10.9 min  eta  0.31 h
+[scorer] 560/1500 q  1120 passes   30.6 tok/s  elapsed   11.0 min  eta  0.31 h
+[scorer] 570/1500 q  1140 passes   30.7 tok/s  elapsed   11.2 min  eta  0.31 h
+[scorer] 580/1500 q  1160 passes   30.7 tok/s  elapsed   11.4 min  eta  0.30 h
+[scorer] 590/1500 q  1180 passes   30.8 tok/s  elapsed   11.6 min  eta  0.30 h
+[scorer] 600/1500 q  1200 passes   30.8 tok/s  elapsed   11.8 min  eta  0.29 h
+[scorer] 610/1500 q  1220 passes   30.7 tok/s  elapsed   12.0 min  eta  0.29 h
+[scorer] 620/1500 q  1240 passes   30.7 tok/s  elapsed   12.2 min  eta  0.29 h
+[scorer] 630/1500 q  1260 passes   30.8 tok/s  elapsed   12.4 min  eta  0.28 h
+[scorer] 640/1500 q  1280 passes   30.8 tok/s  elapsed   12.6 min  eta  0.28 h
+[scorer] 650/1500 q  1300 passes   30.7 tok/s  elapsed   12.8 min  eta  0.28 h
+[scorer] 660/1500 q  1320 passes   30.6 tok/s  elapsed   13.0 min  eta  0.28 h
+[scorer] 670/1500 q  1340 passes   30.7 tok/s  elapsed   13.2 min  eta  0.27 h
+[scorer] 680/1500 q  1360 passes   30.7 tok/s  elapsed   13.4 min  eta  0.27 h
+[scorer] 690/1500 q  1380 passes   30.7 tok/s  elapsed   13.6 min  eta  0.27 h
+[scorer] 700/1500 q  1400 passes   30.6 tok/s  elapsed   13.8 min  eta  0.26 h
+[scorer] 710/1500 q  1420 passes   30.5 tok/s  elapsed   14.1 min  eta  0.26 h
+[scorer] 720/1500 q  1440 passes   30.6 tok/s  elapsed   14.2 min  eta  0.26 h
+[scorer] 730/1500 q  1460 passes   30.7 tok/s  elapsed   14.4 min  eta  0.25 h
+[scorer] 740/1500 q  1480 passes   30.8 tok/s  elapsed   14.5 min  eta  0.25 h
+[scorer] 750/1500 q  1500 passes   30.8 tok/s  elapsed   14.7 min  eta  0.25 h
+[scorer] 760/1500 q  1520 passes   30.8 tok/s  elapsed   14.9 min  eta  0.24 h
+[scorer] 770/1500 q  1540 passes   31.0 tok/s  elapsed   15.1 min  eta  0.24 h
+[scorer] 780/1500 q  1560 passes   31.0 tok/s  elapsed   15.2 min  eta  0.23 h
+[scorer] 790/1500 q  1580 passes   31.1 tok/s  elapsed   15.4 min  eta  0.23 h
+[scorer] 800/1500 q  1600 passes   31.1 tok/s  elapsed   15.6 min  eta  0.23 h
+[scorer] 810/1500 q  1620 passes   31.1 tok/s  elapsed   15.8 min  eta  0.22 h
+[scorer] 820/1500 q  1640 passes   31.1 tok/s  elapsed   16.0 min  eta  0.22 h
+[scorer] 830/1500 q  1660 passes   31.2 tok/s  elapsed   16.1 min  eta  0.22 h
+[scorer] 840/1500 q  1680 passes   31.3 tok/s  elapsed   16.3 min  eta  0.21 h
+[scorer] 850/1500 q  1700 passes   31.3 tok/s  elapsed   16.4 min  eta  0.21 h
+[scorer] 860/1500 q  1720 passes   31.3 tok/s  elapsed   16.6 min  eta  0.21 h
+[scorer] 870/1500 q  1740 passes   31.4 tok/s  elapsed   16.8 min  eta  0.20 h
+[scorer] 880/1500 q  1760 passes   31.4 tok/s  elapsed   17.0 min  eta  0.20 h
+[scorer] 890/1500 q  1780 passes   31.4 tok/s  elapsed   17.2 min  eta  0.20 h
+[scorer] 900/1500 q  1800 passes   31.4 tok/s  elapsed   17.4 min  eta  0.19 h
+[scorer] 910/1500 q  1820 passes   31.4 tok/s  elapsed   17.6 min  eta  0.19 h
+[scorer] 920/1500 q  1840 passes   31.3 tok/s  elapsed   17.8 min  eta  0.19 h
+[scorer] 930/1500 q  1860 passes   31.3 tok/s  elapsed   18.0 min  eta  0.18 h
+[scorer] 940/1500 q  1880 passes   31.4 tok/s  elapsed   18.2 min  eta  0.18 h
+[scorer] 950/1500 q  1900 passes   31.4 tok/s  elapsed   18.4 min  eta  0.18 h
+[scorer] 960/1500 q  1920 passes   31.5 tok/s  elapsed   18.5 min  eta  0.17 h
+[scorer] 970/1500 q  1940 passes   31.5 tok/s  elapsed   18.7 min  eta  0.17 h
+[scorer] 980/1500 q  1960 passes   31.5 tok/s  elapsed   18.9 min  eta  0.17 h
+[scorer] 990/1500 q  1980 passes   31.4 tok/s  elapsed   19.1 min  eta  0.16 h
+[scorer] 1000/1500 q  2000 passes   31.5 tok/s  elapsed   19.3 min  eta  0.16 h
+[scorer] 1010/1500 q  2020 passes   31.5 tok/s  elapsed   19.5 min  eta  0.16 h
+[scorer] 1020/1500 q  2040 passes   31.6 tok/s  elapsed   19.6 min  eta  0.15 h
+[scorer] 1030/1500 q  2060 passes   31.6 tok/s  elapsed   19.8 min  eta  0.15 h
+[scorer] 1040/1500 q  2080 passes   31.5 tok/s  elapsed   20.1 min  eta  0.15 h
+[scorer] 1050/1500 q  2100 passes   31.5 tok/s  elapsed   20.3 min  eta  0.14 h
+[scorer] 1060/1500 q  2120 passes   31.5 tok/s  elapsed   20.4 min  eta  0.14 h
+[scorer] 1070/1500 q  2140 passes   31.6 tok/s  elapsed   20.6 min  eta  0.14 h
+[scorer] 1080/1500 q  2160 passes   31.6 tok/s  elapsed   20.8 min  eta  0.13 h
+[scorer] 1090/1500 q  2180 passes   31.6 tok/s  elapsed   20.9 min  eta  0.13 h
+[scorer] 1100/1500 q  2200 passes   31.7 tok/s  elapsed   21.1 min  eta  0.13 h
+[scorer] 1110/1500 q  2220 passes   31.8 tok/s  elapsed   21.3 min  eta  0.12 h
+[scorer] 1120/1500 q  2240 passes   31.7 tok/s  elapsed   21.5 min  eta  0.12 h
+[scorer] 1130/1500 q  2260 passes   31.7 tok/s  elapsed   21.6 min  eta  0.12 h
+[scorer] 1140/1500 q  2280 passes   31.7 tok/s  elapsed   21.9 min  eta  0.12 h
+[scorer] 1150/1500 q  2300 passes   31.7 tok/s  elapsed   22.1 min  eta  0.11 h
+[scorer] 1160/1500 q  2320 passes   31.8 tok/s  elapsed   22.2 min  eta  0.11 h
+[scorer] 1170/1500 q  2340 passes   31.7 tok/s  elapsed   22.4 min  eta  0.11 h
+[scorer] 1180/1500 q  2360 passes   31.7 tok/s  elapsed   22.6 min  eta  0.10 h
+[scorer] 1190/1500 q  2380 passes   31.8 tok/s  elapsed   22.8 min  eta  0.10 h
+[scorer] 1200/1500 q  2400 passes   31.8 tok/s  elapsed   23.0 min  eta  0.10 h
+[scorer] 1210/1500 q  2420 passes   31.8 tok/s  elapsed   23.2 min  eta  0.09 h
+[scorer] 1220/1500 q  2440 passes   31.9 tok/s  elapsed   23.3 min  eta  0.09 h
+[scorer] 1230/1500 q  2460 passes   31.9 tok/s  elapsed   23.5 min  eta  0.09 h
+[scorer] 1240/1500 q  2480 passes   31.9 tok/s  elapsed   23.7 min  eta  0.08 h
+[scorer] 1250/1500 q  2500 passes   31.9 tok/s  elapsed   23.9 min  eta  0.08 h
+[scorer] 1260/1500 q  2520 passes   31.9 tok/s  elapsed   24.1 min  eta  0.08 h
+[scorer] 1270/1500 q  2540 passes   31.9 tok/s  elapsed   24.3 min  eta  0.07 h
+[scorer] 1280/1500 q  2560 passes   31.8 tok/s  elapsed   24.5 min  eta  0.07 h
+[scorer] 1290/1500 q  2580 passes   31.9 tok/s  elapsed   24.7 min  eta  0.07 h
+[scorer] 1300/1500 q  2600 passes   31.8 tok/s  elapsed   24.9 min  eta  0.06 h
+[scorer] 1310/1500 q  2620 passes   31.8 tok/s  elapsed   25.1 min  eta  0.06 h
+[scorer] 1320/1500 q  2640 passes   31.9 tok/s  elapsed   25.3 min  eta  0.06 h
+[scorer] 1330/1500 q  2660 passes   31.9 tok/s  elapsed   25.5 min  eta  0.05 h
+[scorer] 1340/1500 q  2680 passes   31.8 tok/s  elapsed   25.7 min  eta  0.05 h
+[scorer] 1350/1500 q  2700 passes   31.8 tok/s  elapsed   25.9 min  eta  0.05 h
+[scorer] 1360/1500 q  2720 passes   31.8 tok/s  elapsed   26.1 min  eta  0.04 h
+[scorer] 1370/1500 q  2740 passes   31.7 tok/s  elapsed   26.4 min  eta  0.04 h
+[scorer] 1380/1500 q  2760 passes   31.7 tok/s  elapsed   26.6 min  eta  0.04 h
+[scorer] 1390/1500 q  2780 passes   31.6 tok/s  elapsed   26.8 min  eta  0.04 h
+[scorer] 1400/1500 q  2800 passes   31.5 tok/s  elapsed   27.1 min  eta  0.03 h
+[scorer] 1410/1500 q  2820 passes   31.5 tok/s  elapsed   27.3 min  eta  0.03 h
+[scorer] 1420/1500 q  2840 passes   31.5 tok/s  elapsed   27.5 min  eta  0.03 h
+[scorer] 1430/1500 q  2860 passes   31.5 tok/s  elapsed   27.6 min  eta  0.02 h
+[scorer] 1440/1500 q  2880 passes   31.6 tok/s  elapsed   27.8 min  eta  0.02 h
+[scorer] 1450/1500 q  2900 passes   31.6 tok/s  elapsed   27.9 min  eta  0.02 h
+[scorer] 1460/1500 q  2920 passes   31.6 tok/s  elapsed   28.1 min  eta  0.01 h
+[scorer] 1470/1500 q  2940 passes   31.6 tok/s  elapsed   28.3 min  eta  0.01 h
+[scorer] 1480/1500 q  2960 passes   31.7 tok/s  elapsed   28.5 min  eta  0.01 h
+[scorer] 1490/1500 q  2980 passes   31.6 tok/s  elapsed   28.7 min  eta  0.00 h
+[scorer] 1500/1500 q  3000 passes   31.7 tok/s  elapsed   28.8 min  eta  0.00 h
+[scorer] finished: wrote 1500 q, 3000 passes, 54778 tok, 31.7 tok/s in 28.8 min
+[audit] job banks/home/cal_val 2026-12-10T12:39:13.179523Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   49.6 tok/s  elapsed    0.9 min  eta  0.44 h
+[scorer] 20/300 q  320 passes   48.2 tok/s  elapsed    1.8 min  eta  0.42 h
+[scorer] 30/300 q  480 passes   51.1 tok/s  elapsed    2.7 min  eta  0.41 h
+[scorer] 40/300 q  640 passes   50.4 tok/s  elapsed    3.6 min  eta  0.39 h
+[scorer] 50/300 q  800 passes   50.4 tok/s  elapsed    4.6 min  eta  0.38 h
+[scorer] 60/300 q  960 passes   51.1 tok/s  elapsed    5.3 min  eta  0.35 h
+[scorer] 70/300 q  1120 passes   50.3 tok/s  elapsed    6.2 min  eta  0.34 h
+[scorer] 80/300 q  1280 passes   51.2 tok/s  elapsed    7.1 min  eta  0.33 h
+[scorer] 90/300 q  1440 passes   51.4 tok/s  elapsed    8.0 min  eta  0.31 h
+[scorer] 100/300 q  1460 passes   50.7 tok/s  elapsed    8.2 min  eta  0.27 h
+[scorer] 110/300 q  1480 passes   50.0 tok/s  elapsed    8.5 min  eta  0.24 h
+[scorer] 120/300 q  1500 passes   49.4 tok/s  elapsed    8.7 min  eta  0.22 h
+[scorer] 130/300 q  1520 passes   49.0 tok/s  elapsed    8.9 min  eta  0.19 h
+[scorer] 140/300 q  1540 passes   48.8 tok/s  elapsed    9.0 min  eta  0.17 h
+[scorer] 150/300 q  1560 passes   48.5 tok/s  elapsed    9.2 min  eta  0.15 h
+[scorer] 160/300 q  1580 passes   47.9 tok/s  elapsed    9.5 min  eta  0.14 h
+[scorer] 170/300 q  1600 passes   47.4 tok/s  elapsed    9.7 min  eta  0.12 h
+[scorer] 180/300 q  1620 passes   46.9 tok/s  elapsed    9.9 min  eta  0.11 h
+[scorer] 190/300 q  1640 passes   46.6 tok/s  elapsed   10.1 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   46.1 tok/s  elapsed   10.3 min  eta  0.09 h
+[scorer] 210/300 q  1680 passes   45.8 tok/s  elapsed   10.5 min  eta  0.07 h
+[scorer] 220/300 q  1700 passes   45.6 tok/s  elapsed   10.7 min  eta  0.06 h
+[scorer] 230/300 q  1720 passes   45.5 tok/s  elapsed   10.8 min  eta  0.05 h
+[scorer] 240/300 q  1740 passes   45.2 tok/s  elapsed   11.0 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   45.1 tok/s  elapsed   11.2 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   44.9 tok/s  elapsed   11.4 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   44.7 tok/s  elapsed   11.5 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   44.6 tok/s  elapsed   11.7 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   44.3 tok/s  elapsed   11.9 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   44.0 tok/s  elapsed   12.1 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 31898 tok, 44.0 tok/s in 12.1 min
+[audit] job banks/home/test_in 2026-12-10T12:51:18.569280Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   51.1 tok/s  elapsed    0.9 min  eta  0.32 h
+[scorer] 20/225 q  320 passes   50.1 tok/s  elapsed    1.7 min  eta  0.28 h
+[scorer] 30/225 q  480 passes   51.9 tok/s  elapsed    2.4 min  eta  0.27 h
+[scorer] 40/225 q  640 passes   50.5 tok/s  elapsed    3.3 min  eta  0.25 h
+[scorer] 50/225 q  800 passes   49.8 tok/s  elapsed    4.2 min  eta  0.24 h
+[scorer] 60/225 q  960 passes   51.3 tok/s  elapsed    5.0 min  eta  0.23 h
+[scorer] 70/225 q  1120 passes   51.0 tok/s  elapsed    5.9 min  eta  0.22 h
+[scorer] 80/225 q  1280 passes   50.6 tok/s  elapsed    6.8 min  eta  0.20 h
+[scorer] 90/225 q  1440 passes   51.6 tok/s  elapsed    7.5 min  eta  0.19 h
+[scorer] 100/225 q  1600 passes   51.3 tok/s  elapsed    8.4 min  eta  0.17 h
+[scorer] 110/225 q  1760 passes   51.0 tok/s  elapsed    9.4 min  eta  0.16 h
+[scorer] 120/225 q  1920 passes   51.6 tok/s  elapsed   10.1 min  eta  0.15 h
+[scorer] 130/225 q  2080 passes   51.4 tok/s  elapsed   11.0 min  eta  0.13 h
+[scorer] 140/225 q  2240 passes   51.2 tok/s  elapsed   11.9 min  eta  0.12 h
+[scorer] 150/225 q  2400 passes   51.5 tok/s  elapsed   12.6 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   51.3 tok/s  elapsed   13.5 min  eta  0.09 h
+[scorer] 170/225 q  2720 passes   51.2 tok/s  elapsed   14.5 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   51.6 tok/s  elapsed   15.3 min  eta  0.06 h
+[scorer] 190/225 q  3040 passes   51.6 tok/s  elapsed   16.3 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   51.8 tok/s  elapsed   17.1 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   51.8 tok/s  elapsed   18.0 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   51.5 tok/s  elapsed   18.9 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 59791 tok, 51.5 tok/s in 19.4 min
+[audit] job banks/home/test_oos_native 2026-12-10T13:10:39.684046Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   48.0 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   48.8 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   50.7 tok/s  elapsed    2.6 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   50.3 tok/s  elapsed    3.5 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.4 tok/s  elapsed    4.5 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.4 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16276 tok, 51.4 tok/s in 5.3 min
+[audit] job banks/home/test_oos_unknown 2026-12-10T13:15:56.488998Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   48.9 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.2 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.2 tok/s  elapsed    2.7 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   51.5 tok/s  elapsed    3.5 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.7 tok/s  elapsed    4.4 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.4 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16228 tok, 51.4 tok/s in 5.3 min
+[audit] job banks/auto_and_commute/cal_val 2026-12-10T13:21:13.314454Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   49.7 tok/s  elapsed    0.9 min  eta  0.45 h
+[scorer] 20/300 q  320 passes   51.8 tok/s  elapsed    2.0 min  eta  0.46 h
+[scorer] 30/300 q  480 passes   52.5 tok/s  elapsed    2.8 min  eta  0.41 h
+[scorer] 40/300 q  640 passes   51.8 tok/s  elapsed    3.6 min  eta  0.39 h
+[scorer] 50/300 q  800 passes   51.4 tok/s  elapsed    4.6 min  eta  0.38 h
+[scorer] 60/300 q  960 passes   52.5 tok/s  elapsed    5.4 min  eta  0.36 h
+[scorer] 70/300 q  1120 passes   52.1 tok/s  elapsed    6.3 min  eta  0.35 h
+[scorer] 80/300 q  1280 passes   51.9 tok/s  elapsed    7.4 min  eta  0.34 h
+[scorer] 90/300 q  1440 passes   52.6 tok/s  elapsed    8.2 min  eta  0.32 h
+[scorer] 100/300 q  1460 passes   52.2 tok/s  elapsed    8.4 min  eta  0.28 h
+[scorer] 110/300 q  1480 passes   51.7 tok/s  elapsed    8.6 min  eta  0.25 h
+[scorer] 120/300 q  1500 passes   50.9 tok/s  elapsed    8.8 min  eta  0.22 h
+[scorer] 130/300 q  1520 passes   50.3 tok/s  elapsed    9.0 min  eta  0.20 h
+[scorer] 140/300 q  1540 passes   49.7 tok/s  elapsed    9.3 min  eta  0.18 h
+[scorer] 150/300 q  1560 passes   49.2 tok/s  elapsed    9.5 min  eta  0.16 h
+[scorer] 160/300 q  1580 passes   48.5 tok/s  elapsed    9.7 min  eta  0.14 h
+[scorer] 170/300 q  1600 passes   48.0 tok/s  elapsed   10.0 min  eta  0.13 h
+[scorer] 180/300 q  1620 passes   47.6 tok/s  elapsed   10.2 min  eta  0.11 h
+[scorer] 190/300 q  1640 passes   47.3 tok/s  elapsed   10.4 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   47.1 tok/s  elapsed   10.5 min  eta  0.09 h
+[scorer] 210/300 q  1680 passes   46.9 tok/s  elapsed   10.7 min  eta  0.08 h
+[scorer] 220/300 q  1700 passes   46.7 tok/s  elapsed   10.9 min  eta  0.07 h
+[scorer] 230/300 q  1720 passes   46.6 tok/s  elapsed   11.0 min  eta  0.06 h
+[scorer] 240/300 q  1740 passes   46.4 tok/s  elapsed   11.2 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   46.1 tok/s  elapsed   11.4 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   45.9 tok/s  elapsed   11.6 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   45.5 tok/s  elapsed   11.8 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   45.0 tok/s  elapsed   12.1 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   44.6 tok/s  elapsed   12.3 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   44.3 tok/s  elapsed   12.5 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 33332 tok, 44.3 tok/s in 12.5 min
+[audit] job banks/auto_and_commute/test_in 2026-12-10T13:33:45.513166Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   50.4 tok/s  elapsed    0.9 min  eta  0.33 h
+[scorer] 20/225 q  320 passes   50.4 tok/s  elapsed    1.8 min  eta  0.31 h
+[scorer] 30/225 q  480 passes   52.4 tok/s  elapsed    2.6 min  eta  0.28 h
+[scorer] 40/225 q  640 passes   51.8 tok/s  elapsed    3.7 min  eta  0.28 h
+[scorer] 50/225 q  800 passes   51.5 tok/s  elapsed    4.6 min  eta  0.27 h
+[scorer] 60/225 q  960 passes   52.3 tok/s  elapsed    5.4 min  eta  0.25 h
+[scorer] 70/225 q  1120 passes   51.7 tok/s  elapsed    6.3 min  eta  0.23 h
+[scorer] 80/225 q  1280 passes   51.6 tok/s  elapsed    7.3 min  eta  0.22 h
+[scorer] 90/225 q  1440 passes   52.2 tok/s  elapsed    8.0 min  eta  0.20 h
+[scorer] 100/225 q  1600 passes   51.9 tok/s  elapsed    9.0 min  eta  0.19 h
+[scorer] 110/225 q  1760 passes   52.0 tok/s  elapsed    9.9 min  eta  0.17 h
+[scorer] 120/225 q  1920 passes   52.0 tok/s  elapsed   10.8 min  eta  0.16 h
+[scorer] 130/225 q  2080 passes   51.8 tok/s  elapsed   11.7 min  eta  0.14 h
+[scorer] 140/225 q  2240 passes   52.0 tok/s  elapsed   12.6 min  eta  0.13 h
+[scorer] 150/225 q  2400 passes   52.1 tok/s  elapsed   13.5 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   52.1 tok/s  elapsed   14.5 min  eta  0.10 h
+[scorer] 170/225 q  2720 passes   52.3 tok/s  elapsed   15.4 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   52.2 tok/s  elapsed   16.4 min  eta  0.07 h
+[scorer] 190/225 q  3040 passes   52.0 tok/s  elapsed   17.3 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   52.2 tok/s  elapsed   18.1 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   52.3 tok/s  elapsed   19.0 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   52.2 tok/s  elapsed   19.9 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 63932 tok, 52.3 tok/s in 20.4 min
+[audit] job banks/auto_and_commute/test_oos_native 2026-12-10T13:54:08.051288Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   46.5 tok/s  elapsed    0.9 min  eta  0.07 h
+[scorer] 20/60 q  320 passes   47.9 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   51.2 tok/s  elapsed    2.8 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   50.9 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.8 tok/s  elapsed    4.7 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   51.6 tok/s  elapsed    5.4 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16864 tok, 51.6 tok/s in 5.4 min
+[audit] job banks/auto_and_commute/test_oos_unknown 2026-12-10T13:59:34.920914Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   48.2 tok/s  elapsed    0.9 min  eta  0.07 h
+[scorer] 20/60 q  320 passes   48.1 tok/s  elapsed    1.7 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   50.6 tok/s  elapsed    2.5 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   50.2 tok/s  elapsed    3.4 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.7 tok/s  elapsed    4.2 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   50.5 tok/s  elapsed    5.1 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 15424 tok, 50.5 tok/s in 5.1 min
+[audit] job banks/kitchen_and_dining/cal_val 2026-12-10T14:04:44.170247Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   49.0 tok/s  elapsed    1.1 min  eta  0.53 h
+[scorer] 20/300 q  320 passes   47.9 tok/s  elapsed    2.1 min  eta  0.48 h
+[scorer] 30/300 q  480 passes   51.4 tok/s  elapsed    2.8 min  eta  0.42 h
+[scorer] 40/300 q  640 passes   50.8 tok/s  elapsed    3.7 min  eta  0.40 h
+[scorer] 50/300 q  800 passes   50.7 tok/s  elapsed    4.7 min  eta  0.39 h
+[scorer] 60/300 q  960 passes   51.4 tok/s  elapsed    5.5 min  eta  0.37 h
+[scorer] 70/300 q  1120 passes   50.3 tok/s  elapsed    6.6 min  eta  0.36 h
+[scorer] 80/300 q  1280 passes   50.1 tok/s  elapsed    7.5 min  eta  0.34 h
+[scorer] 90/300 q  1440 passes   51.0 tok/s  elapsed    8.4 min  eta  0.33 h
+[scorer] 100/300 q  1460 passes   50.8 tok/s  elapsed    8.5 min  eta  0.28 h
+[scorer] 110/300 q  1480 passes   50.6 tok/s  elapsed    8.7 min  eta  0.25 h
+[scorer] 120/300 q  1500 passes   50.4 tok/s  elapsed    8.8 min  eta  0.22 h
+[scorer] 130/300 q  1520 passes   50.2 tok/s  elapsed    9.0 min  eta  0.20 h
+[scorer] 140/300 q  1540 passes   50.0 tok/s  elapsed    9.1 min  eta  0.17 h
+[scorer] 150/300 q  1560 passes   49.8 tok/s  elapsed    9.3 min  eta  0.15 h
+[scorer] 160/300 q  1580 passes   49.7 tok/s  elapsed    9.5 min  eta  0.14 h
+[scorer] 170/300 q  1600 passes   49.5 tok/s  elapsed    9.6 min  eta  0.12 h
+[scorer] 180/300 q  1620 passes   49.2 tok/s  elapsed    9.8 min  eta  0.11 h
+[scorer] 190/300 q  1640 passes   49.0 tok/s  elapsed   10.0 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   48.9 tok/s  elapsed   10.1 min  eta  0.08 h
+[scorer] 210/300 q  1680 passes   48.7 tok/s  elapsed   10.3 min  eta  0.07 h
+[scorer] 220/300 q  1700 passes   48.3 tok/s  elapsed   10.5 min  eta  0.06 h
+[scorer] 230/300 q  1720 passes   47.9 tok/s  elapsed   10.7 min  eta  0.05 h
+[scorer] 240/300 q  1740 passes   47.7 tok/s  elapsed   10.9 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   47.3 tok/s  elapsed   11.1 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   46.9 tok/s  elapsed   11.3 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   46.5 tok/s  elapsed   11.6 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   46.1 tok/s  elapsed   11.8 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   45.8 tok/s  elapsed   12.0 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   45.7 tok/s  elapsed   12.2 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 33352 tok, 45.7 tok/s in 12.2 min
+[audit] job banks/kitchen_and_dining/test_in 2026-12-10T14:16:54.665931Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   51.3 tok/s  elapsed    1.0 min  eta  0.35 h
+[scorer] 20/225 q  320 passes   49.9 tok/s  elapsed    2.0 min  eta  0.34 h
+[scorer] 30/225 q  480 passes   52.1 tok/s  elapsed    2.8 min  eta  0.30 h
+[scorer] 40/225 q  640 passes   51.5 tok/s  elapsed    3.7 min  eta  0.28 h
+[scorer] 50/225 q  800 passes   50.7 tok/s  elapsed    4.6 min  eta  0.27 h
+[scorer] 60/225 q  960 passes   51.7 tok/s  elapsed    5.4 min  eta  0.25 h
+[scorer] 70/225 q  1120 passes   51.6 tok/s  elapsed    6.3 min  eta  0.23 h
+[scorer] 80/225 q  1280 passes   51.2 tok/s  elapsed    7.3 min  eta  0.22 h
+[scorer] 90/225 q  1440 passes   51.9 tok/s  elapsed    8.1 min  eta  0.20 h
+[scorer] 100/225 q  1600 passes   51.8 tok/s  elapsed    9.2 min  eta  0.19 h
+[scorer] 110/225 q  1760 passes   51.2 tok/s  elapsed   10.0 min  eta  0.18 h
+[scorer] 120/225 q  1920 passes   51.7 tok/s  elapsed   10.9 min  eta  0.16 h
+[scorer] 130/225 q  2080 passes   51.5 tok/s  elapsed   11.8 min  eta  0.14 h
+[scorer] 140/225 q  2240 passes   51.1 tok/s  elapsed   12.7 min  eta  0.13 h
+[scorer] 150/225 q  2400 passes   51.6 tok/s  elapsed   13.5 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   51.3 tok/s  elapsed   14.5 min  eta  0.10 h
+[scorer] 170/225 q  2720 passes   51.2 tok/s  elapsed   15.3 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   51.6 tok/s  elapsed   16.2 min  eta  0.07 h
+[scorer] 190/225 q  3040 passes   51.6 tok/s  elapsed   17.1 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   51.4 tok/s  elapsed   18.0 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   51.8 tok/s  elapsed   18.8 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   51.8 tok/s  elapsed   19.8 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 62798 tok, 51.9 tok/s in 20.2 min
+[audit] job banks/kitchen_and_dining/test_oos_native 2026-12-10T14:37:03.803905Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   49.4 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.9 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   51.8 tok/s  elapsed    2.7 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   51.0 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.9 tok/s  elapsed    4.7 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   52.1 tok/s  elapsed    5.5 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 17128 tok, 52.1 tok/s in 5.5 min
+[audit] job banks/kitchen_and_dining/test_oos_unknown 2026-12-10T14:42:32.445684Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   50.4 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.1 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.6 tok/s  elapsed    2.6 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   51.6 tok/s  elapsed    3.4 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   51.1 tok/s  elapsed    4.3 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.7 tok/s  elapsed    5.1 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 15672 tok, 51.7 tok/s in 5.1 min
+[audit] job banks/meta/cal_val 2026-12-10T14:47:36.846800Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   44.5 tok/s  elapsed    0.8 min  eta  0.36 h
+[scorer] 20/300 q  320 passes   44.6 tok/s  elapsed    1.5 min  eta  0.36 h
+[scorer] 30/300 q  480 passes   48.1 tok/s  elapsed    2.2 min  eta  0.33 h
+[scorer] 40/300 q  640 passes   47.4 tok/s  elapsed    3.0 min  eta  0.33 h
+[scorer] 50/300 q  800 passes   47.1 tok/s  elapsed    3.8 min  eta  0.32 h
+[scorer] 60/300 q  960 passes   47.9 tok/s  elapsed    4.5 min  eta  0.30 h
+[scorer] 70/300 q  1120 passes   47.5 tok/s  elapsed    5.2 min  eta  0.29 h
+[scorer] 80/300 q  1280 passes   47.1 tok/s  elapsed    6.0 min  eta  0.28 h
+[scorer] 90/300 q  1440 passes   47.5 tok/s  elapsed    6.7 min  eta  0.26 h
+[scorer] 100/300 q  1460 passes   47.3 tok/s  elapsed    6.8 min  eta  0.23 h
+[scorer] 110/300 q  1480 passes   47.1 tok/s  elapsed    7.0 min  eta  0.20 h
+[scorer] 120/300 q  1500 passes   46.7 tok/s  elapsed    7.1 min  eta  0.18 h
+[scorer] 130/300 q  1520 passes   46.1 tok/s  elapsed    7.3 min  eta  0.16 h
+[scorer] 140/300 q  1540 passes   45.8 tok/s  elapsed    7.5 min  eta  0.14 h
+[scorer] 150/300 q  1560 passes   45.2 tok/s  elapsed    7.6 min  eta  0.13 h
+[scorer] 160/300 q  1580 passes   44.5 tok/s  elapsed    7.9 min  eta  0.11 h
+[scorer] 170/300 q  1600 passes   44.0 tok/s  elapsed    8.1 min  eta  0.10 h
+[scorer] 180/300 q  1620 passes   43.4 tok/s  elapsed    8.3 min  eta  0.09 h
+[scorer] 190/300 q  1640 passes   43.1 tok/s  elapsed    8.4 min  eta  0.08 h
+[scorer] 200/300 q  1660 passes   42.8 tok/s  elapsed    8.6 min  eta  0.07 h
+[scorer] 210/300 q  1680 passes   42.3 tok/s  elapsed    8.8 min  eta  0.06 h
+[scorer] 220/300 q  1700 passes   41.8 tok/s  elapsed    9.0 min  eta  0.05 h
+[scorer] 230/300 q  1720 passes   41.4 tok/s  elapsed    9.2 min  eta  0.05 h
+[scorer] 240/300 q  1740 passes   40.9 tok/s  elapsed    9.4 min  eta  0.04 h
+[scorer] 250/300 q  1760 passes   40.5 tok/s  elapsed    9.6 min  eta  0.03 h
+[scorer] 260/300 q  1780 passes   40.1 tok/s  elapsed    9.9 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   40.0 tok/s  elapsed   10.0 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   39.7 tok/s  elapsed   10.2 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   39.3 tok/s  elapsed   10.4 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   39.1 tok/s  elapsed   10.6 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 24846 tok, 39.1 tok/s in 10.6 min
+[audit] job banks/meta/test_in 2026-12-10T14:58:13.120226Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   46.0 tok/s  elapsed    0.7 min  eta  0.26 h
+[scorer] 20/225 q  320 passes   45.5 tok/s  elapsed    1.5 min  eta  0.26 h
+[scorer] 30/225 q  480 passes   47.7 tok/s  elapsed    2.2 min  eta  0.23 h
+[scorer] 40/225 q  640 passes   47.3 tok/s  elapsed    3.0 min  eta  0.23 h
+[scorer] 50/225 q  800 passes   46.9 tok/s  elapsed    3.8 min  eta  0.22 h
+[scorer] 60/225 q  960 passes   48.1 tok/s  elapsed    4.5 min  eta  0.20 h
+[scorer] 70/225 q  1120 passes   48.2 tok/s  elapsed    5.3 min  eta  0.19 h
+[scorer] 80/225 q  1280 passes   48.0 tok/s  elapsed    6.1 min  eta  0.18 h
+[scorer] 90/225 q  1440 passes   48.8 tok/s  elapsed    6.8 min  eta  0.17 h
+[scorer] 100/225 q  1600 passes   48.4 tok/s  elapsed    7.6 min  eta  0.16 h
+[scorer] 110/225 q  1760 passes   47.9 tok/s  elapsed    8.4 min  eta  0.15 h
+[scorer] 120/225 q  1920 passes   48.3 tok/s  elapsed    9.0 min  eta  0.13 h
+[scorer] 130/225 q  2080 passes   48.2 tok/s  elapsed    9.8 min  eta  0.12 h
+[scorer] 140/225 q  2240 passes   48.1 tok/s  elapsed   10.6 min  eta  0.11 h
+[scorer] 150/225 q  2400 passes   48.4 tok/s  elapsed   11.3 min  eta  0.09 h
+[scorer] 160/225 q  2560 passes   48.2 tok/s  elapsed   12.2 min  eta  0.08 h
+[scorer] 170/225 q  2720 passes   47.7 tok/s  elapsed   13.0 min  eta  0.07 h
+[scorer] 180/225 q  2880 passes   48.1 tok/s  elapsed   13.7 min  eta  0.06 h
+[scorer] 190/225 q  3040 passes   47.9 tok/s  elapsed   14.5 min  eta  0.04 h
+[scorer] 200/225 q  3200 passes   47.8 tok/s  elapsed   15.3 min  eta  0.03 h
+[scorer] 210/225 q  3360 passes   48.0 tok/s  elapsed   16.0 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   47.9 tok/s  elapsed   16.8 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 49341 tok, 48.1 tok/s in 17.1 min
+[audit] job banks/meta/test_oos_native 2026-12-10T15:15:19.690760Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   48.9 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   48.1 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   51.0 tok/s  elapsed    2.6 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   50.8 tok/s  elapsed    3.5 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.2 tok/s  elapsed    4.4 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.5 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16284 tok, 51.5 tok/s in 5.3 min
+[audit] job banks/meta/test_oos_unknown 2026-12-10T15:20:35.844501Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   50.4 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.5 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.0 tok/s  elapsed    2.8 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   51.1 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.8 tok/s  elapsed    4.6 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   51.4 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16476 tok, 51.4 tok/s in 5.3 min
+[audit] job banks/small_talk/cal_val 2026-12-10T15:25:57.416985Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   44.8 tok/s  elapsed    0.9 min  eta  0.43 h
+[scorer] 20/300 q  320 passes   47.0 tok/s  elapsed    1.8 min  eta  0.41 h
+[scorer] 30/300 q  480 passes   49.7 tok/s  elapsed    2.5 min  eta  0.37 h
+[scorer] 40/300 q  640 passes   49.1 tok/s  elapsed    3.3 min  eta  0.36 h
+[scorer] 50/300 q  800 passes   49.5 tok/s  elapsed    4.2 min  eta  0.35 h
+[scorer] 60/300 q  960 passes   50.2 tok/s  elapsed    4.9 min  eta  0.33 h
+[scorer] 70/300 q  1120 passes   49.6 tok/s  elapsed    5.9 min  eta  0.32 h
+[scorer] 80/300 q  1280 passes   49.4 tok/s  elapsed    6.7 min  eta  0.31 h
+[scorer] 90/300 q  1440 passes   50.1 tok/s  elapsed    7.5 min  eta  0.29 h
+[scorer] 100/300 q  1460 passes   49.4 tok/s  elapsed    7.7 min  eta  0.26 h
+[scorer] 110/300 q  1480 passes   48.9 tok/s  elapsed    7.8 min  eta  0.23 h
+[scorer] 120/300 q  1500 passes   48.7 tok/s  elapsed    8.0 min  eta  0.20 h
+[scorer] 130/300 q  1520 passes   48.5 tok/s  elapsed    8.1 min  eta  0.18 h
+[scorer] 140/300 q  1540 passes   47.8 tok/s  elapsed    8.3 min  eta  0.16 h
+[scorer] 150/300 q  1560 passes   47.2 tok/s  elapsed    8.6 min  eta  0.14 h
+[scorer] 160/300 q  1580 passes   46.8 tok/s  elapsed    8.7 min  eta  0.13 h
+[scorer] 170/300 q  1600 passes   46.2 tok/s  elapsed    8.9 min  eta  0.11 h
+[scorer] 180/300 q  1620 passes   45.8 tok/s  elapsed    9.1 min  eta  0.10 h
+[scorer] 190/300 q  1640 passes   45.7 tok/s  elapsed    9.3 min  eta  0.09 h
+[scorer] 200/300 q  1660 passes   45.4 tok/s  elapsed    9.4 min  eta  0.08 h
+[scorer] 210/300 q  1680 passes   44.8 tok/s  elapsed    9.7 min  eta  0.07 h
+[scorer] 220/300 q  1700 passes   44.4 tok/s  elapsed    9.9 min  eta  0.06 h
+[scorer] 230/300 q  1720 passes   43.9 tok/s  elapsed   10.1 min  eta  0.05 h
+[scorer] 240/300 q  1740 passes   43.4 tok/s  elapsed   10.3 min  eta  0.04 h
+[scorer] 250/300 q  1760 passes   43.0 tok/s  elapsed   10.5 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   42.6 tok/s  elapsed   10.7 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   42.3 tok/s  elapsed   10.9 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   42.0 tok/s  elapsed   11.2 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   41.5 tok/s  elapsed   11.4 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   41.2 tok/s  elapsed   11.6 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 28712 tok, 41.2 tok/s in 11.6 min
+[audit] job banks/small_talk/test_in 2026-12-10T15:37:34.512861Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   44.9 tok/s  elapsed    1.0 min  eta  0.35 h
+[scorer] 20/225 q  320 passes   44.0 tok/s  elapsed    1.9 min  eta  0.32 h
+[scorer] 30/225 q  480 passes   47.1 tok/s  elapsed    2.6 min  eta  0.28 h
+[scorer] 40/225 q  640 passes   46.6 tok/s  elapsed    3.5 min  eta  0.27 h
+[scorer] 50/225 q  800 passes   46.7 tok/s  elapsed    4.4 min  eta  0.26 h
+[scorer] 60/225 q  960 passes   48.2 tok/s  elapsed    5.2 min  eta  0.24 h
+[scorer] 70/225 q  1120 passes   48.2 tok/s  elapsed    6.0 min  eta  0.22 h
+[scorer] 80/225 q  1280 passes   48.2 tok/s  elapsed    7.0 min  eta  0.21 h
+[scorer] 90/225 q  1440 passes   48.9 tok/s  elapsed    7.7 min  eta  0.19 h
+[scorer] 100/225 q  1600 passes   49.0 tok/s  elapsed    8.6 min  eta  0.18 h
+[scorer] 110/225 q  1760 passes   48.9 tok/s  elapsed    9.5 min  eta  0.16 h
+[scorer] 120/225 q  1920 passes   49.2 tok/s  elapsed   10.3 min  eta  0.15 h
+[scorer] 130/225 q  2080 passes   49.2 tok/s  elapsed   11.2 min  eta  0.14 h
+[scorer] 140/225 q  2240 passes   49.0 tok/s  elapsed   12.0 min  eta  0.12 h
+[scorer] 150/225 q  2400 passes   49.4 tok/s  elapsed   12.8 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   49.2 tok/s  elapsed   13.7 min  eta  0.09 h
+[scorer] 170/225 q  2720 passes   49.2 tok/s  elapsed   14.5 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   49.4 tok/s  elapsed   15.3 min  eta  0.06 h
+[scorer] 190/225 q  3040 passes   49.3 tok/s  elapsed   16.1 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   49.2 tok/s  elapsed   17.0 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   49.4 tok/s  elapsed   17.8 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   49.3 tok/s  elapsed   18.7 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 56546 tok, 49.4 tok/s in 19.1 min
+[audit] job banks/small_talk/test_oos_native 2026-12-10T15:56:39.110622Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   52.6 tok/s  elapsed    1.0 min  eta  0.09 h
+[scorer] 20/60 q  320 passes   51.7 tok/s  elapsed    2.0 min  eta  0.07 h
+[scorer] 30/60 q  480 passes   53.4 tok/s  elapsed    2.8 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   52.6 tok/s  elapsed    3.8 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   52.4 tok/s  elapsed    4.7 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   53.5 tok/s  elapsed    5.5 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 17656 tok, 53.5 tok/s in 5.5 min
+[audit] job banks/small_talk/test_oos_unknown 2026-12-10T16:02:08.886981Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   47.9 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   49.0 tok/s  elapsed    2.0 min  eta  0.07 h
+[scorer] 30/60 q  480 passes   51.0 tok/s  elapsed    2.7 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   50.8 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   51.6 tok/s  elapsed    4.8 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   52.5 tok/s  elapsed    5.6 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 17544 tok, 52.5 tok/s in 5.6 min
+[audit] job banks/utility/cal_val 2026-12-10T16:07:44.029419Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   45.8 tok/s  elapsed    0.9 min  eta  0.44 h
+[scorer] 20/300 q  320 passes   46.9 tok/s  elapsed    1.7 min  eta  0.41 h
+[scorer] 30/300 q  480 passes   49.2 tok/s  elapsed    2.5 min  eta  0.37 h
+[scorer] 40/300 q  640 passes   48.8 tok/s  elapsed    3.4 min  eta  0.37 h
+[scorer] 50/300 q  800 passes   48.6 tok/s  elapsed    4.2 min  eta  0.35 h
+[scorer] 60/300 q  960 passes   49.6 tok/s  elapsed    4.9 min  eta  0.33 h
+[scorer] 70/300 q  1120 passes   49.3 tok/s  elapsed    5.7 min  eta  0.31 h
+[scorer] 80/300 q  1280 passes   49.1 tok/s  elapsed    6.6 min  eta  0.30 h
+[scorer] 90/300 q  1440 passes   49.0 tok/s  elapsed    7.4 min  eta  0.29 h
+[scorer] 100/300 q  1460 passes   48.6 tok/s  elapsed    7.6 min  eta  0.25 h
+[scorer] 110/300 q  1480 passes   48.4 tok/s  elapsed    7.7 min  eta  0.22 h
+[scorer] 120/300 q  1500 passes   47.9 tok/s  elapsed    7.9 min  eta  0.20 h
+[scorer] 130/300 q  1520 passes   47.2 tok/s  elapsed    8.1 min  eta  0.18 h
+[scorer] 140/300 q  1540 passes   46.5 tok/s  elapsed    8.3 min  eta  0.16 h
+[scorer] 150/300 q  1560 passes   46.1 tok/s  elapsed    8.5 min  eta  0.14 h
+[scorer] 160/300 q  1580 passes   45.5 tok/s  elapsed    8.8 min  eta  0.13 h
+[scorer] 170/300 q  1600 passes   45.0 tok/s  elapsed    9.0 min  eta  0.11 h
+[scorer] 180/300 q  1620 passes   44.9 tok/s  elapsed    9.1 min  eta  0.10 h
+[scorer] 190/300 q  1640 passes   44.5 tok/s  elapsed    9.3 min  eta  0.09 h
+[scorer] 200/300 q  1660 passes   44.4 tok/s  elapsed    9.4 min  eta  0.08 h
+[scorer] 210/300 q  1680 passes   44.2 tok/s  elapsed    9.6 min  eta  0.07 h
+[scorer] 220/300 q  1700 passes   44.1 tok/s  elapsed    9.7 min  eta  0.06 h
+[scorer] 230/300 q  1720 passes   44.0 tok/s  elapsed    9.9 min  eta  0.05 h
+[scorer] 240/300 q  1740 passes   43.9 tok/s  elapsed   10.0 min  eta  0.04 h
+[scorer] 250/300 q  1760 passes   43.8 tok/s  elapsed   10.1 min  eta  0.03 h
+[scorer] 260/300 q  1780 passes   43.7 tok/s  elapsed   10.3 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   43.5 tok/s  elapsed   10.4 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   43.4 tok/s  elapsed   10.6 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   43.3 tok/s  elapsed   10.7 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   43.2 tok/s  elapsed   10.9 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 28144 tok, 43.2 tok/s in 10.9 min
+[audit] job banks/utility/test_in 2026-12-10T16:18:36.219747Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   49.1 tok/s  elapsed    0.9 min  eta  0.31 h
+[scorer] 20/225 q  320 passes   48.8 tok/s  elapsed    1.6 min  eta  0.27 h
+[scorer] 30/225 q  480 passes   49.7 tok/s  elapsed    2.4 min  eta  0.26 h
+[scorer] 40/225 q  640 passes   49.0 tok/s  elapsed    3.2 min  eta  0.25 h
+[scorer] 50/225 q  800 passes   49.2 tok/s  elapsed    4.0 min  eta  0.23 h
+[scorer] 60/225 q  960 passes   49.4 tok/s  elapsed    4.8 min  eta  0.22 h
+[scorer] 70/225 q  1120 passes   48.8 tok/s  elapsed    5.6 min  eta  0.21 h
+[scorer] 80/225 q  1280 passes   49.1 tok/s  elapsed    6.3 min  eta  0.19 h
+[scorer] 90/225 q  1440 passes   48.9 tok/s  elapsed    7.2 min  eta  0.18 h
+[scorer] 100/225 q  1600 passes   48.7 tok/s  elapsed    8.0 min  eta  0.17 h
+[scorer] 110/225 q  1760 passes   49.1 tok/s  elapsed    8.8 min  eta  0.15 h
+[scorer] 120/225 q  1920 passes   49.0 tok/s  elapsed    9.6 min  eta  0.14 h
+[scorer] 130/225 q  2080 passes   48.9 tok/s  elapsed   10.5 min  eta  0.13 h
+[scorer] 140/225 q  2240 passes   49.2 tok/s  elapsed   11.3 min  eta  0.11 h
+[scorer] 150/225 q  2400 passes   49.3 tok/s  elapsed   12.1 min  eta  0.10 h
+[scorer] 160/225 q  2560 passes   49.0 tok/s  elapsed   13.0 min  eta  0.09 h
+[scorer] 170/225 q  2720 passes   49.1 tok/s  elapsed   13.8 min  eta  0.07 h
+[scorer] 180/225 q  2880 passes   49.1 tok/s  elapsed   14.6 min  eta  0.06 h
+[scorer] 190/225 q  3040 passes   49.0 tok/s  elapsed   15.5 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   49.1 tok/s  elapsed   16.3 min  eta  0.03 h
+[scorer] 210/225 q  3360 passes   49.1 tok/s  elapsed   17.1 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   49.0 tok/s  elapsed   18.0 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 54103 tok, 49.2 tok/s in 18.3 min
+[audit] job banks/utility/test_oos_native 2026-12-10T16:36:56.828199Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   48.4 tok/s  elapsed    0.9 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   48.5 tok/s  elapsed    1.8 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   51.6 tok/s  elapsed    2.7 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   50.9 tok/s  elapsed    3.6 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   50.1 tok/s  elapsed    4.5 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   51.2 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16228 tok, 51.2 tok/s in 5.3 min
+[audit] job banks/utility/test_oos_unknown 2026-12-10T16:42:13.818468Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   45.4 tok/s  elapsed    0.8 min  eta  0.07 h
+[scorer] 20/60 q  320 passes   46.6 tok/s  elapsed    1.7 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   50.5 tok/s  elapsed    2.5 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   49.5 tok/s  elapsed    3.4 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   48.8 tok/s  elapsed    4.3 min  eta  0.01 h
+[scorer] 60/60 q  960 passes   50.0 tok/s  elapsed    5.0 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 15108 tok, 50.0 tok/s in 5.0 min
+[audit] job banks/work/cal_val 2026-12-10T16:47:16.910289Z
+[scorer] queries=300 done=0 to_do=300 labels=16
+[scorer] 10/300 q  160 passes   49.4 tok/s  elapsed    1.0 min  eta  0.46 h
+[scorer] 20/300 q  320 passes   48.9 tok/s  elapsed    1.9 min  eta  0.45 h
+[scorer] 30/300 q  480 passes   52.6 tok/s  elapsed    2.8 min  eta  0.41 h
+[scorer] 40/300 q  640 passes   51.6 tok/s  elapsed    3.7 min  eta  0.40 h
+[scorer] 50/300 q  800 passes   50.8 tok/s  elapsed    4.7 min  eta  0.39 h
+[scorer] 60/300 q  960 passes   52.4 tok/s  elapsed    5.5 min  eta  0.37 h
+[scorer] 70/300 q  1120 passes   51.8 tok/s  elapsed    6.4 min  eta  0.35 h
+[scorer] 80/300 q  1280 passes   52.2 tok/s  elapsed    7.3 min  eta  0.33 h
+[scorer] 90/300 q  1440 passes   52.4 tok/s  elapsed    8.2 min  eta  0.32 h
+[scorer] 100/300 q  1460 passes   52.1 tok/s  elapsed    8.3 min  eta  0.28 h
+[scorer] 110/300 q  1480 passes   51.3 tok/s  elapsed    8.6 min  eta  0.25 h
+[scorer] 120/300 q  1500 passes   50.6 tok/s  elapsed    8.8 min  eta  0.22 h
+[scorer] 130/300 q  1520 passes   50.2 tok/s  elapsed    9.0 min  eta  0.20 h
+[scorer] 140/300 q  1540 passes   49.8 tok/s  elapsed    9.2 min  eta  0.17 h
+[scorer] 150/300 q  1560 passes   49.4 tok/s  elapsed    9.4 min  eta  0.16 h
+[scorer] 160/300 q  1580 passes   48.9 tok/s  elapsed    9.6 min  eta  0.14 h
+[scorer] 170/300 q  1600 passes   48.6 tok/s  elapsed    9.8 min  eta  0.12 h
+[scorer] 180/300 q  1620 passes   48.4 tok/s  elapsed    9.9 min  eta  0.11 h
+[scorer] 190/300 q  1640 passes   48.1 tok/s  elapsed   10.1 min  eta  0.10 h
+[scorer] 200/300 q  1660 passes   47.9 tok/s  elapsed   10.3 min  eta  0.09 h
+[scorer] 210/300 q  1680 passes   47.8 tok/s  elapsed   10.4 min  eta  0.07 h
+[scorer] 220/300 q  1700 passes   47.5 tok/s  elapsed   10.6 min  eta  0.06 h
+[scorer] 230/300 q  1720 passes   47.2 tok/s  elapsed   10.8 min  eta  0.05 h
+[scorer] 240/300 q  1740 passes   47.1 tok/s  elapsed   10.9 min  eta  0.05 h
+[scorer] 250/300 q  1760 passes   47.0 tok/s  elapsed   11.1 min  eta  0.04 h
+[scorer] 260/300 q  1780 passes   46.9 tok/s  elapsed   11.2 min  eta  0.03 h
+[scorer] 270/300 q  1800 passes   46.5 tok/s  elapsed   11.5 min  eta  0.02 h
+[scorer] 280/300 q  1820 passes   46.3 tok/s  elapsed   11.6 min  eta  0.01 h
+[scorer] 290/300 q  1840 passes   46.2 tok/s  elapsed   11.8 min  eta  0.01 h
+[scorer] 300/300 q  1860 passes   45.8 tok/s  elapsed   12.0 min  eta  0.00 h
+[scorer] finished: wrote 300 q, 1860 passes, 33052 tok, 45.8 tok/s in 12.0 min
+[audit] job banks/work/test_in 2026-12-10T16:59:18.026241Z
+[scorer] queries=225 done=0 to_do=225 labels=16
+[scorer] 10/225 q  160 passes   49.1 tok/s  elapsed    1.0 min  eta  0.34 h
+[scorer] 20/225 q  320 passes   49.4 tok/s  elapsed    1.9 min  eta  0.32 h
+[scorer] 30/225 q  480 passes   51.3 tok/s  elapsed    2.7 min  eta  0.29 h
+[scorer] 40/225 q  640 passes   50.9 tok/s  elapsed    3.6 min  eta  0.27 h
+[scorer] 50/225 q  800 passes   51.1 tok/s  elapsed    4.6 min  eta  0.27 h
+[scorer] 60/225 q  960 passes   51.9 tok/s  elapsed    5.3 min  eta  0.24 h
+[scorer] 70/225 q  1120 passes   51.5 tok/s  elapsed    6.3 min  eta  0.23 h
+[scorer] 80/225 q  1280 passes   51.3 tok/s  elapsed    7.2 min  eta  0.22 h
+[scorer] 90/225 q  1440 passes   52.0 tok/s  elapsed    8.0 min  eta  0.20 h
+[scorer] 100/225 q  1600 passes   51.5 tok/s  elapsed    9.0 min  eta  0.19 h
+[scorer] 110/225 q  1760 passes   51.5 tok/s  elapsed   10.0 min  eta  0.17 h
+[scorer] 120/225 q  1920 passes   52.0 tok/s  elapsed   10.8 min  eta  0.16 h
+[scorer] 130/225 q  2080 passes   51.6 tok/s  elapsed   11.7 min  eta  0.14 h
+[scorer] 140/225 q  2240 passes   51.5 tok/s  elapsed   12.6 min  eta  0.13 h
+[scorer] 150/225 q  2400 passes   51.8 tok/s  elapsed   13.4 min  eta  0.11 h
+[scorer] 160/225 q  2560 passes   51.7 tok/s  elapsed   14.4 min  eta  0.10 h
+[scorer] 170/225 q  2720 passes   51.6 tok/s  elapsed   15.4 min  eta  0.08 h
+[scorer] 180/225 q  2880 passes   52.0 tok/s  elapsed   16.2 min  eta  0.07 h
+[scorer] 190/225 q  3040 passes   51.8 tok/s  elapsed   17.1 min  eta  0.05 h
+[scorer] 200/225 q  3200 passes   51.8 tok/s  elapsed   18.0 min  eta  0.04 h
+[scorer] 210/225 q  3360 passes   52.1 tok/s  elapsed   18.9 min  eta  0.02 h
+[scorer] 220/225 q  3520 passes   51.9 tok/s  elapsed   19.8 min  eta  0.01 h
+[scorer] finished: wrote 225 q, 3600 passes, 62821 tok, 51.9 tok/s in 20.2 min
+[audit] job banks/work/test_oos_native 2026-12-10T17:19:27.353769Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   51.6 tok/s  elapsed    1.0 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   51.1 tok/s  elapsed    1.9 min  eta  0.06 h
+[scorer] 30/60 q  480 passes   52.7 tok/s  elapsed    2.7 min  eta  0.04 h
+[scorer] 40/60 q  640 passes   51.6 tok/s  elapsed    3.6 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   51.3 tok/s  elapsed    4.6 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   52.0 tok/s  elapsed    5.3 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16572 tok, 52.0 tok/s in 5.3 min
+[audit] job banks/work/test_oos_unknown 2026-12-10T17:24:45.768234Z
+[scorer] queries=60 done=0 to_do=60 labels=16
+[scorer] 10/60 q  160 passes   50.3 tok/s  elapsed    1.0 min  eta  0.08 h
+[scorer] 20/60 q  320 passes   51.2 tok/s  elapsed    2.0 min  eta  0.07 h
+[scorer] 30/60 q  480 passes   52.5 tok/s  elapsed    2.8 min  eta  0.05 h
+[scorer] 40/60 q  640 passes   51.6 tok/s  elapsed    3.7 min  eta  0.03 h
+[scorer] 50/60 q  800 passes   51.3 tok/s  elapsed    4.6 min  eta  0.02 h
+[scorer] 60/60 q  960 passes   52.3 tok/s  elapsed    5.4 min  eta  0.00 h
+[scorer] finished: wrote 60 q, 960 passes, 16988 tok, 52.3 tok/s in 5.4 min
