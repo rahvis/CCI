@@ -57,13 +57,18 @@ python analysis/scripts/ccr_live_eval.py --base https://127.0.0.1 --cert /opt/cc
 `tools/verify/registry.json` pins the configuration digest of the deployment the paper reports; a new deployment of the same commit gives the same digest
 (the table root was identical in two independent ceremonies), a different commit of `src/webapp` gives a new one (`release/pin_release.py` adds it).
 
+The demo sits behind an optional access password that the TLS front end checks (`src/tls-proxy/server.js`, installed by `deploy-ccr.sh`). Its SHA-256 is set once on the VM with
+`sudo infra/ccr-gate-domain.sh gate` (the same script sets up a public domain with a Let's Encrypt certificate), stays in `/etc/cci/tls-proxy.env` across redeploys, and is not in this repository.
+`bash src/tls-proxy/test-proxy.sh` tests the gate, the certificates (SNI), the ACME challenges, the redirects and streaming locally with throw-away certificates (needs node, curl and openssl).
+None of this touches the attested service (`src/webapp`) or its configuration digest.
+
 ## 4. Python <-> TypeScript parity
 `analysis/scripts/ccr_parity_vectors.py` writes `src/webapp/lib/ccr/parity.json`; `npm test` checks that the TypeScript
 service reproduces canonical JSON, hashes, text normalisation, fixed-point conversion, p-values and decisions exactly.
 
 ## 5. Logs and evidence of the VM runs
 `results/vm_logs/` holds the logs of everything that ran on the confidential VM (scoring queues, deployments, the live evaluation, service journals, system logs, configuration as
-deployed, attestation artifacts) as a sanitised copy: see its `README.md` and `REDACTIONS.md`. Two checks:
+deployed, attestation artifacts) as a sanitised copy: see its `README.md` and `REDACTIONS.md`; `results/vm_logs/audited_run_<run>/` has the VM's own system logs around the audited run. Two checks:
 ```bash
 cd results/scores && sha256sum -c ../vm_logs/1_scoring_runs/score_files.sha256       # the released score files are what the VM produced
 mkdir /tmp/proofs && tar xzf results/vm_logs/3_live_evaluation_E6/live_outputs/proofs.tar.gz -C /tmp/proofs

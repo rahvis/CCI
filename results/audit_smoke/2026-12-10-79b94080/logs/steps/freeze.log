@@ -1,0 +1,7 @@
+$ ~/ccr/venv-an/bin/python ~/ccr/audit_smoke/repo/analysis/scripts/ccr_freeze.py ~/ccr/audit_runs/smoke2/logs/plan_bundle.sha256
+--- stdout
+8da44be87fe12722bd67c5764f3dc2fb1a2bd14be827410e62a9bbcc3b0e8f06 43 files
+
+--- stderr
+
+--- exit 0

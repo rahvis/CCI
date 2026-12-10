@@ -1,0 +1,3 @@
+node v20.20.2
+git git version 2.34.1
+attestation_client_sha256 8c21ea95ea388b8bbe6c74b878f0fb58122d85c1812eadef5955550cc151f6f4

@@ -77,6 +77,9 @@ python tools/audit/verify_run.py results/audit/<run> --online        # also: the
 python tools/audit/verify_run.py results/audit/<run> --rederive      # also runs the released analysis again and compares results.json and the paper's macros
 ```
 
+`--rederive` runs the released analysis, so it needs that package's dependencies (`pip install -e analysis`: numpy, scipy, matplotlib). Without them the step reports an import error as a failed check
+(and the verdict is `VERIFICATION FAILED`) although nothing is wrong with the run: install them and run it again.
+
 Verdicts: `VERIFIED` (every load-bearing check ran and passed; exit 0), `INCOMPLETE` (nothing failed but a load-bearing check could not run, for example without `cryptography`; exit 2),
 `VERIFICATION FAILED` (exit 1), `CONSISTENT` (a smoke or dry run: internally consistent, not evidence of an experiment). A report line is PASS / FAIL / WARN / INFO / SKIP.
 The verifier imports nothing from the code it audits; the chain check, the prompt rebuild (`Intent: <label>\nQuery: <text>`, checked against `spec.json`), the span arithmetic (sum of the
@@ -137,3 +140,5 @@ tamper-evident but not tied to hardware or a trusted clock, and the verifier say
 | first execution | all 95,860 prompt scores bit-identical to those of 2026-12-08; every statistic in `results.json` equal; only the bootstrap intervals (the records are in another order), timings and compute hours differ (`<run>.COMPARISON.md`) |
 | replay, canaries | 90 seeded queries (1,104 prompts) re-scored after the run: all bit-identical; 6 canary evaluations bit-identical |
 | Azure control plane | no management operation on the VM from 07:00 to 19:00 UTC (`<run>.azure_activity_log.json`) |
+| the VM's own logs | `results/vm_logs/audited_run_2026-12-10-e4f016ca/`: `auth.log` (ssh and sudo), syslog, the journals of the model server, web service and proxy, `dmesg`, `dpkg.log`, sanitised afterwards (not hash-chained); all 55 attestation-request hashes occur in its sudo records |
+| rehearsal | `results/audit_smoke/2026-12-10-79b94080/`: the smoke run on the VM just before the real one (verdict `CONSISTENT`, not evidence of an experiment); see its README |

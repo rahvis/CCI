@@ -1,0 +1,732 @@
+[    0.000000] Linux version 6.8.0-1064-azure-fde (buildd@lcy02-amd64-111) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #71~22.04.1-Ubuntu SMP Fri Aug  7 03:35:17 UTC 2026 (Ubuntu 6.8.0-1064.71~22.04.1-azure-fde 6.8.12)
+[    0.000000] Command line: snapd_recovery_mode=cloudimg-rootfs console=tty1 console=ttyS0 earlyprintk=ttyS0
+[    0.000000] KERNEL supported cpus:
+[    0.000000]   Intel GenuineIntel
+[    0.000000]   AMD AuthenticAMD
+[    0.000000]   Hygon HygonGenuine
+[    0.000000]   Centaur CentaurHauls
+[    0.000000]   zhaoxin   Shanghai  
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000000c0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x00000000019fffff] usable
+[    0.000000] BIOS-e820: [mem 0x0000000002200000-0x0000000005ecafff] usable
+[    0.000000] BIOS-e820: [mem 0x0000000005ecb000-0x0000000005eccfff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000005ecd000-0x0000000005ef3fff] usable
+[    0.000000] BIOS-e820: [mem 0x0000000005ef4000-0x00000000062f3fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000062f4000-0x00000000bec86fff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000bec87000-0x00000000bec92fff] ACPI data
+[    0.000000] BIOS-e820: [mem 0x00000000bec93000-0x00000000becf0fff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000becf1000-0x00000000becf8fff] ACPI NVS
+[    0.000000] BIOS-e820: [mem 0x00000000becf9000-0x00000000bff1efff] usable
+[    0.000000] BIOS-e820: [mem 0x00000000bff1f000-0x00000000bffc8fff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000bffc9000-0x00000000bfffafff] ACPI data
+[    0.000000] BIOS-e820: [mem 0x00000000bfffb000-0x00000000bfffefff] ACPI NVS
+[    0.000000] BIOS-e820: [mem 0x00000000bffff000-0x00000000bfffffff] usable
+[    0.000000] BIOS-e820: [mem 0x0000000100000000-0x000000043fffffff] usable
+[    0.000000] printk: legacy bootconsole [earlyser0] enabled
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] APIC: Static calls initialized
+[    0.000000] efi: EFI v2.7 by Microsoft
+[    0.000000] efi: ACPI=0xbfffa000 ACPI 2.0=0xbfffa014 SMBIOS=0xbff88000 SMBIOS 3.0=0xbff86000 TPMFinalLog=0xbecf1000 MEMATTR=0xbecb9118 MOKvar=0xbff84000 INITRD=0xbeca7598 RNG=0xbffd2018 TPMEventLog=0xbec87018 
+[    0.000000] random: crng init done
+[    0.000000] secureboot: Secure boot enabled
+[    0.000000] Kernel is locked down from EFI Secure Boot mode; see man kernel_lockdown.7
+[    0.000000] SMBIOS 3.1.0 present.
+[    0.000000] DMI: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS Hyper-V UEFI Release v4.1 01/08/2026
+[    0.000000] Hypervisor detected: Microsoft Hyper-V
+[    0.000000] Hyper-V: privilege flags low 0xa7e, high 0x688000, hints 0x200e2c, misc 0x4018c110
+[    0.000000] Hyper-V: HV timer won't be used due to unstable TSC
+[    0.000000] Hyper-V: Host Build 10.0.26102.1438-1-0
+[    0.000000] Hyper-V: Isolation Config: Group A 0x1, Group B 0xba2
+[    0.000000] Hyper-V: Nested features: 0x0
+[    0.000000] Hyper-V: LAPIC Timer Frequency: 0x30d40
+[    0.000000] Hyper-V: Using hypercall for remote TLB flush
+[    0.000000] clocksource: hyperv_clocksource_tsc_page: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[    0.000001] clocksource: hyperv_clocksource_msr: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[    0.005409] tsc: Marking TSC unstable due to running on Hyper-V
+[    0.008575] tsc: Detected 2445.431 MHz processor
+[    0.010768] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[    0.010771] e820: remove [mem 0x000a0000-0x000fffff] usable
+[    0.010792] last_pfn = 0x440000 max_arch_pfn = 0x400000000
+[    0.013449] MTRR map: 0 entries (0 fixed + 0 variable; max 0), built from 0 variable MTRRs
+[    0.017560] MTRRs set to read-only
+[    0.019417] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.023949] x2apic: enabled by BIOS, switching to x2apic ops
+[    0.026874] last_pfn = 0xc0000 max_arch_pfn = 0x400000000
+[    0.034167] software IO TLB: SWIOTLB bounce buffer size adjusted to 982MB
+[    0.034179] Using GB pages for direct mapping
+[    0.040572] secureboot: Secure boot enabled
+[    0.042556] RAMDISK: [mem 0xb492a000-0xb6f79fff]
+[    0.044893] ACPI: Early table checksum verification disabled
+[    0.047653] ACPI: RSDP 0x00000000BFFFA014 000024 (v02 VRTUAL)
+[    0.050475] ACPI: XSDT 0x00000000BFFF90E8 00005C (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.054636] ACPI: FACP 0x00000000BFFF8000 000114 (v06 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.059050] ACPI: DSDT 0x00000000BFFD6000 01E22B (v02 MSFTVM DSDT01   00000001 INTL 20230628)
+[    0.063309] ACPI: OEM0 0x00000000BFFF7000 000064 (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.067766] ACPI: SPCR 0x00000000BFFF6000 000050 (v02 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.072105] ACPI: WAET 0x00000000BFFF5000 000028 (v01 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.076447] ACPI: APIC 0x00000000BFFD5000 000068 (v04 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.080692] ACPI: SRAT 0x00000000BFFD4000 000200 (v02 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[    0.084854] ACPI: TPM2 0x00000000BFFD3000 000034 (v03 VRTUAL VTPM     00000001 MSFT 00000001)
+[    0.090166] ACPI: Reserving FACP table memory at [mem 0xbfff8000-0xbfff8113]
+[    0.094050] ACPI: Reserving DSDT table memory at [mem 0xbffd6000-0xbfff422a]
+[    0.097747] ACPI: Reserving OEM0 table memory at [mem 0xbfff7000-0xbfff7063]
+[    0.101069] ACPI: Reserving SPCR table memory at [mem 0xbfff6000-0xbfff604f]
+[    0.105116] ACPI: Reserving WAET table memory at [mem 0xbfff5000-0xbfff5027]
+[    0.108595] ACPI: Reserving APIC table memory at [mem 0xbffd5000-0xbffd5067]
+[    0.111951] ACPI: Reserving SRAT table memory at [mem 0xbffd4000-0xbffd41ff]
+[    0.115718] ACPI: Reserving TPM2 table memory at [mem 0xbffd3000-0xbffd3033]
+[    0.119668] APIC: Switched APIC routing to: physical x2apic
+[    0.122362] SRAT: PXM 0 -> APIC 0x00 -> Node 0
+[    0.124526] SRAT: PXM 0 -> APIC 0x01 -> Node 0
+[    0.126744] SRAT: PXM 0 -> APIC 0x02 -> Node 0
+[    0.128983] SRAT: PXM 0 -> APIC 0x03 -> Node 0
+[    0.131094] ACPI: SRAT: Node 0 PXM 0 [mem 0x00000000-0xbfffffff] hotplug
+[    0.135105] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000-0x43fffffff] hotplug
+[    0.138566] ACPI: SRAT: Node 0 PXM 0 [mem 0x440000000-0xfdfffffff] hotplug
+[    0.142078] ACPI: SRAT: Node 0 PXM 0 [mem 0x1000000000-0xfcffffffff] hotplug
+[    0.145686] ACPI: SRAT: Node 0 PXM 0 [mem 0x10000000000-0x1ffffffffff] hotplug
+[    0.149812] ACPI: SRAT: Node 0 PXM 0 [mem 0x20000000000-0x3ffffffffff] hotplug
+[    0.153563] ACPI: SRAT: Node 0 PXM 0 [mem 0x40000000000-0x7ffffffffff] hotplug
+[    0.157159] ACPI: SRAT: Node 0 PXM 0 [mem 0x80000000000-0xfffffffffff] hotplug
+[    0.160765] ACPI: SRAT: Node 0 PXM 0 [mem 0x100000000000-0x1fffffffffff] hotplug
+[    0.164485] ACPI: SRAT: Node 0 PXM 0 [mem 0x200000000000-0x3fffffffffff] hotplug
+[    0.168560] NUMA: Node 0 [mem 0x00000000-0xbfffffff] + [mem 0x100000000-0x43fffffff] -> [mem 0x00000000-0x43fffffff]
+[    0.174411] NODE_DATA(0) allocated [mem 0x43ffd2000-0x43fffcfff]
+[    0.177491] Zone ranges:
+[    0.178517]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.181748]   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+[    0.184775]   Normal   [mem 0x0000000100000000-0x000000043fffffff]
+[    0.187889]   Device   empty
+[    0.189439] Movable zone start for each node
+[    0.191577] Early memory node ranges
+[    0.193439]   node   0: [mem 0x0000000000001000-0x000000000009ffff]
+[    0.197312]   node   0: [mem 0x0000000000100000-0x00000000019fffff]
+[    0.200463]   node   0: [mem 0x0000000002200000-0x0000000005ecafff]
+[    0.203733]   node   0: [mem 0x0000000005ecd000-0x0000000005ef3fff]
+[    0.206975]   node   0: [mem 0x00000000062f4000-0x00000000bec86fff]
+[    0.209981]   node   0: [mem 0x00000000bec93000-0x00000000becf0fff]
+[    0.213232]   node   0: [mem 0x00000000becf9000-0x00000000bff1efff]
+[    0.216330]   node   0: [mem 0x00000000bffff000-0x00000000bfffffff]
+[    0.219411]   node   0: [mem 0x0000000100000000-0x000000043fffffff]
+[    0.222309] Initmem setup node 0 [mem 0x0000000000001000-0x000000043fffffff]
+[    0.225723] On node 0, zone DMA: 1 pages in unavailable ranges
+[    0.228389] On node 0, zone DMA: 96 pages in unavailable ranges
+[    0.231353] On node 0, zone DMA32: 2048 pages in unavailable ranges
+[    0.234405] On node 0, zone DMA32: 2 pages in unavailable ranges
+[    0.241208] On node 0, zone DMA32: 1024 pages in unavailable ranges
+[    0.244427] On node 0, zone DMA32: 12 pages in unavailable ranges
+[    0.247428] On node 0, zone DMA32: 8 pages in unavailable ranges
+[    0.250418] On node 0, zone DMA32: 224 pages in unavailable ranges
+[    0.272399] ACPI: LAPIC_NMI (acpi_id[0x01] dfl dfl lint[0x1])
+[    0.275799] IOAPIC[0]: apic_id 4, version 17, address 0xfec00000, GSI 0-23
+[    0.279323] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.282672] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.286195] ACPI: SPCR: console: uart,io,0x3f8,115200
+[    0.288732] smpboot: Allowing 4 CPUs, 0 hotplug CPUs
+[    0.291484] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[    0.295134] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000fffff]
+[    0.298902] PM: hibernation: Registered nosave memory: [mem 0x01a00000-0x021fffff]
+[    0.303095] PM: hibernation: Registered nosave memory: [mem 0x05ecb000-0x05eccfff]
+[    0.307478] PM: hibernation: Registered nosave memory: [mem 0x05ef4000-0x062f3fff]
+[    0.311214] PM: hibernation: Registered nosave memory: [mem 0xbec87000-0xbec92fff]
+[    0.315036] PM: hibernation: Registered nosave memory: [mem 0xbecf1000-0xbecf8fff]
+[    0.318678] PM: hibernation: Registered nosave memory: [mem 0xbff1f000-0xbfffefff]
+[    0.322204] PM: hibernation: Registered nosave memory: [mem 0xc0000000-0xffffffff]
+[    0.325947] [mem 0xc0000000-0xffffffff] available for PCI devices
+[    0.328841] Booting paravirtualized kernel on Hyper-V
+[    0.331349] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+[    0.336249] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:4 nr_cpu_ids:4 nr_node_ids:1
+[    0.340437] percpu: Embedded 85 pages/cpu s225280 r8192 d114688 u524288
+[    0.343590] pcpu-alloc: s225280 r8192 d114688 u524288 alloc=1*2097152
+[    0.343593] pcpu-alloc: [0] 0 1 2 3 
+[    0.343627] Hyper-V: PV spinlocks disabled
+[    0.345540] Kernel command line: snapd_recovery_mode=cloudimg-rootfs console=tty1 console=ttyS0 earlyprintk=ttyS0
+[    0.350543] Unknown kernel command line parameters "snapd_recovery_mode=cloudimg-rootfs", will be passed to user space.
+[    0.356873] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[    0.361401] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.365249] Fallback order for Node 0: 0 
+[    0.365253] Built 1 zonelists, mobility grouping on.  Total pages: 4123699
+[    0.370386] Policy zone: Normal
+[    0.371883] mem auto-init: stack:off, heap alloc:on, heap free:off
+[    0.374813] software IO TLB: area num 4.
+[    0.376787] software IO TLB: SWIOTLB bounce buffer size roundup to 1024MB
+[    0.528878] Memory: 15294204K/16763556K available (22528K kernel code, 4466K rwdata, 14276K rodata, 5068K init, 4616K bss, 1469092K reserved, 0K cma-reserved)
+[    0.540405] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.545578] ftrace: allocating 59392 entries in 232 pages
+[    0.560864] ftrace: allocated 232 pages with 4 groups
+[    0.563571] rcu: Hierarchical RCU implementation.
+[    0.565600] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=4.
+[    0.568790] 	Rude variant of Tasks RCU enabled.
+[    0.571088] 	Tracing variant of Tasks RCU enabled.
+[    0.573392] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[    0.577452] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.580857] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.585204] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.592453] NR_IRQS: 524544, nr_irqs: 440, preallocated irqs: 0
+[    0.595373] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.599180] Console: colour dummy device 80x25
+[    0.601275] printk: legacy console [tty1] enabled
+[    0.603894] printk: legacy console [ttyS0] enabled
+[    0.608467] printk: legacy bootconsole [earlyser0] disabled
+[    0.613656] ACPI: Core revision 20230628
+[    0.615688] APIC: Switch to symmetric I/O mode setup
+[    0.620616] Hyper-V: Using IPI hypercalls
+[    0.622831] APIC: send_IPI() replaced with hv_send_ipi()
+[    0.625480] APIC: send_IPI_mask() replaced with hv_send_ipi_mask()
+[    0.628454] APIC: send_IPI_mask_allbutself() replaced with hv_send_ipi_mask_allbutself()
+[    0.632244] APIC: send_IPI_allbutself() replaced with hv_send_ipi_allbutself()
+[    0.635803] APIC: send_IPI_all() replaced with hv_send_ipi_all()
+[    0.640682] APIC: send_IPI_self() replaced with hv_send_ipi_self()
+[    0.643880] Hyper-V: Using enlightened APIC (x2apic mode)
+[    0.643898] APIC: eoi() replaced with hv_apic_eoi_write()
+[    0.649724] Calibrating delay loop (skipped), value calculated using timer frequency.. 4890.86 BogoMIPS (lpj=2445431)
+[    0.650722] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[    0.650722] Last level iTLB entries: 4KB 512, 2MB 512, 4MB 256
+[    0.650722] Last level dTLB entries: 4KB 2048, 2MB 2048, 4MB 1024, 1GB 0
+[    0.650722] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.650722] Spectre V2 : Mitigation: Retpolines
+[    0.650722] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT
+[    0.650722] Speculative Store Bypass: Vulnerable
+[    0.650722] Speculative Return Stack Overflow: IBPB-extending microcode not applied!
+[    0.650722] Speculative Return Stack Overflow: WARNING: See https://kernel.org/doc/html/latest/admin-guide/hw-vuln/srso.html for mitigation options.
+[    0.650722] active return thunk: srso_alias_return_thunk
+[    0.650722] Speculative Return Stack Overflow: Vulnerable: Safe RET, no microcode
+[    0.650722] Transient Scheduler Attacks: Forcing mitigation on in a VM
+[    0.650722] Transient Scheduler Attacks: Vulnerable: Clear CPU buffers attempted, no microcode
+[    0.650722] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.650722] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.650722] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.650722] x86/fpu: Supporting XSAVE feature 0x800: 'Control-flow User registers'
+[    0.650722] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.650722] x86/fpu: xstate_offset[11]:  832, xstate_sizes[11]:   16
+[    0.650722] x86/fpu: Enabled xstate features 0x807, context size is 848 bytes, using 'compacted' format.
+[    0.650722] Freeing SMP alternatives memory: 48K
+[    0.650722] Memory Encryption Features active: AMD SEV
+[    0.650722] pid_max: default: 32768 minimum: 301
+[    0.650722] LSM: initializing lsm=lockdown,capability,landlock,yama,apparmor,integrity
+[    0.650722] landlock: Up and running.
+[    0.650722] Yama: becoming mindful.
+[    0.650722] AppArmor: AppArmor initialized
+[    0.650722] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.650722] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.650722] smpboot: CPU0: AMD EPYC 7763 64-Core Processor (family: 0x19, model: 0x1, stepping: 0x1)
+[    0.650971] Performance Events: PMU not available due to virtualization, using software events only.
+[    0.651742] signal: max sigframe size: 1776
+[    0.652773] rcu: Hierarchical SRCU implementation.
+[    0.653727] rcu: 	Max phase no-delay instances is 400.
+[    0.656984] NMI watchdog: Perf NMI watchdog permanently disabled
+[    0.657816] smp: Bringing up secondary CPUs ...
+[    0.658877] smpboot: x86: Booting SMP configuration:
+[    0.659739] .... node  #0, CPUs:      #2 #1 #3
+[    0.843811] smp: Brought up 1 node, 4 CPUs
+[    0.845727] smpboot: Max logical packages: 1
+[    0.846735] smpboot: Total of 4 processors activated (19563.85 BogoMIPS)
+[    0.849124] devtmpfs: initialized
+[    0.849798] x86/mm: Memory block size: 128MB
+[    0.854194] ACPI: PM: Registering ACPI NVS region [mem 0xbecf1000-0xbecf8fff] (32768 bytes)
+[    0.854752] ACPI: PM: Registering ACPI NVS region [mem 0xbfffb000-0xbfffefff] (16384 bytes)
+[    0.855812] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    0.856733] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.857821] pinctrl core: initialized pinctrl subsystem
+[    0.859029] PM: RTC time: 00:44:51, date: 2026-09-21
+[    0.860732] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.862778] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[    0.865553] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.866779] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.867738] audit: initializing netlink subsys (disabled)
+[    0.868762] audit: type=2000 audit(1789951490.219:1): state=initialized audit_enabled=0 res=1
+[    0.869014] thermal_sys: Registered thermal governor 'fair_share'
+[    0.869730] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.870727] thermal_sys: Registered thermal governor 'step_wise'
+[    0.871727] thermal_sys: Registered thermal governor 'user_space'
+[    0.872727] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.873752] cpuidle: using governor ladder
+[    0.875742] cpuidle: using governor menu
+[    0.878983] efi: Freeing EFI boot services memory: 28736K
+[    0.879730] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.880917] e820: reserve RAM buffer [mem 0x01a00000-0x03ffffff]
+[    0.880921] e820: reserve RAM buffer [mem 0x05ecb000-0x07ffffff]
+[    0.880923] e820: reserve RAM buffer [mem 0x05ef4000-0x07ffffff]
+[    0.880925] e820: reserve RAM buffer [mem 0xbec87000-0xbfffffff]
+[    0.880927] e820: reserve RAM buffer [mem 0xbecf1000-0xbfffffff]
+[    0.880929] e820: reserve RAM buffer [mem 0xbff1f000-0xbfffffff]
+[    0.881155] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[    0.885833] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.889728] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.892727] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.895727] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.918808] fbcon: Taking over console
+[    0.919756] ACPI: Added _OSI(Module Device)
+[    0.922733] ACPI: Added _OSI(Processor Device)
+[    0.924727] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.954693] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.958853] ACPI: _OSC evaluation for CPUs failed, trying _PDC
+[    0.961906] ACPI: Interpreter enabled
+[    0.963741] ACPI: PM: (supports S0)
+[    0.965727] ACPI: Using IOAPIC for interrupt routing
+[    0.967828] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.972728] PCI: Ignoring E820 reservations for host bridge windows
+[    0.978141] iommu: Default domain type: Translated
+[    0.980729] iommu: DMA domain TLB invalidation policy: lazy mode
+[    0.984031] SCSI subsystem initialized
+[    0.985767] libata version 3.00 loaded.
+[    0.985797] ACPI: bus type USB registered
+[    0.987751] usbcore: registered new interface driver usbfs
+[    0.990739] usbcore: registered new interface driver hub
+[    0.993737] usbcore: registered new device driver usb
+[    0.995758] pps_core: LinuxPPS API ver. 1 registered
+[    0.998726] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <<redacted-email-0001>>
+[    1.002732] PTP clock support registered
+[    1.005783] EDAC MC: Ver: 3.0.0
+[    1.007833] efivars: Registered efivars operations
+[    1.009841] hv_vmbus: hv_mmio=[mem 0xc0000000-0xfed3ffff],[mem 0xfe0000000-0xfffffffff] fb=[mem 0xc0000000-0xc7ffffff]
+[    1.016937] hv_vmbus: Vmbus version:5.3
+[    1.018896] hv_vmbus: Invalid offer 2 from the host supporting isolation
+[    1.018824] NetLabel: Initializing
+[    1.020730] NetLabel:  domain hash size = 128
+[    1.023726] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    1.025755] NetLabel:  unlabeled traffic allowed by default
+[    1.028861] mctp: management component transport protocol core
+[    1.031728] NET: Registered PF_MCTP protocol family
+[    1.035732] PCI: Using ACPI for IRQ routing
+[    1.037726] PCI: System does not support PCI
+[    1.039790] vgaarb: loaded
+[    1.040885] clocksource: Switched to clocksource hyperv_clocksource_tsc_page
+[    1.045550] VFS: Disk quotas dquot_6.6.0
+[    1.047302] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.051350] AppArmor: AppArmor Filesystem Enabled
+[    1.054302] pnp: PnP ACPI init
+[    1.056386] pnp: PnP ACPI: found 3 devices
+[    1.063385] NET: Registered PF_INET protocol family
+[    1.066346] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    1.089025] tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    1.093586] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    1.098075] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    1.102406] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    1.106132] TCP: Hash tables configured (established 131072 bind 65536)
+[    1.109590] MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+[    1.113754] UDP hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    1.117086] UDP-Lite hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    1.120579] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    1.123350] NET: Registered PF_XDP protocol family
+[    1.125518] PCI: CLS 0 bytes, default 64
+[    1.127498] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[    1.127595] Trying to unpack rootfs image as initramfs...
+[    1.130634] software IO TLB: mapped [mem 0x000000005f600000-0x000000009f600000] (1024MB)
+[    1.131216] Initialise system trusted keyrings
+[    1.139530] Key type blacklist registered
+[    1.141569] workingset: timestamp_bits=36 max_order=22 bucket_order=0
+[    1.147676] zbud: loaded
+[    1.149279] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.152443] fuse: init (API version 7.39)
+[    1.154936] integrity: Platform Keyring initialized
+[    1.157227] integrity: Machine keyring initialized
+[    1.172172] Key type asymmetric registered
+[    1.174394] Asymmetric key parser 'x509' registered
+[    1.176645] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[    1.180342] io scheduler mq-deadline registered
+[    1.183354] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    1.187410] hv_vmbus: registering driver hv_pci
+[    1.190484] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[    1.216991] 00:00: ttyS0 at I/O 0x3f8 (irq = 26, base_baud = 115200) is a 16550A
+[    1.225521] Linux agpgart interface v0.103
+[    1.244267] tpm_crb MSFT1001:00: Disabling hwrng
+[    1.251457] loop: module loaded
+[    1.254352] hv_vmbus: registering driver hv_storvsc
+[    1.257439] Key type psk registered
+[    1.260128] scsi host0: storvsc_host_t
+[    1.260241] ACPI: bus type drm_connector registered
+[    1.260410] scsi host1: storvsc_host_t
+[    1.261266] software IO TLB: Memory encryption is active and system is using DMA bounce buffers
+[    1.265154] scsi 0:0:0:0: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[    1.267491] tun: Universal TUN/TAP device driver, 1.6
+[    1.279088] PPP generic driver version 2.4.2
+[    1.281923] i8042: PNP: No PS/2 controller found.
+[    1.284787] mousedev: PS/2 mouse device common for all mice
+[    1.288438] scsi 0:0:0:2: CD-ROM            Msft     Virtual DVD-ROM  1.0  PQ: 0 ANSI: 5
+[    1.289794] rtc_cmos 00:02: registered as rtc0
+[    1.295158] rtc_cmos 00:02: setting system clock to 2026-09-21T00:44:52 UTC (1789951492)
+[    1.299258] rtc_cmos 00:02: alarms up to one day, 114 bytes nvram
+[    1.302897] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[    1.310044] device-mapper: uevent: version 1.0.3
+[    1.312677] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: <redacted-email-0002>
+[    1.318379] amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+[    1.323746] ledtrig-cpu: registered to indicate activity on CPUs
+[    1.327015] hv_utils: Registering HyperV Utility Driver
+[    1.329900] hv_vmbus: registering driver hv_utils
+[    1.332859] hv_vmbus: registering driver hv_balloon
+[    1.335898] drop_monitor: Initializing network drop monitor service
+[    1.336168] Freeing initrd memory: 39232K
+[    1.336430] hv_utils: Heartbeat IC version 3.0
+[    1.339562] NET: Registered PF_INET6 protocol family
+[    1.339671] hv_utils: Shutdown IC version 3.2
+[    1.344257] hv_utils: TimeSync IC version 4.0
+[    1.350462] scsi 0:0:0:0: Attached scsi generic sg0 type 0
+[    1.355235] sd 0:0:0:0: [sda] 134217728 512-byte logical blocks: (68.7 GB/64.0 GiB)
+[    1.355474] sr 0:0:0:2: [sr0] scsi-1 drive
+[    1.359525] sd 0:0:0:0: [sda] 4096-byte physical blocks
+[    1.361883] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    1.363460] Segment Routing with IPv6
+[    1.363474] In-situ OAM (IOAM) with IPv6
+[    1.363506] NET: Registered PF_PACKET protocol family
+[    1.363609] Key type dns_resolver registered
+[    1.368737] sd 0:0:0:0: [sda] Write Protect is off
+[    1.372247] sr 0:0:0:2: Attached scsi CD-ROM sr0
+[    1.372884] sd 0:0:0:0: [sda] Mode Sense: 0f 00 10 00
+[    1.373446] IPI shorthand broadcast: enabled
+[    1.375830] sd 0:0:0:0: [sda] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[    1.375919] sr 0:0:0:2: Attached scsi generic sg1 type 5
+[    1.377756] kvm-guest: setup_efi_kvm_sev_migration : EFI live migration variable not found
+[    1.383905] GPT:Primary header thinks Alt. header is not at the end of the disk.
+[    1.391846] sched_clock: Marking stable (1341027700, 50604300)->(1990522600, -598890600)
+[    1.392948] GPT:8388607 != 134217727
+[    1.392950] GPT:Alternate GPT header not at the end of the disk.
+[    1.392951] GPT:8388607 != 134217727
+[    1.392952] GPT: Use GNU Parted to correct GPT errors.
+[    1.392957]  sda: sda1 sda14 sda15
+[    1.402563] registered taskstats version 1
+[    1.405570] sd 0:0:0:0: [sda] Attached SCSI disk
+[    1.418000] Loading compiled-in X.509 certificates
+[    1.421172] Loaded X.509 cert 'Build time autogenerated kernel key: c29c660b189d8a7255b119cc5ae89ea2d0001e30'
+[    1.426328] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing 2025 Kmod: d541cef61dc7e793b7eb7e899970a2eef0b5dc8c'
+[    1.433001] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[    1.438444] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing 2025 Kmod: 4627603d2357a2a3f81006370894c221175893e9'
+[    1.444403] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[    1.449204] blacklist: Loading compiled-in revocation X.509 certificates
+[    1.452374] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[    1.457202] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[    1.463239] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[    1.468715] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[    1.473693] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[    1.480385] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[    1.485678] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[    1.491041] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[    1.503501] Key type .fscrypt registered
+[    1.505520] Key type fscrypt-provisioning registered
+[    1.508335] Key type trusted registered
+[    1.517043] cryptd: max_cpu_qlen set to 1000
+[    1.522659] AVX2 version of gcm_enc/dec engaged.
+[    1.525400] AES CTR mode by8 optimization enabled
+[    1.542939] Key type encrypted registered
+[    1.545229] AppArmor: AppArmor sha256 policy hashing enabled
+[    1.549195] integrity: Loading X.509 certificate: UEFI:db
+[    1.551956] integrity: Loaded X.509 cert 'Microsoft Corporation UEFI CA 2011: 13adbf4309bd82709c8cd54f316ed522988a1bd4'
+[    1.557766] integrity: Loading X.509 certificate: UEFI:db
+[    1.560483] integrity: Loaded X.509 cert 'Microsoft UEFI CA 2023: 81aa6b3244c935bce0d6628af39827421e32497d'
+[    1.565561] integrity: Loading X.509 certificate: UEFI:db
+[    1.568033] integrity: Loaded X.509 cert 'Microsoft Corporation: Azure Services Linux Kmod PCA: 697cc4f41a2209a7abd0604c1f196f4d8c5735d9'
+[    1.576698] integrity: Loading X.509 certificate: UEFI:MokListRT (MOKvar table)
+[    1.580810] integrity: Loaded X.509 cert 'Canonical Ltd. Master Certificate Authority: ad91990bc22ab1f517048c23b6655a268e345a63'
+[    1.586873] Loading compiled-in module X.509 certificates
+[    1.590076] Loaded X.509 cert 'Build time autogenerated kernel key: c29c660b189d8a7255b119cc5ae89ea2d0001e30'
+[    1.595121] ima: Allocated hash algorithm: sha256
+[    1.599439] audit: type=1807 audit(1789951494.341:2): action=measure func=KEXEC_KERNEL_CHECK res=1
+[    1.599449] evm: Initialising EVM extended attributes:
+[    1.604224] audit: type=1807 audit(1789951494.341:3): action=measure func=MODULE_CHECK res=1
+[    1.611002] evm: security.selinux
+[    1.612654] evm: security.SMACK64
+[    1.614281] evm: security.SMACK64EXEC
+[    1.615876] evm: security.SMACK64TRANSMUTE
+[    1.618104] evm: security.SMACK64MMAP
+[    1.619737] evm: security.apparmor
+[    1.621353] evm: security.ima
+[    1.622707] evm: security.capability
+[    1.624408] evm: HMAC attrs: 0x1
+[    1.626294] PM:   Magic number: 10:278:709
+[    1.636302] RAS: Correctable Errors collector initialized.
+[    1.639135] Lockdown: swapper/0: hibernation is restricted; see man kernel_lockdown.7
+[    1.643099] clk: Disabling unused clocks
+[    1.646818] Freeing unused decrypted memory: 2028K
+[    1.648262] Freeing unused kernel image (initmem) memory: 5068K
+[    1.649070] Write protecting the kernel read-only data: 36864k
+[    1.650148] Freeing unused kernel image (rodata/data gap) memory: 60K
+[    1.707040] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[    1.707880] Run /init as init process
+[    1.708360]   with arguments:
+[    1.708362]     /init
+[    1.708364]   with environment:
+[    1.708366]     HOME=/
+[    1.708368]     TERM=linux
+[    1.708369]     snapd_recovery_mode=cloudimg-rootfs
+[    1.715672] systemd[1]: Inserted module 'autofs4'
+[    1.725842] systemd[1]: systemd 249 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR -IMA -SMACK +SECCOMP -GCRYPT -GNUTLS -OPENSSL +ACL +BLKID -CURL -ELFUTILS -FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP -LIBFDISK +PCRE2 -PWQUALITY +P11KIT -QRENCODE -BZIP2 +LZ4 -XZ -ZLIB +ZSTD -XKBCOMMON -UTMP -SYSVINIT default-hierarchy=unified)
+[    1.729731] systemd[1]: Detected virtualization microsoft.
+[    1.730350] systemd[1]: Detected architecture x86-64.
+[    1.731033] systemd[1]: Running in initial RAM disk.
+[    1.732396] systemd[1]: No hostname configured, using default hostname.
+[    1.733228] systemd[1]: Hostname set to <ubuntu>.
+[    1.733951] systemd[1]: Initializing machine ID from random generator.
+[    1.778475] systemd[1]: Queued start job for default target Initrd Default Target.
+[    1.786139] systemd[1]: Created slice Slice /system/modprobe.
+[    1.788164] systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+[    1.790792] systemd[1]: Reached target Local Encrypted Volumes.
+[    1.792714] systemd[1]: Reached target Initrd /usr File System.
+[    1.794584] systemd[1]: Reached target Local File Systems.
+[    1.796377] systemd[1]: Reached target Path Units.
+[    1.797949] systemd[1]: Reached target Remote Encrypted Volumes.
+[    1.802666] systemd[1]: Reached target Remote Verity Protected Volumes.
+[    1.805340] systemd[1]: Reached target Slice Units.
+[    1.807032] systemd[1]: Reached target Swaps.
+[    1.810682] systemd[1]: Reached target Local Verity Protected Volumes.
+[    1.813170] systemd[1]: Listening on Journal Audit Socket.
+[    1.815083] systemd[1]: Listening on Journal Socket (/dev/log).
+[    1.817078] systemd[1]: Listening on Journal Socket.
+[    1.818934] systemd[1]: Listening on udev Control Socket.
+[    1.822746] systemd[1]: Listening on udev Kernel Socket.
+[    1.826668] systemd[1]: Reached target Socket Units.
+[    1.837718] systemd[1]: Mounting Huge Pages File System...
+[    1.840383] systemd[1]: Mounting POSIX Message Queue File System...
+[    1.843511] systemd[1]: Mounting Kernel Debug File System...
+[    1.846284] systemd[1]: Mounting Kernel Trace File System...
+[    1.850114] systemd[1]: Starting Journal Service...
+[    1.852566] systemd[1]: Starting Create List of Static Device Nodes...
+[    1.858559] systemd[1]: Starting Load Kernel Module configfs...
+[    1.861940] systemd[1]: Starting Load Kernel Module fuse...
+[    1.863792] systemd[1]: Condition check resulted in Store a System Token in an EFI Variable being skipped.
+[    1.865043] systemd[1]: Condition check resulted in Boot Process Profiler being skipped.
+[    1.866042] systemd[1]: Condition check resulted in Commit a transient machine-id on disk being skipped.
+[    1.867365] systemd[1]: Condition check resulted in Load Kernel Modules being skipped.
+[    1.869202] systemd[1]: Starting Apply Kernel Variables...
+[    1.871160] systemd[1]: Condition check resulted in Create System Users being skipped.
+[    1.873516] systemd[1]: Starting Coldplug All udev Devices...
+[    1.876979] systemd[1]: Mounted Huge Pages File System.
+[    1.879203] systemd[1]: Mounted POSIX Message Queue File System.
+[    1.881477] systemd[1]: Mounted Kernel Debug File System.
+[    1.883534] systemd[1]: Started Journal Service.
+[    2.051952] hv_storvsc <redacted-guid-0001>: tag#302 cmd 0x85 status: scsi 0x2 srb 0x6 hv 0xc0000001
+[    2.662911] EXT4-fs (dm-0): mounted filesystem <redacted-guid-0002> r/w with ordered data mode. Quota mode: none.
+[    3.104303] systemd-journald[141]: Received SIGTERM from PID 1 (systemd).
+[    3.969737] systemd[1]: systemd 249.11-0ubuntu3.22 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    3.974287] systemd[1]: Detected virtualization microsoft.
+[    3.975090] systemd[1]: Detected architecture x86-64.
+[    4.007799] systemd[1]: Initializing machine ID from random generator.
+[    4.182887] block sda: the capability attribute has been deprecated.
+[    4.696074] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[    4.835027] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[    4.955744] systemd[1]: systemd-journald.service: Current command vanished from the unit file, execution of the command list won't be resumed.
+[    5.000297] systemd[1]: initrd-switch-root.service: Deactivated successfully.
+[    5.001520] systemd[1]: Stopped Switch Root.
+[    5.005893] systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+[    5.007879] systemd[1]: Created slice Slice for Azure VM Agent and Extensions.
+[    5.010423] systemd[1]: Created slice Slice /system/serial-getty.
+[    5.014897] systemd[1]: Created slice User and Session Slice.
+[    5.019812] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[    5.022348] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[    5.024920] systemd[1]: Stopped target Switch Root.
+[    5.026460] systemd[1]: Stopped target Initrd File Systems.
+[    5.030666] systemd[1]: Stopped target Initrd Root File System.
+[    5.032769] systemd[1]: Reached target Slice Units.
+[    5.034285] systemd[1]: Reached target Mounting snaps.
+[    5.036078] systemd[1]: Reached target Swaps.
+[    5.037688] systemd[1]: Reached target System Time Set.
+[    5.039413] systemd[1]: Reached target Local Verity Protected Volumes.
+[    5.041598] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[    5.043865] systemd[1]: Listening on LVM2 poll daemon socket.
+[    5.048754] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[    5.051166] systemd[1]: Listening on Network Service Netlink Socket.
+[    5.055840] systemd[1]: Listening on udev Control Socket.
+[    5.057918] systemd[1]: Listening on udev Kernel Socket.
+[    5.062686] systemd[1]: Stopped Journal Service.
+[    5.064305] systemd[1]: Listening on Syslog Socket.
+[    5.076145] systemd[1]: Starting Journal Service...
+[    5.078474] systemd[1]: detect-classic-sysroot.service: Deactivated successfully.
+[    5.080104] systemd[1]: Stopped detect-classic-sysroot.service.
+[    5.084738] systemd[1]: Starting Set the console keyboard layout...
+[    5.088284] systemd[1]: Starting Create List of Static Device Nodes...
+[    5.092003] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[    5.095215] systemd[1]: Condition check resulted in LXD - agent being skipped.
+[    5.097862] systemd[1]: Starting Load Kernel Module configfs...
+[    5.101129] systemd[1]: Starting Load Kernel Module drm...
+[    5.107983] systemd[1]: Starting Load Kernel Module efi_pstore...
+[    5.110880] systemd[1]: Starting Load Kernel Module fuse...
+[    5.116085] systemd[1]: Condition check resulted in OpenVSwitch configuration for cleanup being skipped.
+[    5.117347] systemd[1]: plymouth-switch-root.service: Deactivated successfully.
+[    5.118258] systemd[1]: Stopped Plymouth switch root service.
+[    5.120449] systemd[1]: recovery-chooser-trigger-switchroot.service: Deactivated successfully.
+[    5.121517] systemd[1]: Stopped recovery-chooser-trigger-switchroot.service.
+[    5.124234] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.
+[    5.130882] systemd[1]: Starting Load Kernel Modules...
+[    5.134026] systemd[1]: Starting Remount Root and Kernel File Systems...
+[    5.137379] systemd[1]: Starting Coldplug All udev Devices...
+[    5.141364] systemd[1]: Started Journal Service.
+[    5.157018] EXT4-fs (dm-0): re-mounted <redacted-guid-0002>.
+[    5.174542] systemd-journald[298]: Received client request to flush runtime journal.
+[    5.191048] pstore: Using crash dump compression: deflate
+[    5.194109] pstore: Registered efi_pstore as persistent store backend
+[    5.620503] hv_vmbus: registering driver hv_netvsc
+[    5.630396] hv_netvsc <redacted-guid-0003> (unnamed net_device) (uninitialized): SR-IOV not advertised by guests on the host supporting isolation
+[    5.631531] hv_storvsc <redacted-guid-0001>: tag#284 cmd 0x85 status: scsi 0x2 srb 0x6 hv 0xc0000001
+[    5.973374] loop0: detected capacity change from 0 to 236152
+[    5.973488] loop1: detected capacity change from 0 to 151536
+[    5.993045] loop2: detected capacity change from 0 to 102608
+[    6.240866] audit: type=1400 audit(1789951498.983:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe" pid=481 comm="apparmor_parser"
+[    6.240875] audit: type=1400 audit(1789951498.983:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe//kmod" pid=481 comm="apparmor_parser"
+[    6.248138] audit: type=1400 audit(1789951498.990:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="lsb_release" pid=480 comm="apparmor_parser"
+[    6.251523] audit: type=1400 audit(1789951498.993:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/bin/man" pid=485 comm="apparmor_parser"
+[    6.251530] audit: type=1400 audit(1789951498.993:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="man_filter" pid=485 comm="apparmor_parser"
+[    6.251536] audit: type=1400 audit(1789951498.993:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="man_groff" pid=485 comm="apparmor_parser"
+[    6.273660] audit: type=1400 audit(1789951499.015:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ubuntu_pro_apt_news" pid=483 comm="apparmor_parser"
+[    6.275801] audit: type=1400 audit(1789951499.018:11): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/NetworkManager/nm-dhcp-client.action" pid=482 comm="apparmor_parser"
+[    6.275807] audit: type=1400 audit(1789951499.018:12): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/NetworkManager/nm-dhcp-helper" pid=482 comm="apparmor_parser"
+[    6.275812] audit: type=1400 audit(1789951499.018:13): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/connman/scripts/dhclient-script" pid=482 comm="apparmor_parser"
+[    9.396873] UDF-fs: INFO Mounting volume 'UDF Volume', timestamp 2026/09/22 00:00 (1000)
+[    9.895424] hv_storvsc <redacted-guid-0001>: tag#271 cmd 0x85 status: scsi 0x2 srb 0x6 hv 0xc0000001
+[   13.113200] xor: automatically using best checksumming function   avx       
+[   13.142336] async_tx: api initialized (async)
+[   13.319022] EXT4-fs (dm-0): resizing filesystem from 781051 to 16509691 blocks
+[   13.892579] EXT4-fs (dm-0): resized filesystem to 16509691
+[   16.784504] loop3: detected capacity change from 0 to 8
+[   17.162772] kauditd_printk_skb: 30 callbacks suppressed
+[   17.162777] audit: type=1400 audit(1789951509.905:44): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=973 comm="apparmor_parser"
+[  100.847463] systemd[1]: systemd 249.11-0ubuntu3.22 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[  100.847615] systemd[1]: Detected virtualization microsoft.
+[  100.847620] systemd[1]: Detected architecture x86-64.
+[  100.929022] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[  100.937369] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[15087.466179] workqueue: tpm_dev_async_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+[15087.835822] workqueue: tpm_dev_async_work hogged CPU for >10000us 8 times, consider switching to WQ_UNBOUND
+[15139.748043] workqueue: tpm_dev_async_work hogged CPU for >10000us 16 times, consider switching to WQ_UNBOUND
+[15406.472190] workqueue: tpm_dev_async_work hogged CPU for >10000us 32 times, consider switching to WQ_UNBOUND
+[31195.618632] Adding 4194300k swap on /swapfile.  Priority:-2 extents:3 across:4456444k 
+[31516.856491] workqueue: tpm_dev_async_work hogged CPU for >10000us 64 times, consider switching to WQ_UNBOUND
+[158077.197648] workqueue: tpm_dev_async_work hogged CPU for >10000us 128 times, consider switching to WQ_UNBOUND
+[236118.872878] loop3: detected capacity change from 0 to 151512
+[294917.003567] loop4: detected capacity change from 0 to 235904
+[294919.960082] audit: type=1400 audit(1790246417.949:45): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/27710/usr/lib/snapd/snap-confine" pid=256225 comm="apparmor_parser"
+[294920.172268] audit: type=1400 audit(1790246418.161:46): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.benchmark" pid=256228 comm="apparmor_parser"
+[294920.173138] audit: type=1400 audit(1790246418.162:47): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.activate" pid=256227 comm="apparmor_parser"
+[294920.382153] audit: type=1400 audit(1790246418.371:48): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.buginfo" pid=256229 comm="apparmor_parser"
+[294920.385922] audit: type=1400 audit(1790246418.375:49): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.check-kernel" pid=256230 comm="apparmor_parser"
+[294920.657678] audit: type=1400 audit(1790246418.647:50): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.configure" pid=256232 comm="apparmor_parser"
+[294920.661584] audit: type=1400 audit(1790246418.651:51): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.daemon" pid=256231 comm="apparmor_parser"
+[294920.830649] audit: type=1400 audit(1790246418.820:52): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.install" pid=256233 comm="apparmor_parser"
+[294920.873479] audit: type=1400 audit(1790246418.862:53): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.remove" pid=256234 comm="apparmor_parser"
+[294921.038085] audit: type=1400 audit(1790246419.027:54): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.lxc" pid=256235 comm="apparmor_parser"
+[546870.430643] workqueue: tpm_dev_async_work hogged CPU for >10000us 256 times, consider switching to WQ_UNBOUND
+[745808.366134] loop5: detected capacity change from 0 to 102952
+[745809.196304] kauditd_printk_skb: 5 callbacks suppressed
+[745809.196308] audit: type=1400 audit(1790697314.978:60): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/snap/snapd/27738/usr/lib/snapd/snap-confine" pid=304315 comm="apparmor_parser"
+[745812.804621] loop6: detected capacity change from 0 to 8
+[745813.030763] audit: type=1400 audit(1790697318.812:61): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=304799 comm="apparmor_parser"
+[745816.743711] audit: type=1400 audit(1790697322.525:62): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/27738/usr/lib/snapd/snap-confine" pid=304843 comm="apparmor_parser"
+[745816.762215] audit: type=1400 audit(1790697322.544:63): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap-update-ns.lxd" pid=304845 comm="apparmor_parser"
+[745816.765522] audit: type=1400 audit(1790697322.547:64): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.activate" pid=304846 comm="apparmor_parser"
+[745816.768361] audit: type=1400 audit(1790697322.550:65): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.benchmark" pid=304847 comm="apparmor_parser"
+[745816.773112] audit: type=1400 audit(1790697322.555:66): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.buginfo" pid=304848 comm="apparmor_parser"
+[745816.775347] audit: type=1400 audit(1790697322.557:67): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.check-kernel" pid=304849 comm="apparmor_parser"
+[745816.780799] audit: type=1400 audit(1790697322.563:68): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.daemon" pid=304851 comm="apparmor_parser"
+[745816.782655] audit: type=1400 audit(1790697322.564:69): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.hook.configure" pid=304852 comm="apparmor_parser"
+[745816.786373] audit: type=1400 audit(1790697322.568:70): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.hook.install" pid=304853 comm="apparmor_parser"
+[745816.789877] audit: type=1400 audit(1790697322.572:71): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.hook.remove" pid=304854 comm="apparmor_parser"
+[992113.718990] loop6: detected capacity change from 0 to 91568
+[992114.423646] kauditd_printk_skb: 5 callbacks suppressed
+[992114.423650] audit: type=1400 audit(1790943624.488:77): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/snap/snapd/28254/usr/lib/snapd/snap-confine" pid=332778 comm="apparmor_parser"
+[992119.093940] loop7: detected capacity change from 0 to 8
+[992119.725071] audit: type=1400 audit(1790943629.790:78): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/snap/snapd/28254/usr/lib/snapd/snap-confine" pid=332939 comm="apparmor_parser"
+[992119.741233] audit: type=1400 audit(1790943629.806:79): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap-update-ns.lxd" pid=332941 comm="apparmor_parser"
+[992119.839946] audit: type=1400 audit(1790943629.905:80): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.activate" pid=332942 comm="apparmor_parser"
+[992119.850276] audit: type=1400 audit(1790943629.915:81): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.benchmark" pid=332943 comm="apparmor_parser"
+[992119.950097] audit: type=1400 audit(1790943630.015:82): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.buginfo" pid=332944 comm="apparmor_parser"
+[992119.965256] audit: type=1400 audit(1790943630.030:83): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.check-kernel" pid=332945 comm="apparmor_parser"
+[992120.098552] audit: type=1400 audit(1790943630.163:84): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.daemon" pid=332946 comm="apparmor_parser"
+[992120.112290] audit: type=1400 audit(1790943630.177:85): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.configure" pid=332947 comm="apparmor_parser"
+[992120.191705] audit: type=1400 audit(1790943630.256:86): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.install" pid=332948 comm="apparmor_parser"
+[992120.223449] audit: type=1400 audit(1790943630.288:87): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.remove" pid=332949 comm="apparmor_parser"
+[1315686.973426] workqueue: tpm_dev_async_work hogged CPU for >10000us 512 times, consider switching to WQ_UNBOUND
+[1576885.381033] kauditd_printk_skb: 20 callbacks suppressed
+[1576885.381038] audit: type=1400 audit(1791528405.555:108): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=394974 comm="apparmor_parser"
+[1576889.927542] loop2: detected capacity change from 0 to 8
+[1576893.280117] loop2: detected capacity change from 0 to 8
+[1576893.856678] audit: type=1400 audit(1791528414.031:109): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap-update-ns.lxd" pid=395353 comm="apparmor_parser"
+[1576893.858198] audit: type=1400 audit(1791528414.032:110): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/27738/usr/lib/snapd/snap-confine" pid=395350 comm="apparmor_parser"
+[1576893.860528] audit: type=1400 audit(1791528414.035:111): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.activate" pid=395354 comm="apparmor_parser"
+[1576893.863054] audit: type=1400 audit(1791528414.037:112): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/28254/usr/lib/snapd/snap-confine" pid=395352 comm="apparmor_parser"
+[1576893.867842] audit: type=1400 audit(1791528414.042:113): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.buginfo" pid=395357 comm="apparmor_parser"
+[1576893.870962] audit: type=1400 audit(1791528414.045:114): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.benchmark" pid=395356 comm="apparmor_parser"
+[1576893.871962] audit: type=1400 audit(1791528414.046:115): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.daemon" pid=395361 comm="apparmor_parser"
+[1576893.872186] audit: type=1400 audit(1791528414.046:116): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.check-kernel" pid=395359 comm="apparmor_parser"
+[1576893.879472] audit: type=1400 audit(1791528414.053:117): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.hook.remove" pid=395364 comm="apparmor_parser"
+[1576893.879481] audit: type=1400 audit(1791528414.054:118): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="snap.lxd.hook.configure" pid=395362 comm="apparmor_parser"
+[2093943.024563] systemd[1]: systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[2093943.024707] systemd[1]: Detected virtualization microsoft.
+[2093943.024713] systemd[1]: Detected architecture x86-64.
+[2093943.111052] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[2093943.120223] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[2093943.411212] systemd-journald[298]: Received SIGTERM from PID 1 (systemd).
+[2093943.411461] systemd[1]: Stopping Journal Service...
+[2093943.430055] systemd[1]: systemd-journald.service: Deactivated successfully.
+[2093943.430629] systemd[1]: Stopped Journal Service.
+[2093943.430657] systemd[1]: systemd-journald.service: Consumed 1min 33.716s CPU time.
+[2093943.440791] systemd[1]: Starting Journal Service...
+[2093943.460461] systemd[1]: Started Journal Service.
+[2259820.870562] TCP: request_sock_TCP: Possible SYN flooding on port 0.0.0.0:22. Sending cookies.
+[2879631.297947] workqueue: tpm_dev_async_work hogged CPU for >10000us 1024 times, consider switching to WQ_UNBOUND
+[2899997.297777] hrtimer: interrupt took 661011 ns
+[3526264.040396] loop2: detected capacity change from 0 to 238728
+[3526267.100207] kauditd_printk_skb: 6 callbacks suppressed
+[3526267.100211] audit: type=1400 audit(1793477821.110:125): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/28254/usr/lib/snapd/snap-confine" pid=615288 comm="apparmor_parser"
+[3526267.223828] audit: type=1400 audit(1793477821.234:126): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.activate" pid=615290 comm="apparmor_parser"
+[3526267.224434] audit: type=1400 audit(1793477821.235:127): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.benchmark" pid=615291 comm="apparmor_parser"
+[3526267.335133] audit: type=1400 audit(1793477821.345:128): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.buginfo" pid=615292 comm="apparmor_parser"
+[3526267.337067] audit: type=1400 audit(1793477821.347:129): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.check-kernel" pid=615293 comm="apparmor_parser"
+[3526267.482701] audit: type=1400 audit(1793477821.493:130): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.configure" pid=615295 comm="apparmor_parser"
+[3526267.488657] audit: type=1400 audit(1793477821.499:131): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.daemon" pid=615294 comm="apparmor_parser"
+[3526267.577283] audit: type=1400 audit(1793477821.587:132): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.install" pid=615296 comm="apparmor_parser"
+[3526267.604069] audit: type=1400 audit(1793477821.614:133): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.remove" pid=615297 comm="apparmor_parser"
+[3526267.686505] audit: type=1400 audit(1793477821.697:134): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.lxc" pid=615298 comm="apparmor_parser"
+[4155653.546219] loop0: detected capacity change from 0 to 151600
+[4281050.982853] loop1: detected capacity change from 0 to 66584
+[4281051.582284] kauditd_printk_skb: 5 callbacks suppressed
+[4281051.582289] audit: type=1400 audit(1794232618.566:140): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/snap/snapd/28332/usr/lib/snapd/snap-confine" pid=697325 comm="apparmor_parser"
+[4281056.245198] loop7: detected capacity change from 0 to 8
+[4281056.784215] hv_storvsc <redacted-guid-0001>: tag#229 cmd 0x85 status: scsi 0x2 srb 0x6 hv 0xc0000001
+[4281056.857126] hv_storvsc <redacted-guid-0001>: tag#142 cmd 0x85 status: scsi 0x2 srb 0x6 hv 0xc0000001
+[4281057.044718] audit: type=1400 audit(1794232624.029:141): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/28332/usr/lib/snapd/snap-confine" pid=697614 comm="apparmor_parser"
+[4281057.158618] audit: type=1400 audit(1794232624.143:142): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.benchmark" pid=697617 comm="apparmor_parser"
+[4281057.161572] audit: type=1400 audit(1794232624.146:143): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.activate" pid=697616 comm="apparmor_parser"
+[4281057.269199] audit: type=1400 audit(1794232624.253:144): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.buginfo" pid=697618 comm="apparmor_parser"
+[4281057.273763] audit: type=1400 audit(1794232624.258:145): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.check-kernel" pid=697619 comm="apparmor_parser"
+[4281057.414359] audit: type=1400 audit(1794232624.398:146): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.daemon" pid=697620 comm="apparmor_parser"
+[4281057.416010] audit: type=1400 audit(1794232624.400:147): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.configure" pid=697621 comm="apparmor_parser"
+[4281057.509992] audit: type=1400 audit(1794232624.494:148): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.install" pid=697622 comm="apparmor_parser"
+[4281057.527245] audit: type=1400 audit(1794232624.511:149): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.remove" pid=697623 comm="apparmor_parser"
+[4281057.619487] audit: type=1400 audit(1794232624.603:150): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.lxc" pid=697624 comm="apparmor_parser"
+[4600140.450399] systemd[1]: systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[4600140.450555] systemd[1]: Detected virtualization microsoft.
+[4600140.450561] systemd[1]: Detected architecture x86-64.
+[4600140.540368] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[4600140.549651] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[5909135.211396] loop5: detected capacity change from 0 to 239048
+[5909137.657625] kauditd_printk_skb: 20 callbacks suppressed
+[5909137.657630] audit: type=1400 audit(1795860732.967:171): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/28332/usr/lib/snapd/snap-confine" pid=834604 comm="apparmor_parser"
+[5909137.782998] audit: type=1400 audit(1795860733.092:172): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.activate" pid=834606 comm="apparmor_parser"
+[5909137.866214] audit: type=1400 audit(1795860733.175:173): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.benchmark" pid=834607 comm="apparmor_parser"
+[5909137.902794] audit: type=1400 audit(1795860733.212:174): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.buginfo" pid=834608 comm="apparmor_parser"
+[5909138.068922] audit: type=1400 audit(1795860733.378:175): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.daemon" pid=834610 comm="apparmor_parser"
+[5909138.082434] audit: type=1400 audit(1795860733.391:176): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.check-kernel" pid=834609 comm="apparmor_parser"
+[5909138.229121] audit: type=1400 audit(1795860733.538:177): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.configure" pid=834611 comm="apparmor_parser"
+[5909138.255906] audit: type=1400 audit(1795860733.565:178): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.install" pid=834612 comm="apparmor_parser"
+[5909138.349073] audit: type=1400 audit(1795860733.658:179): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.remove" pid=834613 comm="apparmor_parser"
+[5909138.456643] audit: type=1400 audit(1795860733.766:180): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.lxc" pid=834614 comm="apparmor_parser"
+[5940632.430016] loop4: detected capacity change from 0 to 151632
+[5989981.228918] workqueue: tpm_dev_async_work hogged CPU for >10000us 2048 times, consider switching to WQ_UNBOUND
+[6484223.600987] loop3: detected capacity change from 0 to 239096
+[6484226.620448] kauditd_printk_skb: 5 callbacks suppressed
+[6484226.620452] audit: type=1400 audit(1796435832.002:186): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/snap/snapd/28332/usr/lib/snapd/snap-confine" pid=904176 comm="apparmor_parser"
+[6484226.753243] audit: type=1400 audit(1796435832.135:187): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.activate" pid=904180 comm="apparmor_parser"
+[6484226.797536] audit: type=1400 audit(1796435832.179:188): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.benchmark" pid=904181 comm="apparmor_parser"
+[6484226.876864] audit: type=1400 audit(1796435832.259:189): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.buginfo" pid=904182 comm="apparmor_parser"
+[6484226.969535] audit: type=1400 audit(1796435832.351:190): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.check-kernel" pid=904183 comm="apparmor_parser"
+[6484227.045308] audit: type=1400 audit(1796435832.427:191): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.daemon" pid=904184 comm="apparmor_parser"
+[6484227.149836] audit: type=1400 audit(1796435832.532:192): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.install" pid=904186 comm="apparmor_parser"
+[6484227.195614] audit: type=1400 audit(1796435832.577:193): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.configure" pid=904185 comm="apparmor_parser"
+[6484227.279849] audit: type=1400 audit(1796435832.662:194): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.hook.remove" pid=904187 comm="apparmor_parser"
+[6484227.344698] audit: type=1400 audit(1796435832.727:195): apparmor="STATUS" operation="profile_replace" profile="unconfined" name="snap.lxd.lxc" pid=904188 comm="apparmor_parser"
+[6750018.353344] loop2: detected capacity change from 0 to 151640
+[6933999.872928] systemd[1]: systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[6933999.873074] systemd[1]: Detected virtualization microsoft.
+[6933999.873080] systemd[1]: Detected architecture x86-64.
+[6933999.963843] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[6933999.973178] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.

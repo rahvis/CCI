@@ -19,6 +19,9 @@ rebuilds the copy from the raw export, which is kept private. Files above 1 MB a
 | `9_earlier_pilot_runs_Nov2026/` | logs and scripts of the earlier pilot runs on the same VM (29-30 Nov 2026) |
 | `10_environment/` | versions at export time: OS, CPU, Node, Python, `pip freeze` of the vLLM and analysis environments, listening sockets |
 
+The VM's own system logs around the **audited execution of 2026-12-10** (`auth.log`, `syslog`, the journals of the model server, web service and proxy, `dmesg`, `dpkg.log`) are in
+`audited_run_2026-12-10-e4f016ca/` (its own `README.md` and `REDACTIONS.md`); the run itself is `results/audit/2026-12-10-e4f016ca/`.
+
 ## Checks you can run
 
 ```bash

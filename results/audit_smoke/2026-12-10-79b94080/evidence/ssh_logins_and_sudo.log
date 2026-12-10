@@ -1,0 +1,233 @@
+2026-12-10T07:11:29+0000 cci-gemma-vm sudo[1002762]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/dmesg
+2026-12-10T07:11:29+0000 cci-gemma-vm sudo[1002762]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:29+0000 cci-gemma-vm sudo[1002762]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:29+0000 cci-gemma-vm sudo[1002764]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/tpm2_nvreadpublic
+2026-12-10T07:11:29+0000 cci-gemma-vm sudo[1002764]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:29+0000 cci-gemma-vm sudo[1002764]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002794]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/cat /proc/972052/environ
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002794]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002794]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002796]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/cat /proc/972078/environ
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002796]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002796]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002798]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/cat /proc/972151/environ
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002798]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002798]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002800]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since 'Wed 2026-12-09 05:38:40 UTC' --no-pager -o short-iso
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002800]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:35+0000 cci-gemma-vm sudo[1002800]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:36+0000 cci-gemma-vm sudo[1002805]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 4debe3fd39626a0e3e9e2a070ace17c94211d87d9a546c44b8fdbca722da6745 -o token
+2026-12-10T07:11:36+0000 cci-gemma-vm sudo[1002805]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:36+0000 cci-gemma-vm sudo[1002805]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:39+0000 cci-gemma-vm sudo[1002808]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n a800ce38c85449d3ffdfa243ec0424c0397a1356d173e4e236aadd8185f9b39b -o token
+2026-12-10T07:11:39+0000 cci-gemma-vm sudo[1002808]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:40+0000 cci-gemma-vm sudo[1002808]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:11:48+0000 cci-gemma-vm sudo[1002900]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 50ecd08903393e6409c0c8b81aa9063873b1e0072ab9b118ae1453105910f7d2 -o token
+2026-12-10T07:11:48+0000 cci-gemma-vm sudo[1002900]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:49+0000 cci-gemma-vm sudo[1002900]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:12:11+0000 cci-gemma-vm sudo[1002915]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 3000e005eb3689a02d5f9b012aa7327de6d54b99f5d1fe9ef7e80c51358ff17f -o token
+2026-12-10T07:12:11+0000 cci-gemma-vm sudo[1002915]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:12:12+0000 cci-gemma-vm sudo[1002915]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:12:45+0000 cci-gemma-vm sudo[1003029]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ad10b75bad2a57f871969ea135ebe162d5c8c93d1a9df25a286f818642e58e5a -o token
+2026-12-10T07:12:45+0000 cci-gemma-vm sudo[1003029]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:12:46+0000 cci-gemma-vm sudo[1003029]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:12:46+0000 cci-gemma-vm sudo[1003033]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5283663e3b45c583ab44e3dc53a7e775ad1644e3d4c8ce33f2e149105ee83859 -o token
+2026-12-10T07:12:46+0000 cci-gemma-vm sudo[1003033]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:12:47+0000 cci-gemma-vm sudo[1003033]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:12:47+0000 cci-gemma-vm sudo[1003036]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 4d6149b68eb1cad9a173a56323d5785755e97ea16ec0b3f1b3187a28f8b36da1 -o token
+2026-12-10T07:12:47+0000 cci-gemma-vm sudo[1003036]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:12:47+0000 cci-gemma-vm sudo[1003036]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:13:13+0000 cci-gemma-vm sudo[1003156]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n f7980a62eeaf51cf9a92df08597d19a59214c09b1703f7cd113f09b67502bdf6 -o token
+2026-12-10T07:13:13+0000 cci-gemma-vm sudo[1003156]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:13:14+0000 cci-gemma-vm sudo[1003156]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:13:38+0000 cci-gemma-vm sudo[1003168]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 3428768c21233ac4c5d9e91bcf097feddcff4cbb8e1d16c36f53ffa9084bc1c0 -o token
+2026-12-10T07:13:38+0000 cci-gemma-vm sudo[1003168]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:13:38+0000 cci-gemma-vm sudo[1003168]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:14:06+0000 cci-gemma-vm sudo[1003338]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n c5574fc9cd51d06cf45bc7626c14c5ecbcc71282f1f3d4a6f486a74e1df267d9 -o token
+2026-12-10T07:14:06+0000 cci-gemma-vm sudo[1003338]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:14:07+0000 cci-gemma-vm sudo[1003338]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:14:27+0000 cci-gemma-vm sudo[1003457]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5db429a122d57211267ee31718691d895a09d690e2e430ee640a1cf2b87c0071 -o token
+2026-12-10T07:14:27+0000 cci-gemma-vm sudo[1003457]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:14:28+0000 cci-gemma-vm sudo[1003457]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:14:55+0000 cci-gemma-vm sudo[1003548]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n be4e1aaf92ebabdfc4ab137ebd9cc5ea6fc06eb48fbeebbe45e919068fb3a0a3 -o token
+2026-12-10T07:14:55+0000 cci-gemma-vm sudo[1003548]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:14:56+0000 cci-gemma-vm sudo[1003548]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:15:21+0000 cci-gemma-vm sudo[1003731]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 6f26aa18f014b5a893601d62627a7e29eee5e4f9783592a9ec568f05f5b3fb27 -o token
+2026-12-10T07:15:21+0000 cci-gemma-vm sudo[1003731]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:15:22+0000 cci-gemma-vm sudo[1003731]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:15:40+0000 cci-gemma-vm sudo[1003742]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d270057b89396071377950c56992feefd5fe497f44ad125d06a6e6cd65be9252 -o token
+2026-12-10T07:15:40+0000 cci-gemma-vm sudo[1003742]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:15:41+0000 cci-gemma-vm sudo[1003742]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:15:42+0000 cci-gemma-vm sudo[1003748]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 76e46d6edbfec91ca12e36312bf2b774be51faa1590892b5b4a303cb6939e535 -o token
+2026-12-10T07:15:42+0000 cci-gemma-vm sudo[1003748]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:15:42+0000 cci-gemma-vm sudo[1003748]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:16:06+0000 cci-gemma-vm sudo[1003863]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 6dc7d9cf0c50add8a7eee0eb4359bd3fe0bd422f4486c37c50c13450cf953528 -o token
+2026-12-10T07:16:06+0000 cci-gemma-vm sudo[1003863]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:16:07+0000 cci-gemma-vm sudo[1003863]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:16:29+0000 cci-gemma-vm sudo[1003926]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n b26732c6caa5dc7f2a874e8a6cd064d52a59ef50935f3bf9ea0ae28af0fe522a -o token
+2026-12-10T07:16:29+0000 cci-gemma-vm sudo[1003926]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:16:29+0000 cci-gemma-vm sudo[1003926]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:16:58+0000 cci-gemma-vm sudo[1004103]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 4d8f9af156ad6f3a711d694cf36c64fac6e0a33c5886fc2cac5cc38ed519dc5d -o token
+2026-12-10T07:16:58+0000 cci-gemma-vm sudo[1004103]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:16:59+0000 cci-gemma-vm sudo[1004103]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:17:03+0000 cci-gemma-vm sudo[1004109]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 2f764abbeb1bb841dbd03d92d93dd212febf3461bdfe69a58c45a449ac0c056c -o token
+2026-12-10T07:17:03+0000 cci-gemma-vm sudo[1004109]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:17:04+0000 cci-gemma-vm sudo[1004109]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:19:41+0000 cci-gemma-vm sudo[1004658]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n f22e4d50a26ef940339dca015eda5b56e82cd6a9548400f46e932adf9ff3328d -o token
+2026-12-10T07:19:41+0000 cci-gemma-vm sudo[1004658]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:19:42+0000 cci-gemma-vm sudo[1004658]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:20:59+0000 cci-gemma-vm sudo[1004905]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 3626ee2a20eb8150aa83c651107bba7b79ca37e5eb6ac1a4c0445ada8da21021 -o token
+2026-12-10T07:20:59+0000 cci-gemma-vm sudo[1004905]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:21:00+0000 cci-gemma-vm sudo[1004905]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:21:00+0000 cci-gemma-vm sudo[1004908]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/systemctl restart cci-webapp
+2026-12-10T07:21:00+0000 cci-gemma-vm sudo[1004908]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:21:00+0000 cci-gemma-vm sudo[1004908]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:23:42+0000 cci-gemma-vm sudo[1005475]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 32b429a4d7f9604f5dd965f4b6af24933cb371546726d6f0f9f7a947c9739988 -o token
+2026-12-10T07:23:42+0000 cci-gemma-vm sudo[1005475]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:23:43+0000 cci-gemma-vm sudo[1005475]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:26:10+0000 cci-gemma-vm sudo[1006311]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n c3312c15c77d8e997b6a1bb892f1ea773052cb5cdd6eda266b33d6a115ab3d82 -o token
+2026-12-10T07:26:10+0000 cci-gemma-vm sudo[1006311]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:26:11+0000 cci-gemma-vm sudo[1006311]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:27:02+0000 cci-gemma-vm sudo[1006627]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 2f1bc4f00839593f78b610e88a2ce46d013bb48a7d5faf5be9bcfe1b79d681d3 -o token
+2026-12-10T07:27:02+0000 cci-gemma-vm sudo[1006627]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:27:03+0000 cci-gemma-vm sudo[1006627]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006711]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n c53ec9de0ae5f78b026d1d08b4f0b59d02f420718280e5e9e9c6b91f427151d3 -o token
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006711]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006711]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006714]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since '2026-12-10 07:11:29' --no-pager -o short-iso
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006714]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006714]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006716]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since '2026-12-10 07:11:29' --no-pager -o short-iso
+2026-12-10T07:27:08+0000 cci-gemma-vm sudo[1006716]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:27:09+0000 cci-gemma-vm sudo[1006716]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:27:09+0000 cci-gemma-vm sudo[1006718]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --since '2026-12-10 07:11:29' --no-pager -o short-iso
+2026-12-10T07:27:09+0000 cci-gemma-vm sudo[1006718]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:27:09+0000 cci-gemma-vm sudo[1006718]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:27:09+0000 cci-gemma-vm sudo[1006720]: azureuser : PWD=/home/azureuser/ccr/audit_smoke/repo ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-12-10 07:11:29' --no-pager -o short-iso _COMM=sudo
+2026-12-10T07:27:09+0000 cci-gemma-vm sudo[1006720]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:11:29+0000 cci-gemma-vm sshd[1002702]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56206 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:11:29+0000 cci-gemma-vm sshd[1002702]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:12:14+0000 cci-gemma-vm sshd[1002918]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56209 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:12:14+0000 cci-gemma-vm sshd[1002918]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:12:18+0000 cci-gemma-vm sshd[1002969]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56210 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:12:18+0000 cci-gemma-vm sshd[1002969]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:12:58+0000 cci-gemma-vm sshd[1003043]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56213 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:12:58+0000 cci-gemma-vm sshd[1003043]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:13:04+0000 cci-gemma-vm sshd[1003102]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56214 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:13:04+0000 cci-gemma-vm sshd[1003102]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:13:49+0000 cci-gemma-vm sshd[1003178]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56217 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:13:49+0000 cci-gemma-vm sshd[1003178]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:13:51+0000 cci-gemma-vm sshd[1003225]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56218 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:13:51+0000 cci-gemma-vm sshd[1003225]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:13:55+0000 cci-gemma-vm sshd[1003275]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56221 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:13:55+0000 cci-gemma-vm sshd[1003275]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:14:15+0000 cci-gemma-vm sshd[1003349]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56222 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:14:15+0000 cci-gemma-vm sshd[1003349]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:14:20+0000 cci-gemma-vm sshd[1003408]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56223 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:14:20+0000 cci-gemma-vm sshd[1003408]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:14:35+0000 cci-gemma-vm sshd[1003462]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56224 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:14:35+0000 cci-gemma-vm sshd[1003462]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:14:56+0000 cci-gemma-vm sshd[1003550]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56227 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:14:56+0000 cci-gemma-vm sshd[1003550]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:15:05+0000 cci-gemma-vm sshd[1003615]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56228 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:15:05+0000 cci-gemma-vm sshd[1003615]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:15:20+0000 cci-gemma-vm sshd[1003674]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56229 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:15:20+0000 cci-gemma-vm sshd[1003674]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:15:51+0000 cci-gemma-vm sshd[1003755]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56230 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:15:51+0000 cci-gemma-vm sshd[1003755]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:15:57+0000 cci-gemma-vm sshd[1003804]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56233 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:15:57+0000 cci-gemma-vm sshd[1003804]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:16:06+0000 cci-gemma-vm sshd[1003865]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56234 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:16:06+0000 cci-gemma-vm sshd[1003865]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:16:36+0000 cci-gemma-vm sshd[1003933]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56235 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:16:36+0000 cci-gemma-vm sshd[1003933]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:16:52+0000 cci-gemma-vm sshd[1003996]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56236 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:16:52+0000 cci-gemma-vm sshd[1003996]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:16:57+0000 cci-gemma-vm sshd[1004045]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56239 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:16:57+0000 cci-gemma-vm sshd[1004045]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:17:22+0000 cci-gemma-vm sshd[1004121]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56240 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:17:22+0000 cci-gemma-vm sshd[1004121]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:17:37+0000 cci-gemma-vm sshd[1004174]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56242 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:17:37+0000 cci-gemma-vm sshd[1004174]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:17:58+0000 cci-gemma-vm sshd[1004243]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56245 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:17:58+0000 cci-gemma-vm sshd[1004243]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:18:08+0000 cci-gemma-vm sshd[1004304]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56246 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:18:08+0000 cci-gemma-vm sshd[1004304]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:18:23+0000 cci-gemma-vm sshd[1004358]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56247 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:18:23+0000 cci-gemma-vm sshd[1004358]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:18:53+0000 cci-gemma-vm sshd[1004423]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56248 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:18:53+0000 cci-gemma-vm sshd[1004423]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:18:59+0000 cci-gemma-vm sshd[1004482]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56249 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:18:59+0000 cci-gemma-vm sshd[1004482]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:19:10+0000 cci-gemma-vm sshd[1004545]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56252 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:19:10+0000 cci-gemma-vm sshd[1004545]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:19:40+0000 cci-gemma-vm sshd[1004606]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56253 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:19:40+0000 cci-gemma-vm sshd[1004606]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:19:56+0000 cci-gemma-vm sshd[1004665]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56255 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:19:56+0000 cci-gemma-vm sshd[1004665]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:20:00+0000 cci-gemma-vm sshd[1004722]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56257 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:20:00+0000 cci-gemma-vm sshd[1004722]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:20:25+0000 cci-gemma-vm sshd[1004797]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56261 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:20:25+0000 cci-gemma-vm sshd[1004797]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:20:42+0000 cci-gemma-vm sshd[1004854]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56262 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:20:42+0000 cci-gemma-vm sshd[1004854]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:21:00+0000 cci-gemma-vm sshd[1004921]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56263 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:21:00+0000 cci-gemma-vm sshd[1004921]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:21:11+0000 cci-gemma-vm sshd[1004989]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56264 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:21:11+0000 cci-gemma-vm sshd[1004989]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:21:27+0000 cci-gemma-vm sshd[1005040]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56266 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:21:28+0000 cci-gemma-vm sshd[1005040]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:21:56+0000 cci-gemma-vm sshd[1005092]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56272 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:21:56+0000 cci-gemma-vm sshd[1005092]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:22:01+0000 cci-gemma-vm sshd[1005139]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56273 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:22:01+0000 cci-gemma-vm sshd[1005139]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:22:13+0000 cci-gemma-vm sshd[1005209]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56274 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:22:13+0000 cci-gemma-vm sshd[1005209]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:22:42+0000 cci-gemma-vm sshd[1005260]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56276 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:22:42+0000 cci-gemma-vm sshd[1005260]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:22:59+0000 cci-gemma-vm sshd[1005307]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56279 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:22:59+0000 cci-gemma-vm sshd[1005307]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:23:02+0000 cci-gemma-vm sshd[1005355]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56281 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:23:02+0000 cci-gemma-vm sshd[1005355]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:23:27+0000 cci-gemma-vm sshd[1005425]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56282 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:23:27+0000 cci-gemma-vm sshd[1005425]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:23:45+0000 cci-gemma-vm sshd[1005479]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56283 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:23:45+0000 cci-gemma-vm sshd[1005479]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:04+0000 cci-gemma-vm sshd[1005526]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56286 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:04+0000 cci-gemma-vm sshd[1005526]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:13+0000 cci-gemma-vm sshd[1005598]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56287 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:13+0000 cci-gemma-vm sshd[1005598]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:25+0000 cci-gemma-vm sshd[1005645]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56289 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:25+0000 cci-gemma-vm sshd[1005645]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:29+0000 cci-gemma-vm sshd[1005695]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56290 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:29+0000 cci-gemma-vm sshd[1005695]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:30+0000 cci-gemma-vm sshd[1005742]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56291 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:30+0000 cci-gemma-vm sshd[1005742]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:58+0000 cci-gemma-vm sshd[1005822]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56299 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:58+0000 cci-gemma-vm sshd[1005822]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:24:59+0000 cci-gemma-vm sshd[1005869]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56300 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:24:59+0000 cci-gemma-vm sshd[1005869]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:25:05+0000 cci-gemma-vm sshd[1005919]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56301 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:25:05+0000 cci-gemma-vm sshd[1005919]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:25:16+0000 cci-gemma-vm sshd[1005993]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56302 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:25:16+0000 cci-gemma-vm sshd[1005993]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:25:30+0000 cci-gemma-vm sshd[1006040]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56304 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:25:30+0000 cci-gemma-vm sshd[1006040]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:25:44+0000 cci-gemma-vm sshd[1006090]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56308 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:25:44+0000 cci-gemma-vm sshd[1006090]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:26:00+0000 cci-gemma-vm sshd[1006137]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56312 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:26:00+0000 cci-gemma-vm sshd[1006137]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:26:02+0000 cci-gemma-vm sshd[1006184]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56313 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:26:02+0000 cci-gemma-vm sshd[1006184]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:26:06+0000 cci-gemma-vm sshd[1006231]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56319 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:26:06+0000 cci-gemma-vm sshd[1006231]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:26:29+0000 cci-gemma-vm sshd[1006324]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56322 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:26:29+0000 cci-gemma-vm sshd[1006324]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:26:31+0000 cci-gemma-vm sshd[1006371]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56323 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:26:31+0000 cci-gemma-vm sshd[1006371]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:26:48+0000 cci-gemma-vm sshd[1006421]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56328 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:26:48+0000 cci-gemma-vm sshd[1006421]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:27:01+0000 cci-gemma-vm sshd[1006468]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56333 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:27:01+0000 cci-gemma-vm sshd[1006468]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)
+2026-12-10T07:27:07+0000 cci-gemma-vm sshd[1006638]: Accepted publickey for azureuser from <redacted-ipv4-0006> port 56335 ssh2: ED25519 SHA256:<redacted-fingerprint>
+2026-12-10T07:27:07+0000 cci-gemma-vm sshd[1006638]: pam_unix(sshd:session): session opened for user azureuser(uid=1000) by (uid=0)

@@ -1,0 +1,6 @@
+[audit] job k50/dev_eval 2026-12-10T07:11:51.961037Z
+[scorer] queries=200 done=0 to_do=1 labels=51
+[scorer] finished: wrote 1 q, 51 passes, 866 tok, 48.2 tok/s in 0.3 min
+[audit] job k50/dev_cal 2026-12-10T07:12:09.946823Z
+[scorer] queries=1000 done=0 to_do=1 labels=51
+[scorer] finished: wrote 1 q, 2 passes, 28 tok, 17.2 tok/s in 0.0 min

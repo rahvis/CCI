@@ -1,0 +1,221 @@
+2026-12-10T07:33:22+0000 cci-gemma-vm sudo[1007448]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/dmesg
+2026-12-10T07:33:22+0000 cci-gemma-vm sudo[1007448]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:22+0000 cci-gemma-vm sudo[1007448]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:22+0000 cci-gemma-vm sudo[1007450]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/tpm2_nvreadpublic
+2026-12-10T07:33:22+0000 cci-gemma-vm sudo[1007450]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:22+0000 cci-gemma-vm sudo[1007450]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007477]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/cat /proc/972052/environ
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007477]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007477]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007479]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/cat /proc/972078/environ
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007479]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007479]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007481]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/cat /proc/972151/environ
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007481]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007481]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007483]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since 'Wed 2026-12-09 05:38:40 UTC' --no-pager -o short-iso
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007483]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007483]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007488]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 57f6a73423201bf26fdc44a459bed969e83074625630bf48c978e7fda9bf0f01 -o token
+2026-12-10T07:33:28+0000 cci-gemma-vm sudo[1007488]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:29+0000 cci-gemma-vm sudo[1007488]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:32+0000 cci-gemma-vm sudo[1007492]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 0987b6bf619d68704c4efa2ddd9409959bc16c6af03547b074ad82f433ade9dd -o token
+2026-12-10T07:33:32+0000 cci-gemma-vm sudo[1007492]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:32+0000 cci-gemma-vm sudo[1007492]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:33:40+0000 cci-gemma-vm sudo[1007585]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 219df90b395ee676f0d1c10180ad1b5f23493a607d275496c5074ffe35bb9d96 -o token
+2026-12-10T07:33:40+0000 cci-gemma-vm sudo[1007585]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:33:41+0000 cci-gemma-vm sudo[1007585]: pam_unix(sudo:session): session closed for user root
+2026-12-10T07:53:32+0000 cci-gemma-vm sudo[1008402]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n f3b5ec2824eb6ed444ea96d28fb3c513b782b9d4f84590e92e531d2b850a8a9a -o token
+2026-12-10T07:53:32+0000 cci-gemma-vm sudo[1008402]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T07:53:33+0000 cci-gemma-vm sudo[1008402]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:13:33+0000 cci-gemma-vm sudo[1009194]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 3777f92fa4ccfe6d823bf631abee09d900d5dcb489e115cdfa45e206b4be8f3b -o token
+2026-12-10T08:13:33+0000 cci-gemma-vm sudo[1009194]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:13:34+0000 cci-gemma-vm sudo[1009194]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:32:38+0000 cci-gemma-vm sudo[1010010]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 6bd983fbe53afbc807c252cc979c8ca97f652008677a26b3ec3c90214a2dc862 -o token
+2026-12-10T08:32:38+0000 cci-gemma-vm sudo[1010010]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:32:39+0000 cci-gemma-vm sudo[1010010]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:33:34+0000 cci-gemma-vm sudo[1010080]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 8911c254813dc8a4a568ee668761b98f8bcd4b293428f46c995096cd91840604 -o token
+2026-12-10T08:33:34+0000 cci-gemma-vm sudo[1010080]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:33:35+0000 cci-gemma-vm sudo[1010080]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:53:35+0000 cci-gemma-vm sudo[1010892]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 93f928a91af05d49f2182885033d2c3c7630fe7c93535aeddbb054b50155548c -o token
+2026-12-10T08:53:35+0000 cci-gemma-vm sudo[1010892]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:53:36+0000 cci-gemma-vm sudo[1010892]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:59:18+0000 cci-gemma-vm sudo[1011158]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5cf6ebd956c2850ce47e72e6e70e7d79d53ed88580a2853463609ce98796ba99 -o token
+2026-12-10T08:59:18+0000 cci-gemma-vm sudo[1011158]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:59:19+0000 cci-gemma-vm sudo[1011158]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:59:19+0000 cci-gemma-vm sudo[1011162]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 36de03b7303515a39e10f53b0f7f93ac76118e9e3cefb1d80e1c1e67b2423126 -o token
+2026-12-10T08:59:19+0000 cci-gemma-vm sudo[1011162]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:59:20+0000 cci-gemma-vm sudo[1011162]: pam_unix(sudo:session): session closed for user root
+2026-12-10T08:59:20+0000 cci-gemma-vm sudo[1011165]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 2d5c2ffbfabce9b45a22b4197285ef40ce7b7e168ea0eed38471a1e9812490b5 -o token
+2026-12-10T08:59:20+0000 cci-gemma-vm sudo[1011165]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T08:59:20+0000 cci-gemma-vm sudo[1011165]: pam_unix(sudo:session): session closed for user root
+2026-12-10T09:13:36+0000 cci-gemma-vm sudo[1011759]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n dcf0fb6b76110b5049ea98098c0e7b073732155d88232bc89438dd340e86ab3a -o token
+2026-12-10T09:13:36+0000 cci-gemma-vm sudo[1011759]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T09:13:37+0000 cci-gemma-vm sudo[1011759]: pam_unix(sudo:session): session closed for user root
+2026-12-10T09:33:37+0000 cci-gemma-vm sudo[1012712]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n e60592a789f230f5c4029bef2af8ed8918ad23b020356fddb2cb251ca489fdc6 -o token
+2026-12-10T09:33:37+0000 cci-gemma-vm sudo[1012712]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T09:33:39+0000 cci-gemma-vm sudo[1012712]: pam_unix(sudo:session): session closed for user root
+2026-12-10T09:53:39+0000 cci-gemma-vm sudo[1013535]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 4e7c7deabe7f88bf6467af7ea02decf5d36a52a974dabb3fc9078154f0292462 -o token
+2026-12-10T09:53:39+0000 cci-gemma-vm sudo[1013535]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T09:53:40+0000 cci-gemma-vm sudo[1013535]: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:13:40+0000 cci-gemma-vm sudo[1014844]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 6799d7e6c8ee9dc43080493591a11548d86ad03470b1a4151470760232887eb3 -o token
+2026-12-10T10:13:40+0000 cci-gemma-vm sudo[1014844]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T10:13:40+0000 cci-gemma-vm sudo[1014844]: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:14:15+0000 cci-gemma-vm sudo[1014850]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n e9e5bee7d84aa35fc92202aa02244b28acd0c90ae6b5925f50e5586f75011271 -o token
+2026-12-10T10:14:15+0000 cci-gemma-vm sudo[1014850]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T10:14:15+0000 cci-gemma-vm sudo[1014850]: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:33:40+0000 cci-gemma-vm sudo[1015813]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5c158dd3596e9ea1ec3302668a06731d01a833381d4ad97a93cf5f484053b1f2 -o token
+2026-12-10T10:33:40+0000 cci-gemma-vm sudo[1015813]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T10:33:41+0000 cci-gemma-vm sudo[1015813]: pam_unix(sudo:session): session closed for user root
+2026-12-10T10:53:41+0000 cci-gemma-vm sudo[1016645]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n dc4e6801d79489561b6da4bc45d12c0ea19b244576c05f08c70eacbbd53a0a53 -o token
+2026-12-10T10:53:41+0000 cci-gemma-vm sudo[1016645]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T10:53:43+0000 cci-gemma-vm sudo[1016645]: pam_unix(sudo:session): session closed for user root
+2026-12-10T11:13:43+0000 cci-gemma-vm sudo[1017484]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5fdd020118b65b75c1405e1921317b25bfbc300d5afa69f26d357b0479d80142 -o token
+2026-12-10T11:13:43+0000 cci-gemma-vm sudo[1017484]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T11:13:44+0000 cci-gemma-vm sudo[1017484]: pam_unix(sudo:session): session closed for user root
+2026-12-10T11:26:21+0000 cci-gemma-vm sudo[1018162]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 20a207073ce66b1eaad5e9039229a5f43141095ca85ac8f52ecce0ed711c5d73 -o token
+2026-12-10T11:26:21+0000 cci-gemma-vm sudo[1018162]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T11:26:22+0000 cci-gemma-vm sudo[1018162]: pam_unix(sudo:session): session closed for user root
+2026-12-10T11:33:44+0000 cci-gemma-vm sudo[1018436]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d88392750ac77950d59fe64cb48cde0050b5efe402d2b27545c2df978d858e1b -o token
+2026-12-10T11:33:44+0000 cci-gemma-vm sudo[1018436]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T11:33:45+0000 cci-gemma-vm sudo[1018436]: pam_unix(sudo:session): session closed for user root
+2026-12-10T11:53:45+0000 cci-gemma-vm sudo[1019207]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5e8c43f902a9667cdb6a5e1df26e0c7262706735e1ff396648ffa094d3946946 -o token
+2026-12-10T11:53:45+0000 cci-gemma-vm sudo[1019207]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T11:53:46+0000 cci-gemma-vm sudo[1019207]: pam_unix(sudo:session): session closed for user root
+2026-12-10T12:13:46+0000 cci-gemma-vm sudo[1019977]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 84d7c4ff9675e768171cdb4e762ae45705f4a60d922eb605a380b450b83d987f -o token
+2026-12-10T12:13:46+0000 cci-gemma-vm sudo[1019977]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T12:13:47+0000 cci-gemma-vm sudo[1019977]: pam_unix(sudo:session): session closed for user root
+2026-12-10T12:33:47+0000 cci-gemma-vm sudo[1020771]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ff2dc83a4d258dec6b5316c5ec98d1862affd94ede380eb348ed955bfb5e7953 -o token
+2026-12-10T12:33:47+0000 cci-gemma-vm sudo[1020771]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T12:33:48+0000 cci-gemma-vm sudo[1020771]: pam_unix(sudo:session): session closed for user root
+2026-12-10T12:39:11+0000 cci-gemma-vm sudo[1021023]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 046bc757eb74c3b15dd41d2bfcaa93053abe9b009cd3103333a61aca3520ad98 -o token
+2026-12-10T12:39:11+0000 cci-gemma-vm sudo[1021023]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T12:39:12+0000 cci-gemma-vm sudo[1021023]: pam_unix(sudo:session): session closed for user root
+2026-12-10T12:53:48+0000 cci-gemma-vm sudo[1021553]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d9f009bfc3ad686036e3e72c64f613f8de474bef60908d5461428e9aba0cdf08 -o token
+2026-12-10T12:53:48+0000 cci-gemma-vm sudo[1021553]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T12:53:49+0000 cci-gemma-vm sudo[1021553]: pam_unix(sudo:session): session closed for user root
+2026-12-10T13:13:49+0000 cci-gemma-vm sudo[1022432]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 3bed5639f384d307d96b7d21a18609ab7106e6f45ddeb6ed06a5b30934959d8d -o token
+2026-12-10T13:13:49+0000 cci-gemma-vm sudo[1022432]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T13:13:50+0000 cci-gemma-vm sudo[1022432]: pam_unix(sudo:session): session closed for user root
+2026-12-10T13:21:12+0000 cci-gemma-vm sudo[1022739]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5a706c8c8df3a95e0448d38c6f007d2a747f3f3f5b631cfe4cb70257090e2387 -o token
+2026-12-10T13:21:12+0000 cci-gemma-vm sudo[1022739]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T13:21:13+0000 cci-gemma-vm sudo[1022739]: pam_unix(sudo:session): session closed for user root
+2026-12-10T13:33:50+0000 cci-gemma-vm sudo[1023265]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n bdee111c769ecbe11e0ca999c0f68e4fcfc025306f7f27fa486a475e23cb5917 -o token
+2026-12-10T13:33:50+0000 cci-gemma-vm sudo[1023265]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T13:33:51+0000 cci-gemma-vm sudo[1023265]: pam_unix(sudo:session): session closed for user root
+2026-12-10T13:53:51+0000 cci-gemma-vm sudo[1024071]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 297bbd06af2cd3671e73ad97a70ccb6a47185f5e428aedb1511723677eeebab4 -o token
+2026-12-10T13:53:51+0000 cci-gemma-vm sudo[1024071]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T13:53:52+0000 cci-gemma-vm sudo[1024071]: pam_unix(sudo:session): session closed for user root
+2026-12-10T14:04:40+0000 cci-gemma-vm sudo[1024492]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n f35e464188cbb240b0b905c299a3512e15b73954292fcc7dcb332ce7441ec8d3 -o token
+2026-12-10T14:04:40+0000 cci-gemma-vm sudo[1024492]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T14:04:40+0000 cci-gemma-vm sudo[1024492]: pam_unix(sudo:session): session closed for user root
+2026-12-10T14:13:52+0000 cci-gemma-vm sudo[1024874]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n e8b1d76dbfe441e0d7043b4e29e442b02760f46d4530d217b2efc1936807fbd8 -o token
+2026-12-10T14:13:52+0000 cci-gemma-vm sudo[1024874]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T14:13:53+0000 cci-gemma-vm sudo[1024874]: pam_unix(sudo:session): session closed for user root
+2026-12-10T14:33:53+0000 cci-gemma-vm sudo[1025688]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 17f79614ad0c468a96f76d1c99a517e9faa76474fc871de11c26ebee445a91e7 -o token
+2026-12-10T14:33:53+0000 cci-gemma-vm sudo[1025688]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T14:33:54+0000 cci-gemma-vm sudo[1025688]: pam_unix(sudo:session): session closed for user root
+2026-12-10T14:47:35+0000 cci-gemma-vm sudo[1026267]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n bed499ee2c317f5c87f882cc9d593349ed2ec045072842b0d115265ff09d09e3 -o token
+2026-12-10T14:47:35+0000 cci-gemma-vm sudo[1026267]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T14:47:36+0000 cci-gemma-vm sudo[1026267]: pam_unix(sudo:session): session closed for user root
+2026-12-10T14:53:54+0000 cci-gemma-vm sudo[1026484]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n a0b86831f9fe6069503bcfea628b375e4350016d21421d9df15e4654936c3504 -o token
+2026-12-10T14:53:54+0000 cci-gemma-vm sudo[1026484]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T14:53:55+0000 cci-gemma-vm sudo[1026484]: pam_unix(sudo:session): session closed for user root
+2026-12-10T15:13:55+0000 cci-gemma-vm sudo[1027368]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n fea09a82a9c2fb95dcb06bce40eb98e5431e56ac9451ba9d3b5c67aa6783d30e -o token
+2026-12-10T15:13:55+0000 cci-gemma-vm sudo[1027368]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T15:13:56+0000 cci-gemma-vm sudo[1027368]: pam_unix(sudo:session): session closed for user root
+2026-12-10T15:25:56+0000 cci-gemma-vm sudo[1027885]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 459bc54ed383d98576e64f542f0906c404cea1a39ae9263daeb365de828db858 -o token
+2026-12-10T15:25:56+0000 cci-gemma-vm sudo[1027885]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T15:25:57+0000 cci-gemma-vm sudo[1027885]: pam_unix(sudo:session): session closed for user root
+2026-12-10T15:33:56+0000 cci-gemma-vm sudo[1028199]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d85b96845c6a16d8210f6ce64a7f1c20bcbb42ad605cd1f9d4d1db6073dd77bc -o token
+2026-12-10T15:33:56+0000 cci-gemma-vm sudo[1028199]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T15:33:57+0000 cci-gemma-vm sudo[1028199]: pam_unix(sudo:session): session closed for user root
+2026-12-10T15:53:57+0000 cci-gemma-vm sudo[1029001]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d61e5c046d0c1e8fecacb26ae0fa4eac41fc74f3992b9284620904b5d540ab19 -o token
+2026-12-10T15:53:57+0000 cci-gemma-vm sudo[1029001]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T15:53:59+0000 cci-gemma-vm sudo[1029001]: pam_unix(sudo:session): session closed for user root
+2026-12-10T16:07:43+0000 cci-gemma-vm sudo[1029615]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d687e8066558c5f94995e02c0c799ff5f0d91f2bbe2870aac700298dc173924c -o token
+2026-12-10T16:07:43+0000 cci-gemma-vm sudo[1029615]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T16:07:43+0000 cci-gemma-vm sudo[1029615]: pam_unix(sudo:session): session closed for user root
+2026-12-10T16:13:59+0000 cci-gemma-vm sudo[1029838]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 24171187f63ac57078b6515e63742c6a682cc2a94bb2aaf16b5271f96bb18512 -o token
+2026-12-10T16:13:59+0000 cci-gemma-vm sudo[1029838]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T16:14:00+0000 cci-gemma-vm sudo[1029838]: pam_unix(sudo:session): session closed for user root
+2026-12-10T16:34:00+0000 cci-gemma-vm sudo[1030685]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 76b02bb3b77f76ff244c8fc731aea48ff704df34d5341284e1116045fc2970a7 -o token
+2026-12-10T16:34:00+0000 cci-gemma-vm sudo[1030685]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T16:34:01+0000 cci-gemma-vm sudo[1030685]: pam_unix(sudo:session): session closed for user root
+2026-12-10T16:47:15+0000 cci-gemma-vm sudo[1031208]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n e7efb41b4c94e1b53c1b299658d969ec6ebde95078ff4b89c1c45589b3d96eae -o token
+2026-12-10T16:47:15+0000 cci-gemma-vm sudo[1031208]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T16:47:16+0000 cci-gemma-vm sudo[1031208]: pam_unix(sudo:session): session closed for user root
+2026-12-10T16:54:01+0000 cci-gemma-vm sudo[1031593]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n cc581c49a2d40f9656fbb95d62514a9dcd0ac70aa8626bd782b4efbb354b0338 -o token
+2026-12-10T16:54:01+0000 cci-gemma-vm sudo[1031593]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T16:54:02+0000 cci-gemma-vm sudo[1031593]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:14:02+0000 cci-gemma-vm sudo[1032399]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n b5cedd505359dbe1026ee0f6ddf2203399b3eb9c29db5db9b524191450b37e55 -o token
+2026-12-10T17:14:02+0000 cci-gemma-vm sudo[1032399]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:14:03+0000 cci-gemma-vm sudo[1032399]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:30:10+0000 cci-gemma-vm sudo[1033198]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5b54900892e5785bf85ef7d1cc7168f74328b474822c82225310b0a7817b9a14 -o token
+2026-12-10T17:30:10+0000 cci-gemma-vm sudo[1033198]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:30:11+0000 cci-gemma-vm sudo[1033198]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:30:14+0000 cci-gemma-vm sudo[1033201]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n ac3e20936ede3419cb4931280c3bffed445f23d2b6a3bfa7e7a26585b97b0530 -o token
+2026-12-10T17:30:14+0000 cci-gemma-vm sudo[1033201]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:30:15+0000 cci-gemma-vm sudo[1033201]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:34:03+0000 cci-gemma-vm sudo[1033402]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 6ee289eaac56006dc9318a02f4dc467473075b0055d555fddb6c6ae5f65ec330 -o token
+2026-12-10T17:34:03+0000 cci-gemma-vm sudo[1033402]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:34:04+0000 cci-gemma-vm sudo[1033402]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:36:39+0000 cci-gemma-vm sudo[1033666]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 50af85157ef0fd16c181d04eaff16d058291756a1d42d9bb3abde1eef2112b17 -o token
+2026-12-10T17:36:39+0000 cci-gemma-vm sudo[1033666]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:36:40+0000 cci-gemma-vm sudo[1033666]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:36:40+0000 cci-gemma-vm sudo[1033669]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/systemctl restart cci-webapp
+2026-12-10T17:36:40+0000 cci-gemma-vm sudo[1033669]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:36:40+0000 cci-gemma-vm sudo[1033669]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:42:11+0000 cci-gemma-vm sudo[1034214]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n cee6bb0935a7f8766b419b5c862f0d8836065ccac54b501a587c741b227745aa -o token
+2026-12-10T17:42:11+0000 cci-gemma-vm sudo[1034214]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:42:11+0000 cci-gemma-vm sudo[1034214]: pam_unix(sudo:session): session closed for user root
+2026-12-10T17:54:04+0000 cci-gemma-vm sudo[1034978]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 5c5bbcb44aef96cb9fc2f3f932a7b01e9f286965c24984e92e8b928e43eba061 -o token
+2026-12-10T17:54:04+0000 cci-gemma-vm sudo[1034978]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T17:54:05+0000 cci-gemma-vm sudo[1034978]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:24+0000 cci-gemma-vm sudo[1037906]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n bd91a7ccdb41a6141cd170c259262a88482528cab4d94eceb393be736dd07048 -o token
+2026-12-10T18:04:24+0000 cci-gemma-vm sudo[1037906]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:25+0000 cci-gemma-vm sudo[1037906]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:30+0000 cci-gemma-vm sudo[1037982]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n a73b817a62fdd4a4ce6b55e4ad391ffa6a93cc2025a97a5435a9b2c0010694f2 -o token
+2026-12-10T18:04:30+0000 cci-gemma-vm sudo[1037982]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:31+0000 cci-gemma-vm sudo[1037982]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:31+0000 cci-gemma-vm sudo[1037985]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:04:31+0000 cci-gemma-vm sudo[1037985]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:31+0000 cci-gemma-vm sudo[1037985]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037987]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037987]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037987]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037989]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037989]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037989]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037991]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-12-10 07:33:22' --no-pager -o short-iso _COMM=sudo
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037991]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037991]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037993]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-12-10 07:33:22' --no-pager -o short-iso -u ssh --grep 'Accepted|session opened'
+2026-12-10T18:04:32+0000 cci-gemma-vm sudo[1037993]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037993]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037995]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl -k --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037995]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037995]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037997]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/bin/journalctl --list-boots --no-pager
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037997]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1037997]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1038011]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n 050602f57144e8d98d4d9bc9aaaf3ea742683bc6fc131627d04504ad3defad1f -o token
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1038011]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:33+0000 cci-gemma-vm sudo[1038011]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:04:36+0000 cci-gemma-vm sudo[1038014]: azureuser : PWD=/home/azureuser/ccr/audit_repo ; USER=root ; COMMAND=/usr/local/bin/AttestationClient -a https://sharedeus2.eus2.attest.azure.net -n d295818dc3bf847aded3bb75ab05d0086d1c81fb8bae417ff452debd652736a8 -o token
+2026-12-10T18:04:36+0000 cci-gemma-vm sudo[1038014]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:04:37+0000 cci-gemma-vm sudo[1038014]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:05:46+0000 cci-gemma-vm sudo[1038264]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u vllm --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:05:46+0000 cci-gemma-vm sudo[1038264]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038264]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038267]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-webapp --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038267]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038267]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038269]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u cci-tls-proxy --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038269]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038269]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038271]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038271]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038271]: pam_unix(sudo:session): session closed for user root
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038273]: azureuser : PWD=/home/azureuser ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --since '2026-12-10 07:33:22' --no-pager -o short-iso
+2026-12-10T18:05:47+0000 cci-gemma-vm sudo[1038273]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)

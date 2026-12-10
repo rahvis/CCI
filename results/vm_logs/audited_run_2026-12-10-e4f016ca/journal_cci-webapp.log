@@ -1,0 +1,10 @@
+2026-12-10T17:36:40+0000 cci-gemma-vm systemd[1]: Stopping CCI Next.js chat webapp (Conformal Confidential Inference demo)...
+2026-12-10T17:36:40+0000 cci-gemma-vm systemd[1]: cci-webapp.service: Deactivated successfully.
+2026-12-10T17:36:40+0000 cci-gemma-vm systemd[1]: Stopped CCI Next.js chat webapp (Conformal Confidential Inference demo).
+2026-12-10T17:36:40+0000 cci-gemma-vm systemd[1]: cci-webapp.service: Consumed 3.460s CPU time.
+2026-12-10T17:36:40+0000 cci-gemma-vm systemd[1]: Started CCI Next.js chat webapp (Conformal Confidential Inference demo).
+2026-12-10T17:36:40+0000 cci-gemma-vm node[1033671]:    ▲ Next.js 15.5.25
+2026-12-10T17:36:40+0000 cci-gemma-vm node[1033671]:    - Local:        http://127.0.0.1:3000
+2026-12-10T17:36:40+0000 cci-gemma-vm node[1033671]:    - Network:      http://127.0.0.1:3000
+2026-12-10T17:36:40+0000 cci-gemma-vm node[1033671]:  ✓ Starting...
+2026-12-10T17:36:40+0000 cci-gemma-vm node[1033671]:  ✓ Ready in 183ms

@@ -2,7 +2,7 @@
 //   npm i && npx playwright install chromium
 //   node ui-smoke.mjs https://20.127.95.200 out_dir "book a flight to boston|what is the capital of mongolia"
 // Waits for the in-enclave calibration ceremony, sends the queries, checks the verification badge and opens the proof modal.
-// The demo uses a self-signed certificate for a bare IP, hence ignoreHTTPSErrors.
+// The demo uses a self-signed certificate for a bare IP, hence ignoreHTTPSErrors. Behind the access gate, set CCR_DEMO_PASSWORD.
 import { chromium } from "playwright";
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -17,6 +17,12 @@ const page = await ctx.newPage();
 page.on("pageerror", (e) => errors.push(`pageerror: ${e.message}`));
 page.on("console", (m) => { if (m.type() === "error") errors.push(`console: ${m.text().slice(0, 200)}`); });
 await page.goto(base);
+// The public demo sits behind an access gate (src/tls-proxy/server.js): log in with CCR_DEMO_PASSWORD when it answers.
+if (await page.locator('form[action="/__ccr/login"]').count()) {
+  if (!process.env.CCR_DEMO_PASSWORD) throw new Error("the demo asks for its access password: set CCR_DEMO_PASSWORD");
+  await page.fill('input[name="password"]', process.env.CCR_DEMO_PASSWORD);
+  await Promise.all([page.waitForURL((u) => !u.pathname.startsWith("/__ccr/")), page.click('button[type="submit"]')]);
+}
 await page.screenshot({ path: `${outDir}/00-start.png` });
 await page.waitForFunction(() => /MAA Session Active|Local dev/.test(document.body.innerText), null, { timeout: 1_800_000, polling: 3000 });
 const report = { base, queries: [], errors };

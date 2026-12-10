@@ -4,7 +4,8 @@ An assistant that routes requests to the 15 travel intents of CLINC150 with **pe
 *"I don't know"* for out-of-scope requests, and lets the **client recompute and verify every decision**. Gemma-3 1B runs
 under vLLM on a CPU-only Azure confidential VM (AMD SEV-SNP).
 
-Live demo: **https://20.127.95.200** (self-signed certificate; accept the one-time browser warning). The chat interface is
+Live demo: **https://20.127.95.200** (self-signed certificate; accept the one-time browser warning). It sits behind an access password that the TLS front end
+checks (`src/tls-proxy/`, outside the attested service); the password is not in this repository, the VM keeps only its SHA-256. The chat interface is
 the one of the first release (same layout, components and styling); its copy and the three result cards now show the router's decision.
 
 ## What it does
@@ -51,17 +52,18 @@ Full numbers with bootstrap CIs: `results/ccr/results.json`. Pre-registration: `
 | path | content |
 |---|---|
 | `src/webapp/` | Next.js 15 service and UI (`lib/ccr/` = router, certificate, verifier; `lib/ccr/server/` = scorer, calibration ceremony, attestation) |
-| `src/tls-proxy/` | dependency-free TLS-terminating reverse proxy (self-signed, bare IP) |
+| `src/tls-proxy/` | dependency-free TLS-terminating reverse proxy: self-signed certificate for the bare IP, optional Let's Encrypt certificate for a public name (SNI), optional access-password gate (only a SHA-256 is configured), `test-proxy.sh` (its test suite) |
 | `tools/verify/` | **standalone verifier** (Node CLI + single-file offline HTML), hash-pinned, with the release registry |
 | `analysis/` | Python package `ccr`: data builder, scorer client, p-values, baselines, floor, selection attack, experiments, tests |
 | `data/clinc150/` | official CLINC150 files (CC BY 3.0), the derived task files of the ten domain banks (`banks/`) and of the first K = 50 design's development gate (`k50_gate/`), with SHA-256 sums |
-| `results/` | raw log-probabilities from the confidential VM, analysis outputs, logs; `results/vm_logs/` = sanitised logs and evidence of everything that ran on the VM (its `README.md` and `REDACTIONS.md`) |
+| `results/` | raw log-probabilities from the confidential VM, analysis outputs, logs; `results/vm_logs/` = sanitised logs and evidence of everything that ran on the VM (its `README.md` and `REDACTIONS.md`), with `results/vm_logs/audited_run_<run>/` = the VM's own system logs around the audited run |
 | `results/audit/<run>/` | **audit bundle of the reported execution** (2026-12-10): hash-chained log of every request to Gemma, anchored to Microsoft-signed attestation tokens, environment, code and data hashes, resource samples, gates, analysis, live evaluation; verify it with `tools/audit/verify_run.py` (see `docs/AUDIT.md`) |
 | `results/run1/` | the first execution (2026-12-08, not audited) kept for comparison (`results/audit/<run>.COMPARISON.md`) |
+| `results/audit_smoke/` | the rehearsal of the audit framework on the VM that preceded the audited run (verdict `CONSISTENT`: a test of the logging, not an experiment) |
 | `tools/audit/` | independent verifier of an audited run (`verify_run.py`) and spot-check on your own Gemma server (`spotcheck.py`) |
 | `docs/AUDIT.md` | what is logged, what it proves and does not prove, how to check it |
 | `docs/CERTIFICATE.md` | exact certificate/proof format, so anyone can write an independent verifier |
-| `infra/` | VM bootstrap, **deploy from this repository**, model manifest, Azure hardware-binding spike |
+| `infra/` | VM bootstrap, **deploy from this repository** (`deploy-ccr.sh`), access password and public domain (`ccr-gate-domain.sh`), model manifest, Azure hardware-binding spike |
 
 ## Reproduce
 

@@ -1,0 +1,37 @@
+$ ~/ccr/venv-an/bin/python ~/ccr/audit_smoke/repo/analysis/scripts/ccr_live_eval.py --base https://127.0.0.1 --cert /opt/cci/tls/cert.pem --scores ~/ccr/audit_smoke/repo/results/scores/banks/travel --data ~/ccr/audit_smoke/repo/data/clinc150/banks/travel --out ~/ccr/audit_runs/smoke2/live/outputs --n-in 3 --n-nat 2 --n-unk 2 --verifier ~/ccr/audit_smoke/repo/tools/verify/dist/ccr-verify.mjs --registry ~/ccr/audit_smoke/repo/tools/verify/registry.json --deploy-json ~/ccr/audit_runs/smoke2/live/deploy.json
+--- stdout
+[live] 1/7 routed in 5.123298570513725s total 5.1s decision=clarify
+{
+ "n_requests": 7,
+ "n_errors": 0,
+ "n_retries": 0,
+ "n_consistency": 7,
+ "decision_agreement": 1.0,
+ "table_entries": 300,
+ "table_max_abs_diff": 1,
+ "table_median_abs_diff": 0.0,
+ "table_entries_diff_gt_1e4": 0,
+ "score_fixed_point_max_abs_diff": 1,
+ "score_fixed_point_median_abs_diff": 0.0,
+ "latency_score_p50_s": 6.460198426619172,
+ "latency_score_p95_s": 7.992444587126374,
+ "latency_answer_p50_s": 10.32823379477486,
+ "latency_answer_p95_s": 10.340165344672277,
+ "latency_nonanswer_p50_s": 5.4465717216953635,
+ "certificate_bytes": 608,
+ "table_bytes": 2752,
+ "verify_ms_p50": 32.28405397385359,
+ "verify_ms_wall_p50": 58.924611657857895,
+ "node_startup_ms": 26.640557684004307,
+ "verdicts": {
+  "GREEN": 7
+ },
+ "binding_path": "hardware-user-data",
+ "cfg": "ae5fbf1cdfa08664de98b86f0504c0cf03abc99e9f68d6cc05da2b0cc3786132",
+ "root": "2801b196698fb6881b2ca137eea8ac66aeffd38186f07c88ced89130363ed7ef",
+ "calibration_minutes": 5.177471087966114
+}
+
+--- stderr
+
+--- exit 0

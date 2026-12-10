@@ -1,0 +1,17 @@
+[    0.000000] efi: ACPI=0xbfffa000 ACPI 2.0=0xbfffa014 SMBIOS=0xbff88000 SMBIOS 3.0=0xbff86000 TPMFinalLog=0xbecf1000 MEMATTR=0xbecb9118 MOKvar=0xbff84000 INITRD=0xbeca7598 RNG=0xbffd2018 TPMEventLog=0xbec87018 
+[    0.084854] ACPI: TPM2 0x00000000BFFD3000 000034 (v03 VRTUAL VTPM     00000001 MSFT 00000001)
+[    0.115718] ACPI: Reserving TPM2 table memory at [mem 0xbffd3000-0xbffd3033]
+[    0.650722] Memory Encryption Features active: AMD SEV
+[    1.244267] tpm_crb MSFT1001:00: Disabling hwrng
+[    1.261266] software IO TLB: Memory encryption is active and system is using DMA bounce buffers
+[    1.377756] kvm-guest: setup_efi_kvm_sev_migration : EFI live migration variable not found
+[15087.466179] workqueue: tpm_dev_async_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+[15087.835822] workqueue: tpm_dev_async_work hogged CPU for >10000us 8 times, consider switching to WQ_UNBOUND
+[15139.748043] workqueue: tpm_dev_async_work hogged CPU for >10000us 16 times, consider switching to WQ_UNBOUND
+[15406.472190] workqueue: tpm_dev_async_work hogged CPU for >10000us 32 times, consider switching to WQ_UNBOUND
+[31516.856491] workqueue: tpm_dev_async_work hogged CPU for >10000us 64 times, consider switching to WQ_UNBOUND
+[158077.197648] workqueue: tpm_dev_async_work hogged CPU for >10000us 128 times, consider switching to WQ_UNBOUND
+[546870.430643] workqueue: tpm_dev_async_work hogged CPU for >10000us 256 times, consider switching to WQ_UNBOUND
+[1315686.973426] workqueue: tpm_dev_async_work hogged CPU for >10000us 512 times, consider switching to WQ_UNBOUND
+[2879631.297947] workqueue: tpm_dev_async_work hogged CPU for >10000us 1024 times, consider switching to WQ_UNBOUND
+[5989981.228918] workqueue: tpm_dev_async_work hogged CPU for >10000us 2048 times, consider switching to WQ_UNBOUND

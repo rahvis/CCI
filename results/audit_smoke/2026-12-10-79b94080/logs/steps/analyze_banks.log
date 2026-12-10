@@ -1,0 +1,9 @@
+$ ~/ccr/venv-an/bin/python ~/ccr/audit_smoke/repo/analysis/scripts/ccr_analyze_banks.py --scores ~/ccr/audit_smoke/repo/results/scores/banks --meta ~/ccr/audit_smoke/repo/data/clinc150/banks/meta.json --gate ~/ccr/audit_runs/smoke2/analysis/gate_banks.json --gate-k50 ~/ccr/audit_runs/smoke2/analysis/gate_k50.json --logs ~/ccr/audit_runs/smoke2/logs --out ~/ccr/audit_runs/smoke2/analysis/out --paper ~/ccr/audit_runs/smoke2/analysis/paper_out --boot 1000 --live ~/ccr/audit_runs/smoke2/live/outputs/live.json
+--- stdout
+banks: ['auto_and_commute', 'banking', 'credit_cards', 'home', 'kitchen_and_dining', 'meta', 'small_talk', 'travel', 'utility', 'work']
+{'coverage': 0.894, 'min_class_coverage': 0.4, 'mean_set_size': 6.608, 'singleton_rate': 0.02, 'false_escalation': 0.003, 'wrong_answer_rate': 0.011, 'oos_native_recall': 0.083, 'oos_unknown_recall': 0.092}
+floor gamma (T=1) mean/min/max: {'gamma': 0.333, 'gamma_min': 0.211, 'gamma_max': 0.478} banks with floor>alpha: 10
+
+--- stderr
+
+--- exit 0
