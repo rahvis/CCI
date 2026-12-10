@@ -103,10 +103,11 @@ def _os_pretty() -> str:
 
 def gpu_evidence() -> Dict:
     """The experiment is CPU-only: no GPU device nodes, no NVIDIA tooling, no GPU PCI device."""
-    nodes = sorted(str(p) for pat in ("nvidia*", "dri/*", "kfd") for p in Path("/dev").glob(pat))
+    nodes = sorted(str(p) for pat in ("nvidia*", "kfd", "dri/renderD*") for p in Path("/dev").glob(pat))      # compute-capable GPU interfaces
+    display = sorted(str(p) for p in Path("/dev").glob("dri/card*"))                                           # e.g. the virtual display of a hypervisor: no compute
     lspci = run(["lspci"]) if Path("/usr/bin/lspci").exists() else "[lspci not installed]"
-    gpu_pci = [l for l in lspci.splitlines() if re.search(r"VGA|3D controller|Display controller|NVIDIA|Radeon", l)]
-    return {"device_nodes": nodes, "nvidia_smi": "present" if Path("/usr/bin/nvidia-smi").exists() else "absent",
+    gpu_pci = [l for l in lspci.splitlines() if re.search(r"3D controller|NVIDIA|Radeon|Instinct|Display controller", l)]
+    return {"device_nodes": nodes, "display_nodes": display, "nvidia_smi": "present" if Path("/usr/bin/nvidia-smi").exists() else "absent",
             "gpu_pci_lines": gpu_pci, "lspci_available": Path("/usr/bin/lspci").exists(),
             "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES")}
 

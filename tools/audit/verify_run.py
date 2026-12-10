@@ -356,7 +356,8 @@ def check_identity(ctx: Ctx):
     if gp:
         d = gp["d"]
         cpu_only = not d["device_nodes"] and d["nvidia_smi"] == "absent" and not d["gpu_pci_lines"]
-        (rep.pass_ if cpu_only else rep.fail)("cpu-only", ("no GPU device nodes, no nvidia-smi, no GPU PCI device" + ("" if d["lspci_available"] else " (lspci not installed)")) if cpu_only else f"GPU evidence: {d}")
+        (rep.pass_ if cpu_only else rep.fail)("cpu-only", ("no GPU compute interface (/dev/nvidia*, /dev/kfd, /dev/dri/renderD*), no nvidia-smi, no GPU PCI device" + ("" if d["lspci_available"] else " (lspci not installed)")
+                                                          + (f"; display-only nodes {d['display_nodes']}" if d.get("display_nodes") else "")) if cpu_only else f"GPU evidence: {d}")
     ma = ctx.first("machine")
     if ma:
         mem = ma["d"].get("mem_total_kb")
